@@ -34,7 +34,7 @@ const emit = defineEmits<{
   background: var(--card-bg);
 
   button {
-    @apply px-2 py-1 rounded-full font-semibold;
+    @apply px-2 py-1 font-semibold;
     transition: background 0.15s;
 
     &:hover {

@@ -132,7 +132,7 @@ export default defineComponent({
   line-height: 1.25rem;
 
   &.active {
-    @apply border-gray-500;
+    @apply border-accent;
   }
 }
 

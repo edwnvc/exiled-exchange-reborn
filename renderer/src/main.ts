@@ -28,6 +28,25 @@ import { Host } from "./web/background/IPC";
     document.documentElement.classList.toggle("theme-dark", !light);
   });
 
+  // user accent overrides the theme one; text on it goes dark or light by luminance
+  watchEffect(() => {
+    const style = document.documentElement.style;
+    const m = /^#([0-9a-f]{2})([0-9a-f]{2})([0-9a-f]{2})$/i.exec(
+      AppConfig().accentColor,
+    );
+    if (!m) {
+      style.removeProperty("--c-accent");
+      style.removeProperty("--c-accent-fg");
+      return;
+    }
+    const [r, g, b] = m.slice(1).map((h) => parseInt(h, 16));
+    style.setProperty("--c-accent", `${r} ${g} ${b}`);
+    style.setProperty(
+      "--c-accent-fg",
+      0.299 * r + 0.587 * g + 0.114 * b > 150 ? "17 17 17" : "255 255 255",
+    );
+  });
+
   const app = createApp(App);
   app.use(i18nPlugin);
   app.mount("#app");

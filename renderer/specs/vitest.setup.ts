@@ -125,6 +125,7 @@ export const defaultConfigMock = (overrides: Partial<Config> = {}) => {
   const defaultConfig: Config = {
     configVersion: 99999999,
     theme: "dark",
+    accentColor: "",
     overlayKey: "default",
     overlayBackground: "",
     overlayBackgroundClose: false,

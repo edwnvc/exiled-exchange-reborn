@@ -7,7 +7,7 @@
         @click="updateTab(tab)"
         class="px-2 py-1 text-gray-400 leading-none"
         :class="{
-          'bg-gray-900': modelValue === tab,
+          'bg-gray-900 text-accent': modelValue === tab,
           'bg-gray-700': modelValue !== tab,
           'rounded-l': index === 0,
           'rounded-r': index === tabs.length - 1,

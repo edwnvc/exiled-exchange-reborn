@@ -252,7 +252,9 @@
     "read_client_log": "Permitir ler o arquivo Client.txt",
     "client_log_explain": "O Client.txt contém informações de depuração e o log do chat. É usado para detectar troca de área e level up do personagem.",
     "hide_overlay_on_blur": "Ocultar o overlay por completo quando ele perde o foco, em vez de deixá-lo transparente.",
-    "hide_overlay_on_blur_hint": "Pode melhorar o desempenho em alguns sistemas, mas pode causar piscadas."
+    "hide_overlay_on_blur_hint": "Pode melhorar o desempenho em alguns sistemas, mas pode causar piscadas.",
+    "accent_color": "Cor de destaque (mouse por cima e selecionado)",
+    "accent_default": "Padrão"
   },
   "price_check": {
     "name": "Price check",

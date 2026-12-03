@@ -1,7 +1,7 @@
 <template>
   <button @click="updateInput" :class="$style['checkbox']">
     <i v-if="modelValue !== values[0]" class="far fa-square"></i>
-    <i v-else class="fas fa-check-square"></i>
+    <i v-else class="fas fa-check-square text-accent"></i>
     <slot />
   </button>
 </template>

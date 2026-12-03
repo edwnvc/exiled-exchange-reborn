@@ -47,6 +47,24 @@
       </div>
     </div>
     <div class="mb-4">
+      <div class="flex-1 mb-1">{{ t(":accent_color") }}</div>
+      <div class="flex items-center gap-2">
+        <input
+          type="color"
+          v-model="accentColor"
+          class="w-10 h-7 bg-gray-900 cursor-pointer"
+        />
+        <input
+          v-model.lazy="accentColor"
+          maxlength="7"
+          class="bg-gray-900 px-1 w-24 font-mono"
+        />
+        <button class="btn" @click="accentColor = ''">
+          {{ t(":accent_default") }}
+        </button>
+      </div>
+    </div>
+    <div class="mb-4">
       <div class="flex-1 mb-1">{{ t(":font_size") }}</div>
       <div class="flex gap-1">
         <input
@@ -179,6 +197,20 @@ export default defineComponent({
       ),
       clientLog: configModelValue(() => props.config, "clientLog"),
       gameConfig: configModelValue(() => props.config, "gameConfig"),
+      // live preview like the language pickers; "" (or invalid hex) = theme default
+      accentColor: computed<string>({
+        get() {
+          return (
+            props.config.accentColor ||
+            (props.config.theme === "light" ? "#4f46e5" : "#ffffff")
+          );
+        },
+        set(value) {
+          const v = /^#[0-9a-f]{6}$/i.test(value) ? value.toLowerCase() : "";
+          props.config.accentColor = v;
+          AppConfig().accentColor = v;
+        },
+      }),
       uiLanguage: computed<typeof props.config.uiLanguage>({
         get() {
           return props.config.uiLanguage;

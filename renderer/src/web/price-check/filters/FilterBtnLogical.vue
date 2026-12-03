@@ -52,7 +52,7 @@ function toggle() {
   align-items: center;
 
   &.active {
-    @apply border-gray-500;
+    @apply border-accent;
   }
 }
 </style>

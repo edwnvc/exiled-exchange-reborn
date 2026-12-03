@@ -1,6 +1,18 @@
 module.exports = {
   content: ["./src/**/*.{ts,vue}"],
   theme: {
+    // square UI: every rounding size is 0, "full" stays for real circles (dots, radios)
+    borderRadius: {
+      none: "0",
+      sm: "0",
+      DEFAULT: "0",
+      md: "0",
+      lg: "0",
+      xl: "0",
+      "2xl": "0",
+      "3xl": "0",
+      full: "9999px",
+    },
     extend: {
       fontFamily: {},
     },

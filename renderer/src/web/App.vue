@@ -37,6 +37,7 @@ import OverlayWindow from "./overlay/OverlayWindow.vue";
   --c-cold: 90 173 255;
   --c-lightning: 255 236 80;
   --c-accent: 255 255 255;
+  --c-accent-fg: 17 17 17;
 
   --glass-bg: linear-gradient(
     145deg,
@@ -50,16 +51,16 @@ import OverlayWindow from "./overlay/OverlayWindow.vue";
   --card-bg: rgba(255, 255, 255, 0.04);
   --card-border: rgba(255, 255, 255, 0.08);
   --card-shadow: none;
-  --soft: rgba(255, 255, 255, 0.06);
-  --soft-strong: rgba(255, 255, 255, 0.1);
+  --soft: rgb(var(--c-accent) / 0.1);
+  --soft-strong: rgb(var(--c-accent) / 0.18);
   --divider: rgba(255, 255, 255, 0.08);
   --heading: linear-gradient(90deg, #ffffff, #d4d4d4 60%, #a3a3a3);
   --btn-bg: rgba(255, 255, 255, 0.06);
-  --btn-bg-hover: rgba(255, 255, 255, 0.12);
+  --btn-bg-hover: rgb(var(--c-accent) / 0.16);
   --btn-border: rgba(255, 255, 255, 0.12);
-  --btn-primary-bg: #f2f2f2;
-  --btn-primary-bg-hover: #ffffff;
-  --btn-primary-fg: #111111;
+  --btn-primary-bg: rgb(var(--c-accent) / 0.92);
+  --btn-primary-bg-hover: rgb(var(--c-accent));
+  --btn-primary-fg: rgb(var(--c-accent-fg));
   --active-glow: none;
   --scrollbar: rgba(255, 255, 255, 0.18);
 }
@@ -83,6 +84,7 @@ import OverlayWindow from "./overlay/OverlayWindow.vue";
   --c-cold: 31 122 214;
   --c-lightning: 166 134 0;
   --c-accent: 79 70 229;
+  --c-accent-fg: 255 255 255;
 
   --glass-bg: linear-gradient(
     145deg,
@@ -97,16 +99,16 @@ import OverlayWindow from "./overlay/OverlayWindow.vue";
   --card-border: rgba(255, 255, 255, 0.95);
   --card-shadow:
     0 8px 24px -12px rgba(15, 23, 42, 0.25), inset 0 1px 0 #fff;
-  --soft: rgba(255, 255, 255, 0.6);
-  --soft-strong: #fff;
+  --soft: rgb(var(--c-accent) / 0.1);
+  --soft-strong: rgb(var(--c-accent) / 0.16);
   --divider: rgba(148, 163, 184, 0.25);
   --heading: linear-gradient(90deg, #312e81, #4f46e5 55%, #7c6cf0);
   --btn-bg: rgba(255, 255, 255, 0.75);
-  --btn-bg-hover: #fff;
+  --btn-bg-hover: rgb(var(--c-accent) / 0.14);
   --btn-border: rgba(203, 213, 225, 0.8);
-  --btn-primary-bg: #1e2130;
-  --btn-primary-bg-hover: #2b2f45;
-  --btn-primary-fg: #fff;
+  --btn-primary-bg: rgb(var(--c-accent) / 0.92);
+  --btn-primary-bg-hover: rgb(var(--c-accent));
+  --btn-primary-fg: rgb(var(--c-accent-fg));
   --active-glow: 0 4px 14px -6px rgba(79, 70, 229, 0.45);
   --scrollbar: rgba(110, 119, 139, 0.35);
 }
@@ -120,19 +122,19 @@ import OverlayWindow from "./overlay/OverlayWindow.vue";
 .widget-default-style {
   background: var(--glass-bg);
   border: 1px solid var(--glass-border);
-  border-radius: 1.5rem;
+  border-radius: 0;
   box-shadow: var(--glass-shadow);
 }
 
 /* widgets are smaller than full windows */
 .widget-default-style {
-  border-radius: 1rem;
+  border-radius: 0;
 }
 
 .glass-card {
   background: var(--card-bg);
   border: 1px solid var(--card-border);
-  border-radius: 1.25rem;
+  border-radius: 0;
   box-shadow: var(--card-shadow);
 }
 
@@ -178,7 +180,6 @@ import OverlayWindow from "./overlay/OverlayWindow.vue";
   background: var(--scrollbar);
   border: 2px solid transparent;
   background-clip: padding-box;
-  border-radius: 9999px;
 }
 
 input[type="number"]::-webkit-inner-spin-button,
@@ -199,7 +200,7 @@ input[type="number"]::-webkit-outer-spin-button {
 
 .btn,
 .btn-primary {
-  @apply px-4 py-2 rounded-full leading-none;
+  @apply px-4 py-2 leading-none;
   font-size: 0.7rem;
   font-weight: 600;
   letter-spacing: 0.06em;
@@ -216,6 +217,7 @@ input[type="number"]::-webkit-outer-spin-button {
 
   &:hover {
     background: var(--btn-bg-hover);
+    border-color: rgb(var(--c-accent) / 0.6);
   }
 }
 
@@ -229,7 +231,7 @@ input[type="number"]::-webkit-outer-spin-button {
 }
 
 .btn-round {
-  @apply w-8 h-8 rounded-full flex items-center justify-center text-gray-500;
+  @apply w-8 h-8 flex items-center justify-center text-gray-500;
   transition: background 0.15s;
 
   &:hover {

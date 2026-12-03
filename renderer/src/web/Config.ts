@@ -127,6 +127,8 @@ export enum TipsFrequency {
 export interface Config {
   configVersion: number;
   theme: "dark" | "light";
+  /** "#rrggbb" for hover/selected highlights, "" = theme default */
+  accentColor: string;
   leagueId?: string;
   overlayKey: string;
   overlayBackground: string;
@@ -160,8 +162,9 @@ export interface Config {
 }
 
 export const defaultConfig = (): Config => ({
-  configVersion: 39,
+  configVersion: 40,
   theme: "dark",
+  accentColor: "",
   overlayKey: "Shift + Space",
   overlayBackground: "rgba(129, 139, 149, 0.15)",
   overlayBackgroundClose: true,
@@ -723,6 +726,12 @@ function upgradeConfig(_config: Config): Config {
     }
 
     config.configVersion = 39;
+  }
+
+  if (config.configVersion < 40) {
+    config.accentColor = "";
+
+    config.configVersion = 40;
   }
   /* eslint-enable */
 
