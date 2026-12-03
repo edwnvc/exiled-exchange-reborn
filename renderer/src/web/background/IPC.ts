@@ -85,7 +85,16 @@ class HostTransport {
     return await window.fetch(`/proxy/${url as string}`, init);
   };
 
+  // true inside the desktop overlay window (Electron or Tauri host)
   get isElectron() {
+    return (
+      navigator.userAgent.includes("Electron") ||
+      (window as { __EE2_HOST__?: string }).__EE2_HOST__ === "tauri"
+    );
+  }
+
+  // Electron's <webview> tag powers the builtin trade browser
+  get hasWebviewTag() {
     return navigator.userAgent.includes("Electron");
   }
 }

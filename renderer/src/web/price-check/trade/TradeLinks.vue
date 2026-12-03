@@ -49,7 +49,7 @@ export default defineComponent({
     return {
       t,
       builtin: computed(() => {
-        if (!Host.isElectron) return false;
+        if (!Host.hasWebviewTag) return false;
         const priceCheck = AppConfig("price-check") as PriceCheckWidget;
         return priceCheck.builtinBrowser;
       }),
