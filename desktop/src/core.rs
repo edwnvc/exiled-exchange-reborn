@@ -17,9 +17,6 @@ use tokio::task::JoinHandle;
 /// Overlay key shown by the tray "Settings/League" item.
 pub static OVERLAY_KEY: Mutex<String> = Mutex::new(String::new());
 
-const HK_ESCAPE: i32 = 1000;
-const HK_CTRL_W: i32 = 1001;
-const HK_TOGGLE: i32 = 1002;
 const ALT_KEYS: [u16; 3] = [18, 164, 165];
 
 struct Action {
@@ -142,10 +139,19 @@ impl Core {
                 ));
             }
             Ev::KeyDown { vk, ctrl, shift, alt } => {
+                let key = keys::name(vk).unwrap_or("not_supported_key");
+                let pressed = if is_mod_key(key) { key.to_string() } else { keys::hotkey_to_string(&[key], ctrl, shift, alt) };
                 if self.log_keys {
-                    let key = keys::name(vk).unwrap_or("not_supported_key");
-                    let pressed = if is_mod_key(key) { key.to_string() } else { keys::hotkey_to_string(&[key], ctrl, shift, alt) };
                     self.bus.log(format!("debug [Shortcuts] Keydown {pressed}"));
+                }
+                // overlay has focus: read its keys from the hook, a global
+                // RegisterHotKey on Escape fails when another app holds it
+                if self.interactive {
+                    if pressed == "Escape" || pressed == "Ctrl + W" {
+                        self.assert_game_active();
+                    } else if pressed == self.overlay_key {
+                        self.toggle_active_state();
+                    }
                 }
                 if alt && !shift && !ctrl && ALT_KEYS.contains(&vk) {
                     self.make_invisible();
@@ -323,11 +329,6 @@ impl Core {
         let parse = |id: i32, s: &str| keys::parse_hotkey(s).map(|(m, k)| (id, m, k));
         let wanted: Vec<(i32, u32, u16)> = if self.game_active {
             self.actions.iter().enumerate().filter_map(|(i, a)| parse(i as i32, &a.shortcut)).collect()
-        } else if self.interactive {
-            [(HK_ESCAPE, "Escape"), (HK_CTRL_W, "Ctrl + W"), (HK_TOGGLE, self.overlay_key.as_str())]
-                .iter()
-                .filter_map(|(id, s)| parse(*id, s))
-                .collect()
         } else {
             Vec::new()
         };
@@ -338,20 +339,10 @@ impl Core {
     }
 
     fn hotkey_name(&self, id: i32) -> String {
-        match id {
-            HK_ESCAPE => "Escape".into(),
-            HK_CTRL_W => "Ctrl + W".into(),
-            HK_TOGGLE => self.overlay_key.clone(),
-            i => self.actions.get(i as usize).map(|a| a.shortcut.clone()).unwrap_or_default(),
-        }
+        self.actions.get(id as usize).map(|a| a.shortcut.clone()).unwrap_or_default()
     }
 
     fn on_hotkey(&mut self, id: i32) {
-        match id {
-            HK_ESCAPE | HK_CTRL_W => return self.assert_game_active(),
-            HK_TOGGLE => return self.toggle_active_state(),
-            _ => {}
-        }
         let Some(entry) = self.actions.get(id as usize) else { return };
         let kind = entry.action["type"].as_str().unwrap_or_default().to_string();
         let action = entry.action.clone();

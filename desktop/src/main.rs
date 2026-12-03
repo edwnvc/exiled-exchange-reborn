@@ -48,7 +48,8 @@ fn main() {
                 .always_on_top(true)
                 .skip_taskbar(true)
                 .focused(false)
-                .visible(false)
+                // created visible so WebView2 renders; hidden right after via Win32
+                .visible(true)
                 .initialization_script("window.__EE2_HOST__ = 'tauri';")
                 .on_new_window(|url, _| {
                     let _ = open::that(url.as_str());
@@ -61,6 +62,7 @@ fn main() {
                 window.open_devtools();
             }
             let overlay_hwnd = window.hwnd()?.0 as isize;
+            win::hide(overlay_hwnd);
 
             bus.log(format!("info Windows / v{version} (tauri), ui at http://127.0.0.1:{port}"));
             win::start_input_thread(tx);
