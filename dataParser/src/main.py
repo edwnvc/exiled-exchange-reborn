@@ -27,6 +27,7 @@ logger = logging.getLogger(__name__)
 def main(**kwargs: dict[str, bool | str]):
     pull: bool = kwargs.get("pull", False)  # pyright: ignore[reportAssignmentType]
     image_mode: MODE = kwargs.get("image_mode", "noLookup")  # pyright: ignore[reportAssignmentType]
+    image_league: str = kwargs.get("image_league", "Standard")  # pyright: ignore[reportAssignmentType]
     push: bool = kwargs.get("push", False)  # pyright: ignore[reportAssignmentType]
     main_repo_path: str = kwargs.get("main_repo_path", "..")  # pyright: ignore[reportAssignmentType]
 
@@ -48,6 +49,7 @@ def main(**kwargs: dict[str, bool | str]):
         nd = NdBuilderService(
             lang,
             image_mode if lang is ENGLISH else "noLookup",
+            image_league,
         )
 
         stats = nd.build_stats_ndjson()
@@ -117,6 +119,11 @@ if __name__ == "__main__":
         default="noLookup",
         choices=["noLookup", "missing", "new", "all"],
         help="Image mode (noLookup, missing, new, all)",
+    )
+    _ = parser.add_argument(
+        "--image-league",
+        default="Standard",
+        help="Trade league searched for item icons (use the new league on launch day)",
     )
     _ = parser.add_argument(
         "--push",

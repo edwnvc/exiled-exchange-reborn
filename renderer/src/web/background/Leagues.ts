@@ -63,13 +63,9 @@ export const useLeagues = createGlobalState(() => {
         (league) => league.id === selectedId.value,
       );
       if (!leagueIsAlive && !isPrivateLeague(selectedId.value ?? "")) {
-        if (tradeLeagues.value.length > 2) {
-          const TMP_CHALLENGE = 2;
-          selectedId.value = tradeLeagues.value[TMP_CHALLENGE].id;
-        } else {
-          const STANDARD = 0;
-          selectedId.value = tradeLeagues.value[STANDARD].id;
-        }
+        selectedId.value = pickDefaultLeague(
+          tradeLeagues.value.map((league) => league.id),
+        );
       }
     } catch (e) {
       error.value = (e as Error).message;
@@ -87,6 +83,19 @@ export const useLeagues = createGlobalState(() => {
     load,
   };
 });
+
+/** Current softcore trade challenge league, falling back to the old positional guess. */
+export function pickDefaultLeague(ids: string[]): string | undefined {
+  const challenge = ids.find(
+    (id) =>
+      id !== "Standard" &&
+      !/^(HC |Hardcore)/i.test(id) &&
+      !isPrivateLeague(id),
+  );
+  if (challenge) return challenge;
+  // e.g. localized realms where names don't match the rules above
+  return ids.length > 2 ? ids[2] : ids[0];
+}
 
 function isPrivateLeague(id: string) {
   if (id.includes("Ruthless")) {

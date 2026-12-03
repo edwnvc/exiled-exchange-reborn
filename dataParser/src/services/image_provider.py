@@ -4,6 +4,7 @@ import os
 import pprint
 from math import nan
 from typing import Literal
+from urllib.parse import quote
 
 import numpy as np
 import pandas as pd
@@ -19,7 +20,7 @@ MODE = Literal["noLookup", "missing", "new", "all"]
 
 logger = logging.getLogger(__name__)
 
-SEARCH_URL = "https://www.pathofexile.com/api/trade2/search/Fate%20of%20the%20Vaal"
+SEARCH_URL = "https://www.pathofexile.com/api/trade2/search/{league}"
 SEARCH_HEADERS = {"content-type": "application/json"}
 FETCH_URL = "https://www.pathofexile.com/api/trade2/fetch/"
 NOT_FOUND = "%NOT_FOUND%"
@@ -54,8 +55,9 @@ def seed_cache_from_app_items(items_path: str) -> dict[str, str]:
 
 
 class ImageProvider:
-    def __init__(self, mode: MODE):
+    def __init__(self, mode: MODE, league: str = "Standard"):
         self.mode: MODE = mode
+        self.search_url: str = SEARCH_URL.format(league=quote(league))
         self.net: RateLimiter = RateLimiter(debug=False)
 
         self.cache: dict[str, str] = self.get_cache()
@@ -110,7 +112,7 @@ class ImageProvider:
     def get_fetch_id(self, item: ItemImage) -> str | None:
         payload = item.search_payload()
         for _ in range(3):
-            result = self.net.post(SEARCH_URL, payload=payload, headers=SEARCH_HEADERS)  # pyright:ignore [reportArgumentType]
+            result = self.net.post(self.search_url, payload=payload, headers=SEARCH_HEADERS)  # pyright:ignore [reportArgumentType]
             if result.status_code == 200:
                 data = result.json()
                 if data.get("result") and len(data.get("result")) > 0:

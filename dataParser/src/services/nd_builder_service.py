@@ -41,7 +41,7 @@ class NdBuilderService:
     stats: pd.DataFrame
     items: pd.DataFrame
 
-    def __init__(self, lang: LANG, image_mode: MODE):
+    def __init__(self, lang: LANG, image_mode: MODE, image_league: str = "Standard"):
         self.lang: LANG = lang
 
         self.ref_trade_store: TradeStore = TradeStore(ENGLISH)
@@ -51,7 +51,7 @@ class NdBuilderService:
 
         self.vc = ValueConverterService(lang)
         self.image_mode: MODE = image_mode
-        self.image_provider = ImageProvider(mode=image_mode)
+        self.image_provider = ImageProvider(mode=image_mode, league=image_league)
         self.specific_column_service = SpecificColumnService(lang)
         self.logbook_factions = LogbookFactions(lang)
 
