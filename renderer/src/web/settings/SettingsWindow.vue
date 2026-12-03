@@ -8,7 +8,7 @@
           </div>
           <div class="leading-tight">
             <div class="font-semibold text-gray-200">Exiled Exchange</div>
-            <div class="text-xs text-accent">Reborn</div>
+            <div class="text-xs text-gray-100">Reborn</div>
           </div>
         </div>
         <nav class="flex flex-col gap-0.5 overflow-y-auto min-h-0">
@@ -345,28 +345,30 @@ function flatJoin<T, J>(arr: T[][], joinEl: () => J) {
 }
 
 .logo {
-  @apply w-10 h-10 rounded-xl flex items-center justify-center;
-  background: var(--soft-strong);
+  @apply w-10 h-10 flex items-center justify-center;
+  background: var(--surface-strong);
   box-shadow: var(--card-shadow);
 }
 
 .menu-item {
   text-align: left;
-  @apply px-3 py-2 rounded-xl text-gray-400;
+  @apply px-3 py-2 text-gray-400;
+  /* the selection pill stays rounded inside the square UI */
+  border-radius: 0.5rem;
   line-height: 1.1;
   transition:
     background 0.15s,
     color 0.15s;
 
+  /* hover: faint accent; selected: stronger accent; text always neutral */
   &:hover {
     @apply text-gray-100;
-    background: var(--soft);
+    background: rgb(var(--c-accent) / 0.14);
   }
 
   &.active {
-    @apply text-accent font-semibold;
-    background: var(--soft-strong);
-    box-shadow: var(--active-glow);
+    @apply text-gray-100 font-semibold;
+    background: rgb(var(--c-accent) / 0.4);
   }
 }
 
