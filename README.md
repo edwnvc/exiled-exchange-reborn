@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="desktop/icons/256x256.png" width="200" alt="Exiled Exchange Reborn" />
+  <img src="docs/reborn-foil.gif" width="200" alt="Exiled Exchange Reborn" />
 </p>
 
 <h1 align="center">Exiled Exchange Reborn</h1>
