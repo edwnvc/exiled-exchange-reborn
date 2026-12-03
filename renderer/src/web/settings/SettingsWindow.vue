@@ -45,12 +45,12 @@
           <div class="flex gap-1.5">
             <button
               class="btn-round"
-              :title="isDark ? 'Light mode' : 'Dark mode'"
+              :title="isDark ? t('Light mode') : t('Dark mode')"
               @click="toggleTheme"
             >
               <i class="fas" :class="isDark ? 'fa-sun' : 'fa-moon'"></i>
             </button>
-            <button class="btn-round" @click="cancel" title="Close">
+            <button class="btn-round" @click="cancel" :title="t('Close')">
               <i class="fas fa-times"></i>
             </button>
           </div>

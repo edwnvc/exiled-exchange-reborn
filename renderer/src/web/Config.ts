@@ -144,6 +144,8 @@ export interface Config {
   accountName: string;
   stashScroll: boolean;
   language: "en" | "ru" | "cmn-Hant" | "ko" | "ja" | "de" | "es" | "pt" | "fr";
+  /** app text only; game terms stay in the game language */
+  uiLanguage: Config["language"];
   preferredTradeSite: "default" | "www";
   realm: "pc-ggg" | "pc-garena";
   widgets: widget.Widget[];
@@ -157,7 +159,7 @@ export interface Config {
 }
 
 export const defaultConfig = (): Config => ({
-  configVersion: 37,
+  configVersion: 38,
   theme: "dark",
   overlayKey: "Shift + Space",
   overlayBackground: "rgba(129, 139, 149, 0.15)",
@@ -205,6 +207,7 @@ export const defaultConfig = (): Config => ({
   accountName: "",
   stashScroll: true,
   language: "en",
+  uiLanguage: navigator.language.startsWith("pt") ? "pt" : "en",
   preferredTradeSite: "default",
   realm: "pc-ggg",
   fontSize: 16,
@@ -698,6 +701,13 @@ function upgradeConfig(_config: Config): Config {
     );
 
     config.configVersion = 37;
+  }
+
+  if (config.configVersion < 38) {
+    // UI language split from the game language; Portuguese Windows gets a Portuguese UI
+    config.uiLanguage = navigator.language.startsWith("pt") ? "pt" : config.language;
+
+    config.configVersion = 38;
   }
   /* eslint-enable */
 

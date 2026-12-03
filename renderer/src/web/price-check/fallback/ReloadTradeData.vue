@@ -25,7 +25,7 @@
   >
     {{ t("Reload fallback data") }}
   </button>
-  <div v-else>{{ t("Loading...") }}</div>
+  <div v-else>{{ t("please_wait") }}</div>
 </template>
 
 <script lang="ts">

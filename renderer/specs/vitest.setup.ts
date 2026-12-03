@@ -137,6 +137,7 @@ export const defaultConfigMock = (overrides: Partial<Config> = {}) => {
     accountName: "TestAccount",
     stashScroll: false,
     language: "en", // Default language
+    uiLanguage: "en",
     preferredTradeSite: "default",
     realm: "pc-ggg",
     widgets: [

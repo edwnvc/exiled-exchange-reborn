@@ -1,8 +1,22 @@
 <template>
   <div class="max-w-md p-2">
     <div class="mb-4">
+      <div class="flex-1 mb-1">{{ t(":ui_language") }}</div>
+      <select v-model="uiLanguage" class="p-1 rounded bg-gray-700 w-44">
+        <option value="en">English</option>
+        <option value="ru">Русский</option>
+        <option value="cmn-Hant">正體中文</option>
+        <option value="ko">한국어</option>
+        <option value="ja">日本語</option>
+        <option value="de">Deutsch</option>
+        <option value="es">Español</option>
+        <option value="pt">Português (Brasil)</option>
+        <option value="fr">Français</option>
+      </select>
+    </div>
+    <div class="mb-4">
       <div class="flex-1 mb-1">{{ t(":language") }}</div>
-      <select v-model="language" class="p-1 rounded bg-gray-700 w-24">
+      <select v-model="language" class="p-1 rounded bg-gray-700 w-44">
         <option value="en">English</option>
         <option value="ru">Русский</option>
         <option value="cmn-Hant">正體中文</option>
@@ -165,6 +179,15 @@ export default defineComponent({
       ),
       clientLog: configModelValue(() => props.config, "clientLog"),
       gameConfig: configModelValue(() => props.config, "gameConfig"),
+      uiLanguage: computed<typeof props.config.uiLanguage>({
+        get() {
+          return props.config.uiLanguage;
+        },
+        set(value) {
+          props.config.uiLanguage = value;
+          AppConfig().uiLanguage = value;
+        },
+      }),
       language: computed<typeof props.config.language>({
         get() {
           return props.config.language;

@@ -6,7 +6,7 @@ import { initConfig, AppConfig } from "./web/Config";
 import { Host } from "./web/background/IPC";
 (async function () {
   await initConfig();
-  const i18nPlugin = await I18n.init(AppConfig().language);
+  const i18nPlugin = await I18n.init(AppConfig().uiLanguage);
   await Data.init(AppConfig().language);
   await Host.init();
 
@@ -14,8 +14,11 @@ import { Host } from "./web/background/IPC";
     () => AppConfig().language,
     async () => {
       await Data.loadForLang(AppConfig().language);
-      await I18n.loadLang(AppConfig().language);
     },
+  );
+  watch(
+    () => AppConfig().uiLanguage,
+    (lang) => I18n.loadLang(lang),
   );
 
   // on <html> so popovers teleported to <body> get the theme too

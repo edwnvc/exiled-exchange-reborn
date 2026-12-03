@@ -352,7 +352,8 @@
   },
   "settings": {
     "title": "Settings - Exiled Exchange Reborn",
-    "language": "Language",
+    "language": "Game language",
+    "ui_language": "Interface language",
     "private_league": "or Private League",
     "account_name": "Account name",
     "last_char_name": "Last character name",
