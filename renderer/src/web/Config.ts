@@ -125,6 +125,7 @@ export enum TipsFrequency {
 
 export interface Config {
   configVersion: number;
+  theme: "dark" | "light";
   leagueId?: string;
   overlayKey: string;
   overlayBackground: string;
@@ -157,6 +158,7 @@ export interface Config {
 
 export const defaultConfig = (): Config => ({
   configVersion: 36,
+  theme: "dark",
   overlayKey: "Shift + Space",
   overlayBackground: "rgba(129, 139, 149, 0.15)",
   overlayBackgroundClose: true,
@@ -681,6 +683,8 @@ function upgradeConfig(_config: Config): Config {
     config.widgets = config.widgets.filter(
       (w) => w.wmType !== "image-strip" || w.images.length,
     );
+
+    config.theme = "dark";
 
     config.configVersion = 36;
   }

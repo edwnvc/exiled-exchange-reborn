@@ -11,32 +11,29 @@ module.exports = {
       black: "#000",
       white: "#fff",
 
-      // light glass theme: rarity/element colors darkened for light surfaces
-      fire: "#c62828",
-      // cold: "#4584c2",
-      cold: "#1f7ad6",
-      // cold: "#234465",
-      lightning: "#a68600",
+      // themed colors: values live in CSS variables (App.vue, .theme-dark / .theme-light)
+      fire: "rgb(var(--c-fire) / <alpha-value>)",
+      cold: "rgb(var(--c-cold) / <alpha-value>)",
+      lightning: "rgb(var(--c-lightning) / <alpha-value>)",
 
-      normal: "#5d6478",
-      magic: "#4c5ae0",
-      rare: "#a77600",
-      unique: "#b05a1a",
+      normal: "rgb(var(--c-normal) / <alpha-value>)",
+      magic: "rgb(var(--c-magic) / <alpha-value>)",
+      rare: "rgb(var(--c-rare) / <alpha-value>)",
+      unique: "rgb(var(--c-unique) / <alpha-value>)",
 
-      accent: "#4f46e5",
+      accent: "rgb(var(--c-accent) / <alpha-value>)",
 
-      // inverted for the light theme: 100-600 are text tones (dark to muted),
-      // 700-900 are surfaces (control, raised, base)
+      // 100-600 are text tones (strong to muted), 700-900 are surfaces
       gray: {
-        100: "#1b2030",
-        200: "#2a3142",
-        300: "#3b4356",
-        400: "#4f586c",
-        500: "#6e778b",
-        600: "#8b94a7",
-        700: "#e1e6ef",
-        800: "#edf1f7",
-        900: "#f6f8fc",
+        100: "rgb(var(--c-gray-100) / <alpha-value>)",
+        200: "rgb(var(--c-gray-200) / <alpha-value>)",
+        300: "rgb(var(--c-gray-300) / <alpha-value>)",
+        400: "rgb(var(--c-gray-400) / <alpha-value>)",
+        500: "rgb(var(--c-gray-500) / <alpha-value>)",
+        600: "rgb(var(--c-gray-600) / <alpha-value>)",
+        700: "rgb(var(--c-gray-700) / <alpha-value>)",
+        800: "rgb(var(--c-gray-800) / <alpha-value>)",
+        900: "rgb(var(--c-gray-900) / <alpha-value>)",
       },
       red: {
         100: "#fff5f5",

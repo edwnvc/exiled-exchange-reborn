@@ -30,8 +30,8 @@ const emit = defineEmits<{
   justify-content: space-between;
   align-items: center;
   height: 2.5rem;
-  border-bottom: 1px solid rgba(148, 163, 184, 0.25);
-  background: rgba(255, 255, 255, 0.45);
+  border-bottom: 1px solid var(--divider);
+  background: var(--card-bg);
 
   button {
     @apply px-2 py-1 rounded-full font-semibold;
@@ -39,7 +39,7 @@ const emit = defineEmits<{
 
     &:hover {
       @apply text-gray-100;
-      background: rgba(255, 255, 255, 0.85);
+      background: var(--soft-strong);
     }
 
     &.close {
@@ -48,7 +48,7 @@ const emit = defineEmits<{
 
     &.close:hover {
       @apply text-red-600;
-      background: rgba(254, 226, 226, 0.9);
+      background: rgb(239 68 68 / 0.15);
     }
   }
 }

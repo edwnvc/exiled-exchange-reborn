@@ -322,16 +322,14 @@ function flatJoin<T, J>(arr: T[][], joinEl: () => J) {
   flex-direction: column;
   min-width: 12rem;
   @apply p-4;
-  border-right: 1px solid rgba(148, 163, 184, 0.25);
-  background: rgba(255, 255, 255, 0.35);
+  border-right: 1px solid var(--divider);
+  background: var(--card-bg);
 }
 
 .logo {
   @apply w-10 h-10 rounded-xl flex items-center justify-center;
-  background: #fff;
-  box-shadow:
-    0 6px 16px -6px rgba(15, 23, 42, 0.35),
-    inset 0 1px 0 #fff;
+  background: var(--soft-strong);
+  box-shadow: var(--card-shadow);
 }
 
 .menu-item {
@@ -344,19 +342,19 @@ function flatJoin<T, J>(arr: T[][], joinEl: () => J) {
 
   &:hover {
     @apply text-gray-100;
-    background: rgba(255, 255, 255, 0.6);
+    background: var(--soft);
   }
 
   &.active {
     @apply text-accent font-semibold;
-    background: #fff;
-    box-shadow: 0 4px 14px -6px rgba(79, 70, 229, 0.45);
+    background: var(--soft-strong);
+    box-shadow: var(--active-glow);
   }
 }
 
 .separator {
   @apply my-1.5 mx-3;
-  border-top: 1px solid rgba(148, 163, 184, 0.25);
+  border-top: 1px solid var(--divider);
 }
 
 .quit-btn {
@@ -364,7 +362,7 @@ function flatJoin<T, J>(arr: T[][], joinEl: () => J) {
 
   &:hover {
     @apply text-red-600;
-    background: rgba(254, 226, 226, 0.7);
+    background: rgb(239 68 68 / 0.12);
   }
 }
 </style>

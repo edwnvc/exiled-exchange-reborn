@@ -22,6 +22,13 @@
             <template v-if="widget.title">{{ widget.title }}</template>
           </button>
         </template>
+        <button
+          class="btn-round"
+          :title="isDark ? 'Light mode' : 'Dark mode'"
+          @click="toggleTheme"
+        >
+          <i class="fas" :class="isDark ? 'fa-sun' : 'fa-moon'"></i>
+        </button>
         <ui-popover>
           <template #target>
             <button class="btn-round">
@@ -54,7 +61,7 @@
       </div>
       <div v-else class="px-2 pb-2">
         <textarea
-          class="px-3 py-1.5 bg-white rounded-xl border border-gray-700 resize-none block w-full"
+          class="px-3 py-1.5 bg-gray-900 rounded-xl border border-gray-700 resize-none block w-full"
           rows="1"
           spellcheck="false"
           :placeholder="t(':price_check')"
@@ -79,6 +86,7 @@ import { registry } from "./widget-registry";
 import { Host } from "@/web/background/IPC";
 import Widget from "./Widget.vue";
 import { useI18nNs } from "@/web/i18n";
+import { AppConfig, saveConfig } from "@/web/Config";
 
 export default defineComponent({
   widget: {
@@ -143,6 +151,12 @@ export default defineComponent({
           .filter(({ widget }) => widget.instances === "multi")
           .map(({ widget }) => widget);
       }),
+      isDark: computed(() => AppConfig().theme !== "light"),
+      toggleTheme() {
+        const config = AppConfig();
+        config.theme = config.theme === "light" ? "dark" : "light";
+        saveConfig();
+      },
       createOfType(type: string) {
         wm.create(type);
       },

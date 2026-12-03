@@ -169,7 +169,7 @@ const { t } = useI18n();
 .hotkey {
   text-align: center;
   display: inline-block;
-  @apply text-white bg-gray-400;
+  @apply text-gray-900 bg-gray-400;
   @apply rounded;
   @apply px-1 ml-1;
 }
