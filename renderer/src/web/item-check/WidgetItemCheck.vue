@@ -41,14 +41,9 @@ export default {
           selectedStats: [
             { matcher: "#% maximum Player Resistances", decision: "w--" },
             {
-              matcher: "Monsters reflect #% of Physical Damage",
+              matcher: "Players have #% less Recovery Rate of Life and Energy Shield",
               decision: "d--",
             },
-            {
-              matcher: "Monsters reflect #% of Elemental Damage",
-              decision: "d--",
-            },
-            { matcher: "Area contains two Unique Bosses", decision: "g--" },
           ],
         },
       };

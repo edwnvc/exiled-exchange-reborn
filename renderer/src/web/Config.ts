@@ -7,6 +7,7 @@ import type { StashSearchWidget } from "./stash-search/widget";
 import type { ItemCheckWidget } from "./item-check/widget";
 import { registry as widgetRegistry } from "./overlay/widget-registry.js";
 import { LibraryWidget } from "./library/widget";
+import { WAYSTONE_MODS } from "./map-check/waystone-mods";
 
 const _config = shallowRef<Config | null>(null);
 let _lastSavedConfig: Config | null = null;
@@ -159,7 +160,7 @@ export interface Config {
 }
 
 export const defaultConfig = (): Config => ({
-  configVersion: 38,
+  configVersion: 39,
   theme: "dark",
   overlayKey: "Shift + Space",
   overlayBackground: "rgba(129, 139, 149, 0.15)",
@@ -708,6 +709,20 @@ function upgradeConfig(_config: Config): Config {
     config.uiLanguage = navigator.language.startsWith("pt") ? "pt" : config.language;
 
     config.configVersion = 38;
+  }
+
+  if (config.configVersion < 39) {
+    // Map check became Waystone Check: keep only PoE2 waystone mods
+    const itemCheck = config.widgets.find(
+      (w) => w.wmType === "item-check",
+    ) as ItemCheckWidget | undefined;
+    if (itemCheck) {
+      itemCheck.maps.selectedStats = itemCheck.maps.selectedStats.filter((e) =>
+        WAYSTONE_MODS.includes(e.matcher),
+      );
+    }
+
+    config.configVersion = 39;
   }
   /* eslint-enable */
 
