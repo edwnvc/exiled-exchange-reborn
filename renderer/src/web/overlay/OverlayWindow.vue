@@ -136,7 +136,9 @@ export default defineComponent({
 
       if (active.value === false) {
         for (const w of widgets.value) {
-          if (w.wmFlags.includes("hide-on-blur")) {
+          // Settings too: leaving the overlay (Esc) closes it like Cancel,
+          // the overlay key opens it again
+          if (w.wmFlags.includes("hide-on-blur") || w.wmType === "settings") {
             hide(w.wmId);
           }
         }

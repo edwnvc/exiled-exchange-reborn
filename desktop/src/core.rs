@@ -9,7 +9,7 @@ use crate::{clipboard, win};
 use serde_json::{json, Value};
 use std::sync::atomic::Ordering;
 use std::sync::{Arc, Mutex};
-use std::time::Duration;
+use std::time::{Duration, Instant};
 use tauri::{AppHandle, WebviewWindow};
 use tokio::sync::mpsc::UnboundedReceiver;
 use tokio::task::JoinHandle;
@@ -66,6 +66,8 @@ pub struct Core {
     tracker: Option<Tracker>,
     hotkeys: Vec<(i32, u32, u16)>,
     copying: bool,
+    /// price check timing: when the copy hotkey fired
+    pc_started: Option<Instant>,
     restoring: bool,
     using_tmp_config: bool,
     log: LogWatcher,
@@ -104,6 +106,7 @@ impl Core {
             tracker: None,
             hotkeys: Vec::new(),
             copying: false,
+            pc_started: None,
             restoring: false,
             using_tmp_config: false,
             log: LogWatcher::new(),
@@ -194,6 +197,7 @@ impl Core {
                 match text {
                     Some(clipboard) => {
                         self.tracker = None;
+                        self.log_pc_timing("item text");
                         self.bus.send_last_active(
                             "MAIN->CLIENT::item-text",
                             json!({ "target": target, "clipboard": clipboard, "position": { "x": x, "y": y }, "focusOverlay": focus_overlay }),
@@ -230,6 +234,7 @@ impl Core {
             }
             "CLIENT->MAIN::used-recently" => self.used_recently = p["isOverlay"].as_bool().unwrap_or(false),
             "OVERLAY->MAIN::focus-game" => self.assert_game_active(),
+            "OVERLAY->MAIN::price-check-painted" => self.log_pc_timing("painted"),
             "OVERLAY->MAIN::render-state" => {
                 self.should_show = p["shouldShow"].as_bool().unwrap_or(true);
                 self.sync_visibility();
@@ -393,6 +398,7 @@ impl Core {
                     return;
                 }
                 self.copying = true;
+                self.pc_started = Some(Instant::now());
                 let (px, py) = win::cursor_pos();
                 let scale = self.window.scale_factor().unwrap_or(1.0);
                 let mods: Vec<u16> = merge_two_hotkeys("Ctrl + C", &self.show_mods_key)
@@ -410,6 +416,12 @@ impl Core {
             }
             // ocr-text: Heist gems OCR is PoE1 only, not ported
             _ => {}
+        }
+    }
+
+    fn log_pc_timing(&self, step: &str) {
+        if let (true, Some(t)) = (self.log_keys, self.pc_started) {
+            self.bus.log(format!("debug [PriceCheck] {step} {} ms after hotkey", t.elapsed().as_millis()));
         }
     }
 

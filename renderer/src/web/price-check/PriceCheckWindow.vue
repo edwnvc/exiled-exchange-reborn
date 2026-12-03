@@ -14,7 +14,8 @@
     ></div>
     <div
       id="price-window"
-      class="layout-column shrink-0 text-gray-200 pointer-events-auto glass-panel ui-enter my-3 overflow-hidden"
+      class="layout-column shrink-0 text-gray-200 pointer-events-auto glass-panel my-3 overflow-hidden"
+      :class="{ 'ui-enter': advancedCheck }"
       style="width: 28.75rem; height: calc(100% - 1.5rem)"
     >
       <AppTitleBar
@@ -302,6 +303,15 @@ export default defineComponent({
         queuePricesFetch();
       }
       performance.mark("price-check-event-end");
+      // timing log on the host: first frame with the item on screen
+      requestAnimationFrame(() =>
+        requestAnimationFrame(() =>
+          MainProcess.sendEvent({
+            name: "OVERLAY->MAIN::price-check-painted",
+            payload: undefined,
+          }),
+        ),
+      );
     });
 
     function handleItemPaste(e: { clipboard: string; item: ParsedItem }) {
