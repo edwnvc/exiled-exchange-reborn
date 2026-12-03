@@ -120,6 +120,11 @@ function quit() {
   });
 }
 
+// closing Settings goes back to the game, not to the overlay menu
+function focusGame() {
+  Host.sendEvent({ name: "OVERLAY->MAIN::focus-game", payload: undefined });
+}
+
 export default defineComponent({
   widget: {
     type: "settings",
@@ -246,13 +251,15 @@ export default defineComponent({
       t,
       save() {
         updateConfig(configClone.value!);
+        // hide first: saveConfig skips while an exclusive widget is shown
+        wm.hide(props.config.wmId);
         saveConfig();
         pushHostConfig();
-
-        wm.hide(props.config.wmId);
+        focusGame();
       },
       cancel() {
         wm.hide(props.config.wmId);
+        focusGame();
       },
       quit,
       isDark: computed(() => AppConfig().theme !== "light"),

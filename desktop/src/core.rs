@@ -558,16 +558,23 @@ impl Core {
         self.sync_hotkeys();
     }
 
+    /// No early return when not interactive: the UI asks for this (Esc,
+    /// Cancel) and must hear back even if our focus state drifted.
     fn assert_game_active(&mut self) {
-        if !self.interactive {
-            return;
-        }
         self.interactive = false;
         win::set_click_through(self.overlay_hwnd, true);
         if self.game_hwnd != 0 {
             win::focus(self.game_hwnd);
         }
+        if self.game_active {
+            // set_game_active would skip the broadcast
+            self.bus.broadcast(
+                "MAIN->OVERLAY::focus-change",
+                json!({ "game": true, "overlay": false, "usingHotkey": false }),
+            );
+        }
         self.set_game_active(true);
+        self.sync_visibility();
         self.sync_hotkeys();
     }
 

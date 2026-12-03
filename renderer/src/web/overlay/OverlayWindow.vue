@@ -69,6 +69,7 @@ import {
 } from "vue";
 import { useI18n } from "vue-i18n";
 import { Host } from "@/web/background/IPC";
+import { hotkeyToString } from "@ipc/KeyToCode";
 import { Widget, WidgetManager } from "./interfaces";
 import { registry } from "./widget-registry.js";
 import { AppConfig, saveConfig, pushHostConfig } from "@/web/Config";
@@ -350,6 +351,26 @@ export default defineComponent({
       bringToTop,
       create,
       setFlag,
+    });
+
+    function closeToGame() {
+      const widget = topmostOrExclusiveWidget.value;
+      if (widget.wmType === "settings") hide(widget.wmId);
+      Host.sendEvent({ name: "OVERLAY->MAIN::focus-game", payload: undefined });
+    }
+
+    // the overlay has keyboard focus here, so don't rely only on the host's
+    // global keyboard hook for Esc / overlay key
+    window.addEventListener("keydown", (e) => {
+      if (!active.value || !Host.isElectron) return;
+      const tag = (e.target as HTMLElement).tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA") return;
+      const code = e.code.replace(/^(Key|Digit)/, "");
+      const pressed = hotkeyToString([code], e.ctrlKey, e.shiftKey, e.altKey);
+      if (pressed === "Escape" || pressed === AppConfig().overlayKey) {
+        e.preventDefault();
+        closeToGame();
+      }
     });
 
     function handleBackgroundClick() {
