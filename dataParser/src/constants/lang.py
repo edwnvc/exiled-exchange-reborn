@@ -2,7 +2,7 @@ from typing import Literal
 
 LANG = Literal["cmn-Hant", "en", "de", "ja", "ko", "ru", "es", "pt", "fr"]
 ALL_LANG = Literal[
-    "cmn-Hant", "en", "de", "es", "ja", "ko", "ru", "fr", "pt", "th", "zh-Hans"
+    "cmn-Hant", "en", "de", "es", "ja", "ko", "ru", "fr", "pt", "th", "zh-Hans", "tr"
 ]
 
 CHINESE: LANG = "cmn-Hant"
@@ -17,6 +17,7 @@ FRENCH: LANG = "fr"
 # Extra that are in game, but not used by EE2
 THAI: ALL_LANG = "th"
 SIMPLIFIED_CHINESE: ALL_LANG = "zh-Hans"
+TURKISH: ALL_LANG = "tr"
 
 LANGUAGES: set[LANG] = {
     ENGLISH,
@@ -43,6 +44,7 @@ LANGUAGES_NAMES: dict[ALL_LANG, str] = {
     PORTUGUESE: "Portuguese",
     THAI: "Thai",
     SIMPLIFIED_CHINESE: "Simplified Chinese",
+    TURKISH: "Turkish",
 }
 
 LANGUAGES_NAMES_TO_CODES: dict[str, ALL_LANG] = {

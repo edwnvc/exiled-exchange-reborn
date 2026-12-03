@@ -1,0 +1,8 @@
+# Derived from imports in src/ and tests/ (upstream ships no requirements file)
+pandas>=2,<3
+numpy
+tqdm
+cloudscraper
+requests
+murmurhash2
+pytest

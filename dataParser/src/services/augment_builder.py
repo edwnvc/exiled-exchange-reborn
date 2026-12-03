@@ -165,7 +165,10 @@ class AugmentBuilder:
         for matcher in sorted_matchers:
             if not matcher.get("value"):
                 return matcher["string"]
-        raise ValueError("No non-negated matcher found")
+        # fixed-value only stats (e.g. "Can roll Chronomancy modifiers") show their text verbatim
+        if sorted_matchers:
+            return sorted_matchers[0]["string"]
+        raise ValueError(f"No non-negated matcher found: {matchers}")
 
     def rune_stat_id(self, ids: dict[str, dict[str, list[str]]] | None):
         return (ids.get("ids") or {}).get("rune") if ids else None

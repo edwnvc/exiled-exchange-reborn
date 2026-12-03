@@ -5,7 +5,7 @@ from constants.client_string_data import (
     CLIENT_STRING_JS_FOOTER,
     CLIENT_STRING_JS_HEADER,
 )
-from constants.filenames import CLIENT_STRINGS
+from constants.filenames import CLIENT_STRINGS, TAGS
 from constants.lang import LANG
 from contracts.models.base_client_string import BaseClientString
 from contracts.models.regex_client_string import RegexClientString
@@ -21,9 +21,17 @@ class ClientStringsBuilder:
         game_store = GameStore(lang)
         client_strings_df = game_store.get(CLIENT_STRINGS).set_index("Id")  # pyright: ignore[reportUnknownMemberType]
         self.client_strings_lookup: dict[str, str] = client_strings_df["Text"].to_dict()  # pyright: ignore[reportUnknownMemberType]
+        tags_df = game_store.get(TAGS)  # pyright: ignore[reportUnknownMemberType]
+        for tag_id, text in zip(tags_df["Id"], tags_df["DisplayString"]):  # pyright: ignore[reportUnknownArgumentType]
+            if isinstance(text, str) and text:
+                self.client_strings_lookup[f"Tag:{tag_id}"] = text
 
     def use_game_store(self, poe_key: str) -> str:
         logger.debug(f"Using game store for {poe_key}")
+        if poe_key not in self.client_strings_lookup:
+            # removed from the game: emit a value that never matches clipboard text
+            logger.warning(f"[{self.lang}] client string missing in game data: {poe_key}")
+            return f"\\u0000MISSING:{poe_key}"
         return self.client_strings_lookup[poe_key]
 
     def build(

@@ -4,6 +4,7 @@ MOD_TYPE = Literal[
     "explicit",
     "implicit",
     "fractured",
+    "crafted",
     "enchant",
     "rune",
     "augment",
@@ -16,6 +17,7 @@ MOD_TYPE = Literal[
 EXPLICIT: MOD_TYPE = "explicit"
 IMPLICIT: MOD_TYPE = "implicit"
 FRACTURED: MOD_TYPE = "fractured"
+CRAFTED: MOD_TYPE = "crafted"
 ENCHANT: MOD_TYPE = "enchant"
 RUNE: MOD_TYPE = "rune"
 AUGMENT: MOD_TYPE = "augment"
@@ -28,6 +30,7 @@ MOD_TYPES: list[MOD_TYPE] = [
     EXPLICIT,
     IMPLICIT,
     FRACTURED,
+    CRAFTED,
     ENCHANT,
     AUGMENT,
     DESECRATED,

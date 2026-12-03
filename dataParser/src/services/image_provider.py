@@ -30,6 +30,29 @@ def get_script_dir() -> str:
     return os.path.dirname(os.path.realpath(__file__))
 
 
+APP_ITEMS_PATH = os.path.join(
+    get_script_dir(), "../../../renderer/public/data/en/items.ndjson"
+)
+
+
+def seed_cache_from_app_items(items_path: str) -> dict[str, str]:
+    """Build {save_name: icon} from an items.ndjson, skipping unknown icons."""
+    cache: dict[str, str] = {}
+    if not os.path.exists(items_path):
+        return cache
+    with open(items_path, encoding="utf-8") as f:
+        for line in f:
+            if not line.strip():
+                continue
+            item = json.loads(line)
+            icon = item.get("icon")
+            name = item.get("refName")
+            if icon and icon != NOT_FOUND and name:
+                # same key format as ItemImage.save_name()
+                cache.setdefault(f"{item['namespace']}={name}", icon)
+    return cache
+
+
 class ImageProvider:
     def __init__(self, mode: MODE):
         self.mode: MODE = mode
@@ -43,10 +66,11 @@ class ImageProvider:
     def get_cache(self) -> dict[str, str]:
         cache_path = f"{get_script_dir()}/{ITEM_IMAGE_CACHE}"
 
-        # Check if the file exists and create it if it doesn't
+        # Check if the file exists and create it if it doesn't,
+        # seeded with the icons the app already ships (upstream does not publish its cache)
         if not os.path.exists(cache_path):
             with open(cache_path, "w", encoding="utf-8") as f:
-                json.dump({}, f)
+                json.dump(seed_cache_from_app_items(APP_ITEMS_PATH), f, indent=4)
 
         # Read and return the contents of the file
         with open(cache_path, "r", encoding="utf-8") as f:

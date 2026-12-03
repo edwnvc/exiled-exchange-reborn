@@ -23,6 +23,7 @@ class TradeApiProvider:
         )
 
     def pull(self):
+        os.makedirs(self.output_dir, exist_ok=True)
         base_url = LANG_URLS[self.lang]
 
         for relative_url in TRADE_QUERY_URLS:

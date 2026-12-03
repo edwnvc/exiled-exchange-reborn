@@ -12,7 +12,10 @@ class GameDataProvider:
     def run_export(self):
         try:
             _ = subprocess.run(
-                ["pathofexile-dat"], cwd=self.vendor_dir, check=True, shell=True
+                ["npx", "--yes", "pathofexile-dat"],
+                cwd=self.vendor_dir,
+                check=True,
+                shell=True,
             )
             logging.info(f"Exported game data to: {self.vendor_dir}")
         except subprocess.CalledProcessError as e:

@@ -1,7 +1,7 @@
 from collections.abc import Sequence
 from typing import Callable
 
-from constants.lang import FRENCH, RUSSIAN
+from constants.lang import FRENCH, RUSSIAN, SPANISH
 from contracts.models.base_client_string import BaseClientString
 from contracts.models.regex_client_string import RegexClientString
 from models.array_client_string import ArrayClientString
@@ -124,6 +124,16 @@ CLIENT_STRING_KEY_VALUES: Sequence[BaseClientString] = [
         trim=True,
     ),
     ClientString(
+        "ENCHANT_MODIFIER",
+        ["ModDescriptionLineEnchantmentImplicit"],
+        trim=True,
+    ),
+    ClientString(
+        "CORRUPTED_MODIFIER",
+        ["ModDescriptionLineCorruptedImplicit"],
+        trim=True,
+    ),
+    ClientString(
         "CRAFTED_MODIFIER",
         ["ModDescriptionLineCrafted"],
         trim=True,
@@ -187,7 +197,7 @@ CLIENT_STRING_KEY_VALUES: Sequence[BaseClientString] = [
     ClientString("SANCTIFIED", ["ItemPopupSanctified"]),
     ClientString("HYPHEN", ["ItemDisplayWeaponDamageRange"], trim=True),
     ClientString("WAYSTONE_REVIVES", ["NumberOfPortalsPerWaystone"], "{0}: "),
-    ClientString("WAYSTONE_PACK_SIZE", ["ItemDisplayMapPackSizeIncrease"], "{0}: "),
+    ClientString("WAYSTONE_PACK_SIZE", ["ItemDisplayMapPack"], "{0}: "),
     ClientString(
         "WAYSTONE_MAGIC_MONSTERS", ["ItemDisplayMapMagicMonsterQuantityBonus"], "{0}: "
     ),
@@ -195,10 +205,13 @@ CLIENT_STRING_KEY_VALUES: Sequence[BaseClientString] = [
         "WAYSTONE_RARE_MONSTERS", ["ItemDisplayMapRareMonsterQuantityBonus"], "{0}: "
     ),
     ClientString(
-        "WAYSTONE_DROP_CHANCE", ["ItemDisplayMapMapItemDropChanceIncrease"], "{0}: "
+        "WAYSTONE_DROP_CHANCE", ["ItemDisplayMapWaystoneDropChance"], "{0}: "
     ),
-    ClientString("WAYSTONE_RARITY", ["ItemDisplayMapRarityIncrease"], "{0}: "),
-    ClientString("WAYSTONE_GOLD", ["ItemDisplayMapGoldQuantityIncrease"], "{0}: "),
+    ClientString("WAYSTONE_RARITY", ["ItemDisplayMapItemRarity"], "{0}: "),
+    ClientString("WAYSTONE_MONSTER_RARITY", ["ItemDisplayMapMonsterRarity"], "{0}: "),
+    ClientString(
+        "WAYSTONE_EFFECTIVENESS", ["ItemDisplayMapMonsterEffectiveness"], "{0}: "
+    ),
     ClientString("DOUBLE_CORRUPTED", ["ItemPopupDoubleCorrupted"]),
     ClientString("UNIQUE_MODIFIER", ["ModDescriptionLineUnique"]),
     ClientString("VAAL_UNIQUE_MODIFIER", ["ModDescriptionLineVaalUnique"]),
@@ -206,6 +219,15 @@ CLIENT_STRING_KEY_VALUES: Sequence[BaseClientString] = [
     ClientString("ULTIMATUM_VICTORIOUS", ["ItemDisplayUltimatumBossHintVictorious"]),
     ClientString("ULTIMATUM_COWARDLY", ["ItemDisplayUltimatumBossHintCowardly"]),
     ClientString("ULTIMATUM_DEADLY", ["ItemDisplayUltimatumBossHintDeadly"]),
+    # "Tag:<id>" keys come from the Tags table (see ClientStringsBuilder)
+    *(
+        ClientString(f"{tag.upper()}_TAG", [f"Tag:{tag}"])
+        for tag in (
+            "life", "mana", "armour", "evasion", "energy_shield", "physical",
+            "fire", "cold", "lightning", "chaos", "attack", "caster", "speed",
+            "attribute", "minion",
+        )
+    ),
 ]
 
 CLIENT_STRING_ARRAYS: list[ArrayClientString] = [
@@ -302,7 +324,9 @@ CLIENT_STRING_REGEX: list[RegexClientString] = [
             (on_character("(", o=1), on_character("(.")),
         ],
         override={
-            FRENCH: '(?<type>[^"]+)(?:\\s+«(?<name>[^»]*)»)?(?:\\s*\\({0}(?<tier>\\d+)\\))?(?:\\s*\\({1}(?<rank>\\d+)\\))?'
+            # overrides are emitted verbatim (no {n} substitution)
+            FRENCH: '(?<type>[^"]+)(?:\\s+«(?<name>[^»]*)»)?(?:\\s*\\(Palier : (?<tier>\\d+)\\))?(?:\\s*\\(Rang : (?<rank>\\d+)\\))?',
+            SPANISH: '(?<type>[^"]+)(?:\\s+"(?<name>[^"]*)"(?:\\s*(?<type2>[^(]+)\\s*)?)?(?:\\s*\\(Grado: (?<tier>\\d+)\\))?(?:\\s*\\(Rango: (?<rank>\\d+)\\))?',
         },
     ),
     CapturePlaceholderClientString(
