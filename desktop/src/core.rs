@@ -504,7 +504,12 @@ impl Core {
         if !fg_is_game && fg != self.overlay_hwnd && self.interactive {
             // user switched to another app while the overlay had focus
             self.interactive = false;
-            let _ = self.window.set_ignore_cursor_events(true);
+            win::set_click_through(self.overlay_hwnd, true);
+            // game_active was already false, so set_game_active won't tell the UI
+            self.bus.broadcast(
+                "MAIN->OVERLAY::focus-change",
+                json!({ "game": false, "overlay": false, "usingHotkey": false }),
+            );
         }
         self.set_game_active(fg_is_game);
         self.sync_visibility();
@@ -518,7 +523,7 @@ impl Core {
         self.game_active = active;
         if active && self.interactive {
             self.interactive = false;
-            let _ = self.window.set_ignore_cursor_events(true);
+            win::set_click_through(self.overlay_hwnd, true);
         }
         self.bus.broadcast(
             "MAIN->OVERLAY::focus-change",
@@ -534,7 +539,7 @@ impl Core {
             return;
         }
         self.interactive = true;
-        let _ = self.window.set_ignore_cursor_events(false);
+        win::set_click_through(self.overlay_hwnd, false);
         self.sync_visibility();
         win::focus(self.overlay_hwnd);
         self.set_game_active(false);
@@ -546,7 +551,7 @@ impl Core {
             return;
         }
         self.interactive = false;
-        let _ = self.window.set_ignore_cursor_events(true);
+        win::set_click_through(self.overlay_hwnd, true);
         if self.game_hwnd != 0 {
             win::focus(self.game_hwnd);
         }

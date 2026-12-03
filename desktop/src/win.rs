@@ -230,6 +230,16 @@ pub fn hide(h: isize) {
     }
 }
 
+/// Click-through on/off. Not via tauri's set_ignore_cursor_events: tao rewrites
+/// the style with WS_VISIBLE and re-shows the overlay we hid with SW_HIDE.
+pub fn set_click_through(h: isize, on: bool) {
+    unsafe {
+        let bits = (WS_EX_TRANSPARENT | WS_EX_LAYERED).0 as isize;
+        let ex = GetWindowLongPtrW(hwnd(h), GWL_EXSTYLE);
+        SetWindowLongPtrW(hwnd(h), GWL_EXSTYLE, if on { ex | bits } else { ex & !bits });
+    }
+}
+
 pub fn set_bounds(h: isize, (x, y, w, hgt): (i32, i32, i32, i32)) {
     unsafe {
         let _ = SetWindowPos(hwnd(h), Some(HWND_TOPMOST), x, y, w, hgt, SWP_NOACTIVATE);

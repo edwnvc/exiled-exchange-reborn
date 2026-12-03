@@ -20,15 +20,15 @@ import OverlayWindow from "./overlay/OverlayWindow.vue";
 :root,
 .theme-dark {
   color-scheme: dark;
-  --c-gray-100: 241 244 250;
-  --c-gray-200: 226 231 240;
-  --c-gray-300: 203 211 225;
-  --c-gray-400: 168 178 197;
-  --c-gray-500: 131 141 162;
-  --c-gray-600: 104 113 134;
-  --c-gray-700: 51 57 76;
-  --c-gray-800: 36 41 56;
-  --c-gray-900: 24 28 40;
+  --c-gray-100: 242 242 242;
+  --c-gray-200: 228 228 228;
+  --c-gray-300: 208 208 208;
+  --c-gray-400: 170 170 170;
+  --c-gray-500: 136 136 136;
+  --c-gray-600: 106 106 106;
+  --c-gray-700: 46 46 46;
+  --c-gray-800: 28 28 28;
+  --c-gray-900: 8 8 8;
   --c-normal: 200 200 200;
   --c-magic: 136 136 255;
   --c-rare: 255 255 119;
@@ -36,31 +36,31 @@ import OverlayWindow from "./overlay/OverlayWindow.vue";
   --c-fire: 240 80 80;
   --c-cold: 90 173 255;
   --c-lightning: 255 236 80;
-  --c-accent: 165 160 255;
+  --c-accent: 255 255 255;
 
   --glass-bg: linear-gradient(
     145deg,
-    rgba(36, 41, 58, 0.97),
-    rgba(20, 24, 35, 0.97)
+    rgba(30, 30, 30, 0.98),
+    rgba(18, 18, 18, 0.98)
   );
   --glass-border: rgba(255, 255, 255, 0.08);
   --glass-shadow:
-    0 24px 60px -16px rgba(0, 0, 0, 0.8), 0 2px 6px rgba(0, 0, 0, 0.4),
-    inset 0 1px 0 rgba(255, 255, 255, 0.06);
+    0 10px 28px -12px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
   --card-bg: rgba(255, 255, 255, 0.04);
   --card-border: rgba(255, 255, 255, 0.08);
-  --card-shadow: 0 8px 24px -12px rgba(0, 0, 0, 0.6);
+  --card-shadow: none;
   --soft: rgba(255, 255, 255, 0.06);
   --soft-strong: rgba(255, 255, 255, 0.1);
   --divider: rgba(255, 255, 255, 0.08);
-  --heading: linear-gradient(90deg, #c7d2fe, #a5b4fc 55%, #c4b5fd);
+  --heading: linear-gradient(90deg, #ffffff, #d4d4d4 60%, #a3a3a3);
   --btn-bg: rgba(255, 255, 255, 0.06);
   --btn-bg-hover: rgba(255, 255, 255, 0.12);
   --btn-border: rgba(255, 255, 255, 0.12);
-  --btn-primary-bg: #e8ebf5;
+  --btn-primary-bg: #f2f2f2;
   --btn-primary-bg-hover: #ffffff;
-  --btn-primary-fg: #161a26;
-  --active-glow: 0 4px 14px -6px rgba(0, 0, 0, 0.7);
+  --btn-primary-fg: #111111;
+  --active-glow: none;
   --scrollbar: rgba(255, 255, 255, 0.18);
 }
 
@@ -91,7 +91,7 @@ import OverlayWindow from "./overlay/OverlayWindow.vue";
   );
   --glass-border: rgba(255, 255, 255, 0.9);
   --glass-shadow:
-    0 24px 60px -16px rgba(15, 23, 42, 0.55), 0 2px 6px rgba(15, 23, 42, 0.12),
+    0 10px 28px -12px rgba(15, 23, 42, 0.45),
     inset 0 1px 0 #fff;
   --card-bg: rgba(255, 255, 255, 0.55);
   --card-border: rgba(255, 255, 255, 0.95);
@@ -186,6 +186,17 @@ input[type="number"]::-webkit-outer-spin-button {
   -webkit-appearance: none;
 }
 
+/* opening animation: opacity + small transform only, GPU-composited */
+.ui-enter {
+  animation: ui-enter 0.18s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+@keyframes ui-enter {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.985);
+  }
+}
+
 .btn,
 .btn-primary {
   @apply px-4 py-2 rounded-full leading-none;
@@ -211,7 +222,6 @@ input[type="number"]::-webkit-outer-spin-button {
 .btn-primary {
   color: var(--btn-primary-fg);
   background: var(--btn-primary-bg);
-  box-shadow: 0 6px 16px -6px rgba(15, 23, 42, 0.6);
 
   &:hover {
     background: var(--btn-primary-bg-hover);

@@ -1,6 +1,6 @@
 <template>
   <div :class="$style.backdrop">
-    <div :class="$style.window" class="glass-panel">
+    <div :class="$style.window" class="glass-panel ui-enter">
       <aside :class="$style.sidebar">
         <div class="flex items-center gap-2 px-1 pb-4">
           <div :class="$style.logo">
@@ -42,9 +42,18 @@
               {{ sectionTitle }}
             </h1>
           </div>
-          <button class="btn-round" @click="cancel" title="Close">
-            <i class="fas fa-times"></i>
-          </button>
+          <div class="flex gap-1.5">
+            <button
+              class="btn-round"
+              :title="isDark ? 'Light mode' : 'Dark mode'"
+              @click="toggleTheme"
+            >
+              <i class="fas" :class="isDark ? 'fa-sun' : 'fa-moon'"></i>
+            </button>
+            <button class="btn-round" @click="cancel" title="Close">
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
         </header>
         <div class="grow overflow-y-auto min-h-0 px-4 text-gray-200">
           <component
@@ -246,6 +255,13 @@ export default defineComponent({
         wm.hide(props.config.wmId);
       },
       quit,
+      isDark: computed(() => AppConfig().theme !== "light"),
+      toggleTheme() {
+        // live config for the look, clone so Save keeps it
+        const theme = AppConfig().theme === "light" ? "dark" : "light";
+        AppConfig().theme = theme;
+        if (configClone.value) configClone.value.theme = theme;
+      },
       menuItems,
       selectedComponent,
       configClone,
@@ -310,11 +326,6 @@ function flatJoin<T, J>(arr: T[][], joinEl: () => J) {
   height: 100%;
   max-height: 38rem;
   overflow: hidden;
-
-  &:global {
-    animation-name: fadeInDown;
-    animation-duration: 0.35s;
-  }
 }
 
 .sidebar {

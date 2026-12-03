@@ -146,6 +146,11 @@ export default defineComponent({
             hide(w.wmId);
           }
         }
+        // overlay key opens straight into Settings
+        const settings = widgets.value.find((w) => w.wmType === "settings");
+        if (state.usingHotkey && settings && settings.wmWants !== "show") {
+          show(settings.wmId);
+        }
       }
     });
     Host.onEvent("MAIN->OVERLAY::visibility", (e) => {

@@ -50,18 +50,26 @@ fn main() {
                 .focused(false)
                 // created visible so WebView2 renders; hidden right after via Win32
                 .visible(true)
+                // overlay is hidden/covered most of the time: stop Chromium from
+                // throttling it, else it reacts slowly right after showing
+                // (first three features are wry's defaults, which this replaces)
+                .additional_browser_args(
+                    "--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection,CalculateNativeWinOcclusion \
+                     --disable-background-timer-throttling --disable-renderer-backgrounding \
+                     --disable-backgrounding-occluded-windows",
+                )
                 .initialization_script("window.__EE2_HOST__ = 'tauri';")
                 .on_new_window(|url, _| {
                     let _ = open::that(url.as_str());
                     tauri::webview::NewWindowResponse::Deny
                 })
                 .build()?;
-            window.set_ignore_cursor_events(true)?;
             #[cfg(debug_assertions)]
             if dev_url.is_some() {
                 window.open_devtools();
             }
             let overlay_hwnd = window.hwnd()?.0 as isize;
+            win::set_click_through(overlay_hwnd, true);
             win::hide(overlay_hwnd);
 
             bus.log(format!("info Windows / v{version} (tauri), ui at http://127.0.0.1:{port}"));

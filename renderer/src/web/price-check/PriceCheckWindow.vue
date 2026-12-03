@@ -14,7 +14,7 @@
     ></div>
     <div
       id="price-window"
-      class="layout-column shrink-0 text-gray-200 pointer-events-auto glass-panel my-3 overflow-hidden"
+      class="layout-column shrink-0 text-gray-200 pointer-events-auto glass-panel ui-enter my-3 overflow-hidden"
       style="width: 28.75rem; height: calc(100% - 1.5rem)"
     >
       <AppTitleBar

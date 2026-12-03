@@ -157,7 +157,7 @@ export interface Config {
 }
 
 export const defaultConfig = (): Config => ({
-  configVersion: 36,
+  configVersion: 37,
   theme: "dark",
   overlayKey: "Shift + Space",
   overlayBackground: "rgba(129, 139, 149, 0.15)",
@@ -687,6 +687,17 @@ function upgradeConfig(_config: Config): Config {
     config.theme = "dark";
 
     config.configVersion = 36;
+  }
+
+  if (config.configVersion < 37) {
+    // Reborn: drop the PoE1 stash search presets shown on the menu
+    config.widgets = config.widgets.filter(
+      (w) =>
+        w.wmType !== "stash-search" ||
+        !["Map rolling", "Dump sorting"].includes(w.wmTitle),
+    );
+
+    config.configVersion = 37;
   }
   /* eslint-enable */
 

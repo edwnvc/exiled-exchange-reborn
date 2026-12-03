@@ -38,57 +38,6 @@ export default {
     type: "stash-search",
     instances: "multi",
     trNameKey: "stash_search.name",
-    defaultInstances: (): StashSearchWidget[] => {
-      return [
-        {
-          wmId: 0,
-          wmType: "stash-search",
-          wmTitle: "Map rolling",
-          wmWants: "hide",
-          wmZorder: null,
-          wmFlags: ["invisible-on-blur"],
-          anchor: {
-            pos: "tl",
-            x: 35,
-            y: 46,
-          },
-          enableHotkeys: true,
-          entries: [
-            { id: 1, name: "", text: '"Increased Pack Size"', hotkey: null },
-            { id: 2, name: "", text: '"Additional Packs"', hotkey: null },
-            { id: 3, name: "", text: '"Burning Ground"', hotkey: null },
-            { id: 4, name: "", text: '"Less Recovery Rate"', hotkey: null },
-          ],
-        },
-        {
-          wmId: 0,
-          wmType: "stash-search",
-          wmTitle: "Dump sorting",
-          wmWants: "hide",
-          wmZorder: null,
-          wmFlags: ["invisible-on-blur"],
-          anchor: {
-            pos: "tl",
-            x: 34,
-            y: 56,
-          },
-          enableHotkeys: true,
-          entries: [
-            { id: 1, name: "", text: "Currency", hotkey: null },
-            { id: 2, name: "", text: '"Martial Weapon"', hotkey: null },
-            { id: 3, name: "", text: "Jewel", hotkey: null },
-            { id: 4, name: "", text: '"Waystone Tier"', hotkey: null },
-            {
-              id: 5,
-              name: "",
-              text: '"Rarity: Normal"',
-              hotkey: null,
-            },
-            { id: 6, name: "", text: "Trials:", hotkey: null },
-          ],
-        },
-      ];
-    },
   } satisfies WidgetSpec,
 };
 </script>
