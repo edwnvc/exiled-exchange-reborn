@@ -6,20 +6,6 @@
       </div>
       <p class="text-xl font-semibold text-gradient">Exiled Exchange Reborn</p>
       <p class="text-gray-500 mt-1">{{ t("app.version", [version]) }}</p>
-      <div class="flex gap-3 mt-2 text-gray-400">
-        <a
-          class="hover:text-accent"
-          href="https://github.com/Kvan7/exiled-exchange-2/releases"
-          target="_blank"
-          >{{ t("app.release_notes") }}</a
-        >
-        <a
-          class="hover:text-accent"
-          href="https://github.com/Kvan7/exiled-exchange-2/issues"
-          target="_blank"
-          >{{ t("app.report_bug") }}</a
-        >
-      </div>
     </div>
     <div class="glass-card p-4 whitespace-nowrap min-w-min w-80">
       <p class="font-semibold text-gray-200">{{ info.str1 }}</p>
