@@ -181,3 +181,4 @@ typings/
 data/vendor/files/
 data/vendor/tables/
 src/services/itemImageCache*.json
+output/last-run.log

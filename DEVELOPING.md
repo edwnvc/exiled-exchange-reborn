@@ -69,3 +69,21 @@ sh testUpdate.sh
 ```
 
 Read the contents of `testUpdate.sh` to understand what it does. Running random scripts from the internet is not recommended so you really should read the code before running it.
+
+# Updating game data (patch / league launch)
+
+Requirements: Node, Python 3.13 (`pip install -r dataParser/requirements.txt`), PoE2 installed via Steam
+(path in `dataParser/data/vendor/config.json`).
+
+1. Let Steam finish patching Path of Exile 2.
+2. Run from the repo root (about 1 minute):
+
+   ```powershell
+   .\update-data.ps1
+   ```
+
+   On league launch, pass the new trade league so new items get icons: `.\update-data.ps1 -IconLeague "<League name>"`.
+3. If step 1 of the script fails, the game's dat schema renamed columns: fix the listed ones in
+   `dataParser/data/vendor/config.json` and rerun.
+4. Read the yellow warnings (removed client strings, unknown soul core categories), review
+   `git diff renderer/public/data`, commit.
