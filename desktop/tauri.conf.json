@@ -1,6 +1,6 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
-  "productName": "Exiled Exchange 2",
+  "productName": "Exiled Exchange Reborn",
   "version": "0.16.3",
   "identifier": "dev.exiledexchange2.app",
   "build": {

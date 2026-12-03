@@ -107,7 +107,7 @@ export default defineComponent({
 
 <style lang="postcss" module>
 .notepadArea {
-  @apply bg-gray-800 text-white;
+  @apply bg-gray-800 text-gray-100;
   @apply min-h-36 p-2 w-full max-h-[33vh];
   @apply rounded border border-transparent;
   @apply block box-border;

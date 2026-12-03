@@ -188,7 +188,7 @@ export default defineComponent({
 
 .wrapper {
   @apply px-2 py-1;
-  @apply rounded text-white;
+  @apply rounded text-gray-100;
   @apply bg-gray-300/30;
 
   &:not(:hover) {

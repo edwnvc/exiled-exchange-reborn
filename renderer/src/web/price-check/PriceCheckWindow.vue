@@ -14,8 +14,8 @@
     ></div>
     <div
       id="price-window"
-      class="layout-column shrink-0 text-gray-200 pointer-events-auto"
-      style="width: 28.75rem"
+      class="layout-column shrink-0 text-gray-200 pointer-events-auto glass-panel my-3 overflow-hidden"
+      style="width: 28.75rem; height: calc(100% - 1.5rem)"
     >
       <AppTitleBar
         @close="closePriceCheck"
@@ -53,7 +53,7 @@
         <i v-else-if="xchgRateLoading()" class="fas fa-dna fa-spin px-2" />
         <div v-else class="w-8" />
       </AppTitleBar>
-      <div class="grow layout-column min-h-0 bg-gray-800">
+      <div class="grow layout-column min-h-0">
         <background-info />
         <check-position-circle
           v-if="showCheckPos"
@@ -354,7 +354,7 @@ export default defineComponent({
 
     const leagues = useLeagues();
     const title = computed(
-      () => leagues.selectedId.value || "Exiled Exchange 2",
+      () => leagues.selectedId.value || "Exiled Exchange Reborn",
     );
     const stableOrbCost = computed(() =>
       xchgRate.value ? Math.round(xchgRate.value) : null,

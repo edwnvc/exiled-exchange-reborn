@@ -11,27 +11,32 @@ module.exports = {
       black: "#000",
       white: "#fff",
 
-      fire: "#c80000",
+      // light glass theme: rarity/element colors darkened for light surfaces
+      fire: "#c62828",
       // cold: "#4584c2",
-      cold: "#5aadff",
+      cold: "#1f7ad6",
       // cold: "#234465",
-      lightning: "#ffff00",
+      lightning: "#a68600",
 
-      normal: "#c8c8c8",
-      magic: "#8888ff",
-      rare: "#ffff77",
-      unique: "#af6025",
+      normal: "#5d6478",
+      magic: "#4c5ae0",
+      rare: "#a77600",
+      unique: "#b05a1a",
 
+      accent: "#4f46e5",
+
+      // inverted for the light theme: 100-600 are text tones (dark to muted),
+      // 700-900 are surfaces (control, raised, base)
       gray: {
-        100: "#f7fafc",
-        200: "#edf2f7",
-        300: "#e2e8f0",
-        400: "#cbd5e0",
-        500: "#a0aec0",
-        600: "#718096",
-        700: "#4a5568",
-        800: "#2d3748",
-        900: "#1a202c",
+        100: "#1b2030",
+        200: "#2a3142",
+        300: "#3b4356",
+        400: "#4f586c",
+        500: "#6e778b",
+        600: "#8b94a7",
+        700: "#e1e6ef",
+        800: "#edf1f7",
+        900: "#f6f8fc",
       },
       red: {
         100: "#fff5f5",

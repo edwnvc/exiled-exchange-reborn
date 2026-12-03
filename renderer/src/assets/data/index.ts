@@ -20,7 +20,6 @@ export * from "./interfaces";
 export let ITEM_DROP: DropEntry[];
 export let CLIENT_STRINGS: TranslationDict;
 export let CLIENT_STRINGS_REF: TranslationDict;
-export let APP_PATRONS: Array<{ from: string; months: number; style: number }>;
 export let AUGMENT_DATA_BY_AUGMENT: AugmentDataByAugment;
 export let AUGMENT_DATA_BY_TRADE_ID: AugmentDataByTradeId;
 
@@ -287,9 +286,6 @@ export async function init(lang: string) {
   CLIENT_STRINGS_REF = await loadClientStrings("en");
   ITEM_DROP = await (
     await fetch(`${import.meta.env.BASE_URL}data/item-drop.json`)
-  ).json();
-  APP_PATRONS = await (
-    await fetch(`${import.meta.env.BASE_URL}data/patrons.json`)
   ).json();
 
   await loadForLang(lang);

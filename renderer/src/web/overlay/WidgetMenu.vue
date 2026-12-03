@@ -7,14 +7,12 @@
     v-slot="{ isEditing }"
   >
     <div class="widget-default-style">
-      <div class="p-1 flex gap-1 items-center text-base">
+      <div class="p-2 flex gap-1.5 items-center">
         <template v-for="widget in widgets" :key="widget.wmId">
           <button
             @click="toggle(widget)"
-            :class="
-              widget.wmWants === 'show' ? 'border-gray-500' : 'border-gray-800'
-            "
-            class="bg-gray-800 rounded text-gray-100 p-2 leading-none whitespace-nowrap border"
+            :class="widget.wmWants === 'show' ? 'btn-primary' : 'btn'"
+            class="whitespace-nowrap"
           >
             <i
               v-if="widget.icon"
@@ -26,7 +24,7 @@
         </template>
         <ui-popover>
           <template #target>
-            <button class="rounded text-gray-600 px-2 py-1 leading-none">
+            <button class="btn-round">
               <i class="fas fa-ellipsis-h"></i>
             </button>
           </template>
@@ -40,7 +38,7 @@
               <button
                 v-for="spec in instantiableWidgets"
                 :key="spec.type"
-                class="text-left hover:bg-gray-400 rounded px-1 whitespace-nowrap"
+                class="text-left hover:bg-gray-700 rounded-lg px-2 py-0.5 whitespace-nowrap"
                 @click="createOfType(spec.type)"
               >
                 {{ t(spec.trNameKey ?? spec.type) }}
@@ -54,9 +52,9 @@
           t(":always_show")
         }}</ui-toggle>
       </div>
-      <div v-else class="px-1 pb-1">
+      <div v-else class="px-2 pb-2">
         <textarea
-          class="px-2 py-1.5 bg-gray-700 rounded resize-none block"
+          class="px-3 py-1.5 bg-white rounded-xl border border-gray-700 resize-none block w-full"
           rows="1"
           spellcheck="false"
           :placeholder="t(':price_check')"

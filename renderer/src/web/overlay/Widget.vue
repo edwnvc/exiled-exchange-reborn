@@ -357,10 +357,10 @@ export default defineComponent({
 .actionsPanel {
   @apply py-1;
   color: #fff;
-  background: rgba(0, 0, 0, 0.4);
+  background: rgba(30, 33, 48, 0.88);
   display: flex;
   flex-direction: column;
-  @apply rounded;
+  @apply rounded-xl;
 }
 
 .action {
@@ -414,12 +414,3 @@ export default defineComponent({
 }
 </style>
 
-<style lang="postcss">
-.widget-default-style {
-  @apply rounded;
-  @apply bg-gray-900;
-  box-shadow:
-    0 1px 3px 0 rgba(0, 0, 0, 0.75),
-    0 1px 2px 0 rgba(0, 0, 0, 0.75);
-}
-</style>

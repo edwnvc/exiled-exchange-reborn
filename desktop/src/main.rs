@@ -39,7 +39,7 @@ fn main() {
             let page = dev_url.clone().unwrap_or(format!("http://127.0.0.1:{port}/index.html"));
 
             let window = WebviewWindowBuilder::new(app, "overlay", WebviewUrl::External(page.parse()?))
-                .title("Exiled Exchange 2")
+                .title("Exiled Exchange Reborn")
                 .inner_size(800.0, 600.0)
                 .transparent(true)
                 .decorations(false)
@@ -79,7 +79,7 @@ fn main() {
                 .build()?;
             TrayIconBuilder::new()
                 .icon(app.default_window_icon().cloned().ok_or("no icon")?)
-                .tooltip(format!("Exiled Exchange 2 v{version}"))
+                .tooltip(format!("Exiled Exchange Reborn v{version}"))
                 .menu(&menu)
                 .on_menu_event(move |app, ev| match ev.id().as_ref() {
                     "settings" => {
@@ -103,5 +103,5 @@ fn main() {
             Ok(())
         })
         .run(tauri::generate_context!())
-        .expect("error while running Exiled Exchange 2");
+        .expect("error while running Exiled Exchange Reborn");
 }

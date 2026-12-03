@@ -330,7 +330,7 @@ export default defineComponent({
 
 .number-color-0 {
   /*white*/
-  @apply text-white;
+  @apply text-gray-100;
 }
 .number-color-1 {
   /*aug*/
@@ -342,7 +342,7 @@ export default defineComponent({
 }
 .number-color-3 {
   /*physical*/
-  @apply text-white;
+  @apply text-gray-100;
 }
 .number-color-4 {
   /*fire*/
