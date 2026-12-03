@@ -2,7 +2,7 @@
   <div class="p-3 flex flex-col h-full items-center">
     <div class="flex flex-col items-center p-4 mb-4">
       <div class="glass-card w-20 h-20 flex items-center justify-center mb-4">
-        <img class="w-12 h-12" src="/images/jeweler.png" />
+        <img class="w-16 h-16" src="/images/reborn.png" />
       </div>
       <p class="text-xl font-semibold text-gradient">Exiled Exchange Reborn</p>
       <p class="text-gray-500 mt-1">{{ t("app.version", [version]) }}</p>

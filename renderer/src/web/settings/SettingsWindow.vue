@@ -4,7 +4,7 @@
       <aside :class="$style.sidebar">
         <div class="flex items-center gap-2 px-1 pb-4">
           <div :class="$style.logo">
-            <img src="/images/jeweler.png" class="w-7 h-7" />
+            <img src="/images/reborn.png" class="w-9 h-9" />
           </div>
           <div class="leading-tight">
             <div class="font-semibold text-gray-200">Exiled Exchange</div>
