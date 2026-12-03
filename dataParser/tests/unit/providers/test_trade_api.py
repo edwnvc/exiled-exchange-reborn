@@ -13,6 +13,7 @@ def test_pull():
         patch("logging.info"),
         patch("logging.error"),
         patch("os.path.exists", return_value=True),
+        patch("os.makedirs"),
     ):
         mock_response = MagicMock()
         mock_response.status_code = 200
@@ -39,6 +40,7 @@ def test_pull_error_path():
         patch("logging.info"),
         patch("logging.error") as mock_log_error,
         patch("os.path.exists", return_value=True),
+        patch("os.makedirs"),
     ):
         mock_response = MagicMock()
         mock_response.status_code = 404
