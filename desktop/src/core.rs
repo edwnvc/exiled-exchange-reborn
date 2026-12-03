@@ -253,6 +253,9 @@ impl Core {
             "CLIENT->MAIN::user-action" => match p["action"].as_str() {
                 Some("quit") => self.app.exit(0),
                 Some("stash-search") => self.stash_search(p["text"].as_str().unwrap_or_default().to_string()),
+                Some("check-for-update" | "update-and-restart") => {
+                    tauri::async_runtime::spawn(crate::updater::update(self.app.clone(), self.bus.clone()));
+                }
                 _ => {}
             },
             "CLIENT->MAIN::write-data" => self.writer.handle(&p, &self.bus),

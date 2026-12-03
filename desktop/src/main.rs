@@ -6,6 +6,7 @@ mod core;
 mod files;
 mod keys;
 mod server;
+mod updater;
 mod win;
 
 use bus::Bus;
@@ -20,6 +21,7 @@ fn main() {
 
     tauri::Builder::default()
         .plugin(tauri_plugin_single_instance::init(|_, _, _| {}))
+        .plugin(tauri_plugin_updater::Builder::new().build())
         .setup(move |app| {
             let handle = app.handle().clone();
             let version = app.package_info().version.to_string();

@@ -32,6 +32,8 @@ pub struct Bus {
     clients: Mutex<HashMap<u64, UnboundedSender<String>>>,
     last_active: Mutex<u64>,
     log_history: Mutex<String>,
+    /// UpdateInfo shown in Settings > About
+    updater: Mutex<Value>,
     pub core: UnboundedSender<Ev>,
 }
 
@@ -41,6 +43,7 @@ impl Bus {
             clients: Mutex::default(),
             last_active: Mutex::new(0),
             log_history: Mutex::default(),
+            updater: Mutex::new(json!({ "state": "initial" })),
             core,
         }
     }
@@ -71,6 +74,15 @@ impl Bus {
 
     fn msg(name: &str, payload: Value) -> String {
         json!({ "name": name, "payload": payload }).to_string()
+    }
+
+    pub fn updater_state(&self) -> Value {
+        self.updater.lock().unwrap().clone()
+    }
+
+    pub fn set_updater_state(&self, state: Value) {
+        *self.updater.lock().unwrap() = state.clone();
+        self.broadcast("MAIN->CLIENT::updater-state", state);
     }
 
     pub fn broadcast(&self, name: &str, payload: Value) {

@@ -31,7 +31,7 @@ function checkForUpdates() {
 }
 
 function openDownloadPage() {
-  window.open("https://github.com/Kvan7/exiled-exchange-2/releases");
+  window.open("https://github.com/edwnvc/exiled-exchange-reborn/releases");
 }
 
 function quitAndInstall() {

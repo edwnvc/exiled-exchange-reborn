@@ -74,8 +74,7 @@ async fn static_file(State(srv): State<Srv>, req: Request) -> Response {
 async fn config(State(srv): State<Srv>) -> Response {
     axum::Json(json!({
         "version": srv.version,
-        // fork does not auto-update from upstream releases
-        "updater": { "state": "update-not-available", "checkedAt": now_ms() },
+        "updater": srv.bus.updater_state(),
         "contents": files::load_config(),
     }))
     .into_response()
