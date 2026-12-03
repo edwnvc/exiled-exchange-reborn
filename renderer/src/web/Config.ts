@@ -5,7 +5,6 @@ import { HostConfig, ShortcutAction } from "@ipc/types";
 import type * as widget from "./overlay/widgets";
 import type { StashSearchWidget } from "./stash-search/widget";
 import type { ItemCheckWidget } from "./item-check/widget";
-import type { ItemSearchWidget } from "./item-search/widget";
 import { registry as widgetRegistry } from "./overlay/widget-registry.js";
 import { LibraryWidget } from "./library/widget";
 
@@ -157,7 +156,7 @@ export interface Config {
 }
 
 export const defaultConfig = (): Config => ({
-  configVersion: 35,
+  configVersion: 36,
   overlayKey: "Shift + Space",
   overlayBackground: "rgba(129, 139, 149, 0.15)",
   overlayBackgroundClose: true,
@@ -241,12 +240,6 @@ function upgradeConfig(_config: Config): Config {
   if (config.configVersion < 3) {
     config.widgets.push({
       ...defaultConfig().widgets.find((w) => w.wmType === "image-strip")!,
-      wmId: Math.max(0, ...config.widgets.map((_) => _.wmId)) + 1,
-      wmZorder: null,
-    });
-
-    config.widgets.push({
-      ...defaultConfig().widgets.find((w) => w.wmType === "delve-grid")!,
       wmId: Math.max(0, ...config.widgets.map((_) => _.wmId)) + 1,
       wmZorder: null,
     });
@@ -425,11 +418,6 @@ function upgradeConfig(_config: Config): Config {
     ) as widget.PriceCheckWidget;
     priceCheck.builtinBrowser = false;
 
-    const itemSearch = config.widgets.find(
-      (w) => w.wmType === "item-search",
-    ) as ItemSearchWidget;
-    itemSearch.ocrGemsKey = null;
-
     const itemCheck = config.widgets.find(
       (w) => w.wmType === "item-check",
     ) as ItemCheckWidget;
@@ -451,11 +439,6 @@ function upgradeConfig(_config: Config): Config {
   }
 
   if (config.configVersion < 16) {
-    const delve = config.widgets.find(
-      (w) => w.wmType === "delve-grid",
-    ) as widget.DelveGridWidget;
-    delve.toggleKey = (config as any).delveGridKey;
-
     const itemCheck = config.widgets.find(
       (w) => w.wmType === "item-check",
     ) as ItemCheckWidget;
@@ -684,6 +667,23 @@ function upgradeConfig(_config: Config): Config {
 
     config.configVersion = 35;
   }
+
+  if (config.configVersion < 36) {
+    // Reborn: drop PoE1-only widgets (Delve grid, Syndicate cheat sheet, Heist OCR)
+    config.widgets = config.widgets.filter((w) => w.wmType !== "delve-grid");
+    for (const w of config.widgets) {
+      if (w.wmType === "image-strip") {
+        w.images = w.images.filter((img: any) => img.url !== "syndicate.jpg");
+      } else if (w.wmType === "item-search") {
+        delete w.ocrGemsKey;
+      }
+    }
+    config.widgets = config.widgets.filter(
+      (w) => w.wmType !== "image-strip" || w.images.length,
+    );
+
+    config.configVersion = 36;
+  }
   /* eslint-enable */
 
   return config as unknown as Config;
@@ -757,14 +757,6 @@ function getConfigForHost(): HostConfig {
     });
   }
 
-  const delveGrid = AppConfig("delve-grid") as widget.DelveGridWidget;
-  if (delveGrid.toggleKey) {
-    actions.push({
-      shortcut: delveGrid.toggleKey,
-      action: { type: "trigger-event", target: "delve-grid" },
-      keepModKeys: true,
-    });
-  }
   for (const command of config.commands) {
     if (command.hotkey) {
       actions.push({
@@ -810,15 +802,6 @@ function getConfigForHost(): HostConfig {
             type: "trigger-event",
             target: `stopwatch-reset:${widget.wmId}`,
           },
-        });
-      }
-    } else if (widget.wmType === "item-search") {
-      const itemSearch = widget as ItemSearchWidget;
-      if (itemSearch.ocrGemsKey) {
-        actions.push({
-          shortcut: itemSearch.ocrGemsKey,
-          keepModKeys: true,
-          action: { type: "ocr-text", target: "heist-gems" },
         });
       }
     }
