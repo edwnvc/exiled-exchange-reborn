@@ -1,10 +1,11 @@
 {
   "$schema": "https://schema.tauri.app/config/2",
   "productName": "Exiled Exchange Reborn",
-  "version": "0.17.6",
+  "version": "0.17.7",
   "identifier": "dev.exiledexchange2.app",
   "build": {
-    "frontendDist": "../renderer/dist"
+    "frontendDist": "../renderer/dist",
+    "beforeBuildCommand": { "script": "npm run build", "cwd": "../renderer" }
   },
   "app": {
     "windows": [],
