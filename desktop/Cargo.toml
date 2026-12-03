@@ -1,6 +1,6 @@
 [package]
 name = "exiled-exchange-2"
-version = "0.17.1"
+version = "0.17.2"
 edition = "2021"
 description = "Path of Exile 2 overlay for price checking"
 license = "MIT"

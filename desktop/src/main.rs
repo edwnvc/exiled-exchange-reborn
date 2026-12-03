@@ -54,11 +54,13 @@ fn main() {
                 .visible(true)
                 // overlay is hidden/covered most of the time: stop Chromium from
                 // throttling it, else it reacts slowly right after showing
-                // (first three features are wry's defaults, which this replaces)
+                // (first three features are wry's defaults, which this replaces).
+                // --disable-gpu: the game saturates the GPU and WebView2's frames queue behind it
+                // (measured 0.3-0.6 s stalls); CPU drawing of this small UI holds a steady 60 fps
                 .additional_browser_args(
                     "--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection,CalculateNativeWinOcclusion \
                      --disable-background-timer-throttling --disable-renderer-backgrounding \
-                     --disable-backgrounding-occluded-windows",
+                     --disable-backgrounding-occluded-windows --disable-gpu",
                 )
                 .initialization_script("window.__EE2_HOST__ = 'tauri';")
                 .on_new_window(|url, _| {
