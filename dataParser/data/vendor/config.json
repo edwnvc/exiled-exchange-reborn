@@ -1,5 +1,5 @@
 {
-    "steam": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Path of Exile 2",
+    "steam": "C:\\SteamLibrary\\steamapps\\common\\Path of Exile 2",
     "files": [
         "data/StatDescriptions/active_skill_gem_stat_descriptions.csd",
         "data/StatDescriptions/advanced_mod_stat_descriptions.csd",
@@ -79,7 +79,7 @@
                 "DamageMax",
                 "RangeMax",
                 "Speed",
-                "Critical"
+                "CritChance"
             ]
         },
         {
@@ -293,7 +293,7 @@
                 "HasWaypoint",
                 "Connections",
                 "ParentTown",
-                "Bosses",
+                "Bosses_MonsterVarietiesKeys",
                 "IsMapArea"
             ]
         },
