@@ -4,21 +4,21 @@
 
 <h1 align="center">Exiled Exchange Reborn</h1>
 
-## How to use
+## Como usar
 
-1. Download `ExiledExchangeReborn_x.y.z_x64-setup.exe` from the [latest release](https://github.com/edwnvc/exiled-exchange-reborn/releases/latest) and run it.
-2. Open Path of Exile 2 in **Windowed** or **Windowed Fullscreen** mode. The app runs in the system tray.
-3. In game:
+1. Baixe o `ExiledExchangeReborn_x.y.z_x64-setup.exe` da [última versão](https://github.com/edwnvc/exiled-exchange-reborn/releases/latest) e execute.
+2. Abra o Path of Exile 2 no modo **Janela** ou **Janela em tela cheia**. O app fica rodando na bandeja do sistema.
+3. No jogo:
 
-| Key | Action |
+| Tecla | Ação |
 | --- | --- |
-| `Ctrl + D` | Price check the item under the cursor. Keep holding `Ctrl` to keep the window open, release it and move the mouse away to close. |
-| `Ctrl + Alt + D` | Price check and keep the window open. |
-| `Shift + Space` | Open Settings. |
-| `Esc` | Close the overlay and go back to the game. |
+| `Ctrl + D` | Price check do item embaixo do cursor. Segure o `Ctrl` para manter a janela aberta; solte e afaste o mouse para fechar. |
+| `Ctrl + Alt + D` | Price check com a janela fixa aberta. |
+| `Shift + Espaço` | Abre as Configurações. |
+| `Esc` | Fecha o overlay e volta para o jogo. |
 
-All keys can be changed in Settings > Hotkeys.
+Todas as teclas podem ser trocadas em Configurações > Atalhos.
 
-### Updates
+### Atualizações
 
-Settings > About > **Check now**. If there is a new version, the app downloads it, closes and opens again updated.
+Configurações > Sobre > **Verificar agora**. Se tiver versão nova, o app baixa, fecha e abre de novo já atualizado.
