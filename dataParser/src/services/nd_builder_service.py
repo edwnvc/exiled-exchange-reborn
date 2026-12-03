@@ -68,6 +68,15 @@ class NdBuilderService:
 
         logger.info("Joining trade site and descriptions")
         joined_df = self.join_trade_and_descriptions(valueless_trade_stats_df, desc_df)
+        # every game stat id behind each ref; output keeps one "id", but soul core
+        # stats may reference any of them (e.g. base_* vs map_player_* with the same text)
+        self.stat_ids_by_ref = (
+            valueless_trade_stats_df[["ref", "hash"]]
+            .explode("hash")
+            .merge(desc_df[["hash", "id"]], on="hash")[["ref", "id"]]
+            .dropna()
+            .drop_duplicates()
+        )
 
         matcher_deduped = self.dedupe_matchers(joined_df)
 
@@ -293,6 +302,12 @@ class NdBuilderService:
         row["matchers"] = [matchers]
         return row
 
+    def stats_with_all_ids(self) -> pd.DataFrame:
+        """self.stats with one extra row per alternate game stat id of a ref."""
+        extra = self.stats.drop(columns=["id"]).merge(self.stat_ids_by_ref, on="ref")
+        both = pd.concat([self.stats, extra], ignore_index=True)
+        return both.loc[~both[["ref", "id"]].duplicated()].reset_index(drop=True)
+
     def build_items_ndjson(self) -> pd.DataFrame:
         logger.info("Building items")
 
@@ -303,7 +318,7 @@ class NdBuilderService:
 
         logger.info("Applying gem and armour columns")
         col_added = self.specific_column_service.apply_item_specific_columns(
-            non_unique_items, self.stats
+            non_unique_items, self.stats_with_all_ids()
         )
 
         logger.info("Joining unique and non-unique dfs")

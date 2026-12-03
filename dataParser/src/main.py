@@ -16,6 +16,7 @@ from providers.trade_api import TradeApiProvider
 from services.client_strings_builder import ClientStringsBuilder
 from services.image_provider import MODE
 from services.nd_builder_service import NdBuilderService
+from services.manual_stats import carry_over_manual_stats
 
 logging.basicConfig(
     level=logging.INFO, format="%(asctime)s - %(name)s - %(levelname)s - %(message)s"
@@ -27,7 +28,7 @@ def main(**kwargs: dict[str, bool | str]):
     pull: bool = kwargs.get("pull", False)  # pyright: ignore[reportAssignmentType]
     image_mode: MODE = kwargs.get("image_mode", "noLookup")  # pyright: ignore[reportAssignmentType]
     push: bool = kwargs.get("push", False)  # pyright: ignore[reportAssignmentType]
-    main_repo_path: str = kwargs.get("main_repo_path", "../exiled-exchange-2")  # pyright: ignore[reportAssignmentType]
+    main_repo_path: str = kwargs.get("main_repo_path", "..")  # pyright: ignore[reportAssignmentType]
 
     if pull:
         GameDataProvider().run_export()
@@ -55,6 +56,12 @@ def main(**kwargs: dict[str, bool | str]):
             for _, row in stats_o.iterrows():
                 obj = {k: v for k, v in row.items() if v is not None}
                 f.write(f"{json.dumps(obj, ensure_ascii=False)}\n")
+            f.writelines(
+                carry_over_manual_stats(
+                    f"{main_repo_path}/renderer/public/data/{lang}/stats.ndjson",
+                    set(stats_o["ref"]),
+                )
+            )
 
         items = nd.build_items_ndjson()
         items_o = items.where(items.notna(), None)
@@ -118,7 +125,7 @@ if __name__ == "__main__":
     )
     _ = parser.add_argument(
         "--main-repo-path",
-        default="../exiled-exchange-2",
+        default="..",
         help="Path to main repo",
     )
 

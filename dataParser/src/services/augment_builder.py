@@ -14,61 +14,56 @@ from constants.lang import ENGLISH
 from stores.game_store import GameStore
 from stores.trade_store import TradeStore
 
+_MARTIAL = [
+    "Bow",
+    "Claw",
+    "Crossbow",
+    "Dagger",
+    "Flail",
+    "One Hand Axe",
+    "One Hand Mace",
+    "One Hand Sword",
+    "Spear",
+    "Talisman",
+    "Two Hand Axe",
+    "Two Hand Mace",
+    "Two Hand Sword",
+    "Warstaff",
+]
+_CASTER = ["Staff", "Wand"]
+_ARMOUR = ["Helmet", "Body Armour", "Boots", "Gloves", "Buckler", "Focus", "Shield"]
+_TWO_HANDED = [
+    "Bow",
+    "Crossbow",
+    "Staff",
+    "Talisman",
+    "Two Hand Axe",
+    "Two Hand Mace",
+    "Two Hand Sword",
+    "Warstaff",
+]
+
+# SoulCoreStatCategories.Id -> item classes (as the app's ItemCategory values).
+# Ids equal to a class name ("Bow", "Helmet", ...) map to themselves.
 SOUL_CORE_CLASS_MAPPINGS = {
-    "All": [
-        "Bow",
-        "Claw",
-        "Crossbow",
-        "Dagger",
-        "Flail",
-        "One Hand Axe",
-        "One Hand Mace",
-        "One Hand Sword",
-        "Spear",
-        "Talisman",
-        "Two Hand Axe",
-        "Two Hand Mace",
-        "Two Hand Sword",
-        "Warstaff",
-        "Staff",
-        "Wand",
-        "Helmet",
-        "Body Armour",
-        "Boots",
-        "Gloves",
-        "Buckler",
-        "Focus",
-        "Shield",
-        "Sceptre",
-    ],
-    "Martial Weapons": [
-        "Bow",
-        "Claw",
-        "Crossbow",
-        "Dagger",
-        "Flail",
-        "One Hand Axe",
-        "One Hand Mace",
-        "One Hand Sword",
-        "Spear",
-        "Talisman",
-        "Two Hand Axe",
-        "Two Hand Mace",
-        "Two Hand Sword",
-        "Warstaff",
-    ],
-    "Caster Weapons": ["Staff", "Wand"],
-    "Armour": [
-        "Helmet",
-        "Body Armour",
-        "Boots",
-        "Gloves",
-        "Buckler",
-        "Focus",
-        "Shield",
-    ],
-    "Shield": ["Shield", "Buckler"],
+    "All": [*_MARTIAL, *_CASTER, *_ARMOUR, "Sceptre"],
+    "Martial Weapon": _MARTIAL,
+    "Martial Weapons": _MARTIAL,
+    "Caster Weapon": _CASTER,
+    "Caster Weapons": _CASTER,
+    "Wand or Staff": _CASTER,
+    "Martial Or Caster Weapon": [*_MARTIAL, *_CASTER],
+    "Martial Weapon Wand or Staff": [*_MARTIAL, *_CASTER],
+    "Armour": _ARMOUR,
+    "Shield or Buckler": ["Shield", "Buckler"],
+    "Quarterstaff": ["Warstaff"],
+    "Quarterstaff or Spear": ["Warstaff", "Spear"],
+    "Two Handed Weapon": _TWO_HANDED,
+    "Maces or Talisman": ["One Hand Mace", "Two Hand Mace", "Talisman"],
+    "Crossbow Bow or Spear": ["Crossbow", "Bow", "Spear"],
+    "One Hand Mace or Quarterstaff": ["One Hand Mace", "Warstaff"],
 }
+KNOWN_CLASSES = set(SOUL_CORE_CLASS_MAPPINGS["All"])
 
 logger = logging.getLogger(__name__)
 
@@ -144,6 +139,11 @@ class AugmentBuilder:
             if x not in SOUL_CORE_CLASS_MAPPINGS
             else SOUL_CORE_CLASS_MAPPINGS[x]
         )
+        for cat_id, classes in zip(soul_core_categories["Id"], soul_core_categories["Classes"]):
+            if unknown := set(classes) - KNOWN_CLASSES:
+                logger.warning(
+                    f"Soul core category {cat_id!r} maps to unknown item classes {unknown}; add it to SOUL_CORE_CLASS_MAPPINGS"
+                )
         logger.debug(soul_core_categories["Classes"])
         return soul_core_categories["Classes"].to_dict()
 
