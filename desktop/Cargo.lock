@@ -1113,7 +1113,7 @@ dependencies = [
 
 [[package]]
 name = "exiled-exchange-2"
-version = "0.17.7"
+version = "0.17.8"
 dependencies = [
  "arboard",
  "axum",
