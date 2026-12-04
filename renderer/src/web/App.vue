@@ -138,6 +138,47 @@ import OverlayWindow from "./overlay/OverlayWindow.vue";
   --menu-active-border: transparent;
 }
 
+/* price check stays plain black/neutral: the gold game palette is too strong for dense data */
+.theme-dark #price-window {
+  --c-gray-100: 242 242 242;
+  --c-gray-200: 228 228 228;
+  --c-gray-300: 208 208 208;
+  --c-gray-400: 170 170 170;
+  --c-gray-500: 136 136 136;
+  --c-gray-600: 106 106 106;
+  --c-gray-700: 46 46 46;
+  --c-gray-800: 28 28 28;
+  --c-gray-900: 8 8 8;
+  --c-accent: 255 255 255;
+  --c-accent-fg: 17 17 17;
+  --glass-bg: linear-gradient(145deg, rgba(30, 30, 30, 0.98), rgba(18, 18, 18, 0.98));
+  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-shadow:
+    0 10px 28px -12px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  --frame-corner: transparent;
+  --card-bg: rgba(255, 255, 255, 0.04);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --card-shadow: none;
+  --soft: rgba(255, 255, 255, 0.1);
+  --soft-strong: rgba(255, 255, 255, 0.18);
+  --surface-strong: rgba(255, 255, 255, 0.1);
+  --divider: rgba(255, 255, 255, 0.08);
+  --heading: linear-gradient(90deg, #ffffff, #d4d4d4 60%, #a3a3a3);
+  --titlebar-bg: rgba(255, 255, 255, 0.04);
+  --btn-bg: rgba(255, 255, 255, 0.06);
+  --btn-bg-hover: rgba(255, 255, 255, 0.16);
+  --btn-fg: rgb(228 228 228);
+  --btn-border: rgba(255, 255, 255, 0.12);
+  --btn-border-hover: rgba(255, 255, 255, 0.5);
+  --btn-shadow: none;
+  --btn-primary-bg: rgba(255, 255, 255, 0.92);
+  --btn-primary-bg-hover: #fff;
+  --btn-primary-fg: #111;
+  --btn-primary-border: transparent;
+  --scrollbar: rgba(255, 255, 255, 0.18);
+}
+
 /* the game's own fonts (Fontin), small caps for titles, menus and buttons */
 .font-ui {
   font-family: Fontin, FrizQuadrataC, "Segoe UI", system-ui, sans-serif;
