@@ -31,10 +31,12 @@ const emit = defineEmits<{
   align-items: center;
   height: 2.5rem;
   border-bottom: 1px solid var(--divider);
-  background: var(--card-bg);
+  background: var(--titlebar-bg);
+  font-family: FontinSmallCaps, FrizQuadrataC, sans-serif;
+  font-size: 1rem;
 
   button {
-    @apply px-2 py-1 font-semibold;
+    @apply px-2 py-1;
     transition: background 0.15s;
 
     &:hover {

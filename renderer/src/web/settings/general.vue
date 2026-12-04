@@ -202,7 +202,7 @@ export default defineComponent({
         get() {
           return (
             props.config.accentColor ||
-            (props.config.theme === "light" ? "#4f46e5" : "#ffffff")
+            (props.config.theme === "light" ? "#4f46e5" : "#d6b26e")
           );
         },
         set(value) {

@@ -19,16 +19,17 @@ import OverlayWindow from "./overlay/OverlayWindow.vue";
 /* Theme tokens. Colors are "r g b" so Tailwind opacity modifiers work. */
 :root,
 .theme-dark {
+  /* PoE2 in-game look: warm near-black panels, bronze frames, parchment/gold text */
   color-scheme: dark;
-  --c-gray-100: 242 242 242;
-  --c-gray-200: 228 228 228;
-  --c-gray-300: 208 208 208;
-  --c-gray-400: 170 170 170;
-  --c-gray-500: 136 136 136;
-  --c-gray-600: 106 106 106;
-  --c-gray-700: 46 46 46;
-  --c-gray-800: 28 28 28;
-  --c-gray-900: 8 8 8;
+  --c-gray-100: 246 232 200;
+  --c-gray-200: 224 210 180;
+  --c-gray-300: 202 186 152;
+  --c-gray-400: 170 154 122;
+  --c-gray-500: 140 126 100;
+  --c-gray-600: 110 98 78;
+  --c-gray-700: 54 45 33;
+  --c-gray-800: 31 26 19;
+  --c-gray-900: 13 11 8;
   --c-normal: 200 200 200;
   --c-magic: 136 136 255;
   --c-rare: 255 255 119;
@@ -36,34 +37,47 @@ import OverlayWindow from "./overlay/OverlayWindow.vue";
   --c-fire: 240 80 80;
   --c-cold: 90 173 255;
   --c-lightning: 255 236 80;
-  --c-accent: 255 255 255;
-  --c-accent-fg: 17 17 17;
+  --c-accent: 214 178 110;
+  --c-accent-fg: 24 16 8;
 
-  --glass-bg: linear-gradient(
-    145deg,
-    rgba(30, 30, 30, 0.98),
-    rgba(18, 18, 18, 0.98)
-  );
-  --glass-border: rgba(255, 255, 255, 0.08);
+  --glass-bg:
+    radial-gradient(120% 50% at 50% 0%, rgba(84, 66, 40, 0.3), transparent 70%),
+    linear-gradient(180deg, rgba(24, 20, 15, 0.985), rgba(10, 8, 6, 0.985));
+  --glass-border: #7a6240;
   --glass-shadow:
-    0 10px 28px -12px rgba(0, 0, 0, 0.8),
-    inset 0 1px 0 rgba(255, 255, 255, 0.05);
-  --card-bg: rgba(255, 255, 255, 0.04);
-  --card-border: rgba(255, 255, 255, 0.08);
-  --card-shadow: none;
+    0 0 0 1px #000,
+    0 0 0 3px #3b2f1e,
+    0 0 0 4px #000,
+    inset 0 0 0 1px #000,
+    inset 0 0 0 2px rgba(160, 128, 74, 0.28),
+    0 16px 34px -12px rgba(0, 0, 0, 0.95);
+  --frame-corner: #c9a35c;
+  --card-bg: rgba(0, 0, 0, 0.3);
+  --card-border: rgba(160, 128, 74, 0.25);
+  --card-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.6);
   --soft: rgb(var(--c-accent) / 0.1);
   --soft-strong: rgb(var(--c-accent) / 0.18);
-  --surface-strong: rgba(255, 255, 255, 0.1);
-  --divider: rgba(255, 255, 255, 0.08);
-  --heading: linear-gradient(90deg, #ffffff, #d4d4d4 60%, #a3a3a3);
-  --btn-bg: rgba(255, 255, 255, 0.06);
-  --btn-bg-hover: rgb(var(--c-accent) / 0.16);
-  --btn-border: rgba(255, 255, 255, 0.12);
-  --btn-primary-bg: rgb(var(--c-accent) / 0.92);
-  --btn-primary-bg-hover: rgb(var(--c-accent));
-  --btn-primary-fg: rgb(var(--c-accent-fg));
+  --surface-strong: rgba(0, 0, 0, 0.45);
+  --divider: rgba(160, 128, 74, 0.28);
+  --heading: linear-gradient(180deg, #fcecc4 0%, #dbb66c 55%, #9c7638 100%);
+  --titlebar-bg: linear-gradient(180deg, #2b231a, #14100b);
+  --btn-bg: linear-gradient(180deg, #2e271c 0%, #1a150f 55%, #110e0a 100%);
+  --btn-bg-hover: linear-gradient(180deg, #403524 0%, #241d13 55%, #17120c 100%);
+  --btn-fg: #e4cd98;
+  --btn-border: #6e5a3a;
+  --btn-border-hover: rgb(var(--c-accent) / 0.85);
+  --btn-shadow:
+    inset 0 0 0 1px #000,
+    inset 0 1px 0 rgba(255, 232, 180, 0.1);
+  --btn-primary-bg: linear-gradient(180deg, #a2501c 0%, #73320f 48%, #4b1d07 100%);
+  --btn-primary-bg-hover: linear-gradient(180deg, #bd6224 0%, #873d13 48%, #58230a 100%);
+  --btn-primary-fg: #f8e4b8;
+  --btn-primary-border: #c9a35c;
+  --menu-hover-bg: linear-gradient(90deg, rgb(var(--c-accent) / 0.16), rgb(var(--c-accent) / 0));
+  --menu-active-bg: linear-gradient(180deg, #3b2f1f, #1f1810);
+  --menu-active-border: rgb(var(--c-accent) / 0.7);
   --active-glow: none;
-  --scrollbar: rgba(255, 255, 255, 0.18);
+  --scrollbar: rgba(160, 128, 74, 0.45);
 }
 
 .theme-light {
@@ -113,24 +127,49 @@ import OverlayWindow from "./overlay/OverlayWindow.vue";
   --btn-primary-fg: rgb(var(--c-accent-fg));
   --active-glow: 0 4px 14px -6px rgba(79, 70, 229, 0.45);
   --scrollbar: rgba(110, 119, 139, 0.35);
+  --frame-corner: transparent;
+  --titlebar-bg: var(--card-bg);
+  --btn-fg: rgb(var(--c-gray-200));
+  --btn-border-hover: rgb(var(--c-accent) / 0.6);
+  --btn-shadow: none;
+  --btn-primary-border: transparent;
+  --menu-hover-bg: rgb(var(--c-accent) / 0.14);
+  --menu-active-bg: rgb(var(--c-accent) / 0.4);
+  --menu-active-border: transparent;
 }
 
+/* the game's own fonts (Fontin), small caps for titles, menus and buttons */
 .font-ui {
-  font-family: "Segoe UI Variable Text", "Segoe UI", system-ui, sans-serif;
+  font-family: Fontin, FrizQuadrataC, "Segoe UI", system-ui, sans-serif;
 }
 
-/* frosted-glass surfaces */
+/* game-style framed panels: bronze double border plus gold corner brackets */
 .glass-panel,
 .widget-default-style {
+  position: relative;
   background: var(--glass-bg);
   border: 1px solid var(--glass-border);
   border-radius: 0;
   box-shadow: var(--glass-shadow);
-}
 
-/* widgets are smaller than full windows */
-.widget-default-style {
-  border-radius: 0;
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 2px;
+    pointer-events: none;
+    z-index: 1;
+    --k: linear-gradient(var(--frame-corner), var(--frame-corner));
+    background:
+      var(--k) top left / 12px 2px,
+      var(--k) top left / 2px 12px,
+      var(--k) top right / 12px 2px,
+      var(--k) top right / 2px 12px,
+      var(--k) bottom left / 12px 2px,
+      var(--k) bottom left / 2px 12px,
+      var(--k) bottom right / 12px 2px,
+      var(--k) bottom right / 2px 12px;
+    background-repeat: no-repeat;
+  }
 }
 
 .glass-card {
@@ -184,6 +223,24 @@ import OverlayWindow from "./overlay/OverlayWindow.vue";
   background-clip: padding-box;
 }
 
+/* game-style inset fields; box-shadow so sizes don't change */
+.theme-dark
+  :is(
+    input:not([type="checkbox"], [type="radio"], [type="color"], [type="range"]),
+    select,
+    textarea
+  ) {
+  box-shadow:
+    inset 0 0 0 1px rgba(122, 98, 64, 0.55),
+    inset 0 1px 3px rgba(0, 0, 0, 0.7);
+
+  &:focus {
+    box-shadow:
+      inset 0 0 0 1px rgb(var(--c-accent) / 0.85),
+      inset 0 1px 3px rgba(0, 0, 0, 0.7);
+  }
+}
+
 input[type="number"]::-webkit-inner-spin-button,
 input[type="number"]::-webkit-outer-spin-button {
   -webkit-appearance: none;
@@ -200,35 +257,41 @@ input[type="number"]::-webkit-outer-spin-button {
   }
 }
 
+/* game-style buttons: dark bevelled plate with bronze border; primary is the orange "Play" plate */
 .btn,
 .btn-primary {
   @apply px-4 py-2 leading-none;
-  font-size: 0.7rem;
-  font-weight: 600;
-  letter-spacing: 0.06em;
-  text-transform: uppercase;
+  font-family: FontinSmallCaps, FrizQuadrataC, sans-serif;
+  font-size: 0.85rem;
+  letter-spacing: 0.04em;
+  box-shadow: var(--btn-shadow);
   transition:
-    background 0.15s,
-    box-shadow 0.15s;
+    border-color 0.15s,
+    color 0.15s,
+    text-shadow 0.15s;
 }
 
 .btn {
-  @apply text-gray-200;
+  color: var(--btn-fg);
   background: var(--btn-bg);
   border: 1px solid var(--btn-border);
 
   &:hover {
+    @apply text-gray-100;
     background: var(--btn-bg-hover);
-    border-color: rgb(var(--c-accent) / 0.6);
+    border-color: var(--btn-border-hover);
+    text-shadow: 0 0 6px rgb(var(--c-accent) / 0.45);
   }
 }
 
 .btn-primary {
   color: var(--btn-primary-fg);
   background: var(--btn-primary-bg);
+  border: 1px solid var(--btn-primary-border);
 
   &:hover {
     background: var(--btn-primary-bg-hover);
+    text-shadow: 0 0 6px rgba(255, 210, 140, 0.55);
   }
 }
 

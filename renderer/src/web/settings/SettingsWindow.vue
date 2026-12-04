@@ -7,8 +7,8 @@
             <img src="/images/reborn.png" class="w-9 h-9" />
           </div>
           <div class="leading-tight">
-            <div class="font-semibold text-gray-200">Exiled Exchange</div>
-            <div class="text-xs text-gray-100">Reborn</div>
+            <div class="font-poe-sc text-base text-gradient">Exiled Exchange</div>
+            <div class="font-poe-sc text-xs text-gray-300">Reborn</div>
           </div>
         </div>
         <nav class="flex flex-col gap-0.5 overflow-y-auto min-h-0">
@@ -35,10 +35,10 @@
         </button>
       </aside>
       <main class="grow layout-column min-w-0">
-        <header class="flex items-start justify-between px-7 pt-6 pb-3">
+        <header :class="$style.header" class="flex items-start justify-between px-7 pt-6 pb-3">
           <div>
             <div class="text-xs text-gray-500">{{ t("settings.title") }}</div>
-            <h1 class="text-2xl font-semibold text-gradient">
+            <h1 class="font-poe-sc text-2xl text-gradient">
               {{ sectionTitle }}
             </h1>
           </div>
@@ -347,34 +347,52 @@ function flatJoin<T, J>(arr: T[][], joinEl: () => J) {
 .logo {
   @apply w-10 h-10 flex items-center justify-center;
   background: var(--surface-strong);
+  border: 1px solid var(--card-border);
   box-shadow: var(--card-shadow);
 }
 
+/* like the character list: framed plate for the selected row, faint glow on hover */
 .menu-item {
   text-align: left;
-  @apply px-3 py-2 text-gray-400;
-  /* the selection pill stays rounded inside the square UI */
-  border-radius: 0.5rem;
+  @apply px-3 py-1.5 text-gray-400;
+  font-family: FontinSmallCaps, FrizQuadrataC, sans-serif;
+  font-size: 0.95rem;
   line-height: 1.1;
-  transition:
-    background 0.15s,
-    color 0.15s;
+  border: 1px solid transparent;
+  transition: color 0.15s;
 
-  /* hover: faint accent; selected: stronger accent; text always neutral */
   &:hover {
     @apply text-gray-100;
-    background: rgb(var(--c-accent) / 0.14);
+    background: var(--menu-hover-bg);
   }
 
   &.active {
-    @apply text-gray-100 font-semibold;
-    background: rgb(var(--c-accent) / 0.4);
+    @apply text-gray-100;
+    background: var(--menu-active-bg);
+    border-color: var(--menu-active-border);
+    box-shadow: var(--btn-shadow);
   }
 }
 
 .separator {
   @apply my-1.5 mx-3;
-  border-top: 1px solid var(--divider);
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--divider), transparent);
+}
+
+/* ornamental rule under the title: fading line with a centre diamond */
+.header {
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 1.75rem;
+    right: 1.75rem;
+    bottom: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--frame-corner) 50%, transparent);
+  }
 }
 
 .quit-btn {
