@@ -1,7 +1,5 @@
 # Publishes the built installer as a GitHub release the in-app updater can find.
-# Run after a signed build:
-#   $env:TAURI_SIGNING_PRIVATE_KEY = Get-Content -Raw "$env:USERPROFILE\.tauri\exiled-exchange-reborn.key"
-#   npx @tauri-apps/cli@2 build
+# Run after .\build-release.ps1 (signed build):
 #   .\release.ps1 -Notes "what changed"
 param([string]$Notes = "")
 $ErrorActionPreference = "Stop"
