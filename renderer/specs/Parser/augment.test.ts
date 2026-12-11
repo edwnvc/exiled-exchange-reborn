@@ -197,8 +197,7 @@ describe("determineAugments", () => {
     expect(result[0].refName).toEqual("Greater Storm Rune");
   });
 
-  // Fox Idol lost its body-armour Bonded stat in the Dec 2026 patch (gone from game + trade data)
-  it.skip("works for bonded augments", () => {
+  it("works for bonded augments", () => {
     const expectedRef = ["Fox Idol"];
 
     const result = __testExports.determineAugments(
@@ -209,7 +208,7 @@ describe("determineAugments", () => {
       } as unknown as ParsedModifier,
       [
         makeCalcStat(
-          "Idols socketed in this item gain the benefits of their Bonded modifiers",
+          "Other Idols socketed in this item gain the benefits of their Bonded modifiers",
           1,
           ModifierType.Augment,
         ),
@@ -482,8 +481,7 @@ describe("applyAugmentSockets", () => {
     ).toBeTruthy();
   });
 
-  // Fox Idol lost its body-armour Bonded stat in the Dec 2026 patch (gone from game + trade data)
-  it.skip("should handle bonded mods", () => {
+  it("should handle bonded mods", () => {
     const item = createTestItem();
     item.category = ItemCategory.BodyArmour;
     item.augmentSockets = {
@@ -499,7 +497,7 @@ describe("applyAugmentSockets", () => {
       ModifierType.Augment,
     );
     const nonBonded = makeCalcStat(
-      "Idols socketed in this item gain the benefits of their Bonded modifiers",
+      "Other Idols socketed in this item gain the benefits of their Bonded modifiers",
       1,
       ModifierType.Augment,
     );

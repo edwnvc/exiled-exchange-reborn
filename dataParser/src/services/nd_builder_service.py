@@ -415,8 +415,54 @@ class NdBuilderService:
         ).drop("Name", axis=1)
         return combined_unique
 
+    # 1.0 content the trade site's items.json didn't list at launch: base classes -> trade group
+    PRELISTED_BASE_CLASSES = {
+        "TrapTool": "weapon",
+        "Claw": "weapon",
+        "Dagger": "weapon",
+        "One Hand Sword": "weapon",
+        "Two Hand Sword": "weapon",
+        "Targe": "armour",
+        "CrestShield": "armour",
+        "Shield": "armour",
+        "Buckler": "armour",
+    }
+
+    def prelisted_items(self, ts_items: pd.DataFrame) -> pd.DataFrame:
+        """Game bases and trade-static currencies missing from trade items.json.
+        Dropped automatically once trade lists them (only names absent from trade are added)."""
+        listed = set(ts_items["type"].dropna())
+        bases = self.ref_game_store.get(BASE_ITEM_TYPES)
+        classes = self.ref_game_store.get(ITEM_CLASSES)
+        class_cat = self.ref_game_store.get(ITEM_CLASS_CATEGORIES)["Id"]
+        cat = bases["ItemClass"].map(classes["ItemClassCategory"]).map(class_cat)
+        name_counts = bases["Name"].value_counts()
+        real = (
+            bases["Id"].str.contains("/Four")
+            & ~bases["Id"].str.contains("Unique|Demigod|Dev", regex=True)
+            & ~bases["Name"].str.startswith("[")
+            & bases["Name"].map(name_counts).eq(1)  # ambiguous names can't be joined 1:1
+        )
+        keep = real & cat.isin(self.PRELISTED_BASE_CLASSES)
+        rows = [
+            {"id": self.PRELISTED_BASE_CLASSES[c], "type": n, "unique": False}
+            for n, c in zip(bases.loc[keep, "Name"], cat[keep])
+        ]
+        static = self.ref_trade_store.static()
+        new_currency = static.loc[
+            (static["type"] == "Forgemarks")
+            | static["text"].fillna("").str.startswith("Sevira's"),
+            "text",
+        ]
+        rows += [{"id": "currency", "type": n, "unique": False} for n in new_currency if n in set(bases["Name"])]
+        extra = pd.DataFrame(rows, columns=["id", "type", "unique"])
+        extra = extra.loc[~extra["type"].isin(listed)].drop_duplicates("type")
+        logger.info(f"Adding {len(extra)} items not yet on trade items.json")
+        return extra
+
     def non_unique_items(self) -> pd.DataFrame:
         ts_items = self.ref_trade_store.items()
+        ts_items = pd.concat([ts_items, self.prelisted_items(ts_items)], ignore_index=True)
         joined_base = self.get_items_base_types()
         non_unique_mask = ts_items["unique"] == False  # noqa: E712
 

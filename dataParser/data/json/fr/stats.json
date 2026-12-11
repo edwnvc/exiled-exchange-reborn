@@ -289,6 +289,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_102379172",
+                    "text": "# au nombre maximal de Totems invoqués qui utilisent des Attaques de Mêlée",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1027889455",
                     "text": "Les Aptitudes non Canalisées ont #% d'Augmentation des Dégâts des Sorts tous les 100 de Vie maximale",
                     "type": "explicit"
@@ -1696,6 +1701,11 @@
                 {
                     "id": "explicit.stat_1555237944",
                     "text": "Lorsque vous gagnez une Charge, vous avez #% de chances de gagner une Charge supplémentaire",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1555892157",
+                    "text": "Les Aptitudes de Vent qui peuvent être renforcées par des Surfaces de Sol élémentaire ont #% de chances\nd'être considérées comme étant renforcées par du Sol embrasé",
                     "type": "explicit"
                 },
                 {
@@ -3114,6 +3124,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2239359438",
+                    "text": "Inflige un Étourdissement massif aux cibles avec les Coups d'ouverture",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2241560081",
                     "text": "#% d'Augmentation de la Vitesse d'Attaque tous les 25 de Dextérité",
                     "type": "explicit"
@@ -4024,6 +4039,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2534271310",
+                    "text": "# au nombre maximal de Totems invoqués qui lancent des Sorts",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2534359663",
                     "text": "Les Talents éminents dans le Rayon octroient également Les Créatures ont #% d'Augmentation de Zone d'effet",
                     "type": "explicit"
@@ -4906,6 +4926,11 @@
                 {
                     "id": "explicit.stat_2880019685",
                     "text": "#% de chances d'infliger vos Dégâts d'Épines aux Ennemis que vous Touchez avec des Attaques de Mêlée",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2880392358",
+                    "text": "Les Sorts Évoqués ont #% d'Augmentation de Dégâts",
                     "type": "explicit"
                 },
                 {
@@ -10099,6 +10124,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_316295639",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également Vous ajoutez #% de votre Bouclier d'énergie maximal à votre Seuil d'Altération",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3164544692",
                     "text": "Vous subissez # points de dégâts de chaos par seconde et par charge d'endurance.",
                     "type": "explicit"
@@ -10181,6 +10211,11 @@
                 {
                     "id": "explicit.stat_3192728503",
                     "text": "Les Arbalètes ont #% d'Augmentation de Vitesse de Rechargement",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3194290915",
+                    "text": "La Flétrissure que vous infligez Augmente également les Dégâts de Feu subis au Toucher",
                     "type": "explicit"
                 },
                 {
@@ -10311,6 +10346,11 @@
                 {
                     "id": "explicit.stat_3247805335",
                     "text": "La Résistance au Feu n'est pas affectée par les Pénalités de Zone",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3248607513",
+                    "text": "Vous ajoutez #% de votre Bouclier d'énergie maximal à votre Seuil d'Altération",
                     "type": "explicit"
                 },
                 {
@@ -11161,6 +11201,11 @@
                 {
                     "id": "explicit.stat_356835700",
                     "text": "Votre Vie est désormais considérée comme Basse tant que vous avez #% de votre Vie maximale ou moins",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3571024603",
+                    "text": "Les Touches critiques Empalent",
                     "type": "explicit"
                 },
                 {
@@ -15524,8 +15569,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_964605491",
+                    "text": "Inflict Corrupted Blood equal to #% of your maximum Life when you Block",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_965913123",
                     "text": "#% de chances de ne pas détruire les Cadavres lorsque vous les Consommez",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_967627487",
+                    "text": "#% d'Augmentation des Dégâts sur la durée",
                     "type": "explicit"
                 },
                 {
@@ -15857,6 +15912,11 @@
                 {
                     "id": "implicit.stat_1961849903",
                     "text": "Vous ne pouvez pas utiliser d'Attaques à Projectiles",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1964837119",
+                    "text": "Les Touches d'Embuscade avec cette Arme Brisent # d'Armure",
                     "type": "implicit"
                 },
                 {
@@ -18946,6 +19006,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2954116742|27290",
+                    "text": "Attribue Lourde lame",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2954116742|27303",
                     "text": "Attribue Méthodes vulgaires",
                     "type": "fractured"
@@ -20876,6 +20941,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2954116742|62001",
+                    "text": "Attribue Tempête acérée",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2954116742|62034",
                     "text": "Attribue Résistances élémentaires maximales",
                     "type": "fractured"
@@ -20948,6 +21018,11 @@
                 {
                     "id": "fractured.stat_2954116742|63585",
                     "text": "Attribue Choqué",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2954116742|63659",
+                    "text": "Attribue Confection ingénieuse",
                     "type": "fractured"
                 },
                 {
@@ -21361,6 +21436,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3102607795",
+                    "text": "Vous ajoutez #% de votre Bouclier d'énergie maximal à votre Seuil d'Étourdissement",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3106718406",
                     "text": "Les Talents éminents dans le Rayon octroient également Vos Créatures ont #% d'Augmentations de Vitesse d'Attaque et d'incantation",
                     "type": "fractured"
@@ -21398,6 +21478,11 @@
                 {
                     "id": "fractured.stat_315791320",
                     "text": "Les Aptitudes d'Aura ont #% d'Augmentation d'Amplitude",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_316295639",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également Vous ajoutez #% de votre Bouclier d'énergie maximal à votre Seuil d'Altération",
                     "type": "fractured"
                 },
                 {
@@ -21481,6 +21566,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3231324164",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également Vous ajoutez #% de votre Bouclier d'énergie maximal à votre Seuil d'Étourdissement",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3233599707",
                     "text": "#% d'Augmentation de Vitesse de permutation des armes",
                     "type": "fractured"
@@ -21493,6 +21583,11 @@
                 {
                     "id": "fractured.stat_3243034867",
                     "text": "Les Talents éminents dans le Rayon octroient également Les Aptitudes d'Aura ont #% d'Augmentation d'Amplitude",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3248607513",
+                    "text": "Vous ajoutez #% de votre Bouclier d'énergie maximal à votre Seuil d'Altération",
                     "type": "fractured"
                 },
                 {
@@ -33429,6 +33524,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_1551750347",
+                    "text": "Lié : #% d'Augmentation de la Décomposition infligée",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_1554054340",
                     "text": "Lié : # de Vie Régénérée par seconde",
                     "type": "augment"
@@ -33791,6 +33891,11 @@
                 {
                     "id": "rune.stat_1992191903",
                     "text": "# au Niveau de toutes les Aptitudes de Marque",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1993713050",
+                    "text": "Inflige #% des Dégâts Excédentaires aux Ennemis situés à 2 mètres ou moins de l'Ennemi Tué",
                     "type": "augment"
                 },
                 {
@@ -34459,8 +34564,18 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2881298780",
+                    "text": "Les Épines ont # à # Dégâts Physiques",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2882351629",
                     "text": "Les Compagnons ont #% Davantage de Dégâts par type différent de Compagnon mort que vous avez",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_2887309",
+                    "text": "Lié : Vous ajoutez #% de votre Bouclier d'énergie maximal à votre Seuil d'Altération",
                     "type": "augment"
                 },
                 {
@@ -34506,6 +34621,11 @@
                 {
                     "id": "rune.stat_2905515354",
                     "text": "Vous subissez #% des Dégâts des Touches que vous Bloquez",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_2907156609",
+                    "text": "Poisons you inflict deal Damage #% faster",
                     "type": "augment"
                 },
                 {
@@ -34634,6 +34754,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_3102607795",
+                    "text": "Vous ajoutez #% de votre Bouclier d'énergie maximal à votre Seuil d'Étourdissement",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_3107707789",
                     "text": "#% d'Augmentation de Vitesse de déplacement pendant le Sprint",
                     "type": "augment"
@@ -34711,6 +34836,11 @@
                 {
                     "id": "rune.stat_3175163625",
                     "text": "#% d'Augmentation de la Quantité d'Or cédée par les Ennemis Tués",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3177172878",
+                    "text": "Other Idols socketed in this item gain the benefits of their Bonded modifiers",
                     "type": "augment"
                 },
                 {
@@ -35144,6 +35274,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_3827088711",
+                    "text": "Lié : Rajoute #% des Dégâts sous forme de Dégâts de Chaos",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_3835589934",
                     "text": "Lié : #% d'Augmentation de Dégâts tant que votre Compagnon est en votre Présence",
                     "type": "augment"
@@ -35394,6 +35529,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_4185805262",
+                    "text": "After spending 200 mana your next Plant skill will be Overgrown",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_4200448078",
                     "text": "Les Compagnons dans votre Présence Rajoutent #% de leurs Dégâts sous forme de Dégâts d'un Élément aléatoire",
                     "type": "augment"
@@ -35449,6 +35589,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_4267287107",
+                    "text": "Lié : #% d'Augmentation des effets de la Rage",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_4282982513",
                     "text": "Les Augmentations et Réductions affectant la Vitesse de déplacement\n s'appliquent également au Taux de Recharge du Bouclier d'énergie",
                     "type": "augment"
@@ -35491,6 +35636,11 @@
                 {
                     "id": "rune.stat_477534953",
                     "text": "Lié : #% d'Augmentation des chances de Bloquer",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_503289274",
+                    "text": "Lié : Vous ajoutez #% de votre Bouclier d'énergie maximal à votre Seuil d'Étourdissement",
                     "type": "augment"
                 },
                 {
@@ -36002,6 +36152,11 @@
                 {
                     "id": "desecrated.stat_1022759479",
                     "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation de la Vitesse d'incantation",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_102379172",
+                    "text": "# au nombre maximal de Totems invoqués qui utilisent des Attaques de Mêlée",
                     "type": "desecrated"
                 },
                 {
@@ -37435,6 +37590,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2534271310",
+                    "text": "# au nombre maximal de Totems invoqués qui lancent des Sorts",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2534359663",
                     "text": "Les Talents éminents dans le Rayon octroient également Les Créatures ont #% d'Augmentation de Zone d'effet",
                     "type": "desecrated"
@@ -37740,6 +37900,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2830644599",
+                    "text": "#% d'Augmentation du Seuil de Coup de grâce",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2839066308",
                     "text": "#% d'Augmentation du montant de Mana Drainé",
                     "type": "desecrated"
@@ -37777,6 +37942,11 @@
                 {
                     "id": "desecrated.stat_287294012",
                     "text": "Les Épines ont # à # Dégâts de Feu tous les 100 de Vie maximale",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_2880392358",
+                    "text": "Les Sorts Évoqués ont #% d'Augmentation de Dégâts",
                     "type": "desecrated"
                 },
                 {
@@ -37975,6 +38145,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3102607795",
+                    "text": "Vous ajoutez #% de votre Bouclier d'énergie maximal à votre Seuil d'Étourdissement",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_3106718406",
                     "text": "Les Talents éminents dans le Rayon octroient également Vos Créatures ont #% d'Augmentations de Vitesse d'Attaque et d'incantation",
                     "type": "desecrated"
@@ -38042,6 +38217,11 @@
                 {
                     "id": "desecrated.stat_3161573445",
                     "text": "Vous Régénérez #% de Vie par seconde si vous avez utilisé un Flacon de Vie au cours des 10 dernières secondes",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_316295639",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également Vous ajoutez #% de votre Bouclier d'énergie maximal à votre Seuil d'Altération",
                     "type": "desecrated"
                 },
                 {
@@ -38130,6 +38310,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3231324164",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également Vous ajoutez #% de votre Bouclier d'énergie maximal à votre Seuil d'Étourdissement",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_323800555",
                     "text": "Rajoute #% des Dégâts sous forme de Dégâts de Foudre avec les Sorts",
                     "type": "desecrated"
@@ -38137,6 +38322,11 @@
                 {
                     "id": "desecrated.stat_324210709",
                     "text": "Augmente de #% l'intensité d'électrocution si vous avez récemment consommé une charge de frénésie.",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3248607513",
+                    "text": "Vous ajoutez #% de votre Bouclier d'énergie maximal à votre Seuil d'Altération",
                     "type": "desecrated"
                 },
                 {
@@ -39660,6 +39850,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_967627487",
+                    "text": "#% d'Augmentation des Dégâts sur la durée",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_970213192",
                     "text": "#% d'Augmentation de Vitesse des Aptitudes",
                     "type": "desecrated"
@@ -41009,6 +41204,11 @@
                 {
                     "id": "skill.sacrifice",
                     "text": "Octroie l'Aptitude: Niveau # Sacrifice",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.sand_blink",
+                    "text": "Octroie l'Aptitude: Niveau # Transfert des sables",
                     "type": "skill"
                 },
                 {

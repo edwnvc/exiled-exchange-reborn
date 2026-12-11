@@ -289,6 +289,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_102379172",
+                    "text": "# à quantidade máxima de totens criados que usam ataques corpo a corpo",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1027889455",
                     "text": "Habilidades não canalizadoras causam dano mágico aumentado em #% por 100 de vida máxima",
                     "type": "explicit"
@@ -1696,6 +1701,11 @@
                 {
                     "id": "explicit.stat_1555237944",
                     "text": "Ao ganhar uma carga, há #% de chance de você ganhar uma carga adicional",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1555892157",
+                    "text": "Habilidades de vento que podem ser potencializadas por superfícies de chão elemental têm #% de chance\nde serem consideradas como sendo potencializadas por chão incendiado",
                     "type": "explicit"
                 },
                 {
@@ -3114,6 +3124,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2239359438",
+                    "text": "Atordoa totalmente os alvos com Agressões Iniciais",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2241560081",
                     "text": "Velocidade de ataque aumentada em #% por 25 de Destreza",
                     "type": "explicit"
@@ -4024,6 +4039,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2534271310",
+                    "text": "# à quantidade máxima de totens criados que conjuram magias",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2534359663",
                     "text": "Habilidades passivas notáveis ao alcance também concedem Lacaios têm a área de efeito aumentada em #%",
                     "type": "explicit"
@@ -4906,6 +4926,11 @@
                 {
                     "id": "explicit.stat_2880019685",
                     "text": "#% de chance de causar seu dano de espinhos aos inimigos atingidos por você com ataques corpo a corpo",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2880392358",
+                    "text": "Magias invocadas causam dano aumentado em #%",
                     "type": "explicit"
                 },
                 {
@@ -10094,6 +10119,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_316295639",
+                    "text": "Habilidades passivas pequenas ao alcance também concedem Adiciona #% do escudo de energia máximo à sua resistência-limite a afecções",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3164544692",
                     "text": "Sofre # de dano de caos por segundo por carga de tolerância",
                     "type": "explicit"
@@ -10176,6 +10206,11 @@
                 {
                     "id": "explicit.stat_3192728503",
                     "text": "Velocidade de recarregamento de besta aumentada em #%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3194290915",
+                    "text": "Atrofia infligida por você também aumenta o dano de ataque de fogo sofrido",
                     "type": "explicit"
                 },
                 {
@@ -10306,6 +10341,11 @@
                 {
                     "id": "explicit.stat_3247805335",
                     "text": "Resistência a dano de fogo não é afetada por penalidades de área",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3248607513",
+                    "text": "Adiciona #% do escudo de energia máximo à sua resistência-limite a afecções",
                     "type": "explicit"
                 },
                 {
@@ -11156,6 +11196,11 @@
                 {
                     "id": "explicit.stat_356835700",
                     "text": "Você passa a contar como se estivesse em vida cheia ao ficar com #% da vida máxima ou abaixo",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3571024603",
+                    "text": "Golpes críticos empalam",
                     "type": "explicit"
                 },
                 {
@@ -15519,8 +15564,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_964605491",
+                    "text": "Inflige Sangue Corrompido equivalente a #% da sua vida máxima ao bloquear",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_965913123",
                     "text": "#% de chance de não destruir cadáveres ao consumi-los",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_967627487",
+                    "text": "Dano degenerativo aumentado em #%",
                     "type": "explicit"
                 },
                 {
@@ -15852,6 +15907,11 @@
                 {
                     "id": "implicit.stat_1961849903",
                     "text": "Não pode usar ataques de projétil",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1964837119",
+                    "text": "Acertos de emboscada com esta arma quebram # de armadura",
                     "type": "implicit"
                 },
                 {
@@ -18941,6 +19001,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2954116742|27290",
+                    "text": "Atribui Lâmina Pesada",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2954116742|27303",
                     "text": "Atribui Métodos Vulgares",
                     "type": "fractured"
@@ -20871,6 +20936,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2954116742|62001",
+                    "text": "Atribui Tempestade Afiada",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2954116742|62034",
                     "text": "Atribui Guarda Prismática",
                     "type": "fractured"
@@ -20943,6 +21013,11 @@
                 {
                     "id": "fractured.stat_2954116742|63585",
                     "text": "Atribui Trovoada",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2954116742|63659",
+                    "text": "Atribui Construto Inteligente",
                     "type": "fractured"
                 },
                 {
@@ -21356,6 +21431,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3102607795",
+                    "text": "Adiciona #% do escudo de energia máximo à sua resistência-limite a atordoamento",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3106718406",
                     "text": "Habilidades passivas notáveis ao alcance também concedem Velocidade de ataque e de conjuração dos lacaios aumentada em #%",
                     "type": "fractured"
@@ -21393,6 +21473,11 @@
                 {
                     "id": "fractured.stat_315791320",
                     "text": "Habilidades de aura têm a intensidade aumentada em #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_316295639",
+                    "text": "Habilidades passivas pequenas ao alcance também concedem Adiciona #% do escudo de energia máximo à sua resistência-limite a afecções",
                     "type": "fractured"
                 },
                 {
@@ -21476,6 +21561,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3231324164",
+                    "text": "Habilidades passivas pequenas ao alcance também concedem Adiciona #% do escudo de energia máximo à sua resistência-limite a atordoamento",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3233599707",
                     "text": "Velocidade de troca de armas aumentada em #%",
                     "type": "fractured"
@@ -21488,6 +21578,11 @@
                 {
                     "id": "fractured.stat_3243034867",
                     "text": "Habilidades passivas notáveis ao alcance também concedem Habilidades de aura têm a intensidade aumentada em #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3248607513",
+                    "text": "Adiciona #% do escudo de energia máximo à sua resistência-limite a afecções",
                     "type": "fractured"
                 },
                 {
@@ -33424,6 +33519,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_1551750347",
+                    "text": "Vinculado: Podridão infligida aumentada em #%",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_1554054340",
                     "text": "Vinculado: # de regeneração de vida por segundo",
                     "type": "augment"
@@ -33786,6 +33886,11 @@
                 {
                     "id": "rune.stat_1992191903",
                     "text": "# ao nível de todas as habilidades de marca",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1993713050",
+                    "text": "Causa #% de dano de massacre aos inimigos a até 2 metros do inimigo morto",
                     "type": "augment"
                 },
                 {
@@ -34454,8 +34559,18 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2881298780",
+                    "text": "# a # de dano de espinhos físico",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2882351629",
                     "text": "Companheiros causam +#% de dano para cada tipo de companheiro morto diferente que você tiver",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_2887309",
+                    "text": "Vinculado: Adiciona #% do escudo de energia máximo à sua resistência-limite a afecções",
                     "type": "augment"
                 },
                 {
@@ -34501,6 +34616,11 @@
                 {
                     "id": "rune.stat_2905515354",
                     "text": "Você sofre #% do dano de ataques bloqueados",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_2907156609",
+                    "text": "Envenenamentos infligidos por você causam dano #% mais rápido",
                     "type": "augment"
                 },
                 {
@@ -34629,6 +34749,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_3102607795",
+                    "text": "Adiciona #% do escudo de energia máximo à sua resistência-limite a atordoamento",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_3107707789",
                     "text": "Velocidade de movimento aumentada em #% ao correr",
                     "type": "augment"
@@ -34706,6 +34831,11 @@
                 {
                     "id": "rune.stat_3175163625",
                     "text": "Quantidade de ouro largado por inimigos mortos aumentada em #%",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3177172878",
+                    "text": "Outros ídolos encaixados neste item ganham os benefícios de seus modificadores vinculados",
                     "type": "augment"
                 },
                 {
@@ -35139,6 +35269,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_3827088711",
+                    "text": "Vinculado: Ganha #% do dano como dano de caos adicional",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_3835589934",
                     "text": "Vinculado: Dano aumentado em #% enquanto seu companheiro estiver em sua presença",
                     "type": "augment"
@@ -35389,6 +35524,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_4185805262",
+                    "text": "Após gastar 200 de mana, sua próxima habilidade de planta receberá crescimento descontrolado",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_4200448078",
                     "text": "Companheiros em sua presença ganham #% de dano como dano adicional de um elemento aleatório",
                     "type": "augment"
@@ -35444,6 +35584,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_4267287107",
+                    "text": "Vinculado: Efeitos de fúria aumentados em #%",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_4282982513",
                     "text": "Aumentos e reduções de velocidade de movimento também\nse aplicam à velocidade de recarga do escudo de energia",
                     "type": "augment"
@@ -35486,6 +35631,11 @@
                 {
                     "id": "rune.stat_477534953",
                     "text": "Vinculado: Chance de bloqueio aumentada em #%",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_503289274",
+                    "text": "Vinculado: Adiciona #% do escudo de energia máximo à sua resistência-limite a atordoamento",
                     "type": "augment"
                 },
                 {
@@ -35997,6 +36147,11 @@
                 {
                     "id": "desecrated.stat_1022759479",
                     "text": "Habilidades passivas notáveis ao alcance também concedem Velocidade de conjuração aumentada em #%",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_102379172",
+                    "text": "# à quantidade máxima de totens criados que usam ataques corpo a corpo",
                     "type": "desecrated"
                 },
                 {
@@ -37430,6 +37585,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2534271310",
+                    "text": "# à quantidade máxima de totens criados que conjuram magias",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2534359663",
                     "text": "Habilidades passivas notáveis ao alcance também concedem Lacaios têm a área de efeito aumentada em #%",
                     "type": "desecrated"
@@ -37735,6 +37895,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2830644599",
+                    "text": "Resistência-limite a Golpe Aniquilador aumentada em #%",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2839066308",
                     "text": "Quantidade de mana roubado aumentada em #%",
                     "type": "desecrated"
@@ -37772,6 +37937,11 @@
                 {
                     "id": "desecrated.stat_287294012",
                     "text": "# a # de dano de espinhos de fogo por 100 de vida máxima",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_2880392358",
+                    "text": "Magias invocadas causam dano aumentado em #%",
                     "type": "desecrated"
                 },
                 {
@@ -37970,6 +38140,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3102607795",
+                    "text": "Adiciona #% do escudo de energia máximo à sua resistência-limite a atordoamento",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_3106718406",
                     "text": "Habilidades passivas notáveis ao alcance também concedem Velocidade de ataque e de conjuração dos lacaios aumentada em #%",
                     "type": "desecrated"
@@ -38037,6 +38212,11 @@
                 {
                     "id": "desecrated.stat_3161573445",
                     "text": "Regenera #% de vida máxima por segundo, se você usou um frasco de vida nos últimos 10 segundos",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_316295639",
+                    "text": "Habilidades passivas pequenas ao alcance também concedem Adiciona #% do escudo de energia máximo à sua resistência-limite a afecções",
                     "type": "desecrated"
                 },
                 {
@@ -38125,6 +38305,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3231324164",
+                    "text": "Habilidades passivas pequenas ao alcance também concedem Adiciona #% do escudo de energia máximo à sua resistência-limite a atordoamento",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_323800555",
                     "text": "Ganha #% do dano como dano elétrico adicional com magias",
                     "type": "desecrated"
@@ -38132,6 +38317,11 @@
                 {
                     "id": "desecrated.stat_324210709",
                     "text": "Intensidade de eletrificação aumentada em #%, se você usou uma carga de frenesi recentemente",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3248607513",
+                    "text": "Adiciona #% do escudo de energia máximo à sua resistência-limite a afecções",
                     "type": "desecrated"
                 },
                 {
@@ -39655,6 +39845,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_967627487",
+                    "text": "Dano degenerativo aumentado em #%",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_970213192",
                     "text": "Velocidade de habilidades aumentada em #%",
                     "type": "desecrated"
@@ -41004,6 +41199,11 @@
                 {
                     "id": "skill.sacrifice",
                     "text": "Concede Habilidade: Sacrifício nível #",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.sand_blink",
+                    "text": "Concede Habilidade: Teletransporte Arenoso nível #",
                     "type": "skill"
                 },
                 {

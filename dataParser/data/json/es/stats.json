@@ -289,6 +289,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_102379172",
+                    "text": "# a la cantidad máxima de tótems que usan ataques cuerpo a cuerpo que puedes invocar",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1027889455",
                     "text": "Las habilidades que no son de canalización infligen el daño de hechizos aumentado un #% por cada 100 de vida máxima",
                     "type": "explicit"
@@ -1696,6 +1701,11 @@
                 {
                     "id": "explicit.stat_1555237944",
                     "text": "#% de probabilidad de que cuando ganes una carga ganes una carga adicional",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1555892157",
+                    "text": "Las habilidades de viento que se pueden fortalecer con superficies de suelo elemental tienen un #% de probabilidad\nde contar como que están potenciadas por suelo quemado",
                     "type": "explicit"
                 },
                 {
@@ -3114,6 +3124,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2239359438",
+                    "text": "Aturdes totalmente a los objetivos con los golpes iniciales",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2241560081",
                     "text": "Velocidad de ataque aumentada un #% por cada 25 de destreza",
                     "type": "explicit"
@@ -4024,6 +4039,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2534271310",
+                    "text": "# a la cantidad máxima de tótems que lanzan hechizos que puedes invocar",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2534359663",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Los esbirros tienen el área de efecto aumentada un #%",
                     "type": "explicit"
@@ -4906,6 +4926,11 @@
                 {
                     "id": "explicit.stat_2880019685",
                     "text": "#% de probabilidad de infligir tu daño de espinas a los enemigos que impactas con ataques cuerpo a cuerpo",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2880392358",
+                    "text": "Los hechizos conjurados infligen el daño aumentado un #%",
                     "type": "explicit"
                 },
                 {
@@ -10099,6 +10124,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_316295639",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Agrega el #% de tu escudo de energía máximo a tu umbral de estados alterados",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3164544692",
                     "text": "Recibes # de daño de caos por segundo por cada carga de aguante",
                     "type": "explicit"
@@ -10181,6 +10211,11 @@
                 {
                     "id": "explicit.stat_3192728503",
                     "text": "Velocidad de recarga de las ballestas aumentada un #%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3194290915",
+                    "text": "El marchitamiento que aplicas también aumenta el daño de fuego recibido de los impactos",
                     "type": "explicit"
                 },
                 {
@@ -10311,6 +10346,11 @@
                 {
                     "id": "explicit.stat_3247805335",
                     "text": "A la resistencia al fuego no le afectan las penalizaciones de área",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3248607513",
+                    "text": "Agrega el #% de tu escudo de energía máximo a tu umbral de estados alterados",
                     "type": "explicit"
                 },
                 {
@@ -11161,6 +11201,11 @@
                 {
                     "id": "explicit.stat_356835700",
                     "text": "Se considera que tienes la vida baja si tienes el #% de tu vida máxima o menos",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3571024603",
+                    "text": "Los impactos críticos empalan",
                     "type": "explicit"
                 },
                 {
@@ -15529,8 +15574,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_964605491",
+                    "text": "Aplicas sangre corrupta equivalente al #% de tu vida máxima cuando bloqueas",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_965913123",
                     "text": "#% de probabilidad de no destruir cadáveres al consumirlos",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_967627487",
+                    "text": "Daño degenerativo aumentado un #%",
                     "type": "explicit"
                 },
                 {
@@ -15862,6 +15917,11 @@
                 {
                     "id": "implicit.stat_1961849903",
                     "text": "No puedes usar ataques de proyectiles",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1964837119",
+                    "text": "Los impactos emboscadores de esta arma rompen # de armadura",
                     "type": "implicit"
                 },
                 {
@@ -18951,6 +19011,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2954116742|27290",
+                    "text": "Asigna Filo pesado",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2954116742|27303",
                     "text": "Asigna Métodos vulgares",
                     "type": "fractured"
@@ -20881,6 +20946,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2954116742|62001",
+                    "text": "Asigna Tormenta afilada",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2954116742|62034",
                     "text": "Asigna Guardia prismático",
                     "type": "fractured"
@@ -20953,6 +21023,11 @@
                 {
                     "id": "fractured.stat_2954116742|63585",
                     "text": "Asigna Golpeado por el rayo",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2954116742|63659",
+                    "text": "Asigna Construcción inteligente",
                     "type": "fractured"
                 },
                 {
@@ -21366,6 +21441,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3102607795",
+                    "text": "Agrega el #% de tu escudo de energía máximo a tu umbral de aturdimiento",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3106718406",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Los esbirros tienen las velocidades de ataque y lanzamiento de hechizos aumentadas un #%",
                     "type": "fractured"
@@ -21403,6 +21483,11 @@
                 {
                     "id": "fractured.stat_315791320",
                     "text": "Las habilidades de aura tienen las magnitudes aumentadas un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_316295639",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Agrega el #% de tu escudo de energía máximo a tu umbral de estados alterados",
                     "type": "fractured"
                 },
                 {
@@ -21486,6 +21571,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3231324164",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Agrega el #% de tu escudo de energía máximo a tu umbral de aturdimiento",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3233599707",
                     "text": "Velocidad de intercambio de armas aumentada un #%",
                     "type": "fractured"
@@ -21498,6 +21588,11 @@
                 {
                     "id": "fractured.stat_3243034867",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Las habilidades de aura tienen las magnitudes aumentadas un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3248607513",
+                    "text": "Agrega el #% de tu escudo de energía máximo a tu umbral de estados alterados",
                     "type": "fractured"
                 },
                 {
@@ -33434,6 +33529,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_1551750347",
+                    "text": "Chamánico: Decaimiento aplicado aumentado un #%",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_1554054340",
                     "text": "Chamánico: Regeneras # de vida por segundo",
                     "type": "augment"
@@ -33796,6 +33896,11 @@
                 {
                     "id": "rune.stat_1992191903",
                     "text": "# al nivel de todas las habilidades de señales",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1993713050",
+                    "text": "Inflige un #% del daño excesivo a los enemigos que estén a menos de 2 metros del enemigo asesinado",
                     "type": "augment"
                 },
                 {
@@ -34464,8 +34569,18 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2881298780",
+                    "text": "De # a # de daño físico de las espinas",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2882351629",
                     "text": "Los compañeros infligen un #% más de daño por cada tipo diferente de compañero muerto que tengas",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_2887309",
+                    "text": "Chamánico: Agrega el #% de tu escudo de energía máximo a tu umbral de estados alterados",
                     "type": "augment"
                 },
                 {
@@ -34511,6 +34626,11 @@
                 {
                     "id": "rune.stat_2905515354",
                     "text": "Recibes el #% del daño de los impactos bloqueados",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_2907156609",
+                    "text": "Los venenos que aplicas infligen su daño un #% más rápido",
                     "type": "augment"
                 },
                 {
@@ -34639,6 +34759,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_3102607795",
+                    "text": "Agrega el #% de tu escudo de energía máximo a tu umbral de aturdimiento",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_3107707789",
                     "text": "Velocidad de movimiento aumentada un #% durante el sprint",
                     "type": "augment"
@@ -34716,6 +34841,11 @@
                 {
                     "id": "rune.stat_3175163625",
                     "text": "Cantidad de oro arrojado por los enemigos derrotados aumentada un #%",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3177172878",
+                    "text": "Los otros ídolos engarzados en este objeto ganan los beneficios de sus modificadores chamánicos",
                     "type": "augment"
                 },
                 {
@@ -35149,6 +35279,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_3827088711",
+                    "text": "Chamánico: Ganas el #% del daño como daño de caos extra",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_3835589934",
                     "text": "Chamánico: Daño aumentado un #% mientras tu compañero esté en tu presencia",
                     "type": "augment"
@@ -35399,6 +35534,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_4185805262",
+                    "text": "Después de gastar 200 de maná, tu siguiente habilidad de planta estará frondosa",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_4200448078",
                     "text": "Los compañeros que están en tu presencia ganan el #% del daño como daño extra de un elemento aleatorio",
                     "type": "augment"
@@ -35454,6 +35594,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_4267287107",
+                    "text": "Chamánico: Los efectos de la furia están aumentados un #%",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_4282982513",
                     "text": "Los aumentos y las reducciones a la velocidad de movimiento también\nse aplican a la velocidad de recarga del escudo de energía",
                     "type": "augment"
@@ -35496,6 +35641,11 @@
                 {
                     "id": "rune.stat_477534953",
                     "text": "Chamánico: Probabilidad de bloquear aumentada un #%",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_503289274",
+                    "text": "Chamánico: Agrega el #% de tu escudo de energía máximo a tu umbral de aturdimiento",
                     "type": "augment"
                 },
                 {
@@ -36007,6 +36157,11 @@
                 {
                     "id": "desecrated.stat_1022759479",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Velocidad de lanzamiento de hechizos aumentada un #%",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_102379172",
+                    "text": "# a la cantidad máxima de tótems que usan ataques cuerpo a cuerpo que puedes invocar",
                     "type": "desecrated"
                 },
                 {
@@ -37440,6 +37595,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2534271310",
+                    "text": "# a la cantidad máxima de tótems que lanzan hechizos que puedes invocar",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2534359663",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Los esbirros tienen el área de efecto aumentada un #%",
                     "type": "desecrated"
@@ -37745,6 +37905,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2830644599",
+                    "text": "Umbral de golpe de gracia aumentado un #%",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2839066308",
                     "text": "Cantidad de maná absorbida aumentada un #%",
                     "type": "desecrated"
@@ -37782,6 +37947,11 @@
                 {
                     "id": "desecrated.stat_287294012",
                     "text": "De # a # de daño de fuego de las espinas por cada 100 de vida máxima",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_2880392358",
+                    "text": "Los hechizos conjurados infligen el daño aumentado un #%",
                     "type": "desecrated"
                 },
                 {
@@ -37980,6 +38150,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3102607795",
+                    "text": "Agrega el #% de tu escudo de energía máximo a tu umbral de aturdimiento",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_3106718406",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Los esbirros tienen las velocidades de ataque y lanzamiento de hechizos aumentadas un #%",
                     "type": "desecrated"
@@ -38047,6 +38222,11 @@
                 {
                     "id": "desecrated.stat_3161573445",
                     "text": "Regeneras un #% de vida por segundo si has usado un\nfrasco de vida en los últimos 10 segundos",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_316295639",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Agrega el #% de tu escudo de energía máximo a tu umbral de estados alterados",
                     "type": "desecrated"
                 },
                 {
@@ -38135,6 +38315,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3231324164",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Agrega el #% de tu escudo de energía máximo a tu umbral de aturdimiento",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_323800555",
                     "text": "Ganas el #% del daño como daño de rayo extra con los hechizos",
                     "type": "desecrated"
@@ -38142,6 +38327,11 @@
                 {
                     "id": "desecrated.stat_324210709",
                     "text": "Magnitud de la electrocución aumentada un #% si has consumido una carga de frenesí recientemente",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3248607513",
+                    "text": "Agrega el #% de tu escudo de energía máximo a tu umbral de estados alterados",
                     "type": "desecrated"
                 },
                 {
@@ -39665,6 +39855,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_967627487",
+                    "text": "Daño degenerativo aumentado un #%",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_970213192",
                     "text": "Velocidad de habilidades aumentada un #%",
                     "type": "desecrated"
@@ -41014,6 +41209,11 @@
                 {
                     "id": "skill.sacrifice",
                     "text": "Otorga la habilidad: Sacrificio de nivel # ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.sand_blink",
+                    "text": "Otorga la habilidad: Parpadeo de arena de nivel # ",
                     "type": "skill"
                 },
                 {
