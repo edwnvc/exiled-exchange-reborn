@@ -529,8 +529,8 @@
                 },
                 {
                     "type": "Plattengürtel",
-                    "text": "Infernoschnalle Plattengürtel",
-                    "name": "Infernoschnalle",
+                    "text": "Geschmolzene Lehre Plattengürtel",
+                    "name": "Geschmolzene Lehre",
                     "flags": {
                         "unique": true
                     }
@@ -593,8 +593,9 @@
                 },
                 {
                     "type": "Rohleder-Gürtel",
-                    "text": "Mitternachtsband Rohleder-Gürtel",
+                    "text": "Mitternachtsband Rohleder-Gürtel (Legacy)",
                     "name": "Mitternachtsband",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -809,8 +810,9 @@
                 },
                 {
                     "type": "Leinengürtel",
-                    "text": "Umbilicus Immortalis Leinengürtel",
+                    "text": "Umbilicus Immortalis Leinengürtel (Legacy)",
                     "name": "Umbilicus Immortalis",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -940,10 +942,10 @@
                     "type": "Runenveredelte Exquisite Weste"
                 },
                 {
-                    "type": "Gepanzerte Weste"
+                    "type": "Verziertes Wams"
                 },
                 {
-                    "type": "Runenveredelte Gepanzerte Weste"
+                    "type": "Runenveredeltes Verziertes Wams"
                 },
                 {
                     "type": "Runengeschmiedete Lederweste"
@@ -1207,10 +1209,10 @@
                     "type": "Runengeschmiedetes Mystisches Gewand"
                 },
                 {
-                    "type": "Plattiertes Gewand"
+                    "type": "Gelehrtengewand"
                 },
                 {
-                    "type": "Runenveredeltes Plattiertes Gewand"
+                    "type": "Runenveredeltes Gelehrtengewand"
                 },
                 {
                     "type": "Zerzaustes Gewand"
@@ -1219,10 +1221,10 @@
                     "type": "Runenveredeltes Zerzaustes Gewand"
                 },
                 {
-                    "type": "Erleuchtete Robe"
+                    "type": "Arkanes Gewand"
                 },
                 {
-                    "type": "Runenveredelte Erleuchtete Robe"
+                    "type": "Runenveredeltes Arkanes Gewand"
                 },
                 {
                     "type": "Runengeschmiedete Zerrissene Robe"
@@ -1729,6 +1731,9 @@
                     "type": "Gepanzertes Gewand"
                 },
                 {
+                    "type": "Plattiertes Gewand"
+                },
+                {
                     "type": "Runengeschmiedetes Plattiertes Gewand"
                 },
                 {
@@ -1840,9 +1845,6 @@
                     "type": "Runenveredelte Geprägte Stiefel"
                 },
                 {
-                    "type": "Stahlkappenstiefel"
-                },
-                {
                     "type": "Nietenstiefel"
                 },
                 {
@@ -1853,9 +1855,6 @@
                 },
                 {
                     "type": "Runengeschmiedete Kavalleriestiefel"
-                },
-                {
-                    "type": "Runengeschmiedete Stahlkappenstiefel"
                 },
                 {
                     "type": "Eidechsenschuppen-Stiefel"
@@ -2980,10 +2979,10 @@
                     "type": "Runenveredelte Verdeckende Haube"
                 },
                 {
-                    "type": "Panzerkappe"
+                    "type": "Federkappe"
                 },
                 {
-                    "type": "Runenveredelte Panzerkappe"
+                    "type": "Runenveredelte Federkappe"
                 },
                 {
                     "type": "Verrottete Haube"
@@ -3020,6 +3019,9 @@
                 },
                 {
                     "type": "Runengeschmiedete Bestickte Haube"
+                },
+                {
+                    "type": "Runenveredelte Bestickte Haube"
                 },
                 {
                     "type": "Gewickelte Kappe"
@@ -4221,16 +4223,16 @@
                 },
                 {
                     "type": "Gebürstete Panzerhandschuhe",
-                    "text": "Aerisvanes Flügel Gebürstete Panzerhandschuhe",
-                    "name": "Aerisvanes Flügel",
+                    "text": "Gelübde der Absolution Gebürstete Panzerhandschuhe",
+                    "name": "Gelübde der Absolution",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Runenveredelte Gebürstete Panzerhandschuhe",
-                    "text": "Aerisvanes Flügel Runenveredelte Gebürstete Panzerhandschuhe",
-                    "name": "Aerisvanes Flügel",
+                    "text": "Gelübde der Absolution Runenveredelte Gebürstete Panzerhandschuhe",
+                    "name": "Gelübde der Absolution",
                     "flags": {
                         "unique": true
                     }
@@ -4252,16 +4254,16 @@
                     }
                 },
                 {
-                    "type": "Panzerkappe",
-                    "text": "Heulen des Alphas Panzerkappe",
+                    "type": "Federkappe",
+                    "text": "Heulen des Alphas Federkappe",
                     "name": "Heulen des Alphas",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runenveredelte Panzerkappe",
-                    "text": "Heulen des Alphas Runenveredelte Panzerkappe",
+                    "type": "Runenveredelte Federkappe",
+                    "text": "Heulen des Alphas Runenveredelte Federkappe",
                     "name": "Heulen des Alphas",
                     "flags": {
                         "unique": true
@@ -4445,16 +4447,18 @@
                 },
                 {
                     "type": "Veloursschuhe",
-                    "text": "Käferstich Veloursschuhe",
+                    "text": "Käferstich Veloursschuhe (Legacy)",
                     "name": "Käferstich",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Runenveredelte Veloursschuhe",
-                    "text": "Käferstich Runenveredelte Veloursschuhe",
+                    "text": "Käferstich Runenveredelte Veloursschuhe (Legacy)",
                     "name": "Käferstich",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -5742,16 +5746,16 @@
                 },
                 {
                     "type": "Verrosteter Großhelm",
-                    "text": "Hörner von Bynden Verrosteter Großhelm",
-                    "name": "Hörner von Bynden",
+                    "text": "Hörner von Brynden Verrosteter Großhelm",
+                    "name": "Hörner von Brynden",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Runenveredelter Verrosteter Großhelm",
-                    "text": "Hörner von Bynden Runenveredelter Verrosteter Großhelm",
-                    "name": "Hörner von Bynden",
+                    "text": "Hörner von Brynden Runenveredelter Verrosteter Großhelm",
+                    "name": "Hörner von Brynden",
                     "flags": {
                         "unique": true
                     }
@@ -5781,16 +5785,16 @@
                     }
                 },
                 {
-                    "type": "Gepanzerte Weste",
-                    "text": "Hyrris Wut Gepanzerte Weste",
+                    "type": "Verziertes Wams",
+                    "text": "Hyrris Wut Verziertes Wams",
                     "name": "Hyrris Wut",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runenveredelte Gepanzerte Weste",
-                    "text": "Hyrris Wut Runenveredelte Gepanzerte Weste",
+                    "type": "Runenveredeltes Verziertes Wams",
+                    "text": "Hyrris Wut Runenveredeltes Verziertes Wams",
                     "name": "Hyrris Wut",
                     "flags": {
                         "unique": true
@@ -5862,16 +5866,18 @@
                 },
                 {
                     "type": "Vagabunden-Rüstung",
-                    "text": "Eisenumklammerung Vagabunden-Rüstung",
+                    "text": "Eisenumklammerung Vagabunden-Rüstung (Legacy)",
                     "name": "Eisenumklammerung",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Runenveredelte Vagabunden-Rüstung",
-                    "text": "Eisenumklammerung Runenveredelte Vagabunden-Rüstung",
+                    "text": "Eisenumklammerung Runenveredelte Vagabunden-Rüstung (Legacy)",
                     "name": "Eisenumklammerung",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -5958,32 +5964,34 @@
                 },
                 {
                     "type": "Leinenwickel",
-                    "text": "Mordlust Leinenwickel",
+                    "text": "Mordlust Leinenwickel (Legacy)",
                     "name": "Mordlust",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Runenveredelte Leinenwickel",
-                    "text": "Mordlust Runenveredelte Leinenwickel",
+                    "text": "Mordlust Runenveredelte Leinenwickel (Legacy)",
                     "name": "Mordlust",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Panzerrüstung",
-                    "text": "Königswache Panzerrüstung",
-                    "name": "Königswache",
+                    "text": "Der beißende Sturm Panzerrüstung",
+                    "name": "Der beißende Sturm",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Runenveredelte Panzerrüstung",
-                    "text": "Königswache Runenveredelte Panzerrüstung",
-                    "name": "Königswache",
+                    "text": "Der beißende Sturm Runenveredelte Panzerrüstung",
+                    "name": "Der beißende Sturm",
                     "flags": {
                         "unique": true
                     }
@@ -6445,17 +6453,18 @@
                     }
                 },
                 {
-                    "type": "Entdecker-Rüstung",
-                    "text": "Pragmatismus Entdecker-Rüstung",
+                    "type": "Runenveredelte Entdecker-Rüstung",
+                    "text": "Pragmatismus Runenveredelte Entdecker-Rüstung",
                     "name": "Pragmatismus",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runenveredelte Entdecker-Rüstung",
-                    "text": "Pragmatismus Runenveredelte Entdecker-Rüstung",
+                    "type": "Entdecker-Rüstung",
+                    "text": "Pragmatismus Entdecker-Rüstung (Legacy)",
                     "name": "Pragmatismus",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -6533,8 +6542,8 @@
                     }
                 },
                 {
-                    "type": "Runengeschmiedete Bestickte Haube",
-                    "text": "Strahlende Trauer Runengeschmiedete Bestickte Haube",
+                    "type": "Runenveredelte Bestickte Haube",
+                    "text": "Strahlende Trauer Runenveredelte Bestickte Haube",
                     "name": "Strahlende Trauer",
                     "flags": {
                         "unique": true
@@ -6773,16 +6782,16 @@
                     }
                 },
                 {
-                    "type": "Erleuchtete Robe",
-                    "text": "Seide der Ehrfurcht Erleuchtete Robe",
+                    "type": "Arkanes Gewand",
+                    "text": "Seide der Ehrfurcht Arkanes Gewand",
                     "name": "Seide der Ehrfurcht",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runenveredelte Erleuchtete Robe",
-                    "text": "Seide der Ehrfurcht Runenveredelte Erleuchtete Robe",
+                    "type": "Runenveredeltes Arkanes Gewand",
+                    "text": "Seide der Ehrfurcht Runenveredeltes Arkanes Gewand",
                     "name": "Seide der Ehrfurcht",
                     "flags": {
                         "unique": true
@@ -7110,16 +7119,16 @@
                 },
                 {
                     "type": "Wanderrock",
-                    "text": "Das tanzende Trugbild Wanderrock",
-                    "name": "Das tanzende Trugbild",
+                    "text": "Naomas Gelübde Wanderrock",
+                    "name": "Naomas Gelübde",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Runenveredelter Wanderrock",
-                    "text": "Das tanzende Trugbild Runenveredelter Wanderrock",
-                    "name": "Das tanzende Trugbild",
+                    "text": "Naomas Gelübde Runenveredelter Wanderrock",
+                    "name": "Naomas Gelübde",
                     "flags": {
                         "unique": true
                     }
@@ -7470,8 +7479,8 @@
                     }
                 },
                 {
-                    "type": "Stahlkappenstiefel",
-                    "text": "Donnerschritt Stahlkappenstiefel",
+                    "type": "Nietenstiefel",
+                    "text": "Donnerschritt Nietenstiefel",
                     "name": "Donnerschritt",
                     "flags": {
                         "unique": true
@@ -7590,16 +7599,16 @@
                     }
                 },
                 {
-                    "type": "Plattiertes Gewand",
-                    "text": "Vis Mortis Plattiertes Gewand",
+                    "type": "Gelehrtengewand",
+                    "text": "Vis Mortis Gelehrtengewand",
                     "name": "Vis Mortis",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runenveredeltes Plattiertes Gewand",
-                    "text": "Vis Mortis Runenveredeltes Plattiertes Gewand",
+                    "type": "Runenveredeltes Gelehrtengewand",
+                    "text": "Vis Mortis Runenveredeltes Gelehrtengewand",
                     "name": "Vis Mortis",
                     "flags": {
                         "unique": true
@@ -7808,16 +7817,18 @@
                 },
                 {
                     "type": "Händlerrock",
-                    "text": "Zerphis Umhang Händlerrock",
+                    "text": "Zerphis Umhang Händlerrock (Legacy)",
                     "name": "Zerphis Umhang",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Runenveredelter Händlerrock",
-                    "text": "Zerphis Umhang Runenveredelter Händlerrock",
+                    "text": "Zerphis Umhang Runenveredelter Händlerrock (Legacy)",
                     "name": "Zerphis Umhang",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -9014,7 +9025,7 @@
                     "type": "Rune der Jagd"
                 },
                 {
-                    "type": "Rune der Akrobatik"
+                    "type": "Rune der Befreiung"
                 },
                 {
                     "type": "Rune der Kulmination"
@@ -9146,7 +9157,7 @@
                     "type": "Vermächtnis: Erians Kopfsteinpflaster"
                 },
                 {
-                    "type": "Vermächtnis: Ein würdiger Gegner"
+                    "type": "Vermächtnis: Augen des Runenvaters"
                 },
                 {
                     "type": "Vermächtnis: Höhepunkt der Ezomyten"
@@ -9164,7 +9175,7 @@
                     "type": "Vermächtnis: Treibjagd"
                 },
                 {
-                    "type": "Vermächtnis: Hörner von Bynden"
+                    "type": "Vermächtnis: Hörner von Brynden"
                 },
                 {
                     "type": "Vermächtnis: Hrimnors Hymne"
@@ -9873,8 +9884,8 @@
                 },
                 {
                     "type": "Goldene Phiole",
-                    "text": "Ritus der Passage Goldene Phiole",
-                    "name": "Ritus der Passage",
+                    "text": "Übergangsritus Goldene Phiole",
+                    "name": "Übergangsritus",
                     "flags": {
                         "unique": true
                     }
@@ -10055,7 +10066,7 @@
                     "type": "Gefrorener Locus"
                 },
                 {
-                    "type": "Galvanische Splitter"
+                    "type": "Schockexplosion-Splitter"
                 },
                 {
                     "type": "Gaspfeil"
@@ -10127,7 +10138,7 @@
                     "type": "Mantra der Zerstörung"
                 },
                 {
-                    "type": "Phantombogenschütze"
+                    "type": "Projiziertes Phantom"
                 },
                 {
                     "type": "Geschmolzene Explosion"
@@ -10193,7 +10204,7 @@
                     "type": "Schildmauer"
                 },
                 {
-                    "type": "Schockexplosion-Bolzen"
+                    "type": "Galvanische Bolzen"
                 },
                 {
                     "type": "Schockkettenpfeil"
@@ -10262,7 +10273,7 @@
                     "type": "Dreieinigkeit"
                 },
                 {
-                    "type": "Wirbelwind"
+                    "type": "Windhose"
                 },
                 {
                     "type": "Exhumieren"
@@ -10838,13 +10849,13 @@
                     "type": "Sprung"
                 },
                 {
-                    "type": "Projektilbeschleunigung I"
+                    "type": "Projektilbeschleunigung"
                 },
                 {
-                    "type": "Projektilbeschleunigung III"
+                    "type": "Ballistik"
                 },
                 {
-                    "type": "Projektilbeschleunigung II"
+                    "type": "Schemenform"
                 },
                 {
                     "type": "Nachbeben I"
@@ -10859,7 +10870,7 @@
                     "type": "Ailiths Glockenspiel"
                 },
                 {
-                    "type": "Hinterhalt"
+                    "type": "Schwachstellen finden"
                 },
                 {
                     "type": "Arkane Woge"
@@ -10868,7 +10879,7 @@
                     "type": "Schnelles Zaubern I"
                 },
                 {
-                    "type": "Schnelles Zaubern III"
+                    "type": "Veränderliches schnelles Zaubern"
                 },
                 {
                     "type": "Schnelles Zaubern II"
@@ -10895,10 +10906,10 @@
                     "type": "Flammende kritische Treffer"
                 },
                 {
-                    "type": "Blenden I"
+                    "type": "Überraschungsangriff"
                 },
                 {
-                    "type": "Blenden II"
+                    "type": "Blendwirksamkeit"
                 },
                 {
                     "type": "Blutlust"
@@ -10907,7 +10918,7 @@
                     "type": "Zurückstoßen"
                 },
                 {
-                    "type": "Kopfgeld I"
+                    "type": "Kopfgeld"
                 },
                 {
                     "type": "Kopfgeld II"
@@ -10922,7 +10933,7 @@
                     "type": "Brutalität I"
                 },
                 {
-                    "type": "Brutalität III"
+                    "type": "Reine Brutalität"
                 },
                 {
                     "type": "Brutalität II"
@@ -10991,7 +11002,7 @@
                     "type": "Kältebeherrschung"
                 },
                 {
-                    "type": "Durchdringende Kälte"
+                    "type": "Elementardurchdringung"
                 },
                 {
                     "type": "Kombo-Finisher I"
@@ -11033,7 +11044,7 @@
                     "type": "Verderbender Schrei II"
                 },
                 {
-                    "type": "Schockleitung"
+                    "type": "Schockleitung I"
                 },
                 {
                     "type": "Schockleitung II"
@@ -11045,7 +11056,7 @@
                     "type": "Crescendo I"
                 },
                 {
-                    "type": "Crescendo III"
+                    "type": "Ahnenverstärktes Crescendo"
                 },
                 {
                     "type": "Crescendo II"
@@ -11063,10 +11074,10 @@
                     "type": "Tödliches Gift II"
                 },
                 {
-                    "type": "Projektilverlangsamung I"
+                    "type": "Schwere Projektile I"
                 },
                 {
-                    "type": "Projektilverlangsamung II"
+                    "type": "Schwere Projektile II"
                 },
                 {
                     "type": "Tiefe Schnitte I"
@@ -11114,10 +11125,10 @@
                     "type": "Elementarfokus"
                 },
                 {
-                    "type": "Ermächtigte Funken I"
+                    "type": "Aufgeladene Funken"
                 },
                 {
-                    "type": "Ermächtigte Funken II"
+                    "type": "Polarfunken"
                 },
                 {
                     "type": "Langsame Wirkung"
@@ -11150,7 +11161,7 @@
                     "type": "Ewige Flamme I"
                 },
                 {
-                    "type": "Ewige Flamme III"
+                    "type": "Inferno"
                 },
                 {
                     "type": "Ewige Flamme II"
@@ -11177,13 +11188,13 @@
                     "type": "Beschleunigtes Wachstum"
                 },
                 {
-                    "type": "Beschleunigtes Wachstum II"
+                    "type": "Bösartiges Wachstum"
                 },
                 {
                     "type": "Anfälliger Schrei"
                 },
                 {
-                    "type": "Funkenflug"
+                    "type": "Funkenflug I"
                 },
                 {
                     "type": "Funkenflug II"
@@ -11211,9 +11222,6 @@
                 },
                 {
                     "type": "Feuerbeherrschung"
-                },
-                {
-                    "type": "Durchdringendes Feuer I"
                 },
                 {
                     "type": "Durchdringendes Feuer II"
@@ -11306,10 +11314,10 @@
                     "type": "Drohendes Unheil"
                 },
                 {
-                    "type": "Erbarmungslose kritische Treffer I"
+                    "type": "Erbarmungslose kritische Treffer"
                 },
                 {
-                    "type": "Erbarmungslose kritische Treffer II"
+                    "type": "Unausweichliche kritische Treffer"
                 },
                 {
                     "type": "Legion des Höllenfeuers I"
@@ -11333,10 +11341,10 @@
                     "type": "Effizienz II"
                 },
                 {
-                    "type": "Zerklüfteter Boden I"
+                    "type": "Zerklüfteter Boden"
                 },
                 {
-                    "type": "Zerklüfteter Boden II"
+                    "type": "Tektonischer Boden"
                 },
                 {
                     "type": "Bluten I"
@@ -11381,9 +11389,6 @@
                     "type": "Blitzbeherrschung"
                 },
                 {
-                    "type": "Durchdringender Blitz"
-                },
-                {
                     "type": "Festhalten"
                 },
                 {
@@ -11408,7 +11413,7 @@
                     "type": "Mana-Fackel"
                 },
                 {
-                    "type": "Mal des Raubs"
+                    "type": "Mal des Raubs I"
                 },
                 {
                     "type": "Mal des Raubs II"
@@ -11417,7 +11422,7 @@
                     "type": "Schnelle Angriffe I"
                 },
                 {
-                    "type": "Schnelle Angriffe III"
+                    "type": "Frenetische schnelle Angriffe"
                 },
                 {
                     "type": "Schnelle Angriffe II"
@@ -11450,10 +11455,10 @@
                     "type": "Neurale Überladung"
                 },
                 {
-                    "type": "Nova-Projektile I"
+                    "type": "Nova-Projektile"
                 },
                 {
-                    "type": "Nova-Projektile II"
+                    "type": "Berstende Nova"
                 },
                 {
                     "type": "Oisíns Schwur"
@@ -11471,13 +11476,13 @@
                     "type": "Fülle II"
                 },
                 {
-                    "type": "Überladen"
+                    "type": "Übermäßige Verstärkung"
                 },
                 {
                     "type": "Betäuben I"
                 },
                 {
-                    "type": "Betäuben III"
+                    "type": "Erbarmungsloses Betäuben"
                 },
                 {
                     "type": "Betäuben II"
@@ -11504,7 +11509,7 @@
                     "type": "Durchbohren II"
                 },
                 {
-                    "type": "Festsetzen I"
+                    "type": "Festsetzen"
                 },
                 {
                     "type": "Kritisch festsetzen"
@@ -11516,7 +11521,7 @@
                     "type": "Festsetzen II"
                 },
                 {
-                    "type": "Praktische Magie I"
+                    "type": "Praktische Magie"
                 },
                 {
                     "type": "Praktische Magie II"
@@ -11532,9 +11537,6 @@
                 },
                 {
                     "type": "Elementare Bewaffnung I"
-                },
-                {
-                    "type": "Elementare Bewaffnung III"
                 },
                 {
                     "type": "Elementare Bewaffnung II"
@@ -11612,7 +11614,7 @@
                     "type": "Zauberecho"
                 },
                 {
-                    "type": "Rüstung brechen I"
+                    "type": "Rüstung brechen"
                 },
                 {
                     "type": "Rüstung brechen III"
@@ -11627,7 +11629,7 @@
                     "type": "Superkritisch"
                 },
                 {
-                    "type": "Tötungsrausch"
+                    "type": "Tötungsrausch I"
                 },
                 {
                     "type": "Tötungsrausch II"
@@ -11723,7 +11725,7 @@
                     "type": "Amanamus Zehnt"
                 },
                 {
-                    "type": "Ambrosia"
+                    "type": "Ambrosia I"
                 },
                 {
                     "type": "Ambrosia II"
@@ -11735,7 +11737,7 @@
                     "type": "Arjuns Medaille"
                 },
                 {
-                    "type": "Munitionsverwaltung III"
+                    "type": "Wohlüberlegte Munitionsverwaltung"
                 },
                 {
                     "type": "Munitionsverwaltung II"
@@ -11804,7 +11806,7 @@
                     "type": "Auf Geheiß I"
                 },
                 {
-                    "type": "Auf Geheiß III"
+                    "type": "Wille des Meisters"
                 },
                 {
                     "type": "Auf Geheiß II"
@@ -12008,7 +12010,7 @@
                     "type": "Doppellauf II"
                 },
                 {
-                    "type": "Haltbarkeit"
+                    "type": "Haltbarkeit I"
                 },
                 {
                     "type": "Erzittern"
@@ -12062,7 +12064,7 @@
                     "type": "Erstes Blut"
                 },
                 {
-                    "type": "Flammende Durchbohrung"
+                    "type": "Innocences Ehrgeiz"
                 },
                 {
                     "type": "Energiefluss"
@@ -12077,13 +12079,13 @@
                     "type": "Fokussierter Fluch"
                 },
                 {
-                    "type": "Einfrierendes Aufgabeln"
+                    "type": "Sins Klage"
                 },
                 {
-                    "type": "Neues Magazin I"
+                    "type": "Neues Magazin"
                 },
                 {
-                    "type": "Neues Magazin II"
+                    "type": "Schnelles Magazin"
                 },
                 {
                     "type": "Gefrorene Bosheit"
@@ -12155,7 +12157,7 @@
                     "type": "Einschnitt"
                 },
                 {
-                    "type": "Ladungshemmung"
+                    "type": "Ladungshemmer"
                 },
                 {
                     "type": "Aufladen"
@@ -12164,13 +12166,13 @@
                     "type": "Intensive Qualen"
                 },
                 {
-                    "type": "Potente Überreste I"
+                    "type": "Potente Überreste"
                 },
                 {
                     "type": "Potente Überreste III"
                 },
                 {
-                    "type": "Potente Überreste II"
+                    "type": "Resonierende Überreste"
                 },
                 {
                     "type": "Verstärkte Totems I"
@@ -12200,7 +12202,7 @@
                     "type": "Hebelwirkung"
                 },
                 {
-                    "type": "Lebendiger Blitz"
+                    "type": "Lebendiger Blitz I"
                 },
                 {
                     "type": "Lebendiger Blitz II"
@@ -12278,10 +12280,10 @@
                     "type": "Geübte Kombo"
                 },
                 {
-                    "type": "Profanität I"
+                    "type": "Profanität"
                 },
                 {
-                    "type": "Profanität II"
+                    "type": "Tiefgreifende Profanität"
                 },
                 {
                     "type": "Prototyp 17"
@@ -12326,7 +12328,7 @@
                     "type": "Refraktion I"
                 },
                 {
-                    "type": "Refraktion III"
+                    "type": "Unterwerfung"
                 },
                 {
                     "type": "Refraktion II"
@@ -12404,7 +12406,7 @@
                     "type": "Elektromagnetismus"
                 },
                 {
-                    "type": "Dem Tod geweiht"
+                    "type": "Dem Tod geweiht I"
                 },
                 {
                     "type": "Dem Tod geweiht II"
@@ -12473,7 +12475,7 @@
                     "type": "Schneller Verfall I"
                 },
                 {
-                    "type": "Schneller Verfall III"
+                    "type": "Akuter Verfall"
                 },
                 {
                     "type": "Schneller Verfall II"
@@ -12554,10 +12556,10 @@
                     "type": "Unnachgiebig"
                 },
                 {
-                    "type": "Aufruhr I"
+                    "type": "Aufruhr"
                 },
                 {
-                    "type": "Aufruhr II"
+                    "type": "Seismische Aufruhr"
                 },
                 {
                     "type": "Aufquellen I"
@@ -12991,8 +12993,8 @@
                 },
                 {
                     "type": "Aufseher-Tafel",
-                    "text": "Saison der Jagd Aufseher-Tafel",
-                    "name": "Saison der Jagd",
+                    "text": "Jagdsaison Aufseher-Tafel",
+                    "name": "Jagdsaison",
                     "flags": {
                         "unique": true
                     }
@@ -13039,13 +13041,13 @@
                     "type": "Umwickelte Scherbe"
                 },
                 {
-                    "type": "Kris-Messer"
+                    "type": "Phantom-Kris"
                 },
                 {
                     "type": "Parierdolch"
                 },
                 {
-                    "type": "Arkaner Langdolch"
+                    "type": "Geladener Langdolch"
                 },
                 {
                     "type": "Cinquedea"
@@ -13267,7 +13269,7 @@
                     "type": "Akoya-Speer"
                 },
                 {
-                    "type": "Schwertspeer"
+                    "type": "Klingenspeer"
                 },
                 {
                     "type": "Scharfkantiger Speer"
@@ -13372,19 +13374,19 @@
                     "type": "Runenbesetztes Kurzschwert"
                 },
                 {
-                    "type": "Messer"
+                    "type": "Kopis"
                 },
                 {
                     "type": "Kommandantenschwert"
                 },
                 {
-                    "type": "Dunkle Klinge"
+                    "type": "Falchion"
                 },
                 {
                     "type": "Breitschwert"
                 },
                 {
-                    "type": "Vampirische Klinge"
+                    "type": "Heiliges Schwert"
                 },
                 {
                     "type": "Krummsäbel"
@@ -13396,7 +13398,7 @@
                     "type": "Sichelschwert"
                 },
                 {
-                    "type": "Falchion"
+                    "type": "Schlachtklinge"
                 },
                 {
                     "type": "Geschätzte Klinge"
@@ -13642,7 +13644,7 @@
                     "type": "Träumender Kampfstab"
                 },
                 {
-                    "type": "Wyrm-Kampfstab"
+                    "type": "Äonenkampfstab"
                 },
                 {
                     "type": "Langer Kampfstab"
@@ -13915,6 +13917,9 @@
                     "type": "Eisenholz-Großhammer"
                 },
                 {
+                    "type": "Berserkerhammer"
+                },
+                {
                     "type": "Ambosshammer"
                 },
                 {
@@ -13978,7 +13983,7 @@
                     "type": "Runenveredelter Eichen-Großhammer"
                 },
                 {
-                    "type": "Runengeschmiedeter Ambosshammer"
+                    "type": "Runengeschmiedeter Berserkerhammer"
                 },
                 {
                     "type": "Runengeschmiedete Beschlagene Großkeule"
@@ -14005,40 +14010,40 @@
                     "type": "Korrodiertes Langschwert"
                 },
                 {
-                    "type": "Antike Großklinge"
+                    "type": "Stammesführerschwert"
                 },
                 {
-                    "type": "Geflanschte Großklinge"
+                    "type": "Claymore"
                 },
                 {
-                    "type": "Regalia-Langschwert"
+                    "type": "Zwielicht-Langschwert"
                 },
                 {
-                    "type": "Ultra-Großschwert"
+                    "type": "Montante"
                 },
                 {
-                    "type": "Eisernes Großschwert"
+                    "type": "Anderthalbhänder"
                 },
                 {
-                    "type": "Gesegnetes Claymore"
+                    "type": "Vampirisches Langschwert"
                 },
                 {
-                    "type": "Breites Großschwert"
+                    "type": "Geriffeltes Langschwert"
                 },
                 {
-                    "type": "Geriffeltes Großschwert"
+                    "type": "Ritualschwert"
                 },
                 {
-                    "type": "Gebogenes Langschwert"
+                    "type": "Gebogene Klinge"
                 },
                 {
-                    "type": "Steinernes Großschwert"
+                    "type": "Verziertes Langschwert"
                 },
                 {
-                    "type": "Obsidian-Großschwert"
+                    "type": "Sägeklinge"
                 },
                 {
-                    "type": "Scharfkantiges Großschwert"
+                    "type": "Geschärftes Langschwert"
                 },
                 {
                     "type": "Auslaugender Zauberstab",
@@ -14185,8 +14190,8 @@
                     }
                 },
                 {
-                    "type": "Wyrm-Kampfstab",
-                    "text": "Einstürzender Horizont Wyrm-Kampfstab",
+                    "type": "Äonenkampfstab",
+                    "text": "Einstürzender Horizont Äonenkampfstab",
                     "name": "Einstürzender Horizont",
                     "flags": {
                         "unique": true
@@ -14250,24 +14255,24 @@
                 },
                 {
                     "type": "Doppelarmbrust",
-                    "text": "Doppelte Sicht Doppelarmbrust",
-                    "name": "Doppelte Sicht",
+                    "text": "Doppeltsehen Doppelarmbrust",
+                    "name": "Doppeltsehen",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Runenveredelte Doppelarmbrust",
-                    "text": "Doppelte Sicht Runenveredelte Doppelarmbrust",
-                    "name": "Doppelte Sicht",
+                    "text": "Doppeltsehen Runenveredelte Doppelarmbrust",
+                    "name": "Doppeltsehen",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Runengeschmiedete Doppelarmbrust",
-                    "text": "Doppelte Sicht Runengeschmiedete Doppelarmbrust",
-                    "name": "Doppelte Sicht",
+                    "text": "Doppeltsehen Runengeschmiedete Doppelarmbrust",
+                    "name": "Doppeltsehen",
                     "flags": {
                         "unique": true
                     }
@@ -14458,72 +14463,8 @@
                     }
                 },
                 {
-                    "type": "Küchenmesser",
-                    "text": "INCOMPLETE Küchenmesser",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
                     "type": "Verkohltes Kurzschwert",
                     "text": "INCOMPLETE Verkohltes Kurzschwert",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Stumpfes Kriegsbeil",
-                    "text": "INCOMPLETE Stumpfes Kriegsbeil",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Hakenaxt",
-                    "text": "INCOMPLETE Hakenaxt",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Spaltende Großaxt",
-                    "text": "INCOMPLETE Spaltende Großaxt",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Korrodiertes Langschwert",
-                    "text": "INCOMPLETE Korrodiertes Langschwert",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Splitterflegel",
-                    "text": "INCOMPLETE Splitterflegel",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Eisernes Großschwert",
-                    "text": "INCOMPLETE Eisernes Großschwert",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Breitschwert",
-                    "text": "INCOMPLETE Breitschwert",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -14538,32 +14479,8 @@
                     }
                 },
                 {
-                    "type": "Henker-Großaxt",
-                    "text": "INCOMPLETE Henker-Großaxt",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Gewölbte Großaxt",
-                    "text": "INCOMPLETE Gewölbte Großaxt",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Heiliger Flegel",
-                    "text": "INCOMPLETE Heiliger Flegel",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Bartaxt",
-                    "text": "INCOMPLETE Bartaxt",
+                    "type": "Stumpfes Kriegsbeil",
+                    "text": "INCOMPLETE Stumpfes Kriegsbeil",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -14578,16 +14495,8 @@
                     }
                 },
                 {
-                    "type": "Breites Großschwert",
-                    "text": "INCOMPLETE Breites Großschwert",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Einfacher Dolch",
-                    "text": "INCOMPLETE Einfacher Dolch",
+                    "type": "Geriffeltes Langschwert",
+                    "text": "INCOMPLETE Geriffeltes Langschwert",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -14602,8 +14511,72 @@
                     }
                 },
                 {
-                    "type": "Geriffeltes Großschwert",
-                    "text": "INCOMPLETE Geriffeltes Großschwert",
+                    "type": "Hakenaxt",
+                    "text": "INCOMPLETE Hakenaxt",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Korrodiertes Langschwert",
+                    "text": "INCOMPLETE Korrodiertes Langschwert",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Ritualschwert",
+                    "text": "INCOMPLETE Ritualschwert",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Einfacher Dolch",
+                    "text": "INCOMPLETE Einfacher Dolch",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Breitschwert",
+                    "text": "INCOMPLETE Breitschwert",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Anderthalbhänder",
+                    "text": "INCOMPLETE Anderthalbhänder",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Splitterflegel",
+                    "text": "INCOMPLETE Splitterflegel",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Bartaxt",
+                    "text": "INCOMPLETE Bartaxt",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Gewölbte Großaxt",
+                    "text": "INCOMPLETE Gewölbte Großaxt",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -14612,6 +14585,30 @@
                 {
                     "type": "Monddolch",
                     "text": "INCOMPLETE Monddolch",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Heiliger Flegel",
+                    "text": "INCOMPLETE Heiliger Flegel",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Spaltende Großaxt",
+                    "text": "INCOMPLETE Spaltende Großaxt",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Henker-Großaxt",
+                    "text": "INCOMPLETE Henker-Großaxt",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -14634,8 +14631,8 @@
                     }
                 },
                 {
-                    "type": "Gesegnetes Claymore",
-                    "text": "INCOMPLETE Gesegnetes Claymore",
+                    "type": "Vampirisches Langschwert",
+                    "text": "INCOMPLETE Vampirisches Langschwert",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -14658,8 +14655,8 @@
                     }
                 },
                 {
-                    "type": "Vampirische Klinge",
-                    "text": "INCOMPLETE Vampirische Klinge",
+                    "type": "Heiliges Schwert",
+                    "text": "INCOMPLETE Heiliges Schwert",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -14677,6 +14674,15 @@
                     "type": "Verlängerter Spalter",
                     "text": "INCOMPLETE Verlängerter Spalter",
                     "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Küchenmesser",
+                    "text": "INCOMPLETE Küchenmesser (Legacy)",
+                    "name": "INCOMPLETE",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -14907,16 +14913,16 @@
                     }
                 },
                 {
-                    "type": "Runengeschmiedete Gespannte Armbrust",
-                    "text": "Zinnenfalke Runengeschmiedete Gespannte Armbrust",
+                    "type": "Runenveredelte Gespannte Armbrust",
+                    "text": "Zinnenfalke Runenveredelte Gespannte Armbrust",
                     "name": "Zinnenfalke",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runenveredelte Gespannte Armbrust",
-                    "text": "Zinnenfalke Runenveredelte Gespannte Armbrust",
+                    "type": "Runengeschmiedete Gespannte Armbrust",
+                    "text": "Zinnenfalke Runengeschmiedete Gespannte Armbrust",
                     "name": "Zinnenfalke",
                     "flags": {
                         "unique": true
@@ -15157,16 +15163,16 @@
                 },
                 {
                     "type": "Hartholz-Speer",
-                    "text": "Splitter von Lorrata Hartholz-Speer",
-                    "name": "Splitter von Lorrata",
+                    "text": "Splitter von Loratta Hartholz-Speer",
+                    "name": "Splitter von Loratta",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Runengeschmiedeter Hartholz-Speer",
-                    "text": "Splitter von Lorrata Runengeschmiedeter Hartholz-Speer",
-                    "name": "Splitter von Lorrata",
+                    "text": "Splitter von Loratta Runengeschmiedeter Hartholz-Speer",
+                    "name": "Splitter von Loratta",
                     "flags": {
                         "unique": true
                     }
@@ -15189,16 +15195,16 @@
                 },
                 {
                     "type": "Gegabelter Speer",
-                    "text": "Tangletongue Gegabelter Speer",
-                    "name": "Tangletongue",
+                    "text": "Spaltzunge Gegabelter Speer",
+                    "name": "Spaltzunge",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Runengeschmiedeter Gegabelter Speer",
-                    "text": "Tangletongue Runengeschmiedeter Gegabelter Speer",
-                    "name": "Tangletongue",
+                    "text": "Spaltzunge Runengeschmiedeter Gegabelter Speer",
+                    "name": "Spaltzunge",
                     "flags": {
                         "unique": true
                     }
@@ -15404,16 +15410,16 @@
                     }
                 },
                 {
-                    "type": "Ambosshammer",
-                    "text": "Trephina Ambosshammer",
+                    "type": "Berserkerhammer",
+                    "text": "Trephina Berserkerhammer",
                     "name": "Trephina",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runengeschmiedeter Ambosshammer",
-                    "text": "Trephina Runengeschmiedeter Ambosshammer",
+                    "type": "Runengeschmiedeter Berserkerhammer",
+                    "text": "Trephina Runengeschmiedeter Berserkerhammer",
                     "name": "Trephina",
                     "flags": {
                         "unique": true

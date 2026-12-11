@@ -529,8 +529,8 @@
                 },
                 {
                     "type": "Cinturón de placas",
-                    "text": "Hebilla infernal Cinturón de placas",
-                    "name": "Hebilla infernal",
+                    "text": "Dogma fundido Cinturón de placas",
+                    "name": "Dogma fundido",
                     "flags": {
                         "unique": true
                     }
@@ -593,8 +593,9 @@
                 },
                 {
                     "type": "Cinturón de cuero crudo",
-                    "text": "Trenza de medianoche Cinturón de cuero crudo",
+                    "text": "Trenza de medianoche Cinturón de cuero crudo (Legado)",
                     "name": "Trenza de medianoche",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -809,8 +810,9 @@
                 },
                 {
                     "type": "Cinturón de lino",
-                    "text": "Umbilicus Immortalis Cinturón de lino",
+                    "text": "Umbilicus Immortalis Cinturón de lino (Legado)",
                     "name": "Umbilicus Immortalis",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -940,10 +942,10 @@
                     "type": "Jubón exquisito perfeccionado con runas"
                 },
                 {
-                    "type": "Jubón acorazado"
+                    "type": "Coselete adornado"
                 },
                 {
-                    "type": "Jubón acorazado perfeccionado con runas"
+                    "type": "Coselete adornado perfeccionado con runas"
                 },
                 {
                     "type": "Jubón de cuero forjado con runas"
@@ -1210,10 +1212,10 @@
                     "type": "Atuendo místico forjado con runas"
                 },
                 {
-                    "type": "Atuendo blindado"
+                    "type": "Atuendo del erudito"
                 },
                 {
-                    "type": "Atuendo blindado perfeccionado con runas"
+                    "type": "Atuendo del erudito perfeccionado con runas"
                 },
                 {
                     "type": "Atuendo caótico"
@@ -1222,10 +1224,10 @@
                     "type": "Atuendo caótico perfeccionado con runas"
                 },
                 {
-                    "type": "Túnica iluminada"
+                    "type": "Atuendo arcano"
                 },
                 {
-                    "type": "Túnica iluminada perfeccionada con runas"
+                    "type": "Atuendo arcano perfeccionado con runas"
                 },
                 {
                     "type": "Túnica raída forjada con runas"
@@ -1837,7 +1839,7 @@
                     "type": "Botas labradas perfeccionadas con runas"
                 },
                 {
-                    "type": "Botas con tacón de acero"
+                    "type": "Botas reforzadas"
                 },
                 {
                     "type": "Botas remachadas"
@@ -1852,7 +1854,7 @@
                     "type": "Botas de caballería forjadas con runas"
                 },
                 {
-                    "type": "Botas con tacón de acero forjadas con runas"
+                    "type": "Botas reforzadas forjadas con runas"
                 },
                 {
                     "type": "Botas de lagartija"
@@ -2962,10 +2964,10 @@
                     "type": "Capucha de cobertura perfeccionada con runas"
                 },
                 {
-                    "type": "Gorro reforzado"
+                    "type": "Capucha emplumada"
                 },
                 {
-                    "type": "Gorro reforzado perfeccionado con runas"
+                    "type": "Capucha emplumada perfeccionada con runas"
                 },
                 {
                     "type": "Capucha podrida"
@@ -3002,6 +3004,9 @@
                 },
                 {
                     "type": "Capucha de tela forjada con runas"
+                },
+                {
+                    "type": "Capucha de tela perfeccionada con runas"
                 },
                 {
                     "type": "Gorro con tiras"
@@ -4200,16 +4205,16 @@
                 },
                 {
                     "type": "Guanteletes bruñidos",
-                    "text": "Alas de Aerisvane Guanteletes bruñidos",
-                    "name": "Alas de Aerisvane",
+                    "text": "Promesa de absolución Guanteletes bruñidos",
+                    "name": "Promesa de absolución",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Guanteletes bruñidos perfeccionados con runas",
-                    "text": "Alas de Aerisvane Guanteletes bruñidos perfeccionados con runas",
-                    "name": "Alas de Aerisvane",
+                    "text": "Promesa de absolución Guanteletes bruñidos perfeccionados con runas",
+                    "name": "Promesa de absolución",
                     "flags": {
                         "unique": true
                     }
@@ -4231,16 +4236,16 @@
                     }
                 },
                 {
-                    "type": "Gorro reforzado",
-                    "text": "Aullido del alfa Gorro reforzado",
+                    "type": "Capucha emplumada",
+                    "text": "Aullido del alfa Capucha emplumada",
                     "name": "Aullido del alfa",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Gorro reforzado perfeccionado con runas",
-                    "text": "Aullido del alfa Gorro reforzado perfeccionado con runas",
+                    "type": "Capucha emplumada perfeccionada con runas",
+                    "text": "Aullido del alfa Capucha emplumada perfeccionada con runas",
                     "name": "Aullido del alfa",
                     "flags": {
                         "unique": true
@@ -4424,16 +4429,18 @@
                 },
                 {
                     "type": "Zapatos de velvetón",
-                    "text": "Picada de escarabajo Zapatos de velvetón",
+                    "text": "Picada de escarabajo Zapatos de velvetón (Legado)",
                     "name": "Picada de escarabajo",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Zapatos de velvetón perfeccionados con runas",
-                    "text": "Picada de escarabajo Zapatos de velvetón perfeccionados con runas",
+                    "text": "Picada de escarabajo Zapatos de velvetón perfeccionados con runas (Legado)",
                     "name": "Picada de escarabajo",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -5721,16 +5728,16 @@
                 },
                 {
                     "type": "Gran yelmo oxidado",
-                    "text": "Cuernos de Bynden Gran yelmo oxidado",
-                    "name": "Cuernos de Bynden",
+                    "text": "Cuernos de Brynden Gran yelmo oxidado",
+                    "name": "Cuernos de Brynden",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Gran yelmo oxidado perfeccionado con runas",
-                    "text": "Cuernos de Bynden Gran yelmo oxidado perfeccionado con runas",
-                    "name": "Cuernos de Bynden",
+                    "text": "Cuernos de Brynden Gran yelmo oxidado perfeccionado con runas",
+                    "name": "Cuernos de Brynden",
                     "flags": {
                         "unique": true
                     }
@@ -5760,16 +5767,16 @@
                     }
                 },
                 {
-                    "type": "Jubón acorazado",
-                    "text": "Ira de Hyrri Jubón acorazado",
+                    "type": "Coselete adornado",
+                    "text": "Ira de Hyrri Coselete adornado",
                     "name": "Ira de Hyrri",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Jubón acorazado perfeccionado con runas",
-                    "text": "Ira de Hyrri Jubón acorazado perfeccionado con runas",
+                    "type": "Coselete adornado perfeccionado con runas",
+                    "text": "Ira de Hyrri Coselete adornado perfeccionado con runas",
                     "name": "Ira de Hyrri",
                     "flags": {
                         "unique": true
@@ -5841,16 +5848,18 @@
                 },
                 {
                     "type": "Armadura de vagabundo",
-                    "text": "Restricción de hierro Armadura de vagabundo",
+                    "text": "Restricción de hierro Armadura de vagabundo (Legado)",
                     "name": "Restricción de hierro",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Armadura de vagabundo perfeccionada con runas",
-                    "text": "Restricción de hierro Armadura de vagabundo perfeccionada con runas",
+                    "text": "Restricción de hierro Armadura de vagabundo perfeccionada con runas (Legado)",
                     "name": "Restricción de hierro",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -5937,32 +5946,34 @@
                 },
                 {
                     "type": "Vendajes de lino",
-                    "text": "Aguafiestas Vendajes de lino",
+                    "text": "Aguafiestas Vendajes de lino (Legado)",
                     "name": "Aguafiestas",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Vendajes de lino perfeccionados con runas",
-                    "text": "Aguafiestas Vendajes de lino perfeccionados con runas",
+                    "text": "Aguafiestas Vendajes de lino perfeccionados con runas (Legado)",
                     "name": "Aguafiestas",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Armadura de placas",
-                    "text": "Guardia de reyes Armadura de placas",
-                    "name": "Guardia de reyes",
+                    "text": "Vendaval cortante Armadura de placas",
+                    "name": "Vendaval cortante",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Armadura de placas perfeccionada con runas",
-                    "text": "Guardia de reyes Armadura de placas perfeccionada con runas",
-                    "name": "Guardia de reyes",
+                    "text": "Vendaval cortante Armadura de placas perfeccionada con runas",
+                    "name": "Vendaval cortante",
                     "flags": {
                         "unique": true
                     }
@@ -6424,17 +6435,18 @@
                     }
                 },
                 {
-                    "type": "Armadura de explorador",
-                    "text": "Pragmatismo Armadura de explorador",
+                    "type": "Armadura de explorador perfeccionada con runas",
+                    "text": "Pragmatismo Armadura de explorador perfeccionada con runas",
                     "name": "Pragmatismo",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Armadura de explorador perfeccionada con runas",
-                    "text": "Pragmatismo Armadura de explorador perfeccionada con runas",
+                    "type": "Armadura de explorador",
+                    "text": "Pragmatismo Armadura de explorador (Legado)",
                     "name": "Pragmatismo",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -6512,8 +6524,8 @@
                     }
                 },
                 {
-                    "type": "Capucha de tela forjada con runas",
-                    "text": "Dolor radiante Capucha de tela forjada con runas",
+                    "type": "Capucha de tela perfeccionada con runas",
+                    "text": "Dolor radiante Capucha de tela perfeccionada con runas",
                     "name": "Dolor radiante",
                     "flags": {
                         "unique": true
@@ -6752,16 +6764,16 @@
                     }
                 },
                 {
-                    "type": "Túnica iluminada",
-                    "text": "Sedas de veneración Túnica iluminada",
+                    "type": "Atuendo arcano",
+                    "text": "Sedas de veneración Atuendo arcano",
                     "name": "Sedas de veneración",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Túnica iluminada perfeccionada con runas",
-                    "text": "Sedas de veneración Túnica iluminada perfeccionada con runas",
+                    "type": "Atuendo arcano perfeccionado con runas",
+                    "text": "Sedas de veneración Atuendo arcano perfeccionado con runas",
                     "name": "Sedas de veneración",
                     "flags": {
                         "unique": true
@@ -7073,16 +7085,16 @@
                 },
                 {
                     "type": "Chaqueta de viajero",
-                    "text": "El espejismo bailarín Chaqueta de viajero",
-                    "name": "El espejismo bailarín",
+                    "text": "Promesa de Naoma Chaqueta de viajero",
+                    "name": "Promesa de Naoma",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Chaqueta de viajero perfeccionada con runas",
-                    "text": "El espejismo bailarín Chaqueta de viajero perfeccionada con runas",
-                    "name": "El espejismo bailarín",
+                    "text": "Promesa de Naoma Chaqueta de viajero perfeccionada con runas",
+                    "name": "Promesa de Naoma",
                     "flags": {
                         "unique": true
                     }
@@ -7193,8 +7205,8 @@
                 },
                 {
                     "type": "Carcaj de flechas sacras",
-                    "text": "Desenvaine letal Carcaj de flechas sacras",
-                    "name": "Desenvaine letal",
+                    "text": "El desenvaine letal Carcaj de flechas sacras",
+                    "name": "El desenvaine letal",
                     "flags": {
                         "unique": true
                     }
@@ -7433,8 +7445,8 @@
                     }
                 },
                 {
-                    "type": "Botas con tacón de acero",
-                    "text": "Paso atronador Botas con tacón de acero",
+                    "type": "Botas reforzadas",
+                    "text": "Paso atronador Botas reforzadas",
                     "name": "Paso atronador",
                     "flags": {
                         "unique": true
@@ -7553,16 +7565,16 @@
                     }
                 },
                 {
-                    "type": "Atuendo blindado",
-                    "text": "Vis Mortis Atuendo blindado",
+                    "type": "Atuendo del erudito",
+                    "text": "Vis Mortis Atuendo del erudito",
                     "name": "Vis Mortis",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Atuendo blindado perfeccionado con runas",
-                    "text": "Vis Mortis Atuendo blindado perfeccionado con runas",
+                    "type": "Atuendo del erudito perfeccionado con runas",
+                    "text": "Vis Mortis Atuendo del erudito perfeccionado con runas",
                     "name": "Vis Mortis",
                     "flags": {
                         "unique": true
@@ -7771,16 +7783,18 @@
                 },
                 {
                     "type": "Chaqueta del desollador",
-                    "text": "Sarape de Zerphi Chaqueta del desollador",
+                    "text": "Sarape de Zerphi Chaqueta del desollador (Legado)",
                     "name": "Sarape de Zerphi",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Chaqueta del desollador perfeccionada con runas",
-                    "text": "Sarape de Zerphi Chaqueta del desollador perfeccionada con runas",
+                    "text": "Sarape de Zerphi Chaqueta del desollador perfeccionada con runas (Legado)",
                     "name": "Sarape de Zerphi",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -8977,7 +8991,7 @@
                     "type": "Runa de la cacería"
                 },
                 {
-                    "type": "Runa de acrobacia"
+                    "type": "Runa de liberación"
                 },
                 {
                     "type": "Runa de culminación"
@@ -9109,7 +9123,7 @@
                     "type": "Legado de Yelmo de Erian"
                 },
                 {
-                    "type": "Legado de Un oponente digno"
+                    "type": "Legado de Ojos del padre de las runas"
                 },
                 {
                     "type": "Legado de Cresta ezomita"
@@ -9127,7 +9141,7 @@
                     "type": "Legado de La caza del puerco"
                 },
                 {
-                    "type": "Legado de Cuernos de Bynden"
+                    "type": "Legado de Cuernos de Brynden"
                 },
                 {
                     "type": "Legado de Himno de Hrimnor"
@@ -9271,10 +9285,10 @@
                     "type": "Runa de primavera del thane Leld"
                 },
                 {
-                    "type": "Runa de garras del Gran lobo"
+                    "type": "Runa de garras del Gran Lobo"
                 },
                 {
-                    "type": "Runa de voluntad del Gran lobo"
+                    "type": "Runa de voluntad del Gran Lobo"
                 },
                 {
                     "type": "Runa de celeridad mayor"
@@ -10018,7 +10032,7 @@
                     "type": "Epicentro helado"
                 },
                 {
-                    "type": "Esquirlas galvánicas"
+                    "type": "Esquirlas de estallido eléctrico"
                 },
                 {
                     "type": "Flecha de gas"
@@ -10090,7 +10104,7 @@
                     "type": "Mantra de destrucción"
                 },
                 {
-                    "type": "Arquero ilusorio"
+                    "type": "Ilusión proyectada"
                 },
                 {
                     "type": "Explosión fundida"
@@ -10156,7 +10170,7 @@
                     "type": "Muro protector"
                 },
                 {
-                    "type": "Saetas de estallido eléctrico"
+                    "type": "Saetas galvánicas"
                 },
                 {
                     "type": "Flecha de cadena electrocutante"
@@ -10801,13 +10815,13 @@
                     "type": "Acometida"
                 },
                 {
-                    "type": "Aceleración de proyectiles I"
+                    "type": "Aceleración de proyectiles"
                 },
                 {
-                    "type": "Aceleración de proyectiles III"
+                    "type": "Balística"
                 },
                 {
-                    "type": "Aceleración de proyectiles II"
+                    "type": "Traspasar"
                 },
                 {
                     "type": "Réplica I"
@@ -10822,7 +10836,7 @@
                     "type": "Campanas de Ailith"
                 },
                 {
-                    "type": "Emboscada"
+                    "type": "Encontrar debilidad"
                 },
                 {
                     "type": "Sobrecarga arcana"
@@ -10831,7 +10845,7 @@
                     "type": "Lanzamiento rápido I"
                 },
                 {
-                    "type": "Lanzamiento rápido III"
+                    "type": "Lanzamiento rápido cambiante"
                 },
                 {
                     "type": "Lanzamiento rápido II"
@@ -10858,10 +10872,10 @@
                     "type": "Criticidad abrasadora"
                 },
                 {
-                    "type": "Cegar I"
+                    "type": "Ataque sorpresa"
                 },
                 {
-                    "type": "Cegar II"
+                    "type": "Potencia cegadora"
                 },
                 {
                     "type": "Sed de sangre"
@@ -10870,7 +10884,7 @@
                     "type": "Empuje"
                 },
                 {
-                    "type": "Botín I"
+                    "type": "Botín"
                 },
                 {
                     "type": "Botín II"
@@ -10885,7 +10899,7 @@
                     "type": "Brutalidad I"
                 },
                 {
-                    "type": "Brutalidad III"
+                    "type": "Brutalidad pura"
                 },
                 {
                     "type": "Brutalidad II"
@@ -10951,7 +10965,7 @@
                     "type": "Maestría de hielo"
                 },
                 {
-                    "type": "Penetración de hielo"
+                    "type": "Penetración elemental"
                 },
                 {
                     "type": "Finalizador de combo I"
@@ -10993,7 +11007,7 @@
                     "type": "Grito corruptor II"
                 },
                 {
-                    "type": "Conducción eléctrica"
+                    "type": "Conducción eléctrica I"
                 },
                 {
                     "type": "Conducción eléctrica II"
@@ -11005,7 +11019,7 @@
                     "type": "Crescendo I"
                 },
                 {
-                    "type": "Crescendo III"
+                    "type": "Crescendo ancestral"
                 },
                 {
                     "type": "Crescendo II"
@@ -11023,10 +11037,10 @@
                     "type": "Veneno mortífero II"
                 },
                 {
-                    "type": "Desaceleración de proyectiles I"
+                    "type": "Proyectiles pesados I"
                 },
                 {
-                    "type": "Desaceleración de proyectiles II"
+                    "type": "Proyectiles pesados II"
                 },
                 {
                     "type": "Cortes profundos I"
@@ -11074,10 +11088,10 @@
                     "type": "Concentración elemental"
                 },
                 {
-                    "type": "Chispas potenciadas I"
+                    "type": "Chispas cargadas"
                 },
                 {
-                    "type": "Chispas potenciadas II"
+                    "type": "Chispas polares"
                 },
                 {
                     "type": "Potencia lenta"
@@ -11110,7 +11124,7 @@
                     "type": "Llama eterna I"
                 },
                 {
-                    "type": "Llama eterna III"
+                    "type": "Infierno"
                 },
                 {
                     "type": "Llama eterna II"
@@ -11137,13 +11151,13 @@
                     "type": "Crecimiento acelerado"
                 },
                 {
-                    "type": "Crecimiento acelerado II"
+                    "type": "Crecimiento maligno"
                 },
                 {
                     "type": "Grito de exposición"
                 },
                 {
-                    "type": "Avivar las llamas"
+                    "type": "Avivar las llamas I"
                 },
                 {
                     "type": "Avivar las llamas II"
@@ -11171,9 +11185,6 @@
                 },
                 {
                     "type": "Maestría de fuego"
-                },
-                {
-                    "type": "Penetración de fuego I"
                 },
                 {
                     "type": "Penetración de fuego II"
@@ -11266,10 +11277,10 @@
                     "type": "Perdición inminente"
                 },
                 {
-                    "type": "Crítico inexorable I"
+                    "type": "Crítico inexorable"
                 },
                 {
-                    "type": "Crítico inexorable II"
+                    "type": "Crítico inexorable declarado"
                 },
                 {
                     "type": "Legión infernal I"
@@ -11293,10 +11304,10 @@
                     "type": "Eficiencia II"
                 },
                 {
-                    "type": "Suelo irregular I"
+                    "type": "Suelo irregular"
                 },
                 {
-                    "type": "Suelo irregular II"
+                    "type": "Suelo tectónico"
                 },
                 {
                     "type": "Sangrado I"
@@ -11341,9 +11352,6 @@
                     "type": "Maestría de rayo"
                 },
                 {
-                    "type": "Penetración de rayo"
-                },
-                {
                     "type": "Confinamiento"
                 },
                 {
@@ -11368,7 +11376,7 @@
                     "type": "Destello de maná"
                 },
                 {
-                    "type": "Señal de absorción"
+                    "type": "Señal de absorción I"
                 },
                 {
                     "type": "Señal de absorción II"
@@ -11377,7 +11385,7 @@
                     "type": "Ataques rápidos I"
                 },
                 {
-                    "type": "Ataques rápidos III"
+                    "type": "Ataques rápidos frenéticos"
                 },
                 {
                     "type": "Ataques rápidos II"
@@ -11410,10 +11418,10 @@
                     "type": "Sobrecarga neural"
                 },
                 {
-                    "type": "Proyectiles de nova I"
+                    "type": "Proyectiles de nova"
                 },
                 {
-                    "type": "Proyectiles de nova II"
+                    "type": "Nova explosiva"
                 },
                 {
                     "type": "Juramento de Oisín"
@@ -11431,13 +11439,13 @@
                     "type": "Sobreabundancia II"
                 },
                 {
-                    "type": "Sobrecarga"
+                    "type": "Amplificación excesiva"
                 },
                 {
                     "type": "Aturdimiento I"
                 },
                 {
-                    "type": "Aturdimiento III"
+                    "type": "Aturdimiento incesante"
                 },
                 {
                     "type": "Aturdimiento II"
@@ -11464,7 +11472,7 @@
                     "type": "Perforar II"
                 },
                 {
-                    "type": "Retener I"
+                    "type": "Retención"
                 },
                 {
                     "type": "Detectar punto crítico"
@@ -11476,7 +11484,7 @@
                     "type": "Retención II"
                 },
                 {
-                    "type": "Magia práctica I"
+                    "type": "Magia práctica"
                 },
                 {
                     "type": "Magia práctica II"
@@ -11492,9 +11500,6 @@
                 },
                 {
                     "type": "Armamento elemental I"
-                },
-                {
-                    "type": "Armamento elemental III"
                 },
                 {
                     "type": "Armamento elemental II"
@@ -11572,7 +11577,7 @@
                     "type": "Eco de hechizo"
                 },
                 {
-                    "type": "Rotura de armadura I"
+                    "type": "Rotura de armadura"
                 },
                 {
                     "type": "Rotura de armadura III"
@@ -11587,7 +11592,7 @@
                     "type": "Supercrítico"
                 },
                 {
-                    "type": "Emoción asesina"
+                    "type": "Emoción asesina I"
                 },
                 {
                     "type": "Emoción asesina II"
@@ -11680,7 +11685,7 @@
                     "type": "Diezmo de Amanamu"
                 },
                 {
-                    "type": "Ambrosía"
+                    "type": "Ambrosía I"
                 },
                 {
                     "type": "Ambrosía II"
@@ -11692,7 +11697,7 @@
                     "type": "Medalla de Arjun"
                 },
                 {
-                    "type": "Conservación de munición III"
+                    "type": "Conservación de munición medida"
                 },
                 {
                     "type": "Conservación de munición II"
@@ -11761,7 +11766,7 @@
                     "type": "Comando I"
                 },
                 {
-                    "type": "Comando III"
+                    "type": "Voluntad del maestro"
                 },
                 {
                     "type": "Comando II"
@@ -11965,7 +11970,7 @@
                     "type": "Cañón doble II"
                 },
                 {
-                    "type": "Durabilidad"
+                    "type": "Durabilidad I"
                 },
                 {
                     "type": "Amargar"
@@ -12019,7 +12024,7 @@
                     "type": "Primera sangre"
                 },
                 {
-                    "type": "Perforación de llamas"
+                    "type": "Ambición de Inocencia"
                 },
                 {
                     "type": "Flujo"
@@ -12034,13 +12039,13 @@
                     "type": "Maldición concentrada"
                 },
                 {
-                    "type": "Bifurcación helada"
+                    "type": "Lamento de Pecado"
                 },
                 {
-                    "type": "Peine recargado I"
+                    "type": "Peine recargado"
                 },
                 {
-                    "type": "Peine recargado II"
+                    "type": "Peine rápido"
                 },
                 {
                     "type": "Rencor helado"
@@ -12112,7 +12117,7 @@
                     "type": "Incisión"
                 },
                 {
-                    "type": "Inhibidor"
+                    "type": "Inhibidor de cargas"
                 },
                 {
                     "type": "Irrigar"
@@ -12121,13 +12126,13 @@
                     "type": "Agonía intensa"
                 },
                 {
-                    "type": "Potencia de remanentes I"
+                    "type": "Potencia de remanentes"
                 },
                 {
                     "type": "Potencia de remanentes III"
                 },
                 {
-                    "type": "Potencia de remanentes II"
+                    "type": "Resonancia de remanentes"
                 },
                 {
                     "type": "Tótems reforzados I"
@@ -12157,7 +12162,7 @@
                     "type": "Ventaja"
                 },
                 {
-                    "type": "Rayo viviente"
+                    "type": "Rayo viviente I"
                 },
                 {
                     "type": "Rayo viviente II"
@@ -12178,7 +12183,7 @@
                     "type": "Padecimiento"
                 },
                 {
-                    "type": "Sentimiento de Medved"
+                    "type": "Caída de Medved"
                 },
                 {
                     "type": "Inestabilidad de esbirros"
@@ -12235,10 +12240,10 @@
                     "type": "Combo practicado"
                 },
                 {
-                    "type": "Obscenidad I"
+                    "type": "Obscenidad"
                 },
                 {
-                    "type": "Obscenidad II"
+                    "type": "Obscenidad penetrante"
                 },
                 {
                     "type": "Prototipo diecisiete"
@@ -12286,7 +12291,7 @@
                     "type": "Refracción I"
                 },
                 {
-                    "type": "Refracción III"
+                    "type": "Subyugación"
                 },
                 {
                     "type": "Refracción II"
@@ -12361,7 +12366,7 @@
                     "type": "Electromagnetismo"
                 },
                 {
-                    "type": "Señal de muerte"
+                    "type": "Señal de muerte I"
                 },
                 {
                     "type": "Señal de muerte II"
@@ -12388,7 +12393,7 @@
                     "type": "Tótem de astillas II"
                 },
                 {
-                    "type": "Choques electrostáticos"
+                    "type": "Descargas electrostáticas"
                 },
                 {
                     "type": "Inalterable I"
@@ -12430,7 +12435,7 @@
                     "type": "Aflicción veloz I"
                 },
                 {
-                    "type": "Aflicción veloz III"
+                    "type": "Aflicción aguda"
                 },
                 {
                     "type": "Aflicción veloz II"
@@ -12514,10 +12519,10 @@
                     "type": "Obstinado"
                 },
                 {
-                    "type": "Agitación I"
+                    "type": "Agitación"
                 },
                 {
-                    "type": "Agitación II"
+                    "type": "Agitación sísmica"
                 },
                 {
                     "type": "Afloramiento I"
@@ -12999,13 +13004,13 @@
                     "type": "Navaja de vidrio"
                 },
                 {
-                    "type": "Kris"
+                    "type": "Kris fantasmal"
                 },
                 {
                     "type": "Daga de quite"
                 },
                 {
-                    "type": "Dirk arcano"
+                    "type": "Dirk cargado"
                 },
                 {
                     "type": "Cinquedea"
@@ -13182,7 +13187,7 @@
                     "type": "Maza de bandido"
                 },
                 {
-                    "type": "Maza merodeador"
+                    "type": "Maza merodeadora"
                 },
                 {
                     "type": "Martillo de construcción"
@@ -13224,7 +13229,7 @@
                     "type": "Lanza akoyana"
                 },
                 {
-                    "type": "Lanza espada"
+                    "type": "Lanza de cuchillas"
                 },
                 {
                     "type": "Lanza impactante"
@@ -13329,19 +13334,19 @@
                     "type": "Espada corta rúnica"
                 },
                 {
-                    "type": "Messer"
+                    "type": "Kopis"
                 },
                 {
                     "type": "Espada de comandante"
                 },
                 {
-                    "type": "Hoja oscura"
+                    "type": "Bracamarte"
                 },
                 {
                     "type": "Espada ancha"
                 },
                 {
-                    "type": "Hoja vampírica"
+                    "type": "Espada de santuario"
                 },
                 {
                     "type": "Cimitarra"
@@ -13353,7 +13358,7 @@
                     "type": "Espada segadora"
                 },
                 {
-                    "type": "Bracamarte"
+                    "type": "Hoja de sacrificio"
                 },
                 {
                     "type": "Hoja atesorada"
@@ -13596,7 +13601,7 @@
                     "type": "Bastón soñador"
                 },
                 {
-                    "type": "Bastón de guiverno"
+                    "type": "Bastón de eones"
                 },
                 {
                     "type": "Bastón largo"
@@ -13621,9 +13626,6 @@
                 },
                 {
                     "type": "Bastón electrificante"
-                },
-                {
-                    "type": "Bastón tormentoso experto"
                 },
                 {
                     "type": "Bastón de medialuna"
@@ -13965,40 +13967,40 @@
                     "type": "Espada larga corroída"
                 },
                 {
-                    "type": "Montante antiguo"
+                    "type": "Espada de Jefe de guerra"
                 },
                 {
-                    "type": "Montante ensanchado"
+                    "type": "Espadón"
                 },
                 {
-                    "type": "Espada larga elegante"
+                    "type": "Espada larga de crepúsculo"
                 },
                 {
-                    "type": "Mandoble ultra"
+                    "type": "Montante"
                 },
                 {
-                    "type": "Espada larga de hierro"
+                    "type": "Espada bastarda"
                 },
                 {
-                    "type": "Gran espada bendita"
+                    "type": "Espada larga vampírica"
                 },
                 {
-                    "type": "Mandoble ancho"
+                    "type": "Espada larga ondulada"
                 },
                 {
-                    "type": "Mandoble ondulado"
+                    "type": "Espada de ritual"
                 },
                 {
-                    "type": "Espada larga arqueada"
+                    "type": "Hoja arqueada"
                 },
                 {
-                    "type": "Mandoble de piedra"
+                    "type": "Espada larga con florituras"
                 },
                 {
-                    "type": "Mandoble de obsidiana"
+                    "type": "Hoja serrada"
                 },
                 {
-                    "type": "Mandoble afilado"
+                    "type": "Espada larga armada"
                 },
                 {
                     "type": "Varita de robo",
@@ -14145,8 +14147,8 @@
                     }
                 },
                 {
-                    "type": "Bastón de guiverno",
-                    "text": "Horizonte colapsado Bastón de guiverno",
+                    "type": "Bastón de eones",
+                    "text": "Horizonte colapsado Bastón de eones",
                     "name": "Horizonte colapsado",
                     "flags": {
                         "unique": true
@@ -14418,72 +14420,8 @@
                     }
                 },
                 {
-                    "type": "Cuchillo de bruja",
-                    "text": "INCOMPLETE Cuchillo de bruja",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
                     "type": "Espada corta quemada",
                     "text": "INCOMPLETE Espada corta quemada",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Hachuela opaca",
-                    "text": "INCOMPLETE Hachuela opaca",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Hacha ganchuda",
-                    "text": "INCOMPLETE Hacha ganchuda",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Gran hacha fragmentadora",
-                    "text": "INCOMPLETE Gran hacha fragmentadora",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Espada larga corroída",
-                    "text": "INCOMPLETE Espada larga corroída",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Mangual astillado",
-                    "text": "INCOMPLETE Mangual astillado",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Espada larga de hierro",
-                    "text": "INCOMPLETE Espada larga de hierro",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Espada ancha",
-                    "text": "INCOMPLETE Espada ancha",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -14498,32 +14436,8 @@
                     }
                 },
                 {
-                    "type": "Gran hacha del verdugo",
-                    "text": "INCOMPLETE Gran hacha del verdugo",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Gran hacha arqueada",
-                    "text": "INCOMPLETE Gran hacha arqueada",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Mangual sagrado",
-                    "text": "INCOMPLETE Mangual sagrado",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Hacha barbuda",
-                    "text": "INCOMPLETE Hacha barbuda",
+                    "type": "Hachuela opaca",
+                    "text": "INCOMPLETE Hachuela opaca",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -14538,16 +14452,8 @@
                     }
                 },
                 {
-                    "type": "Mandoble ancho",
-                    "text": "INCOMPLETE Mandoble ancho",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Daga simple",
-                    "text": "INCOMPLETE Daga simple",
+                    "type": "Espada larga ondulada",
+                    "text": "INCOMPLETE Espada larga ondulada",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -14562,8 +14468,72 @@
                     }
                 },
                 {
-                    "type": "Mandoble ondulado",
-                    "text": "INCOMPLETE Mandoble ondulado",
+                    "type": "Hacha ganchuda",
+                    "text": "INCOMPLETE Hacha ganchuda",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Espada larga corroída",
+                    "text": "INCOMPLETE Espada larga corroída",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Espada de ritual",
+                    "text": "INCOMPLETE Espada de ritual",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Daga simple",
+                    "text": "INCOMPLETE Daga simple",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Espada ancha",
+                    "text": "INCOMPLETE Espada ancha",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Espada bastarda",
+                    "text": "INCOMPLETE Espada bastarda",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Mangual astillado",
+                    "text": "INCOMPLETE Mangual astillado",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Hacha barbuda",
+                    "text": "INCOMPLETE Hacha barbuda",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Gran hacha arqueada",
+                    "text": "INCOMPLETE Gran hacha arqueada",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -14572,6 +14542,30 @@
                 {
                     "type": "Daga de la luna",
                     "text": "INCOMPLETE Daga de la luna",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Mangual sagrado",
+                    "text": "INCOMPLETE Mangual sagrado",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Gran hacha fragmentadora",
+                    "text": "INCOMPLETE Gran hacha fragmentadora",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Gran hacha del verdugo",
+                    "text": "INCOMPLETE Gran hacha del verdugo",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -14594,8 +14588,8 @@
                     }
                 },
                 {
-                    "type": "Gran espada bendita",
-                    "text": "INCOMPLETE Gran espada bendita",
+                    "type": "Espada larga vampírica",
+                    "text": "INCOMPLETE Espada larga vampírica",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -14618,8 +14612,8 @@
                     }
                 },
                 {
-                    "type": "Hoja vampírica",
-                    "text": "INCOMPLETE Hoja vampírica",
+                    "type": "Espada de santuario",
+                    "text": "INCOMPLETE Espada de santuario",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -14637,6 +14631,15 @@
                     "type": "Cuchilla extendida",
                     "text": "INCOMPLETE Cuchilla extendida",
                     "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Cuchillo de bruja",
+                    "text": "INCOMPLETE Cuchillo de bruja (Legado)",
+                    "name": "INCOMPLETE",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -14867,16 +14870,16 @@
                     }
                 },
                 {
-                    "type": "Ballesta tensa forjada con runas",
-                    "text": "Rompemurallas Ballesta tensa forjada con runas",
+                    "type": "Ballesta tensa perfeccionada con runas",
+                    "text": "Rompemurallas Ballesta tensa perfeccionada con runas",
                     "name": "Rompemurallas",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Ballesta tensa perfeccionada con runas",
-                    "text": "Rompemurallas Ballesta tensa perfeccionada con runas",
+                    "type": "Ballesta tensa forjada con runas",
+                    "text": "Rompemurallas Ballesta tensa forjada con runas",
                     "name": "Rompemurallas",
                     "flags": {
                         "unique": true
@@ -15445,8 +15448,8 @@
                 },
                 {
                     "type": "Navaja de vidrio",
-                    "text": "Mordisco de invierno Navaja de vidrio",
-                    "name": "Mordisco de invierno",
+                    "text": "Filo del invierno Navaja de vidrio",
+                    "name": "Filo del invierno",
                     "flags": {
                         "unique": true
                     }

@@ -143,6 +143,10 @@
                                 "text": "釣り竿"
                             },
                             {
+                                "id": "weapon.trap",
+                                "text": "トラップ"
+                            },
+                            {
                                 "id": "armour",
                                 "text": "いずれかの防具"
                             },
@@ -506,16 +510,6 @@
                 {
                     "id": "map_bonus",
                     "text": "ウェイストーンドロップ率",
-                    "minMax": true
-                },
-                {
-                    "id": "map_gold",
-                    "text": "ウェイストーンゴールド",
-                    "minMax": true
-                },
-                {
-                    "id": "map_experience",
-                    "text": "ウェイストーン経験値",
                     "minMax": true
                 },
                 {

@@ -91,7 +91,10 @@ class ImageProvider:
         return item_images
 
     def get_image(self, row: pd.Series) -> str:
-        item = ItemImage(row["refName"], row["namespace"], row["unique"])
+        # nameless rows (missing translation for a new item) can't be searched on trade
+        if not isinstance(row["refName"], str):
+            return NOT_FOUND
+        item =ItemImage(row["refName"], row["namespace"], row["unique"])
         save_name = item.save_name()
         image_url = NOT_FOUND
         if self.mode == "noLookup":

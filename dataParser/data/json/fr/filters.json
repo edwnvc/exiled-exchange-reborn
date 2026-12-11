@@ -143,6 +143,10 @@
                                 "text": "Cannes à pêche"
                             },
                             {
+                                "id": "weapon.trap",
+                                "text": "Piège"
+                            },
+                            {
                                 "id": "armour",
                                 "text": "Armures (toutes)"
                             },
@@ -506,16 +510,6 @@
                 {
                     "id": "map_bonus",
                     "text": "Chances de cession de Pierre de téléportation",
-                    "minMax": true
-                },
-                {
-                    "id": "map_gold",
-                    "text": "Or de Pierre de téléportation",
-                    "minMax": true
-                },
-                {
-                    "id": "map_experience",
-                    "text": "Expérience de Pierre de téléportation",
                     "minMax": true
                 },
                 {

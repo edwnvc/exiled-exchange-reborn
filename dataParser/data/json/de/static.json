@@ -297,6 +297,21 @@
                     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvUHJlY3Vyc29yU2VlZEVnZ0NvbWJpbmVkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/789160e327/PrecursorSeedEggCombined.png"
                 },
                 {
+                    "id": "seviras-first-signet",
+                    "text": "Seviras erstes Siegel",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1NldmlyYXNGaXJzdFNpZ25ldCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/abb6616271/SevirasFirstSignet.png"
+                },
+                {
+                    "id": "seviras-second-signet",
+                    "text": "Seviras zweites Siegel",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1NldmlyYXNTZWNvbmRTaWduZXQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/bf66a3a111/SevirasSecondSignet.png"
+                },
+                {
+                    "id": "seviras-third-signet",
+                    "text": "Seviras drittes Siegel",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1NldmlyYXNUaGlyZFNpZ25ldCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/158e2d6465/SevirasThirdSignet.png"
+                },
+                {
                     "id": "sep",
                     "text": "Reliquienkammer-Schlüssel"
                 },
@@ -368,6 +383,102 @@
             ]
         },
         {
+            "id": "Forgemarks",
+            "label": "Forgemarks & Bloodmarks",
+            "entries": [
+                {
+                    "id": "crimson-iron",
+                    "text": "Bluteisen",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25Jcm9uIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/ca5aa71a65/CrimsonIron.png"
+                },
+                {
+                    "id": "sanguine-iron",
+                    "text": "Blutüberzogenes Eisen",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1JlZmluZWRDcmltc29uSXJvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a64655b8d9/RefinedCrimsonIron.png"
+                },
+                {
+                    "id": "sovereign-iron",
+                    "text": "Reines Eisen",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1BlcmZlY3RDcmltc29uSXJvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/a552191766/PerfectCrimsonIron.png"
+                },
+                {
+                    "id": "crimson-copper",
+                    "text": "Blutkupfer",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25Db3BwZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/20c1c74385/CrimsonCopper.png"
+                },
+                {
+                    "id": "scarlet-hide",
+                    "text": "Blutiges Leder",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1NjYXJsZXRIaWRlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f101a11bb8/ScarletHide.png"
+                },
+                {
+                    "id": "incurable-hide",
+                    "text": "Abgewetztes Leder",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1JlZmluZWRTY2FybGV0SGlkZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/f1448df906/RefinedScarletHide.png"
+                },
+                {
+                    "id": "undying-hide",
+                    "text": "Unverwüstliches Leder",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1BlcmZlY3RTY2FybGV0SGlkZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e9881fff5b/PerfectScarletHide.png"
+                },
+                {
+                    "id": "crimson-leather",
+                    "text": "Blutleder",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25MZWF0aGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/f8caa0955a/CrimsonLeather.png"
+                },
+                {
+                    "id": "vermilion-gold",
+                    "text": "Zinnobergold",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Zlcm1pbGlvbkdvbGQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8cf864d795/VermilionGold.png"
+                },
+                {
+                    "id": "auric-gold",
+                    "text": "Aurisches Gold",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1JlZmluZWRWZXJtaWxpb25Hb2xkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/09fd662c70/RefinedVermilionGold.png"
+                },
+                {
+                    "id": "eternal-gold",
+                    "text": "Ewiges Gold",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1BlcmZlY3RWZXJtaWxpb25Hb2xkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/7d6fd59d76/PerfectVermilionGold.png"
+                },
+                {
+                    "id": "crimson-silver",
+                    "text": "Blutsilber",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0NyaW1zb25TaWx2ZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1ebcd536bf/CrimsonSilver.png"
+                },
+                {
+                    "id": "raw-bloodstone",
+                    "text": "Roher Blutstein",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1Jhd0Jsb29kc3RvbmUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/95008eae0a/RawBloodstone.png"
+                },
+                {
+                    "id": "bloodvial-of-komaki",
+                    "text": "Blutviole von Komaki",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0thcnVpQm9zc0Jsb29kVmlhbCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/c806420aa9/KaruiBossBloodVial.png"
+                },
+                {
+                    "id": "bloodvial-of-eldra",
+                    "text": "Blutviole von Eldra",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L0V6b215dGVCb3NzQmxvb2RWaWFsIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3e60aa1a98/EzomyteBossBloodVial.png"
+                },
+                {
+                    "id": "bloodvial-of-rithva",
+                    "text": "Blutviole von Rithva",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L01hcmFrZXRoQm9zc0Jsb29kVmlhbCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/876a79416d/MarakethBossBloodVial.png"
+                },
+                {
+                    "id": "bloodvial-of-sevira",
+                    "text": "Blutviole von Sevira",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1ZhbXBpcmVCb3NzQmxvb2RWaWFsMSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/3402112887/VampireBossBloodVial1.png"
+                },
+                {
+                    "id": "bloodstone-of-sevira",
+                    "text": "Blutstein von Sevira",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvQ29ucXVlcm9yc29mV3JhZWNsYXN0L1ZhbXBpcmVCb3NzQmxvb2RWaWFsMiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/74190aad3b/VampireBossBloodVial2.png"
+                }
+            ]
+        },
+        {
             "id": "Verisium",
             "label": "Verisium",
             "entries": [
@@ -379,21 +490,6 @@
                 {
                     "id": "exceptional-verisium",
                     "text": "Außergewöhnliches Verisium",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvUGVyZmVjdFZlcmlzaXVtIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/fce9475fdb/PerfectVerisium.png"
-                },
-                {
-                    "id": "mutated-verisium",
-                    "text": "Mutiertes Verisium",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvUGVyZmVjdFZlcmlzaXVtIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/fce9475fdb/PerfectVerisium.png"
-                },
-                {
-                    "id": "corrupted-verisium",
-                    "text": "Verderbtes Verisium",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvUGVyZmVjdFZlcmlzaXVtIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/fce9475fdb/PerfectVerisium.png"
-                },
-                {
-                    "id": "founders-verisium",
-                    "text": "Verisium der Gründer",
                     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvUGVyZmVjdFZlcmlzaXVtIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/fce9475fdb/PerfectVerisium.png"
                 },
                 {
@@ -970,7 +1066,7 @@
                 },
                 {
                     "id": "rune-of-acrobatics",
-                    "text": "Rune der Akrobatik",
+                    "text": "Rune der Befreiung",
                     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRWFybHlNeXRoaWNSdW5lMyIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/88b5625697/EarlyMythicRune3.png"
                 },
                 {
@@ -1022,6 +1118,21 @@
                     "id": "rune-of-confrontation",
                     "text": "Rune der Konfrontation",
                     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRWFybHlNeXRoaWNSdW5lMTMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/159530efbe/EarlyMythicRune13.png"
+                },
+                {
+                    "id": "ancient-rune-of-extraction",
+                    "text": "Uralte Rune der Extraktion",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRW5kZ2FtZVJ1bmUxIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/c42839c4a9/EndgameRune1.png"
+                },
+                {
+                    "id": "ancient-rune-of-blades",
+                    "text": "Uralte Rune der Klingen",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRW5kZ2FtZVJ1bmUyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2ffedf320b/EndgameRune2.png"
+                },
+                {
+                    "id": "ancient-rune-of-mechanism",
+                    "text": "Uralte Rune der Mechanismen",
+                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRW5kZ2FtZVJ1bmUzIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/2f9ef606d4/EndgameRune3.png"
                 },
                 {
                     "id": "masterwork-rune",
@@ -1255,325 +1366,6 @@
                     "id": "ancient-rune-of-retaliation",
                     "text": "Uralte Rune der Vergeltung",
                     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRW5kZ2FtZVJ1bmUxMyIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/691bdfe6e3/EndgameRune13.png"
-                },
-                {
-                    "id": "sep",
-                    "text": ""
-                },
-                {
-                    "id": "legacy-of-bramblejack",
-                    "text": "Vermächtnis: Dornenpanzer",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-blackbraid",
-                    "text": "Vermächtnis: Schwarzes Geflecht",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-edyrns-tusks",
-                    "text": "Vermächtnis: Edyrns Stoßzähne",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-kingsguard",
-                    "text": "Vermächtnis: Königswache",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-bristleboar",
-                    "text": "Vermächtnis: Borstenschwein",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-foxshade",
-                    "text": "Vermächtnis: Fuchsschatten",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-ashrend",
-                    "text": "Vermächtnis: Aschefetzen",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-briskwrap",
-                    "text": "Vermächtnis: Strammriemen",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-the-unleashed",
-                    "text": "Vermächtnis: Der Entfesselte",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-horns-of-bynden",
-                    "text": "Vermächtnis: Hörner von Bynden",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-wings-of-caelyn",
-                    "text": "Vermächtnis: Schwingen von Caelyn",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-ezomyte-peak",
-                    "text": "Vermächtnis: Höhepunkt der Ezomyten",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-deidbell",
-                    "text": "Vermächtnis: Totenglocke",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-elevore",
-                    "text": "Vermächtnis: Elevore",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-starkonjas-head",
-                    "text": "Vermächtnis: Starkonjas Schädel",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-crown-of-thorns",
-                    "text": "Vermächtnis: Dornenkrone",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-greymake",
-                    "text": "Vermächtnis: Vergrauung",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-erians-cobble",
-                    "text": "Vermächtnis: Erians Kopfsteinpflaster",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-the-smiling-knight",
-                    "text": "Vermächtnis: Der lächelnde Ritter",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-the-vile-knight",
-                    "text": "Vermächtnis: Der niederträchtige Ritter",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-northpaw",
-                    "text": "Vermächtnis: Nordpfote",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-candlemaker",
-                    "text": "Vermächtnis: Kerzenmacher",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-deathblow",
-                    "text": "Vermächtnis: Schicksalsschlag",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-legionstride",
-                    "text": "Vermächtnis: Schritt der Legion",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-trampletoe",
-                    "text": "Vermächtnis: Trampelzeh",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-briarpatch",
-                    "text": "Vermächtnis: Dornenhecke",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-bushwhack",
-                    "text": "Vermächtnis: Buschwerk",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-wanderlust",
-                    "text": "Vermächtnis: Wanderlust",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-the-knight-errant",
-                    "text": "Vermächtnis: Der fahrende Ritter",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-oberns-bastion",
-                    "text": "Vermächtnis: Oberns Bastion",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-dionadair",
-                    "text": "Vermächtnis: Dionadair",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-wulfsbane",
-                    "text": "Vermächtnis: Wolfsfluch",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-chernobogs-pillar",
-                    "text": "Vermächtnis: Chernobogs Pfeiler",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-alkem-eira",
-                    "text": "Vermächtnis: Alkem Eira",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-oaksworn",
-                    "text": "Vermächtnis: Eichenschwur",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-dunkelhalt",
-                    "text": "Vermächtnis: Dunkelhalt",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-rondel-de-ezo",
-                    "text": "Vermächtnis: Rondel de Ezo",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-brynhands-mark",
-                    "text": "Vermächtnis: Brynhands Zeichen",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-trenchtimbre",
-                    "text": "Vermächtnis: Grabenruf",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-mjölner",
-                    "text": "Vermächtnis: Mjölner",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-twisted-empyrean",
-                    "text": "Vermächtnis: Verzerrter Lichthimmel",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-hoghunt",
-                    "text": "Vermächtnis: Treibjagd",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-hrimnors-hymn",
-                    "text": "Vermächtnis: Hrimnors Hymne",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-brain-rattler",
-                    "text": "Vermächtnis: Hirnschleuder",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-lifesprig",
-                    "text": "Vermächtnis: Lebenszweiglein",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-duality",
-                    "text": "Vermächtnis: Dualität",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-tyrannys-grip",
-                    "text": "Vermächtnis: Griff der Tyrannei",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-the-sentry",
-                    "text": "Vermächtnis: Der Wachposten",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-adonias-ego",
-                    "text": "Vermächtnis: Adonias Ego",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-cursecarver",
-                    "text": "Vermächtnis: Fluchschnitzer",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-dusk-vigil",
-                    "text": "Vermächtnis: Mahnwache in der Dunkelheit",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-the-blood-thorn",
-                    "text": "Vermächtnis: Der Blutdorn",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-quill-rain",
-                    "text": "Vermächtnis: Stachelregen",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-ironbound",
-                    "text": "Vermächtnis: Eisenbund",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-amor-mandragora",
-                    "text": "Vermächtnis: Amor Mandragora",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-spiteful-floret",
-                    "text": "Vermächtnis: Boshafte Knospe",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-svalinn",
-                    "text": "Vermächtnis: Svalinn",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-keeper-of-the-arc",
-                    "text": "Vermächtnis: Hüter des Arkus",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-olrovasara",
-                    "text": "Vermächtnis: Olrovasara",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-a-worthy-foe",
-                    "text": "Vermächtnis: Ein würdiger Gegner",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-serles-grit",
-                    "text": "Vermächtnis: Serles Durchhaltevermögen",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-runeseekers-call",
-                    "text": "Vermächtnis: Ruf des Runensuchers",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
-                },
-                {
-                    "id": "legacy-of-facebreaker",
-                    "text": "Vermächtnis: Gesichtsbrecher",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvR2FtZVdhcnBSdW5lVW5pcXVlRnJhZ21lbnQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a24a0bdec3/GameWarpRuneUniqueFragment.png"
                 }
             ]
         },
@@ -1634,36 +1426,6 @@
                     "id": "void-flux",
                     "text": "Leeres Flussmittel",
                     "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvQXJjYW5lRmx1eCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/05c5ace7f7/ArcaneFlux.png"
-                },
-                {
-                    "id": "thaumaturgic-flux-2",
-                    "text": "Thaumaturgisches Flussmittel (Stufe 2)",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRXhwZWRpdGlvbkdlbUN1cnJlbmN5Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/51fec6d0d5/ExpeditionGemCurrency.png"
-                },
-                {
-                    "id": "thaumaturgic-flux-3",
-                    "text": "Thaumaturgisches Flussmittel (Stufe 3)",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRXhwZWRpdGlvbkdlbUN1cnJlbmN5Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/51fec6d0d5/ExpeditionGemCurrency.png"
-                },
-                {
-                    "id": "thaumaturgic-flux-4",
-                    "text": "Thaumaturgisches Flussmittel (Stufe 4)",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRXhwZWRpdGlvbkdlbUN1cnJlbmN5Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/51fec6d0d5/ExpeditionGemCurrency.png"
-                },
-                {
-                    "id": "thaumaturgic-flux-5",
-                    "text": "Thaumaturgisches Flussmittel (Stufe 5)",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRXhwZWRpdGlvbkdlbUN1cnJlbmN5Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/51fec6d0d5/ExpeditionGemCurrency.png"
-                },
-                {
-                    "id": "thaumaturgic-flux-6",
-                    "text": "Thaumaturgisches Flussmittel (Stufe 6)",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRXhwZWRpdGlvbkdlbUN1cnJlbmN5Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/51fec6d0d5/ExpeditionGemCurrency.png"
-                },
-                {
-                    "id": "thaumaturgic-flux-7",
-                    "text": "Thaumaturgisches Flussmittel (Stufe 7)",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvQ3VycmVuY3kvRXhwZWRpdGlvbjIvRXhwZWRpdGlvbkdlbUN1cnJlbmN5Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/51fec6d0d5/ExpeditionGemCurrency.png"
                 },
                 {
                     "id": "thaumaturgic-flux-8",
@@ -3578,388 +3340,7 @@
         {
             "id": "LineageSupportGems",
             "label": "Abstammungs-Unterstützungsgemmen",
-            "entries": [
-                {
-                    "id": "ataluis-bloodletting",
-                    "text": "Ataluis Aderlass",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VMaWZldGFwIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/4d9a20ab28/LineageLifetap.png"
-                },
-                {
-                    "id": "einhars-beastrite",
-                    "text": "Einhars Bestienritus",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VFaW5oYXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/aec9088873/LineageEinhar.png"
-                },
-                {
-                    "id": "brutus-brain",
-                    "text": "Gehirn von Brutus",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VNZWF0c2hpZWxkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/115edf7e2f/LineageMeatshield.png"
-                },
-                {
-                    "id": "uruks-smelting",
-                    "text": "Uruks Verhüttung",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBcm1vdXJCcmVhayIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/821e3c1334/LineageArmourBreak.png"
-                },
-                {
-                    "id": "paquates-pact",
-                    "text": "Paquates Pakt",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1BhcXVhdGUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/48c3b0fca2/Paquate.png"
-                },
-                {
-                    "id": "vilentas-propulsion",
-                    "text": "Vilentas Antrieb",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VWaWxlbnRhIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/abda900f3c/LineageVilenta.png"
-                },
-                {
-                    "id": "ailiths-chimes",
-                    "text": "Ailiths Glockenspiel",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vbmFzdGljIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/795375ce2d/Monastic.png"
-                },
-                {
-                    "id": "tecrods-revenge",
-                    "text": "Tecrods Rache",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUZWNyb2QiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/783b026592/LineageTecrod.png"
-                },
-                {
-                    "id": "doedres-undoing",
-                    "text": "Doedres Ruin",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VEb2VkcmUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/83dad35313/LineageDoedre.png"
-                },
-                {
-                    "id": "rathas-assault",
-                    "text": "Rathas Angriff",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0F6YWRpYW4iLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a77457eef2/Azadian.png"
-                },
-                {
-                    "id": "arjuns-medal",
-                    "text": "Arjuns Medaille",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0FtbW9Db25zZXJ2YXRpb24iLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8220863d61/AmmoConservation.png"
-                },
-                {
-                    "id": "kaoms-madness",
-                    "text": "Kaoms Wahnsinn",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLYW9tIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/82eacd9fdc/LineageKaom.png"
-                },
-                {
-                    "id": "siones-temper",
-                    "text": "Siones Temperament",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1dpbGRzaGFyZHMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/6d700adf17/Wildshards.png"
-                },
-                {
-                    "id": "ixchels-torment",
-                    "text": "Ixchels Qual",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1RyaWFsbWFzdGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/231195f1b3/Trialmaster.png"
-                },
-                {
-                    "id": "romiras-requital",
-                    "text": "Romiras Vergeltung",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VSb21pcmEiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/62c07d95f0/LineageRomira.png"
-                },
-                {
-                    "id": "tawhoas-tending",
-                    "text": "Tawhoas Pflege",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1R1a29oYW1hIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/8b469f3f5e/Tukohama.png"
-                },
-                {
-                    "id": "dominus-grasp",
-                    "text": "Dominus' Griff",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VNZXJjeSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/38123ca95d/LineageMercy.png"
-                },
-                {
-                    "id": "diallas-desire",
-                    "text": "Diallas Verlangen",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0RpYWxsYSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/1b959c86b4/Dialla.png"
-                },
-                {
-                    "id": "kalisas-crescendo",
-                    "text": "Kalisas Crescendo",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLYWxpc2FDaG9ydXMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/1d60b0db2f/LineageKalisaChorus.png"
-                },
-                {
-                    "id": "kulemaks-dominion",
-                    "text": "Kulemaks Herrschaft",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLdWxlbWFrU3BpcmUiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/7f63599d16/LineageKulemakSpire.png"
-                },
-                {
-                    "id": "amanamus-tithe",
-                    "text": "Amanamus Zehnt",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBbWFuYW11Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/715766340e/LineageAmanamu.png"
-                },
-                {
-                    "id": "xophs-pyre",
-                    "text": "Xophs Scheiterhaufen",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VYb3BoIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/09f4b817dc/LineageXoph.png"
-                },
-                {
-                    "id": "eshs-radiance",
-                    "text": "Eshs Glanz",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VFc2giLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/2bdbf8be07/LineageEsh.png"
-                },
-                {
-                    "id": "tuls-stillness",
-                    "text": "Tuls Stille",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUdWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/cff647542b/LineageTul.png"
-                },
-                {
-                    "id": "uul-netols-embrace",
-                    "text": "Uul-Netols Umarmung",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVdWxOZXRvbCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/751151f142/LineageUulNetol.png"
-                },
-                {
-                    "id": "rakiatas-flow",
-                    "text": "Rakiatas Fluss",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1Jha2lhdGEiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/20a70b7bd3/Rakiata.png"
-                },
-                {
-                    "id": "garukhans-resolve",
-                    "text": "Garukhans Entschlossenheit",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0dhcnVraGFuIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/392773e9fd/Garukhan.png"
-                },
-                {
-                    "id": "tasalios-rhythm",
-                    "text": "Tasalios Rhythmus",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUYXNhbGlvIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/19f9a64786/LineageTasalio.png"
-                },
-                {
-                    "id": "tacatis-ire",
-                    "text": "Tacatis Zorn",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VUYWNhdGkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/d5ded1baa6/LineageTacati.png"
-                },
-                {
-                    "id": "rigwalds-ferocity",
-                    "text": "Rigwalds Wildheit",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1JpZ3dhbGQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a053a2b077/Rigwald.png"
-                },
-                {
-                    "id": "khatals-rejuvenation",
-                    "text": "Khatals Verjüngung",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VLaGF0YWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/e67d6a908e/LineageKhatal.png"
-                },
-                {
-                    "id": "bhatairs-vengeance",
-                    "text": "Bhatairs Rache",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1NoYXR0ZXJlZEZhbmciLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/ed794a9e4b/ShatteredFang.png"
-                },
-                {
-                    "id": "uhtreds-exodus",
-                    "text": "Uhtreds Exodus",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVaHRyZWRMZXNzZXIiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/b286006915/LineageUhtredLesser.png"
-                },
-                {
-                    "id": "uhtreds-omen",
-                    "text": "Uhtreds Omen",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVaHRyZWRTdGFuZGFyZCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/2e603483a5/LineageUhtredStandard.png"
-                },
-                {
-                    "id": "uhtreds-augury",
-                    "text": "Uhtreds Wahrsagung",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VVaHRyZWRHcmVhdGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/207f49bf94/LineageUhtredGreater.png"
-                },
-                {
-                    "id": "daressos-passion",
-                    "text": "Daressos Leidenschaft",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VEYXJlc3NvIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/31805870df/LineageDaresso.png"
-                },
-                {
-                    "id": "ahns-citadel",
-                    "text": "Ahns Zitadelle",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBaG5DaGlzZWwiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/5e34f72a34/LineageAhnChisel.png"
-                },
-                {
-                    "id": "atziris-allure",
-                    "text": "Atziris Verlockung",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBdHppcmkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/422053dc32/LineageAtziri.png"
-                },
-                {
-                    "id": "hayoxis-fulmination",
-                    "text": "Hayoxis Wutausbruch",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0hheW94aSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e0817c923c/Hayoxi.png"
-                },
-                {
-                    "id": "zarokhs-refrain",
-                    "text": "Zarokhs Refrain",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1phcm9raCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/78c9566961/Zarokh.png"
-                },
-                {
-                    "id": "kurgals-leash",
-                    "text": "Kurgals Leine",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0FieXNzS3VyZ2FsIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3fbc251a84/AbyssKurgal.png"
-                },
-                {
-                    "id": "varashtas-blessing",
-                    "text": "Varashtas Segen",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VEamlubiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/62882cee00/LineageDjinn.png"
-                },
-                {
-                    "id": "arbiters-ignition",
-                    "text": "Zündung des Richters",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBcmJpdGVyIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/52bc86c140/LineageArbiter.png"
-                },
-                {
-                    "id": "arakaalis-lust",
-                    "text": "Arakaalis Lust",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VBcmFrYWFsaSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/be37cb2c77/LineageArakaali.png"
-                },
-                {
-                    "id": "xibaquas-rending",
-                    "text": "Xibaquas Zerfleischung",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0xpbmVhZ2VYaWJhcXVhIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/e4e4642563/LineageXibaqua.png"
-                },
-                {
-                    "id": "guatelitzis-ablation",
-                    "text": "Guatelitzis Ablation",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0d1YXRlbGl0emkiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/8ea2f0077d/Guatelitzi.png"
-                },
-                {
-                    "id": "atziris-communion",
-                    "text": "Atziris Verbundenheit",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0F0emlyaUNvbW11bmlvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/10509800d7/AtziriCommunion.png"
-                },
-                {
-                    "id": "atziris-impatience",
-                    "text": "Atziris Ungeduld",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0F0emlyaUltcGF0aWVuY2UiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/9598c10260/AtziriImpatience.png"
-                },
-                {
-                    "id": "zerphis-infamy",
-                    "text": "Zerphis Schande",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1plcnBoaXNMZWdhY3kiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/3b039ea679/ZerphisLegacy.png"
-                },
-                {
-                    "id": "zarokhs-revolt",
-                    "text": "Zarokhs Aufstand",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1phcm9raHNSZXZvbHQiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/a611b32c57/ZarokhsRevolt.png"
-                },
-                {
-                    "id": "oisins-oath",
-                    "text": "Oisíns Schwur",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1dhbGtlcm9mdGhlV2lsZHMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/50c27082f9/WalkeroftheWilds.png"
-                },
-                {
-                    "id": "cirels-cultivation",
-                    "text": "Cirels Kultivierung",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0dyZWF0d29vZCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/9d2739c22d/Greatwood.png"
-                },
-                {
-                    "id": "morganas-tempest",
-                    "text": "Morganas Sturm",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vcmdhbmFzVGVtcGVzdCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/55ddb1bfc8/MorganasTempest.png"
-                },
-                {
-                    "id": "her-declaration",
-                    "text": "Ihre Kundgebung",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vdGhlcnNEZWNsYXJhdGlvbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b3b8f71aec/MothersDeclaration.png"
-                },
-                {
-                    "id": "prototype-seventeen",
-                    "text": "Prototyp 17",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1Byb3RvdHlwZVNldmVudGVlbiIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/85059c19da/PrototypeSeventeen.png"
-                },
-                {
-                    "id": "seraphs-heart",
-                    "text": "Seraphs Herz",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1NlcmFwaHNIZWFydCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/b24b182f0b/SeraphsHeart.png"
-                },
-                {
-                    "id": "uhtreds-rite",
-                    "text": "Uhtreds Ritus",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1V0aHJlZHNDaGFsaWNlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/484fb5bdbb/UthredsChalice.png"
-                },
-                {
-                    "id": "tricksters-shard",
-                    "text": "Splitter des Schwindlers",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1RyaWNrc3RlcnNTaGFyZCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/ad689de215/TrickstersShard.png"
-                },
-                {
-                    "id": "arbiters-reach",
-                    "text": "Einfluss des Richters",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vdGhlcnNXYXJkIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/3da74f1c62/MothersWard.png"
-                },
-                {
-                    "id": "tangmazus-thurible",
-                    "text": "Tangmazus Weihrauchfass",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1RhbmdtYXp1c1RodXJpYmxlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/ae244c7e9f/TangmazusThurible.png"
-                },
-                {
-                    "id": "eshs-prowess",
-                    "text": "Eshs Tapferkeit",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0VzaHNQcm93ZXNzIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/5deb667226/EshsProwess.png"
-                },
-                {
-                    "id": "breachlords-rift",
-                    "text": "Riss des Riss-Fürsten",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0JyZWFjaGxvcmRzUmVtb3JzZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/6a18a03016/BreachlordsRemorse.png"
-                },
-                {
-                    "id": "breachlords-amalgam",
-                    "text": "Vereinigung der Rissfürsten",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0JyZWFjaGxvcmRzQW1hbGdhbSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/bdbefcb65b/BreachlordsAmalgam.png"
-                },
-                {
-                    "id": "vruuns-aftermath",
-                    "text": "Vruuns Nachwirkungen",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1ZydXVuc0FmdGVybWF0aCIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/209e0d5270/VruunsAftermath.png"
-                },
-                {
-                    "id": "vruuns-inevitability",
-                    "text": "Vruuns Unausweichlichkeit",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1ZydXVuc1NwaWtlIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/13d2115682/VruunsSpike.png"
-                },
-                {
-                    "id": "uhtreds-constellation",
-                    "text": "Uhtreds Sternbild",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1VodHJlZHNDb25zdGVsbGF0aW9uIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/feb7bc09b0/UhtredsConstellation.png"
-                },
-                {
-                    "id": "medveds-felling",
-                    "text": "Medveds Fall",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01lZHZlZHNGZWxsaW5nIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/e4c502b452/MedvedsFelling.png"
-                },
-                {
-                    "id": "voranas-siege",
-                    "text": "Voranas Belagerung",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1ZvcmFuYXNTaWVnZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/c3df9f3c9a/VoranasSiege.png"
-                },
-                {
-                    "id": "styrns-mountain",
-                    "text": "Styrns Berg",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0tuaWdodHNMZWdhY3kiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/2564cea11c/KnightsLegacy.png"
-                },
-                {
-                    "id": "styrns-ferocity",
-                    "text": "Styrns Wildheit",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0tuaWdodHNGZXJvY2l0eSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/e015819246/KnightsFerocity.png"
-                },
-                {
-                    "id": "styrns-anthem",
-                    "text": "Styrns Hymne",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0tuaWdodHNBbnRoZW0iLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/51e062e6c3/KnightsAnthem.png"
-                },
-                {
-                    "id": "cathas-brilliance",
-                    "text": "Cathas Brillanz",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL0NhdGhhc0JyaWxsaWFuY2UiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/101f7491fe/CathasBrilliance.png"
-                },
-                {
-                    "id": "mórrigans-insight",
-                    "text": "Mórrigans Erkenntnis",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL01vcnJpZ2Fuc1JlZnVnZSIsInNjYWxlIjoxLCJyZWFsbSI6InBvZTIifV0/38291028f0/MorrigansRefuge.png"
-                },
-                {
-                    "id": "tuls-avalanche",
-                    "text": "Tuls Lawine",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL1R1bHNQcm9nZW55Iiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/c0458a3aa3/TulsProgeny.png"
-                },
-                {
-                    "id": "olroths-hubris",
-                    "text": "Olroths Hochmut",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL09scm90aHNIdWJyaXMiLCJzY2FsZSI6MSwicmVhbG0iOiJwb2UyIn1d/60d750261f/OlrothsHubris.png"
-                },
-                {
-                    "id": "olroths-conviction",
-                    "text": "Olroths Überzeugung",
-                    "image": "/gen/image/WzI1LDE0LHsiZiI6IjJESXRlbXMvR2Vtcy9OZXcvTmV3U3VwcG9ydC9MaW5lYWdlL09scm90aHNDb252aWN0aW9uIiwic2NhbGUiOjEsInJlYWxtIjoicG9lMiJ9XQ/1c1940061e/OlrothsConviction.png"
-                }
-            ]
+            "entries": []
         },
         {
             "id": "Waystones",

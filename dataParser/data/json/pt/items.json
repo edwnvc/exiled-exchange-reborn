@@ -526,8 +526,8 @@
                 },
                 {
                     "type": "Cinto de Placas",
-                    "text": "Braçadeira Infernal Cinto de Placas",
-                    "name": "Braçadeira Infernal",
+                    "text": "Dogma Fundido Cinto de Placas",
+                    "name": "Dogma Fundido",
                     "flags": {
                         "unique": true
                     }
@@ -590,8 +590,9 @@
                 },
                 {
                     "type": "Cinto de Couro Cru",
-                    "text": "Trança da Meia-noite Cinto de Couro Cru",
+                    "text": "Trança da Meia-noite Cinto de Couro Cru (Legado)",
                     "name": "Trança da Meia-noite",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -806,8 +807,9 @@
                 },
                 {
                     "type": "Cinto de Linho",
-                    "text": "Umbilicus Immortalis Cinto de Linho",
+                    "text": "Umbilicus Immortalis Cinto de Linho (Legado)",
                     "name": "Umbilicus Immortalis",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -937,10 +939,10 @@
                     "type": "Colete Requintado Runimor"
                 },
                 {
-                    "type": "Colete Blindado"
+                    "type": "Casaco Adornado"
                 },
                 {
-                    "type": "Colete Blindado Runimor"
+                    "type": "Casaco Adornado Runimor"
                 },
                 {
                     "type": "Colete de Couro Runiforjado"
@@ -1204,10 +1206,10 @@
                     "type": "Indumentária Mística Runiforjada"
                 },
                 {
-                    "type": "Indumentária de Placas"
+                    "type": "Indumentária do Erudito"
                 },
                 {
-                    "type": "Indumentária de Placas Runimor"
+                    "type": "Indumentária do Erudito Runimor"
                 },
                 {
                     "type": "Indumentária do Caos"
@@ -1216,10 +1218,10 @@
                     "type": "Indumentária do Caos Runimor"
                 },
                 {
-                    "type": "Traje Iluminado"
+                    "type": "Indumentária Arcana"
                 },
                 {
-                    "type": "Traje Iluminado Runimor"
+                    "type": "Indumentária Arcana Runimor"
                 },
                 {
                     "type": "Traje Esfarrapado Runiforjado"
@@ -1834,9 +1836,6 @@
                     "type": "Botas em Relevo Runimor"
                 },
                 {
-                    "type": "Botas de Bico de Aço"
-                },
-                {
                     "type": "Botas Cravejadas"
                 },
                 {
@@ -1847,9 +1846,6 @@
                 },
                 {
                     "type": "Botas de Cavalaria Runiforjadas"
-                },
-                {
-                    "type": "Botas de Bico de Aço Runiforjadas"
                 },
                 {
                     "type": "Botas de Escamas de Lagarto"
@@ -2965,10 +2961,10 @@
                     "type": "Capuz da Dissimulação Runimor"
                 },
                 {
-                    "type": "Gorro Blindado"
+                    "type": "Gorro Emplumado"
                 },
                 {
-                    "type": "Gorro Blindado Runimor"
+                    "type": "Gorro Emplumado Runimor"
                 },
                 {
                     "type": "Capuz Podre"
@@ -3005,6 +3001,9 @@
                 },
                 {
                     "type": "Capuz de Renda Runiforjado"
+                },
+                {
+                    "type": "Capuz de Renda Runimor"
                 },
                 {
                     "type": "Gorro Enfaixado"
@@ -4203,16 +4202,16 @@
                 },
                 {
                     "type": "Manoplas Polidas",
-                    "text": "Asas de Aerisvane Manoplas Polidas",
-                    "name": "Asas de Aerisvane",
+                    "text": "Promessa de Absolvição Manoplas Polidas",
+                    "name": "Promessa de Absolvição",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Manoplas Polidas Runimor",
-                    "text": "Asas de Aerisvane Manoplas Polidas Runimor",
-                    "name": "Asas de Aerisvane",
+                    "text": "Promessa de Absolvição Manoplas Polidas Runimor",
+                    "name": "Promessa de Absolvição",
                     "flags": {
                         "unique": true
                     }
@@ -4234,16 +4233,16 @@
                     }
                 },
                 {
-                    "type": "Gorro Blindado",
-                    "text": "Uivo do Alfa Gorro Blindado",
+                    "type": "Gorro Emplumado",
+                    "text": "Uivo do Alfa Gorro Emplumado",
                     "name": "Uivo do Alfa",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Gorro Blindado Runimor",
-                    "text": "Uivo do Alfa Gorro Blindado Runimor",
+                    "type": "Gorro Emplumado Runimor",
+                    "text": "Uivo do Alfa Gorro Emplumado Runimor",
                     "name": "Uivo do Alfa",
                     "flags": {
                         "unique": true
@@ -4427,16 +4426,18 @@
                 },
                 {
                     "type": "Sapatos de Veludo",
-                    "text": "Mordinseto Sapatos de Veludo",
+                    "text": "Mordinseto Sapatos de Veludo (Legado)",
                     "name": "Mordinseto",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Sapatos de Veludo Runimor",
-                    "text": "Mordinseto Sapatos de Veludo Runimor",
+                    "text": "Mordinseto Sapatos de Veludo Runimor (Legado)",
                     "name": "Mordinseto",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -5724,16 +5725,16 @@
                 },
                 {
                     "type": "Elmo Grande Enferrujado",
-                    "text": "Chifres de Bynden Elmo Grande Enferrujado",
-                    "name": "Chifres de Bynden",
+                    "text": "Chifres de Brynden Elmo Grande Enferrujado",
+                    "name": "Chifres de Brynden",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Elmo Grande Enferrujado Runimor",
-                    "text": "Chifres de Bynden Elmo Grande Enferrujado Runimor",
-                    "name": "Chifres de Bynden",
+                    "text": "Chifres de Brynden Elmo Grande Enferrujado Runimor",
+                    "name": "Chifres de Brynden",
                     "flags": {
                         "unique": true
                     }
@@ -5763,16 +5764,16 @@
                     }
                 },
                 {
-                    "type": "Colete Blindado",
-                    "text": "Ira de Hyrri Colete Blindado",
+                    "type": "Casaco Adornado",
+                    "text": "Ira de Hyrri Casaco Adornado",
                     "name": "Ira de Hyrri",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Colete Blindado Runimor",
-                    "text": "Ira de Hyrri Colete Blindado Runimor",
+                    "type": "Casaco Adornado Runimor",
+                    "text": "Ira de Hyrri Casaco Adornado Runimor",
                     "name": "Ira de Hyrri",
                     "flags": {
                         "unique": true
@@ -5844,16 +5845,18 @@
                 },
                 {
                     "type": "Armadura do Vagabundo",
-                    "text": "Punho de Ferro Armadura do Vagabundo",
+                    "text": "Punho de Ferro Armadura do Vagabundo (Legado)",
                     "name": "Punho de Ferro",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Armadura do Vagabundo Runimor",
-                    "text": "Punho de Ferro Armadura do Vagabundo Runimor",
+                    "text": "Punho de Ferro Armadura do Vagabundo Runimor (Legado)",
                     "name": "Punho de Ferro",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -5940,32 +5943,34 @@
                 },
                 {
                     "type": "Ataduras de Linho",
-                    "text": "Desgosto Ataduras de Linho",
+                    "text": "Desgosto Ataduras de Linho (Legado)",
                     "name": "Desgosto",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Ataduras de Linho Runimor",
-                    "text": "Desgosto Ataduras de Linho Runimor",
+                    "text": "Desgosto Ataduras de Linho Runimor (Legado)",
                     "name": "Desgosto",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Placas Completas",
-                    "text": "Regiguarda Placas Completas",
-                    "name": "Regiguarda",
+                    "text": "O Vendaval Cortante Placas Completas",
+                    "name": "O Vendaval Cortante",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Placas Completas Runimor",
-                    "text": "Regiguarda Placas Completas Runimor",
-                    "name": "Regiguarda",
+                    "text": "O Vendaval Cortante Placas Completas Runimor",
+                    "name": "O Vendaval Cortante",
                     "flags": {
                         "unique": true
                     }
@@ -6348,16 +6353,16 @@
                 },
                 {
                     "type": "Luvas Rasgadas",
-                    "text": "Servo do Pintor Luvas Rasgadas",
-                    "name": "Servo do Pintor",
+                    "text": "Servas do Pintor Luvas Rasgadas",
+                    "name": "Servas do Pintor",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Luvas Rasgadas Runimor",
-                    "text": "Servo do Pintor Luvas Rasgadas Runimor",
-                    "name": "Servo do Pintor",
+                    "text": "Servas do Pintor Luvas Rasgadas Runimor",
+                    "name": "Servas do Pintor",
                     "flags": {
                         "unique": true
                     }
@@ -6427,17 +6432,18 @@
                     }
                 },
                 {
-                    "type": "Armadura do Explorador",
-                    "text": "Pragmatismo Armadura do Explorador",
+                    "type": "Armadura do Explorador Runimor",
+                    "text": "Pragmatismo Armadura do Explorador Runimor",
                     "name": "Pragmatismo",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Armadura do Explorador Runimor",
-                    "text": "Pragmatismo Armadura do Explorador Runimor",
+                    "type": "Armadura do Explorador",
+                    "text": "Pragmatismo Armadura do Explorador (Legado)",
                     "name": "Pragmatismo",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -6515,8 +6521,8 @@
                     }
                 },
                 {
-                    "type": "Capuz de Renda Runiforjado",
-                    "text": "Dor Radiante Capuz de Renda Runiforjado",
+                    "type": "Capuz de Renda Runimor",
+                    "text": "Dor Radiante Capuz de Renda Runimor",
                     "name": "Dor Radiante",
                     "flags": {
                         "unique": true
@@ -6755,16 +6761,16 @@
                     }
                 },
                 {
-                    "type": "Traje Iluminado",
-                    "text": "Vestes da Veneração Traje Iluminado",
+                    "type": "Indumentária Arcana",
+                    "text": "Vestes da Veneração Indumentária Arcana",
                     "name": "Vestes da Veneração",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Traje Iluminado Runimor",
-                    "text": "Vestes da Veneração Traje Iluminado Runimor",
+                    "type": "Indumentária Arcana Runimor",
+                    "text": "Vestes da Veneração Indumentária Arcana Runimor",
                     "name": "Vestes da Veneração",
                     "flags": {
                         "unique": true
@@ -7092,16 +7098,16 @@
                 },
                 {
                     "type": "Jaqueta do Caminhante",
-                    "text": "A Miragem Dançante Jaqueta do Caminhante",
-                    "name": "A Miragem Dançante",
+                    "text": "Voto de Naoma Jaqueta do Caminhante",
+                    "name": "Voto de Naoma",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Jaqueta do Caminhante Runimor",
-                    "text": "A Miragem Dançante Jaqueta do Caminhante Runimor",
-                    "name": "A Miragem Dançante",
+                    "text": "Voto de Naoma Jaqueta do Caminhante Runimor",
+                    "name": "Voto de Naoma",
                     "flags": {
                         "unique": true
                     }
@@ -7452,8 +7458,8 @@
                     }
                 },
                 {
-                    "type": "Botas de Bico de Aço",
-                    "text": "Trovejador Botas de Bico de Aço",
+                    "type": "Botas Cravejadas",
+                    "text": "Trovejador Botas Cravejadas",
                     "name": "Trovejador",
                     "flags": {
                         "unique": true
@@ -7461,16 +7467,16 @@
                 },
                 {
                     "type": "Couraça Maraketh",
-                    "text": "Catafrato de Titã Podre Couraça Maraketh",
-                    "name": "Catafrato de Titã Podre",
+                    "text": "Catafrato de Podridão Titânica Couraça Maraketh",
+                    "name": "Catafrato de Podridão Titânica",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Couraça Maraketh Runimor",
-                    "text": "Catafrato de Titã Podre Couraça Maraketh Runimor",
-                    "name": "Catafrato de Titã Podre",
+                    "text": "Catafrato de Podridão Titânica Couraça Maraketh Runimor",
+                    "name": "Catafrato de Podridão Titânica",
                     "flags": {
                         "unique": true
                     }
@@ -7572,16 +7578,16 @@
                     }
                 },
                 {
-                    "type": "Indumentária de Placas",
-                    "text": "Vis Mortis Indumentária de Placas",
+                    "type": "Indumentária do Erudito",
+                    "text": "Vis Mortis Indumentária do Erudito",
                     "name": "Vis Mortis",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Indumentária de Placas Runimor",
-                    "text": "Vis Mortis Indumentária de Placas Runimor",
+                    "type": "Indumentária do Erudito Runimor",
+                    "text": "Vis Mortis Indumentária do Erudito Runimor",
                     "name": "Vis Mortis",
                     "flags": {
                         "unique": true
@@ -7790,16 +7796,18 @@
                 },
                 {
                     "type": "Jaqueta do Escalpador",
-                    "text": "Serape de Zerphi Jaqueta do Escalpador",
+                    "text": "Serape de Zerphi Jaqueta do Escalpador (Legado)",
                     "name": "Serape de Zerphi",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
                     "type": "Jaqueta do Escalpador Runimor",
-                    "text": "Serape de Zerphi Jaqueta do Escalpador Runimor",
+                    "text": "Serape de Zerphi Jaqueta do Escalpador Runimor (Legado)",
                     "name": "Serape de Zerphi",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -8996,7 +9004,7 @@
                     "type": "Runa da Caçada"
                 },
                 {
-                    "type": "Runa das Acrobacias"
+                    "type": "Runa da Libertação"
                 },
                 {
                     "type": "Runa da Culminação"
@@ -9128,7 +9136,7 @@
                     "type": "Legado de Calçamento de Erian"
                 },
                 {
-                    "type": "Legado de Um Inimigo à Altura"
+                    "type": "Legado de Olhos do Pai das Runas"
                 },
                 {
                     "type": "Legado de Apogeu Ezomyta"
@@ -9146,7 +9154,7 @@
                     "type": "Legado de Caçada ao Javali"
                 },
                 {
-                    "type": "Legado de Chifres de Bynden"
+                    "type": "Legado de Chifres de Brynden"
                 },
                 {
                     "type": "Legado de Hino de Hrimnor"
@@ -10037,7 +10045,7 @@
                     "type": "Zona Congelante"
                 },
                 {
-                    "type": "Fragmentos Galvânicos"
+                    "type": "Estilhaços Eletrosivos"
                 },
                 {
                     "type": "Flecha Gasosa"
@@ -10109,7 +10117,7 @@
                     "type": "Mantra de Destruição"
                 },
                 {
-                    "type": "Arqueiro Miragem"
+                    "type": "Miragem Projetada"
                 },
                 {
                     "type": "Explosão Vulcânica"
@@ -10175,7 +10183,7 @@
                     "type": "Parede de Escudos"
                 },
                 {
-                    "type": "Munições Eletrosivas"
+                    "type": "Munições Galvânicas"
                 },
                 {
                     "type": "Flecha de Corrente Elétrica"
@@ -10820,13 +10828,13 @@
                     "type": "Bote"
                 },
                 {
-                    "type": "Aceleração de Projétil I"
+                    "type": "Aceleração de Projétil"
                 },
                 {
-                    "type": "Aceleração de Projétil III"
+                    "type": "Balística"
                 },
                 {
-                    "type": "Aceleração de Projétil II"
+                    "type": "Forma Etérea"
                 },
                 {
                     "type": "Tremor Secundário I"
@@ -10841,7 +10849,7 @@
                     "type": "Carrilhão de Ailith"
                 },
                 {
-                    "type": "Emboscada"
+                    "type": "Encontrar Fraqueza"
                 },
                 {
                     "type": "Fúria Arcana"
@@ -10850,7 +10858,7 @@
                     "type": "Conjuração Rápida I"
                 },
                 {
-                    "type": "Conjuração Rápida III"
+                    "type": "Conjuração Rápida Variável"
                 },
                 {
                     "type": "Conjuração Rápida II"
@@ -10877,10 +10885,10 @@
                     "type": "Crítico Fulgente"
                 },
                 {
-                    "type": "Cegueira I"
+                    "type": "Ataque-surpresa"
                 },
                 {
-                    "type": "Cegueira II"
+                    "type": "Potência Ofuscante"
                 },
                 {
                     "type": "Sede de Sangue"
@@ -10889,7 +10897,7 @@
                     "type": "Empurrão"
                 },
                 {
-                    "type": "Recompensa I"
+                    "type": "Recompensa"
                 },
                 {
                     "type": "Recompensa II"
@@ -10904,7 +10912,7 @@
                     "type": "Brutalidade I"
                 },
                 {
-                    "type": "Brutalidade III"
+                    "type": "Brutalidade Pura"
                 },
                 {
                     "type": "Brutalidade II"
@@ -10973,7 +10981,7 @@
                     "type": "Domínio de Frio"
                 },
                 {
-                    "type": "Penetração de Frio"
+                    "type": "Penetração Elemental"
                 },
                 {
                     "type": "Finalizador de Combo I"
@@ -11015,7 +11023,7 @@
                     "type": "Clamor Corruptivo II"
                 },
                 {
-                    "type": "Condutividade Elétrica"
+                    "type": "Condutividade Elétrica I"
                 },
                 {
                     "type": "Condutividade Elétrica II"
@@ -11027,7 +11035,7 @@
                     "type": "Crescente I"
                 },
                 {
-                    "type": "Crescente III"
+                    "type": "Crescimento Ancestral"
                 },
                 {
                     "type": "Crescente II"
@@ -11045,10 +11053,10 @@
                     "type": "Veneno Mortal II"
                 },
                 {
-                    "type": "Desaceleração de Projétil I"
+                    "type": "Projéteis Pesados I"
                 },
                 {
-                    "type": "Desaceleração de Projétil II"
+                    "type": "Projéteis Pesados II"
                 },
                 {
                     "type": "Cortes Profundos I"
@@ -11096,10 +11104,10 @@
                     "type": "Foco Elemental"
                 },
                 {
-                    "type": "Centelhas Fortalecidas I"
+                    "type": "Centelhas Carregadas"
                 },
                 {
-                    "type": "Centelhas Fortalecidas II"
+                    "type": "Centelhas Polares"
                 },
                 {
                     "type": "Potência Lenta"
@@ -11132,7 +11140,7 @@
                     "type": "Chama Eterna I"
                 },
                 {
-                    "type": "Chama Eterna III"
+                    "type": "Inferno"
                 },
                 {
                     "type": "Chama Eterna II"
@@ -11156,16 +11164,16 @@
                     "type": "Explorar Fraqueza"
                 },
                 {
-                    "type": "Crescimento Rápido"
+                    "type": "Crescimento Acelerado"
                 },
                 {
-                    "type": "Crescimento Acelerado II"
+                    "type": "Crescimento Maligno"
                 },
                 {
                     "type": "Grito Revelador"
                 },
                 {
-                    "type": "Lenha na Fogueira"
+                    "type": "Lenha na Fogueira I"
                 },
                 {
                     "type": "Lenha na Fogueira II"
@@ -11193,9 +11201,6 @@
                 },
                 {
                     "type": "Domínio de Fogo"
-                },
-                {
-                    "type": "Penetração de Fogo I"
                 },
                 {
                     "type": "Penetração de Fogo II"
@@ -11288,10 +11293,10 @@
                     "type": "Destruição Iminente"
                 },
                 {
-                    "type": "Crítico Inexorável I"
+                    "type": "Crítico Inexorável"
                 },
                 {
-                    "type": "Crítico Inexorável II"
+                    "type": "Crítico Inexorável Consagrado"
                 },
                 {
                     "type": "Legião Infernal I"
@@ -11315,10 +11320,10 @@
                     "type": "Eficiência II"
                 },
                 {
-                    "type": "Chão de Estacas I"
+                    "type": "Chão de Estacas"
                 },
                 {
-                    "type": "Chão de Estacas II"
+                    "type": "Chão Tectônico"
                 },
                 {
                     "type": "Sangramento I"
@@ -11363,9 +11368,6 @@
                     "type": "Domínio Elétrico"
                 },
                 {
-                    "type": "Penetração Elétrica"
-                },
-                {
                     "type": "Confinamento"
                 },
                 {
@@ -11390,7 +11392,7 @@
                     "type": "Sinalizador de Mana"
                 },
                 {
-                    "type": "Marca do Sifão"
+                    "type": "Marca do Sifão I"
                 },
                 {
                     "type": "Marca do Sifão II"
@@ -11399,7 +11401,7 @@
                     "type": "Ataques Rápidos I"
                 },
                 {
-                    "type": "Ataques Rápidos III"
+                    "type": "Ataques Rápidos Frenéticos"
                 },
                 {
                     "type": "Ataques Rápidos II"
@@ -11432,10 +11434,10 @@
                     "type": "Sobrecarga Neural"
                 },
                 {
-                    "type": "Projéteis de Nova I"
+                    "type": "Projéteis de Nova"
                 },
                 {
-                    "type": "Projéteis de Nova II"
+                    "type": "Nova Explosiva"
                 },
                 {
                     "type": "Juramento de Oisín"
@@ -11453,13 +11455,13 @@
                     "type": "Excesso II"
                 },
                 {
-                    "type": "Sobrecarga"
+                    "type": "Superamplificação"
                 },
                 {
                     "type": "Atordoamento I"
                 },
                 {
-                    "type": "Atordoamento III"
+                    "type": "Atordoamento Implacável"
                 },
                 {
                     "type": "Atordoamento II"
@@ -11486,7 +11488,7 @@
                     "type": "Perfuração II"
                 },
                 {
-                    "type": "Aprisionamento I"
+                    "type": "Aprisionamento"
                 },
                 {
                     "type": "Crítico Cirúrgico"
@@ -11498,7 +11500,7 @@
                     "type": "Aprisionamento II"
                 },
                 {
-                    "type": "Magia Realista I"
+                    "type": "Magia Realista"
                 },
                 {
                     "type": "Magia Realista II"
@@ -11514,9 +11516,6 @@
                 },
                 {
                     "type": "Armamento Elemental I"
-                },
-                {
-                    "type": "Armamento Elemental III"
                 },
                 {
                     "type": "Armamento Elemental II"
@@ -11594,9 +11593,6 @@
                     "type": "Eco Mágico"
                 },
                 {
-                    "type": "Quebrar Armadura I"
-                },
-                {
                     "type": "Quebrar Armadura III"
                 },
                 {
@@ -11606,7 +11602,7 @@
                     "type": "Supercrítico"
                 },
                 {
-                    "type": "Emoção da Matança"
+                    "type": "Emoção da Matança I"
                 },
                 {
                     "type": "Emoção da Matança II"
@@ -11702,7 +11698,7 @@
                     "type": "Dízimo de Amanamu"
                 },
                 {
-                    "type": "Ambrosia"
+                    "type": "Ambrosia I"
                 },
                 {
                     "type": "Ambrosia II"
@@ -11714,7 +11710,7 @@
                     "type": "Medalha de Arjun"
                 },
                 {
-                    "type": "Preservar Munição III"
+                    "type": "Preservação de Munição Calculada"
                 },
                 {
                     "type": "Preservar Munição II"
@@ -11783,13 +11779,13 @@
                     "type": "Ordem I"
                 },
                 {
-                    "type": "Ordem III"
+                    "type": "Vontade do Mestre"
                 },
                 {
                     "type": "Ordem II"
                 },
                 {
-                    "type": "Ataque Surpresa"
+                    "type": "Ataque Repentino"
                 },
                 {
                     "type": "Aleijar"
@@ -11987,7 +11983,7 @@
                     "type": "Cano Duplo II"
                 },
                 {
-                    "type": "Durabilidade"
+                    "type": "Durabilidade I"
                 },
                 {
                     "type": "Amargura"
@@ -12041,7 +12037,7 @@
                     "type": "Primeiro Golpe"
                 },
                 {
-                    "type": "Furachama"
+                    "type": "Ambição de Inocência"
                 },
                 {
                     "type": "Fluxo"
@@ -12056,13 +12052,13 @@
                     "type": "Maldição Concentrada"
                 },
                 {
-                    "type": "Bifurcagelo"
+                    "type": "Lamento de Pecado"
                 },
                 {
-                    "type": "Pente Novo I"
+                    "type": "Pente Novo"
                 },
                 {
-                    "type": "Pente Novo II"
+                    "type": "Pente Rápido"
                 },
                 {
                     "type": "Rancor Congelado"
@@ -12134,7 +12130,7 @@
                     "type": "Incisão"
                 },
                 {
-                    "type": "Inibidor"
+                    "type": "Inibidor de Cargas"
                 },
                 {
                     "type": "Avivamento"
@@ -12143,13 +12139,13 @@
                     "type": "Agonia Intensa"
                 },
                 {
-                    "type": "Potência dos Vestígios I"
+                    "type": "Potência dos Vestígios"
                 },
                 {
                     "type": "Potência dos Vestígios III"
                 },
                 {
-                    "type": "Potência dos Vestígios II"
+                    "type": "Ressonância Vestigial"
                 },
                 {
                     "type": "Totens Reforçados I"
@@ -12179,7 +12175,7 @@
                     "type": "Trunfo"
                 },
                 {
-                    "type": "Relâmpago Vivo"
+                    "type": "Relâmpago Vivo I"
                 },
                 {
                     "type": "Relâmpago Vivo II"
@@ -12257,10 +12253,10 @@
                     "type": "Combo Ensaiado"
                 },
                 {
-                    "type": "Profanação I"
+                    "type": "Profanidade"
                 },
                 {
-                    "type": "Profanação II"
+                    "type": "Profanidade Generalizada"
                 },
                 {
                     "type": "Protótipo Dezessete"
@@ -12308,7 +12304,7 @@
                     "type": "Refração I"
                 },
                 {
-                    "type": "Refração III"
+                    "type": "Subjugação"
                 },
                 {
                     "type": "Refração II"
@@ -12386,7 +12382,7 @@
                     "type": "Eletromagnetismo"
                 },
                 {
-                    "type": "Marcar para Morrer"
+                    "type": "Marcar para Morrer I"
                 },
                 {
                     "type": "Marcar para Morrer II"
@@ -12455,7 +12451,7 @@
                     "type": "Aflição Rápida I"
                 },
                 {
-                    "type": "Aflição Rápida III"
+                    "type": "Aflição Aguda"
                 },
                 {
                     "type": "Aflição Rápida II"
@@ -12539,10 +12535,10 @@
                     "type": "Inabalável"
                 },
                 {
-                    "type": "Turbulência I"
+                    "type": "Turbulência"
                 },
                 {
-                    "type": "Turbulência II"
+                    "type": "Turbulência Sísmica"
                 },
                 {
                     "type": "Ressurgência I"
@@ -12984,8 +12980,8 @@
                 },
                 {
                     "type": "Tábua Irradiada",
-                    "text": "O Grande Projeto Tábua Irradiada",
-                    "name": "O Grande Projeto",
+                    "text": "O Projeto Grandioso Tábua Irradiada",
+                    "name": "O Projeto Grandioso",
                     "flags": {
                         "unique": true
                     }
@@ -13024,13 +13020,13 @@
                     "type": "Punhal de Vidro"
                 },
                 {
-                    "type": "Faca Kris"
+                    "type": "Kris Fantasma"
                 },
                 {
                     "type": "Adaga de Aparamento"
                 },
                 {
-                    "type": "Dirk Arcano"
+                    "type": "Dirk Carregada"
                 },
                 {
                     "type": "Cinquedea"
@@ -13252,7 +13248,7 @@
                     "type": "Lança Akoyana"
                 },
                 {
-                    "type": "Lança-espada"
+                    "type": "Lança Laminada"
                 },
                 {
                     "type": "Lança de Impacto"
@@ -13357,19 +13353,19 @@
                     "type": "Espada Curta Rúnica"
                 },
                 {
-                    "type": "Messer"
+                    "type": "Cópis"
                 },
                 {
                     "type": "Espada de Comandante"
                 },
                 {
-                    "type": "Lâmina Sombria"
+                    "type": "Alfanje"
                 },
                 {
                     "type": "Espada Larga"
                 },
                 {
-                    "type": "Lâmina Vampírica"
+                    "type": "Lâmina do Santuário"
                 },
                 {
                     "type": "Cimitarra"
@@ -13381,7 +13377,7 @@
                     "type": "Espada-falce"
                 },
                 {
-                    "type": "Alfanje"
+                    "type": "Lâmina de Massacre"
                 },
                 {
                     "type": "Lâmina Preciosa"
@@ -13573,6 +13569,9 @@
                     "type": "Besta Díade"
                 },
                 {
+                    "type": "Besta Dupla"
+                },
+                {
                     "type": "Besta Gêmea"
                 },
                 {
@@ -13624,7 +13623,7 @@
                     "type": "Bastão dos Sonhos"
                 },
                 {
-                    "type": "Bastão da Serpe"
+                    "type": "Bastão Eônico"
                 },
                 {
                     "type": "Bastão Longo"
@@ -13993,40 +13992,40 @@
                     "type": "Espada Longa Corroída"
                 },
                 {
-                    "type": "Lâmina Grande Antiga"
+                    "type": "Espada do Caudilho"
                 },
                 {
-                    "type": "Lâmina Grande Flangeada"
+                    "type": "Espadão"
                 },
                 {
-                    "type": "Espada Longa Paramentada"
+                    "type": "Espada Longa do Crepúsculo"
                 },
                 {
-                    "type": "Espada Grande Ultra"
+                    "type": "Montante"
                 },
                 {
-                    "type": "Espada Grande de Ferro"
+                    "type": "Espada Bastarda"
                 },
                 {
-                    "type": "Claymore Abençoada"
+                    "type": "Espada Longa Vampírica"
                 },
                 {
-                    "type": "Espada Grande Larga"
+                    "type": "Espada Longa Ondulada"
                 },
                 {
-                    "type": "Espada Grande Ondulada"
+                    "type": "Espada Ritualística"
                 },
                 {
-                    "type": "Espada Longa Arqueada"
+                    "type": "Lâmina Arqueada"
                 },
                 {
-                    "type": "Espada Grande de Pedra"
+                    "type": "Espada Longa Ornamentada"
                 },
                 {
-                    "type": "Espada Grande Obsidiana"
+                    "type": "Lâmina Serrilhada"
                 },
                 {
-                    "type": "Espada Grande Afiada"
+                    "type": "Espada Longa de Combate"
                 },
                 {
                     "type": "Varinha de Drenagem",
@@ -14173,8 +14172,8 @@
                     }
                 },
                 {
-                    "type": "Bastão da Serpe",
-                    "text": "Horizonte Colapsado Bastão da Serpe",
+                    "type": "Bastão Eônico",
+                    "text": "Horizonte Colapsado Bastão Eônico",
                     "name": "Horizonte Colapsado",
                     "flags": {
                         "unique": true
@@ -14446,72 +14445,8 @@
                     }
                 },
                 {
-                    "type": "Faca da Bruxa Velha",
-                    "text": "INCOMPLETO Faca da Bruxa Velha",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
                     "type": "Espada Curta Carbonizada",
                     "text": "INCOMPLETO Espada Curta Carbonizada",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Machadinha Cega",
-                    "text": "INCOMPLETO Machadinha Cega",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Machado com Gancho",
-                    "text": "INCOMPLETO Machado com Gancho",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Machado Grande Rompedor",
-                    "text": "INCOMPLETO Machado Grande Rompedor",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Espada Longa Corroída",
-                    "text": "INCOMPLETO Espada Longa Corroída",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Mangual Estilhaçado",
-                    "text": "INCOMPLETO Mangual Estilhaçado",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Espada Grande de Ferro",
-                    "text": "INCOMPLETO Espada Grande de Ferro",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Espada Larga",
-                    "text": "INCOMPLETO Espada Larga",
                     "name": "INCOMPLETO",
                     "flags": {
                         "unique": true
@@ -14526,32 +14461,8 @@
                     }
                 },
                 {
-                    "type": "Machado Grande do Carrasco",
-                    "text": "INCOMPLETO Machado Grande do Carrasco",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Machado Grande Arqueado",
-                    "text": "INCOMPLETO Machado Grande Arqueado",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Mangual Sagrado",
-                    "text": "INCOMPLETO Mangual Sagrado",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Machado Barbado",
-                    "text": "INCOMPLETO Machado Barbado",
+                    "type": "Machadinha Cega",
+                    "text": "INCOMPLETO Machadinha Cega",
                     "name": "INCOMPLETO",
                     "flags": {
                         "unique": true
@@ -14566,16 +14477,8 @@
                     }
                 },
                 {
-                    "type": "Espada Grande Larga",
-                    "text": "INCOMPLETO Espada Grande Larga",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Adaga Simples",
-                    "text": "INCOMPLETO Adaga Simples",
+                    "type": "Espada Longa Ondulada",
+                    "text": "INCOMPLETO Espada Longa Ondulada",
                     "name": "INCOMPLETO",
                     "flags": {
                         "unique": true
@@ -14590,8 +14493,72 @@
                     }
                 },
                 {
-                    "type": "Espada Grande Ondulada",
-                    "text": "INCOMPLETO Espada Grande Ondulada",
+                    "type": "Machado com Gancho",
+                    "text": "INCOMPLETO Machado com Gancho",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Espada Longa Corroída",
+                    "text": "INCOMPLETO Espada Longa Corroída",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Espada Ritualística",
+                    "text": "INCOMPLETO Espada Ritualística",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Adaga Simples",
+                    "text": "INCOMPLETO Adaga Simples",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Espada Larga",
+                    "text": "INCOMPLETO Espada Larga",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Espada Bastarda",
+                    "text": "INCOMPLETO Espada Bastarda",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Mangual Estilhaçado",
+                    "text": "INCOMPLETO Mangual Estilhaçado",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Machado Barbado",
+                    "text": "INCOMPLETO Machado Barbado",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Machado Grande Arqueado",
+                    "text": "INCOMPLETO Machado Grande Arqueado",
                     "name": "INCOMPLETO",
                     "flags": {
                         "unique": true
@@ -14600,6 +14567,30 @@
                 {
                     "type": "Adaga da Lua",
                     "text": "INCOMPLETO Adaga da Lua",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Mangual Sagrado",
+                    "text": "INCOMPLETO Mangual Sagrado",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Machado Grande Rompedor",
+                    "text": "INCOMPLETO Machado Grande Rompedor",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Machado Grande do Carrasco",
+                    "text": "INCOMPLETO Machado Grande do Carrasco",
                     "name": "INCOMPLETO",
                     "flags": {
                         "unique": true
@@ -14622,8 +14613,8 @@
                     }
                 },
                 {
-                    "type": "Claymore Abençoada",
-                    "text": "INCOMPLETO Claymore Abençoada",
+                    "type": "Espada Longa Vampírica",
+                    "text": "INCOMPLETO Espada Longa Vampírica",
                     "name": "INCOMPLETO",
                     "flags": {
                         "unique": true
@@ -14646,8 +14637,8 @@
                     }
                 },
                 {
-                    "type": "Lâmina Vampírica",
-                    "text": "INCOMPLETO Lâmina Vampírica",
+                    "type": "Lâmina do Santuário",
+                    "text": "INCOMPLETO Lâmina do Santuário",
                     "name": "INCOMPLETO",
                     "flags": {
                         "unique": true
@@ -14665,6 +14656,15 @@
                     "type": "Cutelo Alongado",
                     "text": "INCOMPLETO Cutelo Alongado",
                     "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Faca da Bruxa Velha",
+                    "text": "INCOMPLETO Faca da Bruxa Velha (Legado)",
+                    "name": "INCOMPLETO",
+                    "disc": "legacy",
                     "flags": {
                         "unique": true
                     }
@@ -14895,16 +14895,16 @@
                     }
                 },
                 {
-                    "type": "Besta Tensionada Runiforjada",
-                    "text": "Raptor da Muralha Besta Tensionada Runiforjada",
+                    "type": "Besta Tensionada Runimor",
+                    "text": "Raptor da Muralha Besta Tensionada Runimor",
                     "name": "Raptor da Muralha",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Besta Tensionada Runimor",
-                    "text": "Raptor da Muralha Besta Tensionada Runimor",
+                    "type": "Besta Tensionada Runiforjada",
+                    "text": "Raptor da Muralha Besta Tensionada Runiforjada",
                     "name": "Raptor da Muralha",
                     "flags": {
                         "unique": true

@@ -290,12 +290,12 @@
                 },
                 {
                     "id": "explicit.stat_1027889455",
-                    "text": "Les Sorts non Canalisés ont #% d'Augmentation de Dégâts tous les 100 de Vie maximale",
+                    "text": "Les Aptitudes non Canalisées ont #% d'Augmentation des Dégâts des Sorts tous les 100 de Vie maximale",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1028592286",
-                    "text": "#% de chances de Ricocher une fois supplémentaire",
+                    "text": "Projectile Attacks have #% chance to Chain",
                     "type": "explicit"
                 },
                 {
@@ -380,7 +380,7 @@
                 },
                 {
                     "id": "explicit.stat_1058934731",
-                    "text": "Les Aptitudes de Créatures temporaires ont # de Limite de nombre de Créatures invoquées",
+                    "text": "Les Aptitudes de Créatures temporaires ont # à leur Limite de Créatures invoquées",
                     "type": "explicit"
                 },
                 {
@@ -429,11 +429,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1078309513",
-                    "text": "Les Sorts Évoqués ont #% d'Augmentation de Dégâts",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1078455967",
                     "text": "# au Niveau de toutes les Gemmes d'Aptitude de Froid",
                     "type": "explicit"
@@ -445,12 +440,12 @@
                 },
                 {
                     "id": "explicit.stat_1083387327",
-                    "text": "#% d'Augmentation de la Quantité de Journaux de bord d'Expédition cédés par les Monstres Runiques",
+                    "text": "#% d'Augmentation de la Quantité de Journaux de bord cédés par les Monstres Runiques",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1083387327",
-                    "text": "#% d'Augmentation de la Quantité de Journaux de bord d'Expédition cédés par les Monstres Runiques dans la Carte",
+                    "text": "#% d'Augmentation de la Quantité de Journaux de bord d'Expédition cédés par les Monstres runiques dans la Carte",
                     "type": "explicit"
                 },
                 {
@@ -665,7 +660,7 @@
                 },
                 {
                     "id": "explicit.stat_1157523820",
-                    "text": "Les Aptitudes de Fracas ont #% de chances de provoquer une Réplique supplémentaire",
+                    "text": "#% Surpassing chance for Slam Skills to cause an Aftershock",
                     "type": "explicit"
                 },
                 {
@@ -960,7 +955,7 @@
                 },
                 {
                     "id": "explicit.stat_1272938854",
-                    "text": "Votre score d'esquive est doublé si vous n'avez pas subis de dégâts instantanés récemment.",
+                    "text": "Votre Score d'Évasion est doublé si vous n'avez pas été Touché Récemment",
                     "type": "explicit"
                 },
                 {
@@ -1041,11 +1036,6 @@
                 {
                     "id": "explicit.stat_1303248024",
                     "text": "#% d'Augmentation de l'Amplitude des Altérations que vous infligez",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_1306791873",
-                    "text": "Vous perdez toutes vos Repousses fragiles lorsque vous êtes Touché",
                     "type": "explicit"
                 },
                 {
@@ -1215,12 +1205,12 @@
                 },
                 {
                     "id": "explicit.stat_1365232741",
-                    "text": "Les Grenades ont #% d'Augmentation de Durée",
+                    "text": "#% d'Augmentation de la Durée des Effets des Aptitudes pour les Aptitudes de Grenade",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1366840608",
-                    "text": "#% d'Augmentation de Charges",
+                    "text": "#% increased maximum Charges",
                     "type": "explicit"
                 },
                 {
@@ -1330,7 +1320,7 @@
                 },
                 {
                     "id": "explicit.stat_1412217137",
-                    "text": "#% d'Augmentation de la Récupération de Mana des Flacons",
+                    "text": "#% d'Augmentation de Taux de Récupération de Mana des Flacons",
                     "type": "explicit"
                 },
                 {
@@ -1436,11 +1426,6 @@
                 {
                     "id": "explicit.stat_145598447",
                     "text": "Sacrifice sans fin",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_1457411584",
-                    "text": "Toutes les 4 secondes, vous Récupérez 1 de Vie tous les # de Récupération de Vie par seconde découlant de la Régénération",
                     "type": "explicit"
                 },
                 {
@@ -1909,11 +1894,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1653682082",
-                    "text": "Les Talents Mineurs dans le Rayon octroient également Vous gagnez du Seuil d'Étourdissement équivalent à #% de votre Bouclier d'énergie maximal",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1658498488",
                     "text": "Le Sang corrompu ne peut vous être infligé",
                     "type": "explicit"
@@ -1999,11 +1979,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1695767482",
-                    "text": "Inflige Sang Corrompu pendant # seconde lorsque vous Bloquez, infligeant #% de votre Vie maximale sous forme de Dégâts Physiques par seconde",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1697191405",
                     "text": "Augmente l'efficacité de réserve des aptitudes de héraut de # %.",
                     "type": "explicit"
@@ -2030,7 +2005,7 @@
                 },
                 {
                     "id": "explicit.stat_170426423",
-                    "text": "Augmente les chances de coup critique des sorts non canalisés de # par tranche de 100 points de vie maximum.",
+                    "text": "Les Aptitudes non Canalisées ont #% d'Augmentation de Chances de Touche critique des Sorts tous les 100 de Vie maximale",
                     "type": "explicit"
                 },
                 {
@@ -2105,7 +2080,7 @@
                 },
                 {
                     "id": "explicit.stat_1740229525",
-                    "text": "Les Attaques avec cette arme ont #% de Pénétration de Résistance au froid",
+                    "text": "Les Touches avec cette Arme Pénètrent #% de la Résistance au froid",
                     "type": "explicit"
                 },
                 {
@@ -2130,7 +2105,7 @@
                 },
                 {
                     "id": "explicit.stat_1752419596",
-                    "text": "Vous gagnez un Score de Déviation équivalent à #% de votre Armure",
+                    "text": "Vous gagnez un montant de Score de Déviation équivalent à #% de votre Armure",
                     "type": "explicit"
                 },
                 {
@@ -2154,8 +2129,8 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1761741119",
-                    "text": "Les Étendards ont toujours le maximum de Vaillance",
+                    "id": "explicit.stat_175767143",
+                    "text": "Toutes les 4 secondes, vous Récupérez 4 de Vie tous les # de Récupération de Vie par seconde découlant de la Régénération",
                     "type": "explicit"
                 },
                 {
@@ -2260,7 +2235,7 @@
                 },
                 {
                     "id": "explicit.stat_1800303440",
-                    "text": "Les Talents éminents dans le Rayon octroient également #% de chances de Transpercer un Ennemi",
+                    "text": "Les Talents éminents dans le Rayon octroient également #% Surpassing chance to Pierce a target",
                     "type": "explicit"
                 },
                 {
@@ -2310,7 +2285,7 @@
                 },
                 {
                     "id": "explicit.stat_1823942939",
-                    "text": "# au nombre maximum de Totems Baliste Invoqués",
+                    "text": "# à la Limite de Totems Baliste",
                     "type": "explicit"
                 },
                 {
@@ -2489,11 +2464,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1896726125",
-                    "text": "# à la Vaillance maximale",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1898978455",
                     "text": "Les Monstres ont #% de Pénétration des Résistances élémentaires",
                     "type": "explicit"
@@ -2506,11 +2476,6 @@
                 {
                     "id": "explicit.stat_1910039112",
                     "text": "Toutes les 3 secondes pendant l'Effet, vous infligez aux Ennemis situés à 3 mètres ou moins #% du Mana dépensé pendant ces 3 secondes sous formes de Dégâts de Chaos",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_1910297038",
-                    "text": "La Flétrissure que vous infligez Augmente également les Dégâts de Feu subis",
                     "type": "explicit"
                 },
                 {
@@ -2649,6 +2614,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1993713050",
+                    "text": "Inflige #% des Dégâts Excédentaires aux Ennemis situés à 2 mètres ou moins de l'Ennemi Tué",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1993950627",
                     "text": "Les Épines ont # à # Dégâts de Feu",
                     "type": "explicit"
@@ -2686,11 +2656,6 @@
                 {
                     "id": "explicit.stat_2011656677",
                     "text": "#% d'Augmentation de la Durée du Poison",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2013356568",
-                    "text": "Les aptitudes d'attaques en mêlée augmentent le nombre maximum de totems invoqués de #.",
                     "type": "explicit"
                 },
                 {
@@ -2745,7 +2710,7 @@
                 },
                 {
                     "id": "explicit.stat_2045949233",
-                    "text": "Les Aptitudes de Fracas que vous utilisez vous-même ont #% de chances de provoquer une Réplique supplémentaire",
+                    "text": "#% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
                     "type": "explicit"
                 },
                 {
@@ -2771,11 +2736,6 @@
                 {
                     "id": "explicit.stat_2066964205",
                     "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation des Charges de Flacon gagnées",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2070837434",
-                    "text": "Les Aptitudes de Vent qui peuvent être renforcées par les Surfaces de Sol élémentaire peuvent être renforcées par plusieurs Surfaces de Sol élémentaire",
                     "type": "explicit"
                 },
                 {
@@ -3150,7 +3110,7 @@
                 },
                 {
                     "id": "explicit.stat_223138829",
-                    "text": "Tant que le bouclier est levé, inflige toutes les 0.25 seconde Exposition Élémentaire aux Ennemis situés à 3 mètres devant vous",
+                    "text": "Inflict Elemental Exposure to enemies 3 metres in front of you\nfor 4 seconds, every 0.25 seconds while Raised",
                     "type": "explicit"
                 },
                 {
@@ -3274,11 +3234,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2301852600",
-                    "text": "Inflige #% des Dégâts Excédentaires aux Ennemis situés à 2 mètres ou moins de l'Ennemi Tué",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2306002879",
                     "text": "#% d'Augmentation de la Rareté des Objets trouvés dans la Carte",
                     "type": "explicit"
@@ -3350,7 +3305,7 @@
                 },
                 {
                     "id": "explicit.stat_2321178454",
-                    "text": "#% de chances de Transpercer un Ennemi",
+                    "text": "#% Surpassing chance to Pierce a target",
                     "type": "explicit"
                 },
                 {
@@ -3495,7 +3450,7 @@
                 },
                 {
                     "id": "explicit.stat_2387539034",
-                    "text": "Les Attaques avec cette arme ont #% de Pénétration de Résistance à la foudre",
+                    "text": "Les Touches avec cette Arme Pénètrent #% de la Résistance à la foudre",
                     "type": "explicit"
                 },
                 {
@@ -3616,11 +3571,6 @@
                 {
                     "id": "explicit.stat_2422708892|11230",
                     "text": "Les Talents situés dans le Rayon de Cadence rituelle peuvent être Attribués sans être connectés à votre Arbre des Talents",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2422708892|14226",
-                    "text": "Les Talents situés dans le Rayon de Danse avec la Mort peuvent être Attribués sans être connectés à votre Arbre des Talents",
                     "type": "explicit"
                 },
                 {
@@ -3895,7 +3845,7 @@
                 },
                 {
                     "id": "explicit.stat_2463230181",
-                    "text": "#% de chances Cumulatives de tirer une Flèche supplémentaire",
+                    "text": "Les Attaques à l'Arc ont #% de chances Cumulatives de tirer un Projectile supplémentaire",
                     "type": "explicit"
                 },
                 {
@@ -3916,11 +3866,6 @@
                 {
                     "id": "explicit.stat_2469544361",
                     "text": "Rajoute #% des Dégâts de Froid sous forme de Dégâts de Feu tous les 1% d'Amplitude de Frigorification sur l'Ennemi",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2474424958",
-                    "text": "Les aptitudes de sort peuvent invoquer un maximum de # totems.",
                     "type": "explicit"
                 },
                 {
@@ -4190,7 +4135,7 @@
                 },
                 {
                     "id": "explicit.stat_2582079000",
-                    "text": "# Emplacement de Charme",
+                    "text": "A # Emplacement de Charme",
                     "type": "explicit"
                 },
                 {
@@ -4854,13 +4799,13 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2833226514",
-                    "text": "# de Force requise",
+                    "id": "explicit.stat_2830644599",
+                    "text": "#% d'Augmentation du Seuil de Coup de grâce",
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2836928993",
-                    "text": "Les Ennemis en votre Présence sont considérés comme ayant une Puissance doublée",
+                    "id": "explicit.stat_2833226514",
+                    "text": "# de Force requise",
                     "type": "explicit"
                 },
                 {
@@ -4990,7 +4935,7 @@
                 },
                 {
                     "id": "explicit.stat_2888350852",
-                    "text": "Rajoutez #% de vos Dégâts sous forme de Dégâts de Froid tant qu'il vous manque de la Sauvegarde runique",
+                    "text": "Vous Rajoutez #% de vos Dégâts sous forme de Dégâts de Froid tant qu'il vous manque de la Sauvegarde runique",
                     "type": "explicit"
                 },
                 {
@@ -5030,7 +4975,7 @@
                 },
                 {
                     "id": "explicit.stat_289086688",
-                    "text": "Brise # d'Armure au Toucher",
+                    "text": "Breaks # Armour on Hit",
                     "type": "explicit"
                 },
                 {
@@ -5189,13 +5134,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2940260479",
+                    "text": "Les Aptitudes de Fracas que vous utilisez vous-même provoquent une Réplique supplémentaire",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2942439603",
                     "text": "Les Aptitudes ont #% de chances de ne pas consommer de Charges tout en bénéficiant de l'effet de la consommation",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2942704390",
-                    "text": "Les Aptitudes ont +# de Limite",
+                    "text": "Les Aptitudes ont +# à leur Limite",
                     "type": "explicit"
                 },
                 {
@@ -5270,7 +5220,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|10500",
-                    "text": "Attribue Blocages hébétants",
+                    "text": "Attribue Tour imposante",
                     "type": "explicit"
                 },
                 {
@@ -5434,11 +5384,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|13407",
-                    "text": "Attribue Briser le cœur",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|13457",
                     "text": "Attribue Danse de l'ombre",
                     "type": "explicit"
@@ -5485,17 +5430,12 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|13724",
-                    "text": "Attribue Force mortelle",
+                    "text": "Attribue À pas feutrés",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2954116742|13738",
                     "text": "Attribue Rapide comme l'éclair",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|13823",
-                    "text": "Attribue Contrôle de la magie",
                     "type": "explicit"
                 },
                 {
@@ -5516,11 +5456,6 @@
                 {
                     "id": "explicit.stat_2954116742|1420",
                     "text": "Attribue Balayage vertigineux",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|14211",
-                    "text": "Attribue Engins déchiqueteurs",
                     "type": "explicit"
                 },
                 {
@@ -5550,7 +5485,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|14383",
-                    "text": "Attribue Suffusion",
+                    "text": "Attribue Alimenter la lutte",
                     "type": "explicit"
                 },
                 {
@@ -5704,11 +5639,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|16816",
-                    "text": "Attribue Tir précis",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|16940",
                     "text": "Attribue Nature arcanique",
                     "type": "explicit"
@@ -5765,7 +5695,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|17600",
-                    "text": "Attribue Allié apaisant",
+                    "text": "Attribue Frères d'armes",
                     "type": "explicit"
                 },
                 {
@@ -5780,7 +5710,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|17725",
-                    "text": "Attribue Précision liée",
+                    "text": "Attribue Crocs glacials",
                     "type": "explicit"
                 },
                 {
@@ -5835,12 +5765,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|18419",
-                    "text": "Attribue Raccommodage ancestral",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|18485",
-                    "text": "Attribue Lien instable",
+                    "text": "Attribue Culture de Tawhoa",
                     "type": "explicit"
                 },
                 {
@@ -5885,7 +5810,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|19249",
-                    "text": "Attribue Ancêtres solidaires",
+                    "text": "Attribue Tempête de Valako",
                     "type": "explicit"
                 },
                 {
@@ -5985,7 +5910,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|20677",
-                    "text": "Attribue Vues sur la jugulaire",
+                    "text": "Attribue Serment de la Confrérie",
                     "type": "explicit"
                 },
                 {
@@ -6085,7 +6010,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|22817",
-                    "text": "Attribue Rupture inévitable",
+                    "text": "Attribue Pointe barbelée",
                     "type": "explicit"
                 },
                 {
@@ -6205,7 +6130,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|24438",
-                    "text": "Attribue Bois durci",
+                    "text": "Attribue Calcination de Ngamahu",
                     "type": "explicit"
                 },
                 {
@@ -6240,7 +6165,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|24753",
-                    "text": "Attribue Précision déterminée",
+                    "text": "Attribue Prouesse au combat",
                     "type": "explicit"
                 },
                 {
@@ -6251,11 +6176,6 @@
                 {
                     "id": "explicit.stat_2954116742|24766",
                     "text": "Attribue Paranoïa",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|2486",
-                    "text": "Attribue Alignement des étoiles",
                     "type": "explicit"
                 },
                 {
@@ -6385,7 +6305,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|26563",
-                    "text": "Attribue Chaînes d'ossements",
+                    "text": "Attribue Pointe osseuse",
                     "type": "explicit"
                 },
                 {
@@ -6409,6 +6329,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|27290",
+                    "text": "Attribue Lourde lame",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|27303",
                     "text": "Attribue Méthodes vulgaires",
                     "type": "explicit"
@@ -6416,6 +6341,11 @@
                 {
                     "id": "explicit.stat_2954116742|27388",
                     "text": "Attribue Génie en herbe",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|27417",
+                    "text": "Attribue Pacte de Prospéro",
                     "type": "explicit"
                 },
                 {
@@ -6490,7 +6420,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|28329",
-                    "text": "Attribue Points vitaux",
+                    "text": "Attribue Givre",
                     "type": "explicit"
                 },
                 {
@@ -6610,7 +6540,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|30395",
-                    "text": "Attribue Bête hurlante",
+                    "text": "Attribue Griffes fracassantes",
                     "type": "explicit"
                 },
                 {
@@ -6641,11 +6571,6 @@
                 {
                     "id": "explicit.stat_2954116742|30720",
                     "text": "Attribue Incarnation entropique",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|30748",
-                    "text": "Attribue Chaos maîtrisé",
                     "type": "explicit"
                 },
                 {
@@ -6830,12 +6755,12 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|33216",
-                    "text": "Attribue Plaies profondes",
+                    "text": "Attribue Posture de découpage",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2954116742|33229",
-                    "text": "Attribue Coupures hémorragiques",
+                    "text": "Attribue Armure d'os",
                     "type": "explicit"
                 },
                 {
@@ -6921,11 +6846,6 @@
                 {
                     "id": "explicit.stat_2954116742|34340",
                     "text": "Attribue Régénération de masse",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|34425",
-                    "text": "Attribue Instabilité précise",
                     "type": "explicit"
                 },
                 {
@@ -7080,7 +7000,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|36085",
-                    "text": "Attribue Bords dentelés",
+                    "text": "Attribue Tranchant imprégné",
                     "type": "explicit"
                 },
                 {
@@ -7120,7 +7040,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|36630",
-                    "text": "Attribue Incision",
+                    "text": "Attribue Non létal",
                     "type": "explicit"
                 },
                 {
@@ -7194,8 +7114,13 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|37688",
+                    "text": "Attribue Dispositifs dévastateurs ",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|37742",
-                    "text": "Attribue Méthode de collecte",
+                    "text": "Attribue Shuriken ",
                     "type": "explicit"
                 },
                 {
@@ -7264,11 +7189,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|38537",
-                    "text": "Attribue Arrêt du cœur",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|38570",
                     "text": "Attribue Démolisseur",
                     "type": "explicit"
@@ -7331,11 +7251,6 @@
                 {
                     "id": "explicit.stat_2954116742|39347",
                     "text": "Attribue Coups violents",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|39369",
-                    "text": "Attribue Annuler d'un trait",
                     "type": "explicit"
                 },
                 {
@@ -7560,7 +7475,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|42354",
-                    "text": "Attribue Éclat aveuglant",
+                    "text": "Attribue Sable rapide",
                     "type": "explicit"
                 },
                 {
@@ -7580,7 +7495,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|42714",
-                    "text": "Attribue Coupures par milliers",
+                    "text": "Attribue Chasseur aguerri",
                     "type": "explicit"
                 },
                 {
@@ -7640,7 +7555,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|43396",
-                    "text": "Attribue Atteinte ancestrale",
+                    "text": "Attribue Torrent de Tasalio",
                     "type": "explicit"
                 },
                 {
@@ -7689,13 +7604,13 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|43944",
-                    "text": "Attribue Instabilité",
+                    "id": "explicit.stat_2954116742|44005",
+                    "text": "Attribue Incantation en cascade",
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|44005",
-                    "text": "Attribue Incantation en cascade",
+                    "id": "explicit.stat_2954116742|4423",
+                    "text": "Attribue Lame infestée",
                     "type": "explicit"
                 },
                 {
@@ -7745,7 +7660,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|44765",
-                    "text": "Attribue Présence distrayante",
+                    "text": "Attribue Momentum",
                     "type": "explicit"
                 },
                 {
@@ -7765,7 +7680,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|45013",
-                    "text": "Attribue Coups de finition",
+                    "text": "Attribue Maintenir la pression",
                     "type": "explicit"
                 },
                 {
@@ -7795,7 +7710,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|4544",
-                    "text": "Attribue Le Serpent antique",
+                    "text": "Attribue Puissance distillée",
                     "type": "explicit"
                 },
                 {
@@ -7830,12 +7745,12 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|45751",
-                    "text": "Attribue Bouclier terrifiant",
+                    "text": "Attribue Bouclier colossal",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2954116742|45777",
-                    "text": "Attribue Barbelure dissimulée",
+                    "text": "Attribue Tir direct",
                     "type": "explicit"
                 },
                 {
@@ -7869,11 +7784,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|46197",
-                    "text": "Attribue Assassin méticuleux",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|46224",
                     "text": "Attribue Alchimie arcanique",
                     "type": "explicit"
@@ -7901,6 +7811,11 @@
                 {
                     "id": "explicit.stat_2954116742|46499",
                     "text": "Attribue Hardiesse",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|46565",
+                    "text": "Attribue Esprit de Daresso",
                     "type": "explicit"
                 },
                 {
@@ -7999,11 +7914,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|47782",
-                    "text": "Attribue Appuis solides",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|47853",
                     "text": "Attribue Lien du Mamba",
                     "type": "explicit"
@@ -8020,7 +7930,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|4810",
-                    "text": "Attribue Tolérance sanguine",
+                    "text": "Attribue Gardienne de la crypte",
                     "type": "explicit"
                 },
                 {
@@ -8100,12 +8010,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|49088",
-                    "text": "Attribue Force éclatante",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|49150",
-                    "text": "Attribue Évocations précises",
+                    "text": "Attribue Force armée",
                     "type": "explicit"
                 },
                 {
@@ -8156,11 +8061,6 @@
                 {
                     "id": "explicit.stat_2954116742|49984",
                     "text": "Attribue Lame magique",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|50023",
-                    "text": "Attribue Grandeur revigorante",
                     "type": "explicit"
                 },
                 {
@@ -8235,7 +8135,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|51105",
-                    "text": "Attribue Connexion spirituelle",
+                    "text": "Attribue Enseignements d'Ikiaho",
                     "type": "explicit"
                 },
                 {
@@ -8285,7 +8185,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|51820",
-                    "text": "Attribue Conduits ancestraux",
+                    "text": "Attribue Croissant d'Arohongui",
                     "type": "explicit"
                 },
                 {
@@ -8355,7 +8255,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|52348",
-                    "text": "Attribue Terre sculptée",
+                    "text": "Attribue Fureur de Tukohama",
                     "type": "explicit"
                 },
                 {
@@ -8385,7 +8285,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|52684",
-                    "text": "Attribue Chaînes corrosives",
+                    "text": "Attribue Tempête de sable cuisante",
                     "type": "explicit"
                 },
                 {
@@ -8420,7 +8320,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|53150",
-                    "text": "Attribue Vision limpide",
+                    "text": "Attribue Lame affûtée",
                     "type": "explicit"
                 },
                 {
@@ -8486,11 +8386,6 @@
                 {
                     "id": "explicit.stat_2954116742|53853",
                     "text": "Attribue Plan de secours",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|53921",
-                    "text": "Attribue Inébranlable",
                     "type": "explicit"
                 },
                 {
@@ -8610,7 +8505,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|5580",
-                    "text": "Attribue Tours de guet",
+                    "text": "Attribue Voracité de Kitava",
                     "type": "explicit"
                 },
                 {
@@ -8656,6 +8551,11 @@
                 {
                     "id": "explicit.stat_2954116742|56265",
                     "text": "Attribue Perce-gorge",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|56366",
+                    "text": "Attribue Héritage des Pérandus",
                     "type": "explicit"
                 },
                 {
@@ -8769,11 +8669,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|57204",
-                    "text": "Attribue Prouesses critiques",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|5728",
                     "text": "Attribue Égide antique",
                     "type": "explicit"
@@ -8795,7 +8690,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|57617",
-                    "text": "Attribue Frappes métamorphosées",
+                    "text": "Attribue Dégâts tant que Métamorphosé",
                     "type": "explicit"
                 },
                 {
@@ -8804,13 +8699,8 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|57805",
-                    "text": "Attribue Espace dégagé",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|57921",
-                    "text": "Attribue Hurlement du Loup",
+                    "text": "Attribue Griffe du Loup",
                     "type": "explicit"
                 },
                 {
@@ -8830,7 +8720,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|58183",
-                    "text": "Attribue Déchirure du sang",
+                    "text": "Attribue Ossification",
                     "type": "explicit"
                 },
                 {
@@ -8889,6 +8779,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|59263",
+                    "text": "Attribue Lame déchirante",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|59303",
                     "text": "Attribue Patte de lapin porte-bonheur",
                     "type": "explicit"
@@ -8940,7 +8835,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|60034",
-                    "text": "Attribue Plongée du faucon",
+                    "text": "Attribue Frisson de la Chasse",
                     "type": "explicit"
                 },
                 {
@@ -9015,7 +8910,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|61309",
-                    "text": "Attribue Discipline des Rougelames",
+                    "text": "Attribue Discipline des Rougelame",
                     "type": "explicit"
                 },
                 {
@@ -9045,7 +8940,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|61601",
-                    "text": "Attribue Frappe véritable",
+                    "text": "Attribue Finir le travail",
                     "type": "explicit"
                 },
                 {
@@ -9066,6 +8961,11 @@
                 {
                     "id": "explicit.stat_2954116742|61921",
                     "text": "Attribue Crépitement",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|62001",
+                    "text": "Attribue Tempête acérée",
                     "type": "explicit"
                 },
                 {
@@ -9095,7 +8995,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|6229",
-                    "text": "Attribue Pousser l'avantage",
+                    "text": "Attribue Rapière",
                     "type": "explicit"
                 },
                 {
@@ -9115,7 +9015,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|62609",
-                    "text": "Attribue Union ancestrale",
+                    "text": "Attribue Solstice de Ramako",
                     "type": "explicit"
                 },
                 {
@@ -9179,13 +9079,13 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|63579",
-                    "text": "Attribue Momentum",
+                    "id": "explicit.stat_2954116742|63585",
+                    "text": "Attribue Choqué",
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|63585",
-                    "text": "Attribue Choqué",
+                    "id": "explicit.stat_2954116742|63659",
+                    "text": "Attribue Confection ingénieuse",
                     "type": "explicit"
                 },
                 {
@@ -9295,7 +9195,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|65256",
-                    "text": "Attribue Couverture étendue",
+                    "text": "Attribue Amorçage perfectionné",
                     "type": "explicit"
                 },
                 {
@@ -9390,7 +9290,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|7668",
-                    "text": "Attribue Hémorragie interne",
+                    "text": "Attribue Peur écrasante",
                     "type": "explicit"
                 },
                 {
@@ -9400,7 +9300,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|7782",
-                    "text": "Attribue Verrouillages tranchants",
+                    "text": "Attribue Toucher de la tombe",
                     "type": "explicit"
                 },
                 {
@@ -9430,7 +9330,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|8531",
-                    "text": "Attribue Embuscade hâtive",
+                    "text": "Attribue Départ planifié",
                     "type": "explicit"
                 },
                 {
@@ -9465,7 +9365,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|8827",
-                    "text": "Attribue Métaoblisme rapide",
+                    "text": "Attribue Récupération de Préparé",
                     "type": "explicit"
                 },
                 {
@@ -9525,7 +9425,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|9290",
-                    "text": "Attribue Épingles rouillées",
+                    "text": "Attribue Coagulation",
                     "type": "explicit"
                 },
                 {
@@ -9550,7 +9450,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|9421",
-                    "text": "Attribue Transperceneige",
+                    "text": "Attribue Glace transperçante",
                     "type": "explicit"
                 },
                 {
@@ -9844,11 +9744,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_3058238353",
-                    "text": "Les Touches critiques Empalent",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_3063814459",
                     "text": "Verrouille les Ennemis qui sont Enclins au Verrouillage",
                     "type": "explicit"
@@ -10024,6 +9919,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3102607795",
+                    "text": "Vous ajoutez #% de votre Bouclier d'énergie maximal à votre Seuil d'Étourdissement",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3106718406",
                     "text": "Les Talents éminents dans le Rayon octroient également Vos Créatures ont #% d'Augmentations de Vitesse d'Attaque et d'incantation",
                     "type": "explicit"
@@ -10115,7 +10015,7 @@
                 },
                 {
                     "id": "explicit.stat_3128773415",
-                    "text": "Votre vitesse est Insensible aux Ralentissements pendant le Sprint",
+                    "text": "Votre Vitesse n'est pas affectée par les Ralentissements pendant le Sprint",
                     "type": "explicit"
                 },
                 {
@@ -10234,11 +10134,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_3175722882",
-                    "text": "Vous Régénérez #% de Vie par seconde pour chaque Repousse fragile vous affectant",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_3176481473",
                     "text": "#% d'Augmentation des Dégâts des Sorts tant que votre Bouclier d'énergie est Plein",
                     "type": "explicit"
@@ -10335,7 +10230,7 @@
                 },
                 {
                     "id": "explicit.stat_321970274",
-                    "text": "#% des Dégâts Physiques sont subis sous forme de Dégâts de Foudre tant que votre Bouclier est levé",
+                    "text": "#% of Physical damage taken as Lightning damage while Blocking",
                     "type": "explicit"
                 },
                 {
@@ -10361,6 +10256,11 @@
                 {
                     "id": "explicit.stat_3226351972",
                     "text": "Dans la Carte, les Brumes du Délire durent # secondes supplémentaires avant de se dissiper",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3231324164",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également Vous ajoutez #% de votre Bouclier d'énergie maximal à votre Seuil d'Étourdissement",
                     "type": "explicit"
                 },
                 {
@@ -10565,7 +10465,7 @@
                 },
                 {
                     "id": "explicit.stat_3314057862",
-                    "text": "Les Embrasements que vous infligez se Propagent aux autres Ennemis qui restent à 1.5 mètre ou moins pendant 1 seconde",
+                    "text": "Ignites you inflict spread to other Enemies that\nstay within 1.5 metres for 0.5 seconds",
                     "type": "explicit"
                 },
                 {
@@ -10780,12 +10680,7 @@
                 },
                 {
                     "id": "explicit.stat_3398283493",
-                    "text": "Les Attaques avec cette arme ont #% de Pénétration de Résistance au feu",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_3398301358",
-                    "text": "Vous gagnez du Seuil d'Altération supplémentaire équivalent à #% de votre Bouclier d'énergie maximal",
+                    "text": "Les Touches avec cette Arme Pénètrent #% de la Résistance au feu",
                     "type": "explicit"
                 },
                 {
@@ -10841,11 +10736,6 @@
                 {
                     "id": "explicit.stat_3414243317",
                     "text": "Les Épines peuvent Riposter contre toutes les Touches",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_3414998042",
-                    "text": "Les Touches critiques ne peuvent pas Extraire l'Empalement",
                     "type": "explicit"
                 },
                 {
@@ -10961,11 +10851,6 @@
                 {
                     "id": "explicit.stat_3441651621",
                     "text": "# Dégâts Physiques subis de la part des Attaques au Toucher",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_344174146",
-                    "text": "#% d'Augmentation du Taux de Régénération de Mana par Repousse fragile",
                     "type": "explicit"
                 },
                 {
@@ -11245,7 +11130,7 @@
                 },
                 {
                     "id": "explicit.stat_3550545679",
-                    "text": "Les Attaques consomment une Charge d'endurance afin d'infliger une Touche critique",
+                    "text": "Damaging Attacks which do not already consume Endurance Charges consume an Endurance Charges if able to Critically Hit",
                     "type": "explicit"
                 },
                 {
@@ -11266,11 +11151,6 @@
                 {
                     "id": "explicit.stat_3561837752",
                     "text": "#% du Drain est instantané",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_3563080185",
-                    "text": "#% d'Augmentation du Seuil de Coup de grâce",
                     "type": "explicit"
                 },
                 {
@@ -11420,7 +11300,7 @@
                 },
                 {
                     "id": "explicit.stat_3620731914",
-                    "text": "Les Attaques avec cette arme Rajoutent #% de leurs Dégâts Physiques sous forme de Dégâts de chaque Élément",
+                    "text": "Les Attaques avec cette Arme Rajoutent #% de leurs Dégâts Physiques sous forme de Dégâts de chaque Élément",
                     "type": "explicit"
                 },
                 {
@@ -11440,7 +11320,7 @@
                 },
                 {
                     "id": "explicit.stat_3627052716",
-                    "text": "#% des Dégâts de Foudre sont Convertis en Dégâts de",
+                    "text": "#% des Dégâts de Foudre sont Convertis en Dégâts de Froid",
                     "type": "explicit"
                 },
                 {
@@ -11605,12 +11485,12 @@
                 },
                 {
                     "id": "explicit.stat_3686997387",
-                    "text": "Double le Seuil d'Étourdissement tant que le Bouclier est Levé",
+                    "text": "Stun Threshold is Doubled while Blocking",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3694078435",
-                    "text": "Vous subissez #% des Dégâts des Touches Bloquées avec un Bouclier levé",
+                    "text": "You take #% of damage from Blocked Hits while Blocking",
                     "type": "explicit"
                 },
                 {
@@ -11910,52 +11790,52 @@
                 },
                 {
                     "id": "explicit.stat_3831171903|1",
-                    "text": "Ancestral Bond",
+                    "text": "Lien ancestral",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|10",
-                    "text": "Mind Over Matter",
+                    "text": "L'Esprit dépasse la Matière",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|11",
-                    "text": "Whispers of Doom",
+                    "text": "Murmures du Malheur",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|12",
-                    "text": "Necromantic Talisman",
+                    "text": "Talisman nécromantique",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|13",
-                    "text": "Conduit",
+                    "text": "Conducteur de Charges",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|14",
-                    "text": "Resonance",
+                    "text": "Résonance",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|15",
-                    "text": "Eternal Youth",
+                    "text": "Jeunesse éternelle",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|16",
-                    "text": "Primal Hunger",
+                    "text": "Faim primitive",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|17",
-                    "text": "Dance With Death",
+                    "text": "Désintégration flétrissante",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|18",
-                    "text": "Heartstopper",
+                    "text": "Pouls irrégulier",
                     "type": "explicit"
                 },
                 {
@@ -11965,112 +11845,112 @@
                 },
                 {
                     "id": "explicit.stat_3831171903|2",
-                    "text": "Giant's Blood",
+                    "text": "Sang de géant",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|20",
-                    "text": "Vaal Pact",
+                    "text": "Pacte vaal",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|21",
-                    "text": "Iron Reflexes",
+                    "text": "Réflexes de fer",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|22",
-                    "text": "Glancing Blows",
+                    "text": "Coups déviés",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|23",
-                    "text": "Elemental Equilibrium",
+                    "text": "Équilibre élémentaire",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|24",
-                    "text": "Bulwark",
+                    "text": "Rempart",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|25",
-                    "text": "Trusted Kinship",
+                    "text": "Confiance mutuelle",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|26",
-                    "text": "Crimson Assault",
+                    "text": "Assaut écarlate",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|27",
-                    "text": "Hollow Palm Technique",
+                    "text": "Technique de la Paume vide",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|28",
-                    "text": "Blackflame Covenant",
+                    "text": "Pacte de la flamme noire",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|29",
-                    "text": "Ritual Cadence",
+                    "text": "Cadence rituelle",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|3",
-                    "text": "Unwavering Stance",
+                    "text": "Posture inflexible",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|30",
-                    "text": "Scarred Faith",
+                    "text": "Foi meurtrie",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|31",
-                    "text": "Lord of the Wilds",
+                    "text": "Seigneur des Terres sauvages",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|32",
-                    "text": "Wildsurge Incantation",
+                    "text": "Incantation déferlante",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|33",
-                    "text": "Zealot's Oath",
+                    "text": "Serment du Zélote",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|4",
-                    "text": "Avatar of Fire",
+                    "text": "Avatar du feu",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|5",
-                    "text": "Blood Magic",
+                    "text": "Magie du sang",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|6",
-                    "text": "Resolute Technique",
+                    "text": "Technique résolue",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|7",
-                    "text": "Pain Attunement",
+                    "text": "En Harmonie avec la douleur",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|8",
-                    "text": "Chaos Inoculation",
+                    "text": "Inoculation du Chaos",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3831171903|9",
-                    "text": "Eldritch Battery",
+                    "text": "Batterie surnaturelle",
                     "type": "explicit"
                 },
                 {
@@ -12115,7 +11995,7 @@
                 },
                 {
                     "id": "explicit.stat_3841984913",
-                    "text": "Vous gagnez # Repousse fragile par seconde",
+                    "text": "Vous gagnez # cumul de Repousse fragile chaque seconde",
                     "type": "explicit"
                 },
                 {
@@ -12125,7 +12005,7 @@
                 },
                 {
                     "id": "explicit.stat_3843734793",
-                    "text": "Les Sorts non Canalisés ont #% d'Augmentation de Dégâts tous les 100 de Mana maximal",
+                    "text": "Les Aptitudes non Canalisées ont #% d'Augmentation des Dégâts des Sorts tous les 100 de Mana maximal",
                     "type": "explicit"
                 },
                 {
@@ -12410,7 +12290,7 @@
                 },
                 {
                     "id": "explicit.stat_3950000557",
-                    "text": "Les Aptitudes de Fracas à la Masse que vous utilisez vous-même ont #% de chances de provoquer une Réplique supplémentaire",
+                    "text": "#% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock",
                     "type": "explicit"
                 },
                 {
@@ -12575,7 +12455,7 @@
                 },
                 {
                     "id": "explicit.stat_4011431182",
-                    "text": "Rajoutez #% de vos Dégâts sous forme de Dégâts de Chaos tant qu'il vous manque de la Sauvegarde runique",
+                    "text": "Vous Rajoutez #% de vos Dégâts sous forme de Dégâts de Chaos tant qu'il vous manque de la Sauvegarde runique",
                     "type": "explicit"
                 },
                 {
@@ -12605,7 +12485,12 @@
                 },
                 {
                     "id": "explicit.stat_4021234281",
-                    "text": "Tous les Poisons émanant de cette Arme affectent la cible en même temps",
+                    "text": "Le Poison infligé avec cette Arme est Nécrotique",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4029077262",
+                    "text": "Gèle les cibles avec les Coups d'ouverture",
                     "type": "explicit"
                 },
                 {
@@ -12735,7 +12620,7 @@
                 },
                 {
                     "id": "explicit.stat_4101445926",
-                    "text": "Les Coûts en Mana ont #% d'Augmentation d'Efficacité",
+                    "text": "#% d'Augmentation de l'Efficacité des Coûts en Mana",
                     "type": "explicit"
                 },
                 {
@@ -12775,7 +12660,7 @@
                 },
                 {
                     "id": "explicit.stat_4117005593",
-                    "text": "Les Aptitudes Rajoutent #% de Dégâts sous forme de Dégâts de Chaos tous les 3 de Coût en Vie",
+                    "text": "Les Aptitudes Rajoutent #% de leurs Dégâts sous forme de égâts de Chaos tous les 3 de Coût en Vie",
                     "type": "explicit"
                 },
                 {
@@ -12889,11 +12774,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_416040624",
-                    "text": "Vous gagnez du Seuil d'Étourdissement équivalent à #% de votre Bouclier d'énergie maximal",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_4162678661",
                     "text": "Les Talents Mineurs dans le Rayon octroient également Les Effets des Aptitudes de Marque ont #% d'Augmentation de Durée",
                     "type": "explicit"
@@ -12905,7 +12785,7 @@
                 },
                 {
                     "id": "explicit.stat_4163415912",
-                    "text": "+# d'Esprit par Châsse remplie",
+                    "text": "# d'Esprit par Châsse remplie",
                     "type": "explicit"
                 },
                 {
@@ -13079,11 +12959,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_4255854327",
-                    "text": "#% d'Augmentation de Score d'Évasion contre les Ennemis affectés par le Dépérissement abyssal",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_4256314560",
                     "text": "Vous êtes Électrocuté lorsque vous atteignez votre maximum de Charges de pouvoir",
                     "type": "explicit"
@@ -13100,7 +12975,7 @@
                 },
                 {
                     "id": "explicit.stat_4257790560",
-                    "text": "Les Talents éminents dans le Rayon octroient également Les Coûts en Mana ont #% d'Augmentation d'Efficacité",
+                    "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation de l'Efficacité des Coûts en Mana",
                     "type": "explicit"
                 },
                 {
@@ -13350,7 +13225,7 @@
                 },
                 {
                     "id": "explicit.stat_448592698|117",
-                    "text": "+# au Niveau de toutes les Aptitudes de Éclats galvaniques",
+                    "text": "+# au Niveau de toutes les Aptitudes de Éclats électrochoquants",
                     "type": "explicit"
                 },
                 {
@@ -13885,7 +13760,7 @@
                 },
                 {
                     "id": "explicit.stat_448592698|213",
-                    "text": "+# au Niveau de toutes les Aptitudes de Archer mirage",
+                    "text": "+# au Niveau de toutes les Aptitudes de Mirage projeté",
                     "type": "explicit"
                 },
                 {
@@ -14150,7 +14025,7 @@
                 },
                 {
                     "id": "explicit.stat_448592698|41",
-                    "text": "+# au Niveau de toutes les Aptitudes de Carreaux électrochoquants",
+                    "text": "+# au Niveau de toutes les Aptitudes de Carreaux galvaniques",
                     "type": "explicit"
                 },
                 {
@@ -14425,7 +14300,7 @@
                 },
                 {
                     "id": "explicit.stat_448592698|91",
-                    "text": "+# au Niveau de toutes les Aptitudes de Mur de bouclier",
+                    "text": "+# au Niveau de toutes les Aptitudes de Mur de boucliers",
                     "type": "explicit"
                 },
                 {
@@ -14485,7 +14360,7 @@
                 },
                 {
                     "id": "explicit.stat_457920946",
-                    "text": "Rajoutez #% de vos Dégâts sous forme de Dégâts de Foudre tant qu'il vous manque de la Sauvegarde runique",
+                    "text": "Vous Rajoutez #% de vos Dégâts sous forme de Dégâts de Foudre tant qu'il vous manque de la Sauvegarde runique",
                     "type": "explicit"
                 },
                 {
@@ -14780,7 +14655,7 @@
                 },
                 {
                     "id": "explicit.stat_585231074",
-                    "text": "Vous n'avez pas de Pénalité de Vitesse de déplacement tant que votre Bouclier est Levé",
+                    "text": "No Movement Speed Penalty from Blocking Skills",
                     "type": "explicit"
                 },
                 {
@@ -14800,7 +14675,7 @@
                 },
                 {
                     "id": "explicit.stat_589361270",
-                    "text": "Rajoutez #% de vos Dégâts sous forme de Dégâts de Feu tant qu'il vous manque de la Sauvegarde runique",
+                    "text": "Vous Rajoutez #% de vos Dégâts sous forme de Dégâts de Feu tant qu'il vous manque de la Sauvegarde runique",
                     "type": "explicit"
                 },
                 {
@@ -15029,11 +14904,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_693237939",
-                    "text": "Les Talents Mineurs dans le Rayon octroient également Vous gagnez du Seuil d'Altération supplémentaire équivalent à #% de votre Bouclier d'énergie maximal",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_700317374",
                     "text": "#% d'Augmentation du Montant Récupéré",
                     "type": "explicit"
@@ -15110,7 +14980,7 @@
                 },
                 {
                     "id": "explicit.stat_724806967",
-                    "text": "Les ennemis dans votre Présence ont Exposition",
+                    "text": "Les Ennemis dans votre Présence ont Exposition",
                     "type": "explicit"
                 },
                 {
@@ -15195,7 +15065,7 @@
                 },
                 {
                     "id": "explicit.stat_774222208",
-                    "text": "Inflige Défi du Père des Runes sur les ennemis situés jusqu'à # mètres devant vous lorsqu'il est levé, pas plus d'une fois toutes les 2 secondes",
+                    "text": "Inflicts Runefather's Challenge on enemies # metres in front of you when Raised, no more than once every 2 seconds",
                     "type": "explicit"
                 },
                 {
@@ -15345,7 +15215,7 @@
                 },
                 {
                     "id": "explicit.stat_828533480",
-                    "text": "#% de chances de gagner une Charge lorsque vous Tuez un Ennemi",
+                    "text": "#% de chances de gagner une charge lorsque vous tuez un ennemi",
                     "type": "explicit"
                 },
                 {
@@ -15655,12 +15525,12 @@
                 },
                 {
                     "id": "explicit.stat_965913123",
-                    "text": "#% de chances de ne pas détruire les Cadavres lors de la Consommation de Cadavres",
+                    "text": "#% de chances de ne pas détruire les Cadavres lorsque vous les Consommez",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_970213192",
-                    "text": "#% d'Augmentation de Vitesse d'Aptitude",
+                    "text": "#% d'Augmentation de Vitesse des Aptitudes",
                     "type": "explicit"
                 },
                 {
@@ -15670,7 +15540,7 @@
                 },
                 {
                     "id": "explicit.stat_971590056",
-                    "text": "Vous infligez Anémie au Toucher\nAnémie permet d'infliger # cumuls de l'Effet néfaste Sang corrompu aux ennemis",
+                    "text": "Inflict Anaemia on Hit, increasing additional Life Loss from Corrupted Blood by #%",
                     "type": "explicit"
                 },
                 {
@@ -15741,7 +15611,7 @@
             "entries": [
                 {
                     "id": "implicit.stat_1028592286",
-                    "text": "#% de chances de Ricocher une fois supplémentaire",
+                    "text": "Projectile Attacks have #% chance to Chain",
                     "type": "implicit"
                 },
                 {
@@ -16066,7 +15936,7 @@
                 },
                 {
                     "id": "implicit.stat_2321178454",
-                    "text": "#% de chances de Transpercer un Ennemi",
+                    "text": "#% Surpassing chance to Pierce a target",
                     "type": "implicit"
                 },
                 {
@@ -16096,7 +15966,7 @@
                 },
                 {
                     "id": "implicit.stat_2463230181",
-                    "text": "#% de chances Cumulatives de tirer une Flèche supplémentaire",
+                    "text": "Les Attaques à l'Arc ont #% de chances Cumulatives de tirer un Projectile supplémentaire",
                     "type": "implicit"
                 },
                 {
@@ -16371,7 +16241,7 @@
                 },
                 {
                     "id": "implicit.stat_3627052716",
-                    "text": "#% des Dégâts de Foudre sont Convertis en Dégâts de",
+                    "text": "#% des Dégâts de Foudre sont Convertis en Dégâts de Froid",
                     "type": "implicit"
                 },
                 {
@@ -16511,7 +16381,7 @@
                 },
                 {
                     "id": "implicit.stat_4270348114",
-                    "text": "Brise # d'Armure en infligeant une Touche critique",
+                    "text": "Breaks # Armour on Critical Hit",
                     "type": "implicit"
                 },
                 {
@@ -16692,7 +16562,7 @@
                 },
                 {
                     "id": "fractured.stat_1028592286",
-                    "text": "#% de chances de Ricocher une fois supplémentaire",
+                    "text": "Projectile Attacks have #% chance to Chain",
                     "type": "fractured"
                 },
                 {
@@ -16722,7 +16592,7 @@
                 },
                 {
                     "id": "fractured.stat_1058934731",
-                    "text": "Les Aptitudes de Créatures temporaires ont # de Limite de nombre de Créatures invoquées",
+                    "text": "Les Aptitudes de Créatures temporaires ont # à leur Limite de Créatures invoquées",
                     "type": "fractured"
                 },
                 {
@@ -17007,7 +16877,7 @@
                 },
                 {
                     "id": "fractured.stat_1412217137",
-                    "text": "#% d'Augmentation de la Récupération de Mana des Flacons",
+                    "text": "#% d'Augmentation de Taux de Récupération de Mana des Flacons",
                     "type": "fractured"
                 },
                 {
@@ -17196,11 +17066,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_1653682082",
-                    "text": "Les Talents Mineurs dans le Rayon octroient également Vous gagnez du Seuil d'Étourdissement équivalent à #% de votre Bouclier d'énergie maximal",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_1671376347",
                     "text": "#% à la Résistance à la foudre",
                     "type": "fractured"
@@ -17312,7 +17177,7 @@
                 },
                 {
                     "id": "fractured.stat_1800303440",
-                    "text": "Les Talents éminents dans le Rayon octroient également #% de chances de Transpercer un Ennemi",
+                    "text": "Les Talents éminents dans le Rayon octroient également #% Surpassing chance to Pierce a target",
                     "type": "fractured"
                 },
                 {
@@ -17327,7 +17192,7 @@
                 },
                 {
                     "id": "fractured.stat_1823942939",
-                    "text": "# au nombre maximum de Totems Baliste Invoqués",
+                    "text": "# à la Limite de Totems Baliste",
                     "type": "fractured"
                 },
                 {
@@ -17712,7 +17577,7 @@
                 },
                 {
                     "id": "fractured.stat_2321178454",
-                    "text": "#% de chances de Transpercer un Ennemi",
+                    "text": "#% Surpassing chance to Pierce a target",
                     "type": "fractured"
                 },
                 {
@@ -17797,7 +17662,7 @@
                 },
                 {
                     "id": "fractured.stat_2463230181",
-                    "text": "#% de chances Cumulatives de tirer une Flèche supplémentaire",
+                    "text": "Les Attaques à l'Arc ont #% de chances Cumulatives de tirer un Projectile supplémentaire",
                     "type": "fractured"
                 },
                 {
@@ -18326,11 +18191,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|13407",
-                    "text": "Attribue Briser le cœur",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|13457",
                     "text": "Attribue Danse de l'ombre",
                     "type": "fractured"
@@ -18362,17 +18222,12 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|13724",
-                    "text": "Attribue Force mortelle",
+                    "text": "Attribue À pas feutrés",
                     "type": "fractured"
                 },
                 {
                     "id": "fractured.stat_2954116742|13738",
                     "text": "Attribue Rapide comme l'éclair",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|13823",
-                    "text": "Attribue Contrôle de la magie",
                     "type": "fractured"
                 },
                 {
@@ -18388,11 +18243,6 @@
                 {
                     "id": "fractured.stat_2954116742|13980",
                     "text": "Attribue Fendre la terre",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|14211",
-                    "text": "Attribue Engins déchiqueteurs",
                     "type": "fractured"
                 },
                 {
@@ -18412,7 +18262,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|14383",
-                    "text": "Attribue Suffusion",
+                    "text": "Attribue Alimenter la lutte",
                     "type": "fractured"
                 },
                 {
@@ -18536,11 +18386,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|16816",
-                    "text": "Attribue Tir précis",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|16940",
                     "text": "Attribue Nature arcanique",
                     "type": "fractured"
@@ -18607,7 +18452,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|17725",
-                    "text": "Attribue Précision liée",
+                    "text": "Attribue Crocs glacials",
                     "type": "fractured"
                 },
                 {
@@ -18656,11 +18501,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|18485",
-                    "text": "Attribue Lien instable",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|18496",
                     "text": "Attribue Traumatisme durable",
                     "type": "fractured"
@@ -18697,7 +18537,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|19249",
-                    "text": "Attribue Ancêtres solidaires",
+                    "text": "Attribue Tempête de Valako",
                     "type": "fractured"
                 },
                 {
@@ -18777,7 +18617,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|20677",
-                    "text": "Attribue Vues sur la jugulaire",
+                    "text": "Attribue Serment de la Confrérie",
                     "type": "fractured"
                 },
                 {
@@ -18862,7 +18702,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|22817",
-                    "text": "Attribue Rupture inévitable",
+                    "text": "Attribue Pointe barbelée",
                     "type": "fractured"
                 },
                 {
@@ -18972,7 +18812,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|24438",
-                    "text": "Attribue Bois durci",
+                    "text": "Attribue Calcination de Ngamahu",
                     "type": "fractured"
                 },
                 {
@@ -18997,17 +18837,12 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|24753",
-                    "text": "Attribue Précision déterminée",
+                    "text": "Attribue Prouesse au combat",
                     "type": "fractured"
                 },
                 {
                     "id": "fractured.stat_2954116742|24764",
                     "text": "Attribue Infusion de pouvoir",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|2486",
-                    "text": "Attribue Alignement des étoiles",
                     "type": "fractured"
                 },
                 {
@@ -19172,7 +19007,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|28329",
-                    "text": "Attribue Points vitaux",
+                    "text": "Attribue Givre",
                     "type": "fractured"
                 },
                 {
@@ -19432,12 +19267,12 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|33216",
-                    "text": "Attribue Plaies profondes",
+                    "text": "Attribue Posture de découpage",
                     "type": "fractured"
                 },
                 {
                     "id": "fractured.stat_2954116742|33229",
-                    "text": "Attribue Coupures hémorragiques",
+                    "text": "Attribue Armure d'os",
                     "type": "fractured"
                 },
                 {
@@ -19587,7 +19422,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|36085",
-                    "text": "Attribue Bords dentelés",
+                    "text": "Attribue Tranchant imprégné",
                     "type": "fractured"
                 },
                 {
@@ -19617,7 +19452,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|36630",
-                    "text": "Attribue Incision",
+                    "text": "Attribue Non létal",
                     "type": "fractured"
                 },
                 {
@@ -19672,7 +19507,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|37742",
-                    "text": "Attribue Méthode de collecte",
+                    "text": "Attribue Shuriken ",
                     "type": "fractured"
                 },
                 {
@@ -19723,11 +19558,6 @@
                 {
                     "id": "fractured.stat_2954116742|38535",
                     "text": "Attribue Chargé par la tempête",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|38537",
-                    "text": "Attribue Arrêt du cœur",
                     "type": "fractured"
                 },
                 {
@@ -19793,11 +19623,6 @@
                 {
                     "id": "fractured.stat_2954116742|39347",
                     "text": "Attribue Coups violents",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|39369",
-                    "text": "Attribue Annuler d'un trait",
                     "type": "fractured"
                 },
                 {
@@ -19982,7 +19807,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|42354",
-                    "text": "Attribue Éclat aveuglant",
+                    "text": "Attribue Sable rapide",
                     "type": "fractured"
                 },
                 {
@@ -20066,11 +19891,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|43944",
-                    "text": "Attribue Instabilité",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|44005",
                     "text": "Attribue Incantation en cascade",
                     "type": "fractured"
@@ -20102,7 +19922,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|44765",
-                    "text": "Attribue Présence distrayante",
+                    "text": "Attribue Momentum",
                     "type": "fractured"
                 },
                 {
@@ -20117,7 +19937,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|45013",
-                    "text": "Attribue Coups de finition",
+                    "text": "Attribue Maintenir la pression",
                     "type": "fractured"
                 },
                 {
@@ -20157,7 +19977,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|45751",
-                    "text": "Attribue Bouclier terrifiant",
+                    "text": "Attribue Bouclier colossal",
                     "type": "fractured"
                 },
                 {
@@ -20178,11 +19998,6 @@
                 {
                     "id": "fractured.stat_2954116742|46124",
                     "text": "Attribue Reliquats arcaniques",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|46197",
-                    "text": "Attribue Assassin méticuleux",
                     "type": "fractured"
                 },
                 {
@@ -20296,11 +20111,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|47782",
-                    "text": "Attribue Appuis solides",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|47853",
                     "text": "Attribue Lien du Mamba",
                     "type": "fractured"
@@ -20317,7 +20127,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|4810",
-                    "text": "Attribue Tolérance sanguine",
+                    "text": "Attribue Gardienne de la crypte",
                     "type": "fractured"
                 },
                 {
@@ -20377,7 +20187,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|49088",
-                    "text": "Attribue Force éclatante",
+                    "text": "Attribue Force armée",
                     "type": "fractured"
                 },
                 {
@@ -20413,11 +20223,6 @@
                 {
                     "id": "fractured.stat_2954116742|49984",
                     "text": "Attribue Lame magique",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|50023",
-                    "text": "Attribue Grandeur revigorante",
                     "type": "fractured"
                 },
                 {
@@ -20507,7 +20312,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|51820",
-                    "text": "Attribue Conduits ancestraux",
+                    "text": "Attribue Croissant d'Arohongui",
                     "type": "fractured"
                 },
                 {
@@ -20602,7 +20407,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|53150",
-                    "text": "Attribue Vision limpide",
+                    "text": "Attribue Lame affûtée",
                     "type": "fractured"
                 },
                 {
@@ -20653,11 +20458,6 @@
                 {
                     "id": "fractured.stat_2954116742|53853",
                     "text": "Attribue Plan de secours",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|53921",
-                    "text": "Attribue Inébranlable",
                     "type": "fractured"
                 },
                 {
@@ -20856,11 +20656,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|57204",
-                    "text": "Attribue Prouesses critiques",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|5728",
                     "text": "Attribue Égide antique",
                     "type": "fractured"
@@ -20886,11 +20681,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|57805",
-                    "text": "Attribue Espace dégagé",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|58016",
                     "text": "Attribue Entièrement naturel",
                     "type": "fractured"
@@ -20907,7 +20697,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|58183",
-                    "text": "Attribue Déchirure du sang",
+                    "text": "Attribue Ossification",
                     "type": "fractured"
                 },
                 {
@@ -20982,7 +20772,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|60034",
-                    "text": "Attribue Plongée du faucon",
+                    "text": "Attribue Frisson de la Chasse",
                     "type": "fractured"
                 },
                 {
@@ -21062,7 +20852,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|61601",
-                    "text": "Attribue Frappe véritable",
+                    "text": "Attribue Finir le travail",
                     "type": "fractured"
                 },
                 {
@@ -21102,7 +20892,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|6229",
-                    "text": "Attribue Pousser l'avantage",
+                    "text": "Attribue Rapière",
                     "type": "fractured"
                 },
                 {
@@ -21112,7 +20902,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|62609",
-                    "text": "Attribue Union ancestrale",
+                    "text": "Attribue Solstice de Ramako",
                     "type": "fractured"
                 },
                 {
@@ -21153,11 +20943,6 @@
                 {
                     "id": "fractured.stat_2954116742|63431",
                     "text": "Attribue Toxines drainantes",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|63579",
-                    "text": "Attribue Momentum",
                     "type": "fractured"
                 },
                 {
@@ -21312,7 +21097,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|7668",
-                    "text": "Attribue Hémorragie interne",
+                    "text": "Attribue Peur écrasante",
                     "type": "fractured"
                 },
                 {
@@ -21342,7 +21127,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|8531",
-                    "text": "Attribue Embuscade hâtive",
+                    "text": "Attribue Départ planifié",
                     "type": "fractured"
                 },
                 {
@@ -21372,7 +21157,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|8827",
-                    "text": "Attribue Métaoblisme rapide",
+                    "text": "Attribue Récupération de Préparé",
                     "type": "fractured"
                 },
                 {
@@ -21432,7 +21217,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|9421",
-                    "text": "Attribue Transperceneige",
+                    "text": "Attribue Glace transperçante",
                     "type": "fractured"
                 },
                 {
@@ -21848,11 +21633,6 @@
                 {
                     "id": "fractured.stat_3395186672",
                     "text": "Les Talents Mineurs dans le Rayon octroient également Les Attaques améliorées ont #% d'Augmentation de Dégâts",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_3398301358",
-                    "text": "Vous gagnez du Seuil d'Altération supplémentaire équivalent à #% de votre Bouclier d'énergie maximal",
                     "type": "fractured"
                 },
                 {
@@ -22372,7 +22152,7 @@
                 },
                 {
                     "id": "fractured.stat_4101445926",
-                    "text": "Les Coûts en Mana ont #% d'Augmentation d'Efficacité",
+                    "text": "#% d'Augmentation de l'Efficacité des Coûts en Mana",
                     "type": "fractured"
                 },
                 {
@@ -22413,11 +22193,6 @@
                 {
                     "id": "fractured.stat_4159248054",
                     "text": "#% d'Augmentation de la Vitesse de recharge des Cris de guerre",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_416040624",
-                    "text": "Vous gagnez du Seuil d'Étourdissement équivalent à #% de votre Bouclier d'énergie maximal",
                     "type": "fractured"
                 },
                 {
@@ -22662,7 +22437,7 @@
                 },
                 {
                     "id": "fractured.stat_589361270",
-                    "text": "Rajoutez #% de vos Dégâts sous forme de Dégâts de Feu tant qu'il vous manque de la Sauvegarde runique",
+                    "text": "Vous Rajoutez #% de vos Dégâts sous forme de Dégâts de Feu tant qu'il vous manque de la Sauvegarde runique",
                     "type": "fractured"
                 },
                 {
@@ -22728,11 +22503,6 @@
                 {
                     "id": "fractured.stat_691932474",
                     "text": "# au Score de Précision (Local)",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_693237939",
-                    "text": "Les Talents Mineurs dans le Rayon octroient également Vous gagnez du Seuil d'Altération supplémentaire équivalent à #% de votre Bouclier d'énergie maximal",
                     "type": "fractured"
                 },
                 {
@@ -22952,7 +22722,7 @@
                 },
                 {
                     "id": "fractured.stat_971590056",
-                    "text": "Vous infligez Anémie au Toucher\nAnémie permet d'infliger # cumuls de l'Effet néfaste Sang corrompu aux ennemis",
+                    "text": "Inflict Anaemia on Hit, increasing additional Life Loss from Corrupted Blood by #%",
                     "type": "fractured"
                 },
                 {
@@ -23008,7 +22778,7 @@
                 },
                 {
                     "id": "crafted.stat_1028592286",
-                    "text": "#% de chances de Ricocher une fois supplémentaire",
+                    "text": "Projectile Attacks have #% chance to Chain",
                     "type": "crafted"
                 },
                 {
@@ -23023,7 +22793,7 @@
                 },
                 {
                     "id": "crafted.stat_1058934731",
-                    "text": "Les Aptitudes de Créatures temporaires ont # de Limite de nombre de Créatures invoquées",
+                    "text": "Les Aptitudes de Créatures temporaires ont # à leur Limite de Créatures invoquées",
                     "type": "crafted"
                 },
                 {
@@ -23218,7 +22988,7 @@
                 },
                 {
                     "id": "crafted.stat_1823942939",
-                    "text": "# au nombre maximum de Totems Baliste Invoqués",
+                    "text": "# à la Limite de Totems Baliste",
                     "type": "crafted"
                 },
                 {
@@ -23468,7 +23238,7 @@
                 },
                 {
                     "id": "crafted.stat_2888350852",
-                    "text": "Rajoutez #% de vos Dégâts sous forme de Dégâts de Froid tant qu'il vous manque de la Sauvegarde runique",
+                    "text": "Vous Rajoutez #% de vos Dégâts sous forme de Dégâts de Froid tant qu'il vous manque de la Sauvegarde runique",
                     "type": "crafted"
                 },
                 {
@@ -23533,7 +23303,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|10500",
-                    "text": "Attribue Blocages hébétants",
+                    "text": "Attribue Tour imposante",
                     "type": "crafted"
                 },
                 {
@@ -23697,11 +23467,6 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|13407",
-                    "text": "Attribue Briser le cœur",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|13457",
                     "text": "Attribue Danse de l'ombre",
                     "type": "crafted"
@@ -23748,17 +23513,12 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|13724",
-                    "text": "Attribue Force mortelle",
+                    "text": "Attribue À pas feutrés",
                     "type": "crafted"
                 },
                 {
                     "id": "crafted.stat_2954116742|13738",
                     "text": "Attribue Rapide comme l'éclair",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|13823",
-                    "text": "Attribue Contrôle de la magie",
                     "type": "crafted"
                 },
                 {
@@ -23779,11 +23539,6 @@
                 {
                     "id": "crafted.stat_2954116742|1420",
                     "text": "Attribue Balayage vertigineux",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|14211",
-                    "text": "Attribue Engins déchiqueteurs",
                     "type": "crafted"
                 },
                 {
@@ -23813,7 +23568,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|14383",
-                    "text": "Attribue Suffusion",
+                    "text": "Attribue Alimenter la lutte",
                     "type": "crafted"
                 },
                 {
@@ -23967,11 +23722,6 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|16816",
-                    "text": "Attribue Tir précis",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|16940",
                     "text": "Attribue Nature arcanique",
                     "type": "crafted"
@@ -24028,7 +23778,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|17600",
-                    "text": "Attribue Allié apaisant",
+                    "text": "Attribue Frères d'armes",
                     "type": "crafted"
                 },
                 {
@@ -24043,7 +23793,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|17725",
-                    "text": "Attribue Précision liée",
+                    "text": "Attribue Crocs glacials",
                     "type": "crafted"
                 },
                 {
@@ -24098,12 +23848,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|18419",
-                    "text": "Attribue Raccommodage ancestral",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|18485",
-                    "text": "Attribue Lien instable",
+                    "text": "Attribue Culture de Tawhoa",
                     "type": "crafted"
                 },
                 {
@@ -24148,7 +23893,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|19249",
-                    "text": "Attribue Ancêtres solidaires",
+                    "text": "Attribue Tempête de Valako",
                     "type": "crafted"
                 },
                 {
@@ -24248,7 +23993,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|20677",
-                    "text": "Attribue Vues sur la jugulaire",
+                    "text": "Attribue Serment de la Confrérie",
                     "type": "crafted"
                 },
                 {
@@ -24348,7 +24093,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|22817",
-                    "text": "Attribue Rupture inévitable",
+                    "text": "Attribue Pointe barbelée",
                     "type": "crafted"
                 },
                 {
@@ -24468,7 +24213,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|24438",
-                    "text": "Attribue Bois durci",
+                    "text": "Attribue Calcination de Ngamahu",
                     "type": "crafted"
                 },
                 {
@@ -24503,7 +24248,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|24753",
-                    "text": "Attribue Précision déterminée",
+                    "text": "Attribue Prouesse au combat",
                     "type": "crafted"
                 },
                 {
@@ -24514,11 +24259,6 @@
                 {
                     "id": "crafted.stat_2954116742|24766",
                     "text": "Attribue Paranoïa",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|2486",
-                    "text": "Attribue Alignement des étoiles",
                     "type": "crafted"
                 },
                 {
@@ -24648,7 +24388,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|26563",
-                    "text": "Attribue Chaînes d'ossements",
+                    "text": "Attribue Pointe osseuse",
                     "type": "crafted"
                 },
                 {
@@ -24753,7 +24493,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|28329",
-                    "text": "Attribue Points vitaux",
+                    "text": "Attribue Givre",
                     "type": "crafted"
                 },
                 {
@@ -24873,7 +24613,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|30395",
-                    "text": "Attribue Bête hurlante",
+                    "text": "Attribue Griffes fracassantes",
                     "type": "crafted"
                 },
                 {
@@ -24904,11 +24644,6 @@
                 {
                     "id": "crafted.stat_2954116742|30720",
                     "text": "Attribue Incarnation entropique",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|30748",
-                    "text": "Attribue Chaos maîtrisé",
                     "type": "crafted"
                 },
                 {
@@ -25093,12 +24828,12 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|33216",
-                    "text": "Attribue Plaies profondes",
+                    "text": "Attribue Posture de découpage",
                     "type": "crafted"
                 },
                 {
                     "id": "crafted.stat_2954116742|33229",
-                    "text": "Attribue Coupures hémorragiques",
+                    "text": "Attribue Armure d'os",
                     "type": "crafted"
                 },
                 {
@@ -25184,11 +24919,6 @@
                 {
                     "id": "crafted.stat_2954116742|34340",
                     "text": "Attribue Régénération de masse",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|34425",
-                    "text": "Attribue Instabilité précise",
                     "type": "crafted"
                 },
                 {
@@ -25343,7 +25073,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|36085",
-                    "text": "Attribue Bords dentelés",
+                    "text": "Attribue Tranchant imprégné",
                     "type": "crafted"
                 },
                 {
@@ -25383,7 +25113,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|36630",
-                    "text": "Attribue Incision",
+                    "text": "Attribue Non létal",
                     "type": "crafted"
                 },
                 {
@@ -25458,7 +25188,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|37742",
-                    "text": "Attribue Méthode de collecte",
+                    "text": "Attribue Shuriken ",
                     "type": "crafted"
                 },
                 {
@@ -25527,11 +25257,6 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|38537",
-                    "text": "Attribue Arrêt du cœur",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|38570",
                     "text": "Attribue Démolisseur",
                     "type": "crafted"
@@ -25594,11 +25319,6 @@
                 {
                     "id": "crafted.stat_2954116742|39347",
                     "text": "Attribue Coups violents",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|39369",
-                    "text": "Attribue Annuler d'un trait",
                     "type": "crafted"
                 },
                 {
@@ -25823,7 +25543,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|42354",
-                    "text": "Attribue Éclat aveuglant",
+                    "text": "Attribue Sable rapide",
                     "type": "crafted"
                 },
                 {
@@ -25843,7 +25563,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|42714",
-                    "text": "Attribue Coupures par milliers",
+                    "text": "Attribue Chasseur aguerri",
                     "type": "crafted"
                 },
                 {
@@ -25903,7 +25623,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|43396",
-                    "text": "Attribue Atteinte ancestrale",
+                    "text": "Attribue Torrent de Tasalio",
                     "type": "crafted"
                 },
                 {
@@ -25949,11 +25669,6 @@
                 {
                     "id": "crafted.stat_2954116742|43939",
                     "text": "Attribue Flammes fondantes",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|43944",
-                    "text": "Attribue Instabilité",
                     "type": "crafted"
                 },
                 {
@@ -26008,7 +25723,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|44765",
-                    "text": "Attribue Présence distrayante",
+                    "text": "Attribue Momentum",
                     "type": "crafted"
                 },
                 {
@@ -26028,7 +25743,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|45013",
-                    "text": "Attribue Coups de finition",
+                    "text": "Attribue Maintenir la pression",
                     "type": "crafted"
                 },
                 {
@@ -26058,7 +25773,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|4544",
-                    "text": "Attribue Le Serpent antique",
+                    "text": "Attribue Puissance distillée",
                     "type": "crafted"
                 },
                 {
@@ -26093,12 +25808,12 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|45751",
-                    "text": "Attribue Bouclier terrifiant",
+                    "text": "Attribue Bouclier colossal",
                     "type": "crafted"
                 },
                 {
                     "id": "crafted.stat_2954116742|45777",
-                    "text": "Attribue Barbelure dissimulée",
+                    "text": "Attribue Tir direct",
                     "type": "crafted"
                 },
                 {
@@ -26129,11 +25844,6 @@
                 {
                     "id": "crafted.stat_2954116742|46182",
                     "text": "Attribue Dose intense",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|46197",
-                    "text": "Attribue Assassin méticuleux",
                     "type": "crafted"
                 },
                 {
@@ -26262,11 +25972,6 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|47782",
-                    "text": "Attribue Appuis solides",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|47853",
                     "text": "Attribue Lien du Mamba",
                     "type": "crafted"
@@ -26283,7 +25988,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|4810",
-                    "text": "Attribue Tolérance sanguine",
+                    "text": "Attribue Gardienne de la crypte",
                     "type": "crafted"
                 },
                 {
@@ -26363,12 +26068,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|49088",
-                    "text": "Attribue Force éclatante",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|49150",
-                    "text": "Attribue Évocations précises",
+                    "text": "Attribue Force armée",
                     "type": "crafted"
                 },
                 {
@@ -26419,11 +26119,6 @@
                 {
                     "id": "crafted.stat_2954116742|49984",
                     "text": "Attribue Lame magique",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|50023",
-                    "text": "Attribue Grandeur revigorante",
                     "type": "crafted"
                 },
                 {
@@ -26498,7 +26193,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|51105",
-                    "text": "Attribue Connexion spirituelle",
+                    "text": "Attribue Enseignements d'Ikiaho",
                     "type": "crafted"
                 },
                 {
@@ -26548,7 +26243,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|51820",
-                    "text": "Attribue Conduits ancestraux",
+                    "text": "Attribue Croissant d'Arohongui",
                     "type": "crafted"
                 },
                 {
@@ -26618,7 +26313,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|52348",
-                    "text": "Attribue Terre sculptée",
+                    "text": "Attribue Fureur de Tukohama",
                     "type": "crafted"
                 },
                 {
@@ -26648,7 +26343,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|52684",
-                    "text": "Attribue Chaînes corrosives",
+                    "text": "Attribue Tempête de sable cuisante",
                     "type": "crafted"
                 },
                 {
@@ -26683,7 +26378,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|53150",
-                    "text": "Attribue Vision limpide",
+                    "text": "Attribue Lame affûtée",
                     "type": "crafted"
                 },
                 {
@@ -26749,11 +26444,6 @@
                 {
                     "id": "crafted.stat_2954116742|53853",
                     "text": "Attribue Plan de secours",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|53921",
-                    "text": "Attribue Inébranlable",
                     "type": "crafted"
                 },
                 {
@@ -26873,7 +26563,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|5580",
-                    "text": "Attribue Tours de guet",
+                    "text": "Attribue Voracité de Kitava",
                     "type": "crafted"
                 },
                 {
@@ -27032,11 +26722,6 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|57204",
-                    "text": "Attribue Prouesses critiques",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|5728",
                     "text": "Attribue Égide antique",
                     "type": "crafted"
@@ -27058,7 +26743,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|57617",
-                    "text": "Attribue Frappes métamorphosées",
+                    "text": "Attribue Dégâts tant que Métamorphosé",
                     "type": "crafted"
                 },
                 {
@@ -27067,13 +26752,8 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|57805",
-                    "text": "Attribue Espace dégagé",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|57921",
-                    "text": "Attribue Hurlement du Loup",
+                    "text": "Attribue Griffe du Loup",
                     "type": "crafted"
                 },
                 {
@@ -27093,7 +26773,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|58183",
-                    "text": "Attribue Déchirure du sang",
+                    "text": "Attribue Ossification",
                     "type": "crafted"
                 },
                 {
@@ -27203,7 +26883,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|60034",
-                    "text": "Attribue Plongée du faucon",
+                    "text": "Attribue Frisson de la Chasse",
                     "type": "crafted"
                 },
                 {
@@ -27278,7 +26958,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|61309",
-                    "text": "Attribue Discipline des Rougelames",
+                    "text": "Attribue Discipline des Rougelame",
                     "type": "crafted"
                 },
                 {
@@ -27308,7 +26988,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|61601",
-                    "text": "Attribue Frappe véritable",
+                    "text": "Attribue Finir le travail",
                     "type": "crafted"
                 },
                 {
@@ -27358,7 +27038,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|6229",
-                    "text": "Attribue Pousser l'avantage",
+                    "text": "Attribue Rapière",
                     "type": "crafted"
                 },
                 {
@@ -27378,7 +27058,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|62609",
-                    "text": "Attribue Union ancestrale",
+                    "text": "Attribue Solstice de Ramako",
                     "type": "crafted"
                 },
                 {
@@ -27439,11 +27119,6 @@
                 {
                     "id": "crafted.stat_2954116742|63541",
                     "text": "Attribue Balayer",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|63579",
-                    "text": "Attribue Momentum",
                     "type": "crafted"
                 },
                 {
@@ -27558,7 +27233,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|65256",
-                    "text": "Attribue Couverture étendue",
+                    "text": "Attribue Amorçage perfectionné",
                     "type": "crafted"
                 },
                 {
@@ -27653,7 +27328,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|7668",
-                    "text": "Attribue Hémorragie interne",
+                    "text": "Attribue Peur écrasante",
                     "type": "crafted"
                 },
                 {
@@ -27663,7 +27338,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|7782",
-                    "text": "Attribue Verrouillages tranchants",
+                    "text": "Attribue Toucher de la tombe",
                     "type": "crafted"
                 },
                 {
@@ -27693,7 +27368,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|8531",
-                    "text": "Attribue Embuscade hâtive",
+                    "text": "Attribue Départ planifié",
                     "type": "crafted"
                 },
                 {
@@ -27728,7 +27403,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|8827",
-                    "text": "Attribue Métaoblisme rapide",
+                    "text": "Attribue Récupération de Préparé",
                     "type": "crafted"
                 },
                 {
@@ -27788,7 +27463,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|9290",
-                    "text": "Attribue Épingles rouillées",
+                    "text": "Attribue Coagulation",
                     "type": "crafted"
                 },
                 {
@@ -27813,7 +27488,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|9421",
-                    "text": "Attribue Transperceneige",
+                    "text": "Attribue Glace transperçante",
                     "type": "crafted"
                 },
                 {
@@ -28138,7 +27813,7 @@
                 },
                 {
                     "id": "crafted.stat_4011431182",
-                    "text": "Rajoutez #% de vos Dégâts sous forme de Dégâts de Chaos tant qu'il vous manque de la Sauvegarde runique",
+                    "text": "Vous Rajoutez #% de vos Dégâts sous forme de Dégâts de Chaos tant qu'il vous manque de la Sauvegarde runique",
                     "type": "crafted"
                 },
                 {
@@ -28168,7 +27843,7 @@
                 },
                 {
                     "id": "crafted.stat_4101445926",
-                    "text": "Les Coûts en Mana ont #% d'Augmentation d'Efficacité",
+                    "text": "#% d'Augmentation de l'Efficacité des Coûts en Mana",
                     "type": "crafted"
                 },
                 {
@@ -28213,7 +27888,7 @@
                 },
                 {
                     "id": "crafted.stat_457920946",
-                    "text": "Rajoutez #% de vos Dégâts sous forme de Dégâts de Foudre tant qu'il vous manque de la Sauvegarde runique",
+                    "text": "Vous Rajoutez #% de vos Dégâts sous forme de Dégâts de Foudre tant qu'il vous manque de la Sauvegarde runique",
                     "type": "crafted"
                 },
                 {
@@ -28253,7 +27928,7 @@
                 },
                 {
                     "id": "crafted.stat_589361270",
-                    "text": "Rajoutez #% de vos Dégâts sous forme de Dégâts de Feu tant qu'il vous manque de la Sauvegarde runique",
+                    "text": "Vous Rajoutez #% de vos Dégâts sous forme de Dégâts de Feu tant qu'il vous manque de la Sauvegarde runique",
                     "type": "crafted"
                 },
                 {
@@ -28373,7 +28048,7 @@
                 },
                 {
                     "id": "crafted.stat_971590056",
-                    "text": "Vous infligez Anémie au Toucher\nAnémie permet d'infliger # cumuls de l'Effet néfaste Sang corrompu aux ennemis",
+                    "text": "Inflict Anaemia on Hit, increasing additional Life Loss from Corrupted Blood by #%",
                     "type": "crafted"
                 },
                 {
@@ -28609,7 +28284,7 @@
                 },
                 {
                     "id": "enchant.stat_2321178454",
-                    "text": "#% de chances de Transpercer un Ennemi",
+                    "text": "#% Surpassing chance to Pierce a target",
                     "type": "enchant"
                 },
                 {
@@ -28734,7 +28409,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|10500",
-                    "text": "Attribue Blocages hébétants",
+                    "text": "Attribue Tour imposante",
                     "type": "enchant"
                 },
                 {
@@ -28898,11 +28573,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|13407",
-                    "text": "Attribue Briser le cœur",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|13457",
                     "text": "Attribue Danse de l'ombre",
                     "type": "enchant"
@@ -28949,17 +28619,12 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|13724",
-                    "text": "Attribue Force mortelle",
+                    "text": "Attribue À pas feutrés",
                     "type": "enchant"
                 },
                 {
                     "id": "enchant.stat_2954116742|13738",
                     "text": "Attribue Rapide comme l'éclair",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|13823",
-                    "text": "Attribue Contrôle de la magie",
                     "type": "enchant"
                 },
                 {
@@ -28980,11 +28645,6 @@
                 {
                     "id": "enchant.stat_2954116742|1420",
                     "text": "Attribue Balayage vertigineux",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|14211",
-                    "text": "Attribue Engins déchiqueteurs",
                     "type": "enchant"
                 },
                 {
@@ -29014,7 +28674,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|14383",
-                    "text": "Attribue Suffusion",
+                    "text": "Attribue Alimenter la lutte",
                     "type": "enchant"
                 },
                 {
@@ -29168,11 +28828,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|16816",
-                    "text": "Attribue Tir précis",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|16940",
                     "text": "Attribue Nature arcanique",
                     "type": "enchant"
@@ -29229,7 +28884,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|17600",
-                    "text": "Attribue Allié apaisant",
+                    "text": "Attribue Frères d'armes",
                     "type": "enchant"
                 },
                 {
@@ -29244,7 +28899,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|17725",
-                    "text": "Attribue Précision liée",
+                    "text": "Attribue Crocs glacials",
                     "type": "enchant"
                 },
                 {
@@ -29299,12 +28954,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|18419",
-                    "text": "Attribue Raccommodage ancestral",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|18485",
-                    "text": "Attribue Lien instable",
+                    "text": "Attribue Culture de Tawhoa",
                     "type": "enchant"
                 },
                 {
@@ -29349,7 +28999,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|19249",
-                    "text": "Attribue Ancêtres solidaires",
+                    "text": "Attribue Tempête de Valako",
                     "type": "enchant"
                 },
                 {
@@ -29449,7 +29099,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|20677",
-                    "text": "Attribue Vues sur la jugulaire",
+                    "text": "Attribue Serment de la Confrérie",
                     "type": "enchant"
                 },
                 {
@@ -29549,7 +29199,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|22817",
-                    "text": "Attribue Rupture inévitable",
+                    "text": "Attribue Pointe barbelée",
                     "type": "enchant"
                 },
                 {
@@ -29669,7 +29319,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|24438",
-                    "text": "Attribue Bois durci",
+                    "text": "Attribue Calcination de Ngamahu",
                     "type": "enchant"
                 },
                 {
@@ -29704,7 +29354,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|24753",
-                    "text": "Attribue Précision déterminée",
+                    "text": "Attribue Prouesse au combat",
                     "type": "enchant"
                 },
                 {
@@ -29715,11 +29365,6 @@
                 {
                     "id": "enchant.stat_2954116742|24766",
                     "text": "Attribue Paranoïa",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|2486",
-                    "text": "Attribue Alignement des étoiles",
                     "type": "enchant"
                 },
                 {
@@ -29849,7 +29494,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|26563",
-                    "text": "Attribue Chaînes d'ossements",
+                    "text": "Attribue Pointe osseuse",
                     "type": "enchant"
                 },
                 {
@@ -29873,6 +29518,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|27290",
+                    "text": "Attribue Lourde lame",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|27303",
                     "text": "Attribue Méthodes vulgaires",
                     "type": "enchant"
@@ -29880,6 +29530,11 @@
                 {
                     "id": "enchant.stat_2954116742|27388",
                     "text": "Attribue Génie en herbe",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|27417",
+                    "text": "Attribue Pacte de Prospéro",
                     "type": "enchant"
                 },
                 {
@@ -29954,7 +29609,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|28329",
-                    "text": "Attribue Points vitaux",
+                    "text": "Attribue Givre",
                     "type": "enchant"
                 },
                 {
@@ -30074,7 +29729,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|30395",
-                    "text": "Attribue Bête hurlante",
+                    "text": "Attribue Griffes fracassantes",
                     "type": "enchant"
                 },
                 {
@@ -30105,11 +29760,6 @@
                 {
                     "id": "enchant.stat_2954116742|30720",
                     "text": "Attribue Incarnation entropique",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|30748",
-                    "text": "Attribue Chaos maîtrisé",
                     "type": "enchant"
                 },
                 {
@@ -30294,12 +29944,12 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|33216",
-                    "text": "Attribue Plaies profondes",
+                    "text": "Attribue Posture de découpage",
                     "type": "enchant"
                 },
                 {
                     "id": "enchant.stat_2954116742|33229",
-                    "text": "Attribue Coupures hémorragiques",
+                    "text": "Attribue Armure d'os",
                     "type": "enchant"
                 },
                 {
@@ -30385,11 +30035,6 @@
                 {
                     "id": "enchant.stat_2954116742|34340",
                     "text": "Attribue Régénération de masse",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|34425",
-                    "text": "Attribue Instabilité précise",
                     "type": "enchant"
                 },
                 {
@@ -30544,7 +30189,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|36085",
-                    "text": "Attribue Bords dentelés",
+                    "text": "Attribue Tranchant imprégné",
                     "type": "enchant"
                 },
                 {
@@ -30584,7 +30229,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|36630",
-                    "text": "Attribue Incision",
+                    "text": "Attribue Non létal",
                     "type": "enchant"
                 },
                 {
@@ -30658,8 +30303,13 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|37688",
+                    "text": "Attribue Dispositifs dévastateurs ",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|37742",
-                    "text": "Attribue Méthode de collecte",
+                    "text": "Attribue Shuriken ",
                     "type": "enchant"
                 },
                 {
@@ -30728,11 +30378,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|38537",
-                    "text": "Attribue Arrêt du cœur",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|38570",
                     "text": "Attribue Démolisseur",
                     "type": "enchant"
@@ -30795,11 +30440,6 @@
                 {
                     "id": "enchant.stat_2954116742|39347",
                     "text": "Attribue Coups violents",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|39369",
-                    "text": "Attribue Annuler d'un trait",
                     "type": "enchant"
                 },
                 {
@@ -31024,7 +30664,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|42354",
-                    "text": "Attribue Éclat aveuglant",
+                    "text": "Attribue Sable rapide",
                     "type": "enchant"
                 },
                 {
@@ -31044,7 +30684,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|42714",
-                    "text": "Attribue Coupures par milliers",
+                    "text": "Attribue Chasseur aguerri",
                     "type": "enchant"
                 },
                 {
@@ -31104,7 +30744,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|43396",
-                    "text": "Attribue Atteinte ancestrale",
+                    "text": "Attribue Torrent de Tasalio",
                     "type": "enchant"
                 },
                 {
@@ -31153,13 +30793,13 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|43944",
-                    "text": "Attribue Instabilité",
+                    "id": "enchant.stat_2954116742|44005",
+                    "text": "Attribue Incantation en cascade",
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|44005",
-                    "text": "Attribue Incantation en cascade",
+                    "id": "enchant.stat_2954116742|4423",
+                    "text": "Attribue Lame infestée",
                     "type": "enchant"
                 },
                 {
@@ -31209,7 +30849,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|44765",
-                    "text": "Attribue Présence distrayante",
+                    "text": "Attribue Momentum",
                     "type": "enchant"
                 },
                 {
@@ -31229,7 +30869,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|45013",
-                    "text": "Attribue Coups de finition",
+                    "text": "Attribue Maintenir la pression",
                     "type": "enchant"
                 },
                 {
@@ -31259,7 +30899,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|4544",
-                    "text": "Attribue Le Serpent antique",
+                    "text": "Attribue Puissance distillée",
                     "type": "enchant"
                 },
                 {
@@ -31294,12 +30934,12 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|45751",
-                    "text": "Attribue Bouclier terrifiant",
+                    "text": "Attribue Bouclier colossal",
                     "type": "enchant"
                 },
                 {
                     "id": "enchant.stat_2954116742|45777",
-                    "text": "Attribue Barbelure dissimulée",
+                    "text": "Attribue Tir direct",
                     "type": "enchant"
                 },
                 {
@@ -31333,11 +30973,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|46197",
-                    "text": "Attribue Assassin méticuleux",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|46224",
                     "text": "Attribue Alchimie arcanique",
                     "type": "enchant"
@@ -31365,6 +31000,11 @@
                 {
                     "id": "enchant.stat_2954116742|46499",
                     "text": "Attribue Hardiesse",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|46565",
+                    "text": "Attribue Esprit de Daresso",
                     "type": "enchant"
                 },
                 {
@@ -31463,11 +31103,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|47782",
-                    "text": "Attribue Appuis solides",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|47853",
                     "text": "Attribue Lien du Mamba",
                     "type": "enchant"
@@ -31484,7 +31119,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|4810",
-                    "text": "Attribue Tolérance sanguine",
+                    "text": "Attribue Gardienne de la crypte",
                     "type": "enchant"
                 },
                 {
@@ -31564,12 +31199,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|49088",
-                    "text": "Attribue Force éclatante",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|49150",
-                    "text": "Attribue Évocations précises",
+                    "text": "Attribue Force armée",
                     "type": "enchant"
                 },
                 {
@@ -31620,11 +31250,6 @@
                 {
                     "id": "enchant.stat_2954116742|49984",
                     "text": "Attribue Lame magique",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|50023",
-                    "text": "Attribue Grandeur revigorante",
                     "type": "enchant"
                 },
                 {
@@ -31699,7 +31324,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|51105",
-                    "text": "Attribue Connexion spirituelle",
+                    "text": "Attribue Enseignements d'Ikiaho",
                     "type": "enchant"
                 },
                 {
@@ -31749,7 +31374,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|51820",
-                    "text": "Attribue Conduits ancestraux",
+                    "text": "Attribue Croissant d'Arohongui",
                     "type": "enchant"
                 },
                 {
@@ -31819,7 +31444,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|52348",
-                    "text": "Attribue Terre sculptée",
+                    "text": "Attribue Fureur de Tukohama",
                     "type": "enchant"
                 },
                 {
@@ -31849,7 +31474,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|52684",
-                    "text": "Attribue Chaînes corrosives",
+                    "text": "Attribue Tempête de sable cuisante",
                     "type": "enchant"
                 },
                 {
@@ -31884,7 +31509,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|53150",
-                    "text": "Attribue Vision limpide",
+                    "text": "Attribue Lame affûtée",
                     "type": "enchant"
                 },
                 {
@@ -31950,11 +31575,6 @@
                 {
                     "id": "enchant.stat_2954116742|53853",
                     "text": "Attribue Plan de secours",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|53921",
-                    "text": "Attribue Inébranlable",
                     "type": "enchant"
                 },
                 {
@@ -32074,7 +31694,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|5580",
-                    "text": "Attribue Tours de guet",
+                    "text": "Attribue Voracité de Kitava",
                     "type": "enchant"
                 },
                 {
@@ -32120,6 +31740,11 @@
                 {
                     "id": "enchant.stat_2954116742|56265",
                     "text": "Attribue Perce-gorge",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|56366",
+                    "text": "Attribue Héritage des Pérandus",
                     "type": "enchant"
                 },
                 {
@@ -32233,11 +31858,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|57204",
-                    "text": "Attribue Prouesses critiques",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|5728",
                     "text": "Attribue Égide antique",
                     "type": "enchant"
@@ -32259,7 +31879,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|57617",
-                    "text": "Attribue Frappes métamorphosées",
+                    "text": "Attribue Dégâts tant que Métamorphosé",
                     "type": "enchant"
                 },
                 {
@@ -32268,13 +31888,8 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|57805",
-                    "text": "Attribue Espace dégagé",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|57921",
-                    "text": "Attribue Hurlement du Loup",
+                    "text": "Attribue Griffe du Loup",
                     "type": "enchant"
                 },
                 {
@@ -32294,7 +31909,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|58183",
-                    "text": "Attribue Déchirure du sang",
+                    "text": "Attribue Ossification",
                     "type": "enchant"
                 },
                 {
@@ -32353,6 +31968,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|59263",
+                    "text": "Attribue Lame déchirante",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|59303",
                     "text": "Attribue Patte de lapin porte-bonheur",
                     "type": "enchant"
@@ -32404,7 +32024,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|60034",
-                    "text": "Attribue Plongée du faucon",
+                    "text": "Attribue Frisson de la Chasse",
                     "type": "enchant"
                 },
                 {
@@ -32479,7 +32099,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|61309",
-                    "text": "Attribue Discipline des Rougelames",
+                    "text": "Attribue Discipline des Rougelame",
                     "type": "enchant"
                 },
                 {
@@ -32509,7 +32129,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|61601",
-                    "text": "Attribue Frappe véritable",
+                    "text": "Attribue Finir le travail",
                     "type": "enchant"
                 },
                 {
@@ -32530,6 +32150,11 @@
                 {
                     "id": "enchant.stat_2954116742|61921",
                     "text": "Attribue Crépitement",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|62001",
+                    "text": "Attribue Tempête acérée",
                     "type": "enchant"
                 },
                 {
@@ -32559,7 +32184,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|6229",
-                    "text": "Attribue Pousser l'avantage",
+                    "text": "Attribue Rapière",
                     "type": "enchant"
                 },
                 {
@@ -32579,7 +32204,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|62609",
-                    "text": "Attribue Union ancestrale",
+                    "text": "Attribue Solstice de Ramako",
                     "type": "enchant"
                 },
                 {
@@ -32643,13 +32268,13 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|63579",
-                    "text": "Attribue Momentum",
+                    "id": "enchant.stat_2954116742|63585",
+                    "text": "Attribue Choqué",
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|63585",
-                    "text": "Attribue Choqué",
+                    "id": "enchant.stat_2954116742|63659",
+                    "text": "Attribue Confection ingénieuse",
                     "type": "enchant"
                 },
                 {
@@ -32759,7 +32384,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|65256",
-                    "text": "Attribue Couverture étendue",
+                    "text": "Attribue Amorçage perfectionné",
                     "type": "enchant"
                 },
                 {
@@ -32854,7 +32479,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|7668",
-                    "text": "Attribue Hémorragie interne",
+                    "text": "Attribue Peur écrasante",
                     "type": "enchant"
                 },
                 {
@@ -32864,7 +32489,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|7782",
-                    "text": "Attribue Verrouillages tranchants",
+                    "text": "Attribue Toucher de la tombe",
                     "type": "enchant"
                 },
                 {
@@ -32894,7 +32519,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|8531",
-                    "text": "Attribue Embuscade hâtive",
+                    "text": "Attribue Départ planifié",
                     "type": "enchant"
                 },
                 {
@@ -32929,7 +32554,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|8827",
-                    "text": "Attribue Métaoblisme rapide",
+                    "text": "Attribue Récupération de Préparé",
                     "type": "enchant"
                 },
                 {
@@ -32989,7 +32614,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|9290",
-                    "text": "Attribue Épingles rouillées",
+                    "text": "Attribue Coagulation",
                     "type": "enchant"
                 },
                 {
@@ -33014,7 +32639,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|9421",
-                    "text": "Attribue Transperceneige",
+                    "text": "Attribue Glace transperçante",
                     "type": "enchant"
                 },
                 {
@@ -33394,7 +33019,7 @@
                 },
                 {
                     "id": "enchant.stat_970213192",
-                    "text": "#% d'Augmentation de Vitesse d'Aptitude",
+                    "text": "#% d'Augmentation de Vitesse des Aptitudes",
                     "type": "enchant"
                 }
             ],
@@ -33699,11 +33324,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_1419386315",
-                    "text": "Lié : Vous gagnez du Seuil d'Altération supplémentaire équivalent à #% de votre Bouclier d'énergie maximal",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_1433756169",
                     "text": "Les Créatures Rajoutent #% de leurs Dégâts Physiques sous forme de Dégâts de Foudre",
                     "type": "augment"
@@ -33730,7 +33350,7 @@
                 },
                 {
                     "id": "rune.stat_1457312571",
-                    "text": "Lié : Les Aptitudes de Fracas que vous utilisez vous-même ont #% de chances de provoquer une Réplique supplémentaire",
+                    "text": "Lié : #% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
                     "type": "augment"
                 },
                 {
@@ -33750,7 +33370,7 @@
                 },
                 {
                     "id": "rune.stat_1482283017",
-                    "text": "Lié : Les Aptitudes de Fissure ont +# de Limite",
+                    "text": "Lié : Les Aptitudes de Fissure ont +# à leur Limite",
                     "type": "augment"
                 },
                 {
@@ -33990,7 +33610,7 @@
                 },
                 {
                     "id": "rune.stat_1787822486",
-                    "text": "Lié : #% d'Augmentation de la Récupération de Mana des Flacons",
+                    "text": "Lié : #% d'Augmentation de Taux de Récupération de Mana des Flacons",
                     "type": "augment"
                 },
                 {
@@ -34036,6 +33656,11 @@
                 {
                     "id": "rune.stat_1823959929",
                     "text": "Lié : Vous Récupérez #% de votre Vie maximale lorsqu'une de vos Créatures Récurrentes réapparaît",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_183811881",
+                    "text": "# au Seuil d'Étourdissement et au Seuil d'Altération",
                     "type": "augment"
                 },
                 {
@@ -34095,7 +33720,7 @@
                 },
                 {
                     "id": "rune.stat_1919509054",
-                    "text": "Votre Recharge du Bouclier d'énergie démarre quand vos Créatures sont Recomposées",
+                    "text": "Votre Recharge du Bouclier d'énergie démarre lorsque vos Créatures sont Ressuscitées par le compte à rebours",
                     "type": "augment"
                 },
                 {
@@ -34184,11 +33809,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_2001460689",
-                    "text": "Lié : Vous gagnez du Seuil d'Étourdissement équivalent à #% de votre Bouclier d'énergie maximal",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_201058524",
                     "text": "Lié : #% d'Augmentation de la Durée de l'Effet bénéfique d'Archonte",
                     "type": "augment"
@@ -34225,7 +33845,7 @@
                 },
                 {
                     "id": "rune.stat_2045949233",
-                    "text": "Les Aptitudes de Fracas que vous utilisez vous-même ont #% de chances de provoquer une Réplique supplémentaire",
+                    "text": "#% Surpassing chance for Slam Skills you use yourself to cause an Aftershock",
                     "type": "augment"
                 },
                 {
@@ -34354,11 +33974,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_2248594298",
-                    "text": "Lié : Lorsque des instabilités vous affectant explosent, vous récupérez un montant équivalent d'instabilités.",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_2250533757",
                     "text": "#% d'Augmentation de la Vitesse de déplacement",
                     "type": "augment"
@@ -34404,11 +34019,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_2301852600",
-                    "text": "Inflige #% des Dégâts Excédentaires aux Ennemis situés à 2 mètres ou moins de l'Ennemi Tué",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_2305301734",
                     "text": "# au Niveau de toutes les Gemmes d'Aptitude de Frappe",
                     "type": "augment"
@@ -34430,7 +34040,7 @@
                 },
                 {
                     "id": "rune.stat_2336012075",
-                    "text": "Lié : Les Coûts en Mana ont #% d'Augmentation d'Efficacité",
+                    "text": "Lié : #% d'Augmentation de l'Efficacité des Coûts en Mana",
                     "type": "augment"
                 },
                 {
@@ -34515,7 +34125,7 @@
                 },
                 {
                     "id": "rune.stat_2441825294",
-                    "text": "#% d'Augmentation du Taux de Régénération de Sauvegarde runique tant que vous Sprintez",
+                    "text": "#% d'Augmentation de Taux de Régénération de Sauvegarde runique tant que vous Sprintez",
                     "type": "augment"
                 },
                 {
@@ -34540,7 +34150,7 @@
                 },
                 {
                     "id": "rune.stat_2463230181",
-                    "text": "#% de chances Cumulatives de tirer une Flèche supplémentaire",
+                    "text": "Les Attaques à l'Arc ont #% de chances Cumulatives de tirer un Projectile supplémentaire",
                     "type": "augment"
                 },
                 {
@@ -34585,7 +34195,7 @@
                 },
                 {
                     "id": "rune.stat_2530800730",
-                    "text": "Lié : #% d'Augmentation de la Durée des Effets des Aptitudes avec les Aptitudes de Plante",
+                    "text": "Lié : #% d'Augmentation de la Durée des Effets des Aptitudes pour les Aptitudes de Plante",
                     "type": "augment"
                 },
                 {
@@ -34815,7 +34425,7 @@
                 },
                 {
                     "id": "rune.stat_2838678452",
-                    "text": "+# to Stun Threshold per 10 maximum Runic Ward",
+                    "text": "+# de Seuil d'Étourdissement tous les 10 de Sauvegarde runique maximale",
                     "type": "augment"
                 },
                 {
@@ -35040,7 +34650,7 @@
                 },
                 {
                     "id": "rune.stat_3128773415",
-                    "text": "Votre vitesse est Insensible aux Ralentissements pendant le Sprint",
+                    "text": "Votre Vitesse n'est pas affectée par les Ralentissements pendant le Sprint",
                     "type": "augment"
                 },
                 {
@@ -35155,7 +34765,7 @@
                 },
                 {
                     "id": "rune.stat_3286003349",
-                    "text": "Lié : Les Aptitudes ont +# à leurs Limites",
+                    "text": "Lié : Les Aptitudes de Tempête ont +# à leur Limite",
                     "type": "augment"
                 },
                 {
@@ -35266,11 +34876,6 @@
                 {
                     "id": "rune.stat_3393547195",
                     "text": "#% d'Augmentation de la Vitesse de déplacement tant que votre Vie est Pleine",
-                    "type": "augment"
-                },
-                {
-                    "id": "rune.stat_3398301358",
-                    "text": "Vous gagnez du Seuil d'Altération supplémentaire équivalent à #% de votre Bouclier d'énergie maximal",
                     "type": "augment"
                 },
                 {
@@ -35415,7 +35020,7 @@
                 },
                 {
                     "id": "rune.stat_3617372509",
-                    "text": "#% aux chances maximales de Bloquer si vous avez Bloqué avec un Bouclier levé Récemment",
+                    "text": "#% to maximum Block chance if you've Blocked a Hit with a Blocking Skill Recently",
                     "type": "augment"
                 },
                 {
@@ -35459,13 +35064,8 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_368025119",
-                    "text": "Lié : Les Attaques ont #% de chances d'infliger le Saignement",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_3686997387",
-                    "text": "Double le Seuil d'Étourdissement tant que le Bouclier est Levé",
+                    "text": "Stun Threshold is Doubled while Blocking",
                     "type": "augment"
                 },
                 {
@@ -35674,11 +35274,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_3990135792",
-                    "text": "Lié : Lorsque vous infligez une Touche critique avec un Sort, vous Brisez un montant d'Armure équivalent à #% des Dégâts Physiques infligés",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_4010677958",
                     "text": "Les Alliés en votre Présence Régénèrent # de Vie par seconde",
                     "type": "augment"
@@ -35725,7 +35320,7 @@
                 },
                 {
                     "id": "rune.stat_4065951768",
-                    "text": "#% d'Augmentation de la Durée des Effets des Aptitudes avec les Aptitudes de Plante",
+                    "text": "#% d'Augmentation de la Durée des Effets des Aptitudes pour les Aptitudes de Plante",
                     "type": "augment"
                 },
                 {
@@ -35786,11 +35381,6 @@
                 {
                     "id": "rune.stat_4129869957",
                     "text": "Lié : #% d'Augmentation de la Durée des Charges d'endurance, frénésie et pouvoir",
-                    "type": "augment"
-                },
-                {
-                    "id": "rune.stat_416040624",
-                    "text": "Vous gagnez du Seuil d'Étourdissement équivalent à #% de votre Bouclier d'énergie maximal",
                     "type": "augment"
                 },
                 {
@@ -35925,7 +35515,7 @@
                 },
                 {
                     "id": "rune.stat_532897212",
-                    "text": "Lié : Les Coûts en Mana ont #% d'Augmentation d'Efficacité tant que votre Mana est Bas",
+                    "text": "Lié : #% d'Augmentation de l'Efficacité des Coûts en Mana tant que votre Mana est Bas",
                     "type": "augment"
                 },
                 {
@@ -35945,7 +35535,7 @@
                 },
                 {
                     "id": "rune.stat_553018427",
-                    "text": "Le Coût en Mana des Aptitudes d'Ordre a #% d'Augmentation d'Efficacité",
+                    "text": "#% d'Augmentation de l'Efficacité du Coût en Mana des Aptitudes d'Ordre",
                     "type": "augment"
                 },
                 {
@@ -36084,11 +35674,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_726496846",
-                    "text": "Les Idoles enchâssées dans cet objet bénéficient des avantages de leurs modificateurs Liés",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_731403740",
                     "text": "Rajoute #% des Dégâts sous forme de Dégâts de tous les Éléments",
                     "type": "augment"
@@ -36115,7 +35700,7 @@
                 },
                 {
                     "id": "rune.stat_751944209",
-                    "text": "#% increased Stun Threshold if you've been Stunned Recently",
+                    "text": "#% d'Augmentation de Seuil d'Étourdissement si vous avez été Étourdi Récemment",
                     "type": "augment"
                 },
                 {
@@ -36239,11 +35824,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_841463428",
-                    "text": "Lié : Les Saignements que vous infligez ont #% d'Augmentation d'Amplitude",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_851475033",
                     "text": "Lié : #% d'Augmentation d'Armure si vous n'avez pas effectué de Roulade Récemment",
                     "type": "augment"
@@ -36265,7 +35845,7 @@
                 },
                 {
                     "id": "rune.stat_864484981",
-                    "text": "Lié : Les Aptitudes de Créatures temporaires ont # de Limite de nombre de Créatures invoquées",
+                    "text": "Lié : Les Aptitudes de Créatures temporaires ont # à leur Limite de Créatures invoquées",
                     "type": "augment"
                 },
                 {
@@ -36350,7 +35930,7 @@
                 },
                 {
                     "id": "rune.stat_970213192",
-                    "text": "#% d'Augmentation de Vitesse d'Aptitude",
+                    "text": "#% d'Augmentation de Vitesse des Aptitudes",
                     "type": "augment"
                 },
                 {
@@ -36461,7 +36041,7 @@
                 },
                 {
                     "id": "desecrated.stat_1058934731",
-                    "text": "Les Aptitudes de Créatures temporaires ont # de Limite de nombre de Créatures invoquées",
+                    "text": "Les Aptitudes de Créatures temporaires ont # à leur Limite de Créatures invoquées",
                     "type": "desecrated"
                 },
                 {
@@ -36477,11 +36057,6 @@
                 {
                     "id": "desecrated.stat_1062710370",
                     "text": "L'Embrasement, Électrocution et Frigorification ont #% d'Augmentation de Durée sur les Ennemis",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_1078309513",
-                    "text": "Les Sorts Évoqués ont #% d'Augmentation de Dégâts",
                     "type": "desecrated"
                 },
                 {
@@ -36776,7 +36351,7 @@
                 },
                 {
                     "id": "desecrated.stat_1365232741",
-                    "text": "Les Grenades ont #% d'Augmentation de Durée",
+                    "text": "#% d'Augmentation de la Durée des Effets des Aptitudes pour les Aptitudes de Grenade",
                     "type": "desecrated"
                 },
                 {
@@ -36831,7 +36406,7 @@
                 },
                 {
                     "id": "desecrated.stat_1412217137",
-                    "text": "#% d'Augmentation de la Récupération de Mana des Flacons",
+                    "text": "#% d'Augmentation de Taux de Récupération de Mana des Flacons",
                     "type": "desecrated"
                 },
                 {
@@ -37030,11 +36605,6 @@
                     "type": "desecrated"
                 },
                 {
-                    "id": "desecrated.stat_1653682082",
-                    "text": "Les Talents Mineurs dans le Rayon octroient également Vous gagnez du Seuil d'Étourdissement équivalent à #% de votre Bouclier d'énergie maximal",
-                    "type": "desecrated"
-                },
-                {
                     "id": "desecrated.stat_1658498488",
                     "text": "Le Sang corrompu ne peut vous être infligé",
                     "type": "desecrated"
@@ -37096,7 +36666,7 @@
                 },
                 {
                     "id": "desecrated.stat_1740229525",
-                    "text": "Les Attaques avec cette arme ont #% de Pénétration de Résistance au froid",
+                    "text": "Les Touches avec cette Arme Pénètrent #% de la Résistance au froid",
                     "type": "desecrated"
                 },
                 {
@@ -37181,7 +36751,7 @@
                 },
                 {
                     "id": "desecrated.stat_1800303440",
-                    "text": "Les Talents éminents dans le Rayon octroient également #% de chances de Transpercer un Ennemi",
+                    "text": "Les Talents éminents dans le Rayon octroient également #% Surpassing chance to Pierce a target",
                     "type": "desecrated"
                 },
                 {
@@ -37201,7 +36771,7 @@
                 },
                 {
                     "id": "desecrated.stat_1823942939",
-                    "text": "# au nombre maximum de Totems Baliste Invoqués",
+                    "text": "# à la Limite de Totems Baliste",
                     "type": "desecrated"
                 },
                 {
@@ -37407,11 +36977,6 @@
                 {
                     "id": "desecrated.stat_2011656677",
                     "text": "#% d'Augmentation de la Durée du Poison",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_2013356568",
-                    "text": "Les aptitudes d'attaques en mêlée augmentent le nombre maximum de totems invoqués de #.",
                     "type": "desecrated"
                 },
                 {
@@ -37651,7 +37216,7 @@
                 },
                 {
                     "id": "desecrated.stat_2321178454",
-                    "text": "#% de chances de Transpercer un Ennemi",
+                    "text": "#% Surpassing chance to Pierce a target",
                     "type": "desecrated"
                 },
                 {
@@ -37706,7 +37271,7 @@
                 },
                 {
                     "id": "desecrated.stat_2387539034",
-                    "text": "Les Attaques avec cette arme ont #% de Pénétration de Résistance à la foudre",
+                    "text": "Les Touches avec cette Arme Pénètrent #% de la Résistance à la foudre",
                     "type": "desecrated"
                 },
                 {
@@ -37786,7 +37351,7 @@
                 },
                 {
                     "id": "desecrated.stat_2463230181",
-                    "text": "#% de chances Cumulatives de tirer une Flèche supplémentaire",
+                    "text": "Les Attaques à l'Arc ont #% de chances Cumulatives de tirer un Projectile supplémentaire",
                     "type": "desecrated"
                 },
                 {
@@ -37802,11 +37367,6 @@
                 {
                     "id": "desecrated.stat_2468595624",
                     "text": "Les Projectiles ont #% d'Augmentation des Dégâts au Toucher contre les Ennemis situés à 2 mètres ou moins",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_2474424958",
-                    "text": "Les aptitudes de sort peuvent invoquer un maximum de # totems.",
                     "type": "desecrated"
                 },
                 {
@@ -38551,7 +38111,7 @@
                 },
                 {
                     "id": "desecrated.stat_321970274",
-                    "text": "#% des Dégâts Physiques sont subis sous forme de Dégâts de Foudre tant que votre Bouclier est levé",
+                    "text": "#% of Physical damage taken as Lightning damage while Blocking",
                     "type": "desecrated"
                 },
                 {
@@ -38746,12 +38306,7 @@
                 },
                 {
                     "id": "desecrated.stat_3398283493",
-                    "text": "Les Attaques avec cette arme ont #% de Pénétration de Résistance au feu",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_3398301358",
-                    "text": "Vous gagnez du Seuil d'Altération supplémentaire équivalent à #% de votre Bouclier d'énergie maximal",
+                    "text": "Les Touches avec cette Arme Pénètrent #% de la Résistance au feu",
                     "type": "desecrated"
                 },
                 {
@@ -38915,11 +38470,6 @@
                     "type": "desecrated"
                 },
                 {
-                    "id": "desecrated.stat_3563080185",
-                    "text": "#% d'Augmentation du Seuil de Coup de grâce",
-                    "type": "desecrated"
-                },
-                {
                     "id": "desecrated.stat_3566150527",
                     "text": "Les Talents éminents dans le Rayon octroient également #% de Vie Régénérée par seconde",
                     "type": "desecrated"
@@ -39031,7 +38581,7 @@
                 },
                 {
                     "id": "desecrated.stat_3694078435",
-                    "text": "Vous subissez #% des Dégâts des Touches Bloquées avec un Bouclier levé",
+                    "text": "You take #% of damage from Blocked Hits while Blocking",
                     "type": "desecrated"
                 },
                 {
@@ -39276,7 +38826,7 @@
                 },
                 {
                     "id": "desecrated.stat_3950000557",
-                    "text": "Les Aptitudes de Fracas à la Masse que vous utilisez vous-même ont #% de chances de provoquer une Réplique supplémentaire",
+                    "text": "#% Surpassing chance for Mace Slam Skills you use yourself to cause an Aftershock",
                     "type": "desecrated"
                 },
                 {
@@ -39396,7 +38946,7 @@
                 },
                 {
                     "id": "desecrated.stat_4101445926",
-                    "text": "Les Coûts en Mana ont #% d'Augmentation d'Efficacité",
+                    "text": "#% d'Augmentation de l'Efficacité des Coûts en Mana",
                     "type": "desecrated"
                 },
                 {
@@ -39457,11 +39007,6 @@
                 {
                     "id": "desecrated.stat_4159248054",
                     "text": "#% d'Augmentation de la Vitesse de recharge des Cris de guerre",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_416040624",
-                    "text": "Vous gagnez du Seuil d'Étourdissement équivalent à #% de votre Bouclier d'énergie maximal",
                     "type": "desecrated"
                 },
                 {
@@ -39536,7 +39081,7 @@
                 },
                 {
                     "id": "desecrated.stat_4257790560",
-                    "text": "Les Talents éminents dans le Rayon octroient également Les Coûts en Mana ont #% d'Augmentation d'Efficacité",
+                    "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation de l'Efficacité des Coûts en Mana",
                     "type": "desecrated"
                 },
                 {
@@ -39865,11 +39410,6 @@
                     "type": "desecrated"
                 },
                 {
-                    "id": "desecrated.stat_693237939",
-                    "text": "Les Talents Mineurs dans le Rayon octroient également Vous gagnez du Seuil d'Altération supplémentaire équivalent à #% de votre Bouclier d'énergie maximal",
-                    "type": "desecrated"
-                },
-                {
                     "id": "desecrated.stat_707457662",
                     "text": "Draine #% des Dégâts Physiques d'Attaque sous forme de Mana",
                     "type": "desecrated"
@@ -40121,7 +39661,7 @@
                 },
                 {
                     "id": "desecrated.stat_970213192",
-                    "text": "#% d'Augmentation de Vitesse d'Aptitude",
+                    "text": "#% d'Augmentation de Vitesse des Aptitudes",
                     "type": "desecrated"
                 },
                 {
@@ -40131,7 +39671,7 @@
                 },
                 {
                     "id": "desecrated.stat_971590056",
-                    "text": "Vous infligez Anémie au Toucher\nAnémie permet d'infliger # cumuls de l'Effet néfaste Sang corrompu aux ennemis",
+                    "text": "Inflict Anaemia on Hit, increasing additional Life Loss from Corrupted Blood by #%",
                     "type": "desecrated"
                 },
                 {
@@ -40927,7 +40467,7 @@
                 },
                 {
                     "id": "sanctum.stat_3909654181",
-                    "text": "Les Monstres ont #% d'Augmentation de la Vitesse dAttaque, d'incantation et de déplacement",
+                    "text": "Les Monstres ont #% d'Augmentation de la Vitesse d'Attaque, d'incantation et de déplacement",
                     "type": "sanctum"
                 },
                 {
@@ -41363,7 +40903,7 @@
                 },
                 {
                     "id": "skill.mirage_archer",
-                    "text": "Octroie l'Aptitude: Niveau # Archer mirage",
+                    "text": "Octroie l'Aptitude: Niveau # Mirage projeté",
                     "type": "skill"
                 },
                 {
@@ -41563,7 +41103,7 @@
                 },
                 {
                     "id": "skill.summon_spiraling_conspiracy",
-                    "text": "Octroie l'Aptitude: Niveau # Conspiration tourbillonnante",
+                    "text": "Octroie l'Aptitude: Niveau # Conspiration tourbillonnante ",
                     "type": "skill"
                 },
                 {

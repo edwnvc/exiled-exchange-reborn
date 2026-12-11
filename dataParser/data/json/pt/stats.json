@@ -290,12 +290,12 @@
                 },
                 {
                     "id": "explicit.stat_1027889455",
-                    "text": "Magias não canalizadoras causam dano aumentado em #% por 100 de vida máxima",
+                    "text": "Habilidades não canalizadoras causam dano mágico aumentado em #% por 100 de vida máxima",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1028592286",
-                    "text": "#% de chance de propagar mais uma vez",
+                    "text": "Ataques de projétil têm #% de chance de se propagar",
                     "type": "explicit"
                 },
                 {
@@ -426,11 +426,6 @@
                 {
                     "id": "explicit.stat_1076031760",
                     "text": "Alcance infinito para aparar",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_1078309513",
-                    "text": "Magias invocadas causam dano aumentado em #%",
                     "type": "explicit"
                 },
                 {
@@ -665,7 +660,7 @@
                 },
                 {
                     "id": "explicit.stat_1157523820",
-                    "text": "#% de chance de as habilidades de pancada causarem um tremor secundário adicional",
+                    "text": "#% de chance superior de as habilidades de pancada causarem um tremor secundário",
                     "type": "explicit"
                 },
                 {
@@ -1044,11 +1039,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1306791873",
-                    "text": "Perde toda a Regeneração Frágil ao sofrer um ataque",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1309799717",
                     "text": "Habilidades passivas pequenas ao alcance também concedem Dano de caos aumentado em #%",
                     "type": "explicit"
@@ -1215,12 +1205,12 @@
                 },
                 {
                     "id": "explicit.stat_1365232741",
-                    "text": "Duração de granada aumentada em #%",
+                    "text": "Duração do efeito de habilidade para habilidades de granada aumentada em #%",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1366840608",
-                    "text": "Cargas aumentadas em #%",
+                    "text": "Cargas máximas aumentadas em #%",
                     "type": "explicit"
                 },
                 {
@@ -1330,7 +1320,7 @@
                 },
                 {
                     "id": "explicit.stat_1412217137",
-                    "text": "Recuperação de mana de frasco aumentada em #%",
+                    "text": "Velocidade de recuperação de mana de frasco aumentada em #%",
                     "type": "explicit"
                 },
                 {
@@ -1439,11 +1429,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1457411584",
-                    "text": "A cada 4 segundos, recupera 1 de vida por # de vida recuperada por segundo de regeneração",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1457896329",
                     "text": "Quantidade de Pedras-guia largadas por chefes de mapa aumentada em #%",
                     "type": "explicit"
@@ -1460,7 +1445,7 @@
                 },
                 {
                     "id": "explicit.stat_1458880585",
-                    "text": "Não pode regenerar mana, se você não causou um golpe crítico recentemente",
+                    "text": "Não pode regenerar mana se você não causou um golpe crítico recentemente",
                     "type": "explicit"
                 },
                 {
@@ -1909,11 +1894,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1653682082",
-                    "text": "Habilidades passivas pequenas ao alcance também concedem Ganhe resistência-limite a atordoamento adicional equivalente a #% do escudo de energia máximo",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1658498488",
                     "text": "Você não pode sofrer Sangue Corrompido",
                     "type": "explicit"
@@ -1999,11 +1979,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1695767482",
-                    "text": "Inflige Sangue Corrompido por # segundo ao bloquear, causando #% da\nsua vida máxima como dano físico por segundo",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1697191405",
                     "text": "#% de aumento na eficiência da reserva das habilidades de arauto",
                     "type": "explicit"
@@ -2030,7 +2005,7 @@
                 },
                 {
                     "id": "explicit.stat_170426423",
-                    "text": "Magias não canalizadoras têm a chance de golpe crítico aumentada em #% por 100 de vida máxima",
+                    "text": "Habilidades não canalizadoras têm uma chance de golpe crítico mágico aumentada em #% por 100 de vida máxima",
                     "type": "explicit"
                 },
                 {
@@ -2105,7 +2080,7 @@
                 },
                 {
                     "id": "explicit.stat_1740229525",
-                    "text": "Ataques com esta arma ignoram #% da resistência a dano de frio",
+                    "text": "Acertos com esta arma ignoram #% da resistência a dano de frio",
                     "type": "explicit"
                 },
                 {
@@ -2154,8 +2129,8 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1761741119",
-                    "text": "Estandartes sempre têm bravura máxima",
+                    "id": "explicit.stat_175767143",
+                    "text": "A cada 4 segundos, recupera 4 de vida por # de vida recuperada por segundo de regeneração",
                     "type": "explicit"
                 },
                 {
@@ -2260,7 +2235,7 @@
                 },
                 {
                     "id": "explicit.stat_1800303440",
-                    "text": "Habilidades passivas notáveis ao alcance também concedem #% de chance de perfurar um inimigo",
+                    "text": "Habilidades passivas notáveis ao alcance também concedem #% Surpassing chance to Pierce a target",
                     "type": "explicit"
                 },
                 {
@@ -2310,7 +2285,7 @@
                 },
                 {
                     "id": "explicit.stat_1823942939",
-                    "text": "# ao número máximo de Totens Balista criados",
+                    "text": "# ao limite de Totens Balista",
                     "type": "explicit"
                 },
                 {
@@ -2489,11 +2464,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1896726125",
-                    "text": "# à bravura máxima",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1898978455",
                     "text": "Dano dos monstros ignora #% das resistências elementais",
                     "type": "explicit"
@@ -2506,11 +2476,6 @@
                 {
                     "id": "explicit.stat_1910039112",
                     "text": "A cada 3 segundos durante o efeito, cause #% do mana gasto nesse período como dano de caos aos inimigos a até 3 metros",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_1910297038",
-                    "text": "Atrofia infligida por você também aumenta o dano de fogo sofrido",
                     "type": "explicit"
                 },
                 {
@@ -2649,6 +2614,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1993713050",
+                    "text": "Causa #% de dano de massacre aos inimigos a até 2 metros do inimigo morto",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1993950627",
                     "text": "# a # de dano de espinhos de fogo",
                     "type": "explicit"
@@ -2686,11 +2656,6 @@
                 {
                     "id": "explicit.stat_2011656677",
                     "text": "Duração de venenos aumentada em #%",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2013356568",
-                    "text": "Habilidades de ataque corpo a corpo têm # à quantidade máxima de totens criados",
                     "type": "explicit"
                 },
                 {
@@ -2745,7 +2710,7 @@
                 },
                 {
                     "id": "explicit.stat_2045949233",
-                    "text": "#% de chance de as habilidades de pancada usadas por você causarem um tremor secundário adicional",
+                    "text": "#% de chance superior de as habilidades de pancada usadas por você causarem um tremor secundário",
                     "type": "explicit"
                 },
                 {
@@ -2771,11 +2736,6 @@
                 {
                     "id": "explicit.stat_2066964205",
                     "text": "Habilidades passivas notáveis ao alcance também concedem Ganho de cargas de frasco aumentado em #%",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2070837434",
-                    "text": "Habilidades de vento que podem ser potencializadas por superfícies de chão elemental podem ser potencializadas por várias superfícies de chão elemental",
                     "type": "explicit"
                 },
                 {
@@ -3150,7 +3110,7 @@
                 },
                 {
                     "id": "explicit.stat_223138829",
-                    "text": "Inflige Exposição Elemental aos inimigos a 3 metros na sua frente\npor 4 segundos a cada 0,25 segundo enquanto erguido",
+                    "text": "Inflige Exposição Elemental aos inimigos a 3 metros à sua frente\npor 4 segundos a cada 0,25 segundo enquanto estiver em bloqueio ativo",
                     "type": "explicit"
                 },
                 {
@@ -3274,11 +3234,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2301852600",
-                    "text": "Causa #% de dano de massacre aos inimigos a até 2 metros do inimigo morto",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2306002879",
                     "text": "Raridade de itens encontrados no mapa aumentada em #%",
                     "type": "explicit"
@@ -3350,7 +3305,7 @@
                 },
                 {
                     "id": "explicit.stat_2321178454",
-                    "text": "#% de chance de perfurar um inimigo",
+                    "text": "#% Surpassing chance to Pierce a target",
                     "type": "explicit"
                 },
                 {
@@ -3495,7 +3450,7 @@
                 },
                 {
                     "id": "explicit.stat_2387539034",
-                    "text": "Ataques com esta arma ignoram #% da resistência a dano elétrico",
+                    "text": "Acertos com esta arma ignoram #% da resistência a dano elétrico",
                     "type": "explicit"
                 },
                 {
@@ -3616,11 +3571,6 @@
                 {
                     "id": "explicit.stat_2422708892|11230",
                     "text": "Passivas ao alcance de Cadência do Ritual podem ser atribuídas\nsem estarem conectadas à sua árvore",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2422708892|14226",
-                    "text": "Passivas ao alcance de Dança com a Morte podem ser atribuídas\nsem estarem conectadas à sua árvore",
                     "type": "explicit"
                 },
                 {
@@ -3895,7 +3845,7 @@
                 },
                 {
                     "id": "explicit.stat_2463230181",
-                    "text": "#% de chance superior de disparar uma flecha adicional",
+                    "text": "Ataques com arco têm #% de chance superior de disparar um projétil adicional",
                     "type": "explicit"
                 },
                 {
@@ -3916,11 +3866,6 @@
                 {
                     "id": "explicit.stat_2469544361",
                     "text": "Ganha #% do dano de frio como dano de fogo adicional por 1% de intensidade de esfriamento no inimigo",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2474424958",
-                    "text": "Habilidades de magia têm # à quantidade máxima de totens criados",
                     "type": "explicit"
                 },
                 {
@@ -4190,7 +4135,7 @@
                 },
                 {
                     "id": "explicit.stat_2582079000",
-                    "text": "# espaço de patuá",
+                    "text": "Tem # espaço de patuá",
                     "type": "explicit"
                 },
                 {
@@ -4854,13 +4799,13 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2833226514",
-                    "text": "# ao requisito de Força",
+                    "id": "explicit.stat_2830644599",
+                    "text": "Resistência-limite a Golpe Aniquilador aumentada em #%",
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2836928993",
-                    "text": "Inimigos em sua presença são considerados como tendo poder dobrado",
+                    "id": "explicit.stat_2833226514",
+                    "text": "# ao requisito de Força",
                     "type": "explicit"
                 },
                 {
@@ -5030,7 +4975,7 @@
                 },
                 {
                     "id": "explicit.stat_289086688",
-                    "text": "Acertos quebram # de armadura",
+                    "text": "Quebra # de armadura ao atingir",
                     "type": "explicit"
                 },
                 {
@@ -5189,6 +5134,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2940260479",
+                    "text": "Habilidades de pancada usadas por você causam um tremor secundário adicional",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2942439603",
                     "text": "Habilidades têm #% de chance de não remover cargas, mas ainda contam como se as consumissem",
                     "type": "explicit"
@@ -5270,7 +5220,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|10500",
-                    "text": "Atribui Bloqueios Desorientadores",
+                    "text": "Atribui Torre Imponente",
                     "type": "explicit"
                 },
                 {
@@ -5434,11 +5384,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|13407",
-                    "text": "Atribui Desgosto",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|13457",
                     "text": "Atribui Dança das Sombras",
                     "type": "explicit"
@@ -5485,17 +5430,12 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|13724",
-                    "text": "Atribui Força Mortal",
+                    "text": "Atribui Passos Silenciosos",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2954116742|13738",
                     "text": "Atribui Rapidez Relampejante",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|13823",
-                    "text": "Atribui Magia Controladora",
                     "type": "explicit"
                 },
                 {
@@ -5519,13 +5459,8 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|14211",
-                    "text": "Atribui Dispositivos Destrutivos",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|14258",
-                    "text": "Atribui Chance de Mestre das Marionetes",
+                    "text": "Atribui Mão Oculta",
                     "type": "explicit"
                 },
                 {
@@ -5550,7 +5485,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|14383",
-                    "text": "Atribui Sufusão",
+                    "text": "Atribui Impulsionar a Luta",
                     "type": "explicit"
                 },
                 {
@@ -5704,11 +5639,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|16816",
-                    "text": "Atribui Disparo Preciso",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|16940",
                     "text": "Atribui Natureza Arcana",
                     "type": "explicit"
@@ -5765,7 +5695,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|17600",
-                    "text": "Atribui Aliado Sedento",
+                    "text": "Atribui Irmão de Armas",
                     "type": "explicit"
                 },
                 {
@@ -5780,7 +5710,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|17725",
-                    "text": "Atribui Precisão Vinculada",
+                    "text": "Atribui Presas Gélidas",
                     "type": "explicit"
                 },
                 {
@@ -5835,12 +5765,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|18419",
-                    "text": "Atribui Reparação Ancestral",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|18485",
-                    "text": "Atribui Vínculo Instável",
+                    "text": "Atribui Cultivo de Tawhoa",
                     "type": "explicit"
                 },
                 {
@@ -5885,7 +5810,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|19249",
-                    "text": "Atribui Ancestrais de Apoio",
+                    "text": "Atribui Tormenta de Valako",
                     "type": "explicit"
                 },
                 {
@@ -5985,7 +5910,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|20677",
-                    "text": "Atribui Na Jugular",
+                    "text": "Atribui Juramento da Irmandade",
                     "type": "explicit"
                 },
                 {
@@ -6085,7 +6010,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|22817",
-                    "text": "Atribui Ruptura Inevitável",
+                    "text": "Atribui Cabeça Farpada",
                     "type": "explicit"
                 },
                 {
@@ -6205,7 +6130,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|24438",
-                    "text": "Atribui Madeira Endurecida",
+                    "text": "Atribui Calcinação de Ngamahu",
                     "type": "explicit"
                 },
                 {
@@ -6240,7 +6165,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|24753",
-                    "text": "Atribui Precisão Determinada",
+                    "text": "Atribui Proeza de Combate",
                     "type": "explicit"
                 },
                 {
@@ -6251,11 +6176,6 @@
                 {
                     "id": "explicit.stat_2954116742|24766",
                     "text": "Atribui Paranoia",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|2486",
-                    "text": "Atribui Estrelas Alinhadas",
                     "type": "explicit"
                 },
                 {
@@ -6385,7 +6305,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|26563",
-                    "text": "Atribui Correntes Ósseas",
+                    "text": "Atribui Estaca Óssea",
                     "type": "explicit"
                 },
                 {
@@ -6409,6 +6329,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|27290",
+                    "text": "Atribui Lâmina Pesada",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|27303",
                     "text": "Atribui Métodos Vulgares",
                     "type": "explicit"
@@ -6416,6 +6341,11 @@
                 {
                     "id": "explicit.stat_2954116742|27388",
                     "text": "Atribui Aspirante a Gênio",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|27417",
+                    "text": "Atribui Pacto de Prospero",
                     "type": "explicit"
                 },
                 {
@@ -6490,7 +6420,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|28329",
-                    "text": "Atribui Pontos de Pressão",
+                    "text": "Atribui Rugido Gélido",
                     "type": "explicit"
                 },
                 {
@@ -6610,7 +6540,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|30395",
-                    "text": "Atribui Fera Uivante",
+                    "text": "Atribui Garras Devastadoras",
                     "type": "explicit"
                 },
                 {
@@ -6641,11 +6571,6 @@
                 {
                     "id": "explicit.stat_2954116742|30720",
                     "text": "Atribui Encarnação Entrópica",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|30748",
-                    "text": "Atribui Caos Controlado",
                     "type": "explicit"
                 },
                 {
@@ -6830,12 +6755,12 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|33216",
-                    "text": "Atribui Ferimentos Profundos",
+                    "text": "Atribui Postura de Corte",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2954116742|33229",
-                    "text": "Atribui Cortes Hemorrágicos",
+                    "text": "Atribui Armadura Óssea",
                     "type": "explicit"
                 },
                 {
@@ -6921,11 +6846,6 @@
                 {
                     "id": "explicit.stat_2954116742|34340",
                     "text": "Atribui Rejuvenescimento em Massa",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|34425",
-                    "text": "Atribui Volatilidade Precisa",
                     "type": "explicit"
                 },
                 {
@@ -7080,7 +7000,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|36085",
-                    "text": "Atribui Lâminas Serrilhadas",
+                    "text": "Atribui Ponta Infundida",
                     "type": "explicit"
                 },
                 {
@@ -7120,7 +7040,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|36630",
-                    "text": "Atribui Incisão",
+                    "text": "Atribui Não Letal",
                     "type": "explicit"
                 },
                 {
@@ -7194,8 +7114,13 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|37688",
+                    "text": "Atribui Dispositivos Devastadores",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|37742",
-                    "text": "Atribui Método Diversificado",
+                    "text": "Atribui Shuriken",
                     "type": "explicit"
                 },
                 {
@@ -7264,11 +7189,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|38537",
-                    "text": "Atribui Parada Cardíaca",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|38570",
                     "text": "Atribui Demolidor",
                     "type": "explicit"
@@ -7331,11 +7251,6 @@
                 {
                     "id": "explicit.stat_2954116742|39347",
                     "text": "Atribui Golpes Fraturantes",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|39369",
-                    "text": "Atribui Transpassado",
                     "type": "explicit"
                 },
                 {
@@ -7560,7 +7475,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|42354",
-                    "text": "Atribui Clarão Ofuscante",
+                    "text": "Atribui Areia Movediça",
                     "type": "explicit"
                 },
                 {
@@ -7580,7 +7495,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|42714",
-                    "text": "Atribui Mil Cortes",
+                    "text": "Atribui Caçador Experiente",
                     "type": "explicit"
                 },
                 {
@@ -7640,7 +7555,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|43396",
-                    "text": "Atribui Alcance Ancestral",
+                    "text": "Atribui Torrente de Tasalio",
                     "type": "explicit"
                 },
                 {
@@ -7689,13 +7604,13 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|43944",
-                    "text": "Atribui Instabilidade",
+                    "id": "explicit.stat_2954116742|44005",
+                    "text": "Atribui Conjuração Sequencial",
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|44005",
-                    "text": "Atribui Conjuração Sequencial",
+                    "id": "explicit.stat_2954116742|4423",
+                    "text": "Atribui Lâmina Infestada",
                     "type": "explicit"
                 },
                 {
@@ -7745,7 +7660,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|44765",
-                    "text": "Atribui Presença Distrativa",
+                    "text": "Atribui Embalo",
                     "type": "explicit"
                 },
                 {
@@ -7765,7 +7680,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|45013",
-                    "text": "Atribui Golpes Finalizadores",
+                    "text": "Atribui Aproveitar a Vantagem",
                     "type": "explicit"
                 },
                 {
@@ -7795,7 +7710,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|4544",
-                    "text": "Atribui A Serpente Antiga",
+                    "text": "Atribui Poder Destilado",
                     "type": "explicit"
                 },
                 {
@@ -7830,12 +7745,12 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|45751",
-                    "text": "Atribui Escudo Aterrorizante",
+                    "text": "Atribui Escudo Colossal",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2954116742|45777",
-                    "text": "Atribui Farpa Oculta",
+                    "text": "Atribui Disparo Direto",
                     "type": "explicit"
                 },
                 {
@@ -7869,11 +7784,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|46197",
-                    "text": "Atribui Assassino Cuidadoso",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|46224",
                     "text": "Atribui Alquimia Arcana",
                     "type": "explicit"
@@ -7901,6 +7811,11 @@
                 {
                     "id": "explicit.stat_2954116742|46499",
                     "text": "Atribui Estômago",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|46565",
+                    "text": "Atribui Espírito de Daresso",
                     "type": "explicit"
                 },
                 {
@@ -7999,11 +7914,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|47782",
-                    "text": "Atribui Passos Firmes",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|47853",
                     "text": "Atribui Vínculo da Mamba",
                     "type": "explicit"
@@ -8020,7 +7930,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|4810",
-                    "text": "Atribui Tolerância Sanguínea",
+                    "text": "Atribui Protetora da Cripta",
                     "type": "explicit"
                 },
                 {
@@ -8100,12 +8010,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|49088",
-                    "text": "Atribui Força Fragmentadora",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|49150",
-                    "text": "Atribui Invocações Precisas",
+                    "text": "Atribui Força Armada",
                     "type": "explicit"
                 },
                 {
@@ -8156,11 +8061,6 @@
                 {
                     "id": "explicit.stat_2954116742|49984",
                     "text": "Atribui Lâmina Mágica",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|50023",
-                    "text": "Atribui Grandeza Revigorante",
                     "type": "explicit"
                 },
                 {
@@ -8235,7 +8135,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|51105",
-                    "text": "Atribui Vínculo Espiritual",
+                    "text": "Atribui Ensinamentos de Ikiaho",
                     "type": "explicit"
                 },
                 {
@@ -8285,7 +8185,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|51820",
-                    "text": "Atribui Condutores Ancestrais",
+                    "text": "Atribui Crescente de Arohongui",
                     "type": "explicit"
                 },
                 {
@@ -8355,7 +8255,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|52348",
-                    "text": "Atribui Terra Entalhada",
+                    "text": "Atribui Furor de Tukohama",
                     "type": "explicit"
                 },
                 {
@@ -8385,7 +8285,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|52684",
-                    "text": "Atribui Correntes Desgastadas",
+                    "text": "Atribui Tempestade de Areia Abrasadora",
                     "type": "explicit"
                 },
                 {
@@ -8420,7 +8320,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|53150",
-                    "text": "Atribui Visão Aguçada",
+                    "text": "Atribui Lâmina Afiada",
                     "type": "explicit"
                 },
                 {
@@ -8486,11 +8386,6 @@
                 {
                     "id": "explicit.stat_2954116742|53853",
                     "text": "Atribui Plano B",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|53921",
-                    "text": "Atribui Inquebrável",
                     "type": "explicit"
                 },
                 {
@@ -8610,7 +8505,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|5580",
-                    "text": "Atribui Torres de Vigia",
+                    "text": "Atribui Voracidade de Kitava",
                     "type": "explicit"
                 },
                 {
@@ -8656,6 +8551,11 @@
                 {
                     "id": "explicit.stat_2954116742|56265",
                     "text": "Atribui Estrangulador",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|56366",
+                    "text": "Atribui Herança dos Perandus",
                     "type": "explicit"
                 },
                 {
@@ -8769,11 +8669,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|57204",
-                    "text": "Atribui Exploração Crítica",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|5728",
                     "text": "Atribui Égide Antiga",
                     "type": "explicit"
@@ -8795,7 +8690,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|57617",
-                    "text": "Atribui Golpes Transpostos",
+                    "text": "Atribui Dano em Transformação",
                     "type": "explicit"
                 },
                 {
@@ -8804,13 +8699,8 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|57805",
-                    "text": "Atribui Abrir Espaço",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|57921",
-                    "text": "Atribui Uivo do Lobo",
+                    "text": "Atribui Garra do Lobo",
                     "type": "explicit"
                 },
                 {
@@ -8830,7 +8720,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|58183",
-                    "text": "Atribui Dilaceramento Sangrento",
+                    "text": "Atribui Ossificação",
                     "type": "explicit"
                 },
                 {
@@ -8889,6 +8779,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|59263",
+                    "text": "Atribui Lâmina Dilacerante",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|59303",
                     "text": "Atribui Pé de Coelho da Sorte",
                     "type": "explicit"
@@ -8940,7 +8835,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|60034",
-                    "text": "Atribui Mergulho do Falcão",
+                    "text": "Atribui Adrenalina da Caçada",
                     "type": "explicit"
                 },
                 {
@@ -9045,7 +8940,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|61601",
-                    "text": "Atribui Golpe Certeiro",
+                    "text": "Atribui Conclua o Trabalho",
                     "type": "explicit"
                 },
                 {
@@ -9069,6 +8964,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|62001",
+                    "text": "Atribui Tempestade Afiada",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|62034",
                     "text": "Atribui Guarda Prismática",
                     "type": "explicit"
@@ -9080,7 +8980,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|62210",
-                    "text": "Atribui Chance de Mestre das Marionetes",
+                    "text": "Atribui Dança Infindável",
                     "type": "explicit"
                 },
                 {
@@ -9095,7 +8995,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|6229",
-                    "text": "Atribui Explorar a Vantagem",
+                    "text": "Atribui Rapieira",
                     "type": "explicit"
                 },
                 {
@@ -9115,7 +9015,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|62609",
-                    "text": "Atribui União Ancestral",
+                    "text": "Atribui Solstício de Ramako",
                     "type": "explicit"
                 },
                 {
@@ -9179,13 +9079,13 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|63579",
-                    "text": "Atribui Embalo",
+                    "id": "explicit.stat_2954116742|63585",
+                    "text": "Atribui Trovoada",
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|63585",
-                    "text": "Atribui Trovoada",
+                    "id": "explicit.stat_2954116742|63659",
+                    "text": "Atribui Construto Inteligente",
                     "type": "explicit"
                 },
                 {
@@ -9295,7 +9195,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|65256",
-                    "text": "Atribui Cobertura Ampla",
+                    "text": "Atribui Preparação Perfeita",
                     "type": "explicit"
                 },
                 {
@@ -9390,7 +9290,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|7668",
-                    "text": "Atribui Sangramento Interno",
+                    "text": "Atribui Medo Devastador",
                     "type": "explicit"
                 },
                 {
@@ -9400,7 +9300,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|7782",
-                    "text": "Atribui Pinos Dilacerantes",
+                    "text": "Atribui Toque do Túmulo",
                     "type": "explicit"
                 },
                 {
@@ -9430,7 +9330,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|8531",
-                    "text": "Atribui Salto da Emboscada",
+                    "text": "Atribui Partida Planejada",
                     "type": "explicit"
                 },
                 {
@@ -9465,7 +9365,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|8827",
-                    "text": "Atribui Metabolismo Rápido",
+                    "text": "Atribui Recuperação Preparada",
                     "type": "explicit"
                 },
                 {
@@ -9525,7 +9425,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|9290",
-                    "text": "Atribui Pinos Enferrujados",
+                    "text": "Atribui Coagulação",
                     "type": "explicit"
                 },
                 {
@@ -9550,7 +9450,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|9421",
-                    "text": "Atribui Fura-neve",
+                    "text": "Atribui Gelo Perfurante",
                     "type": "explicit"
                 },
                 {
@@ -9844,11 +9744,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_3058238353",
-                    "text": "Golpes críticos infligem empalamento",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_3063814459",
                     "text": "Aprisiona os inimigos que estejam vulneráveis a aprisionamento",
                     "type": "explicit"
@@ -10021,6 +9916,11 @@
                 {
                     "id": "explicit.stat_310246444",
                     "text": "Dano aumentado em #% ao roubar recursos",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3102607795",
+                    "text": "Adiciona #% do escudo de energia máximo à sua resistência-limite a atordoamento",
                     "type": "explicit"
                 },
                 {
@@ -10229,11 +10129,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_3175722882",
-                    "text": "#% de regeneração de vida máxima por segundo por Regeneração Frágil",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_3176481473",
                     "text": "Dano mágico aumentado em #% com escudo de energia cheio",
                     "type": "explicit"
@@ -10330,7 +10225,7 @@
                 },
                 {
                     "id": "explicit.stat_321970274",
-                    "text": "#% do dano físico sofrido como dano elétrico enquanto seu escudo estiver levantado",
+                    "text": "#% do dano físico é sofrido como dano elétrico enquanto estiver em bloqueio ativo",
                     "type": "explicit"
                 },
                 {
@@ -10356,6 +10251,11 @@
                 {
                     "id": "explicit.stat_3226351972",
                     "text": "A névoa de Delírio no mapa dura # segundos adicionais antes de se dissipar",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3231324164",
+                    "text": "Habilidades passivas pequenas ao alcance também concedem Adiciona #% do escudo de energia máximo à sua resistência-limite a atordoamento",
                     "type": "explicit"
                 },
                 {
@@ -10560,7 +10460,7 @@
                 },
                 {
                     "id": "explicit.stat_3314057862",
-                    "text": "Seus incêndios se alastram para outros inimigos a até 1,5 metro por # segundo",
+                    "text": "Seus incêndios se alastram para outros inimigos em até 1,5 m por 0,5 s",
                     "type": "explicit"
                 },
                 {
@@ -10600,7 +10500,7 @@
                 },
                 {
                     "id": "explicit.stat_33298888",
-                    "text": "Acertos de ataque infligem Fogo Espectral por # segundos",
+                    "text": "Acertos de ataque infligem Fogo Espectral por # s",
                     "type": "explicit"
                 },
                 {
@@ -10775,12 +10675,7 @@
                 },
                 {
                     "id": "explicit.stat_3398283493",
-                    "text": "Ataques com esta arma ignoram #% da resistência a dano de fogo",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_3398301358",
-                    "text": "Ganha Resistência-limite a afecções adicional equivalente a #% do escudo de energia máximo",
+                    "text": "Acertos com esta arma ignoram #% da resistência a dano de fogo",
                     "type": "explicit"
                 },
                 {
@@ -10836,11 +10731,6 @@
                 {
                     "id": "explicit.stat_3414243317",
                     "text": "Espinhos podem retaliar todos os ataques",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_3414998042",
-                    "text": "Golpes críticos não podem extrair empalamentos",
                     "type": "explicit"
                 },
                 {
@@ -10956,11 +10846,6 @@
                 {
                     "id": "explicit.stat_3441651621",
                     "text": "# de dano físico sofrido de acertos de ataques",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_344174146",
-                    "text": "Velocidade de regeneração de mana aumentada em #% por Regeneração Frágil",
                     "type": "explicit"
                 },
                 {
@@ -11240,7 +11125,7 @@
                 },
                 {
                     "id": "explicit.stat_3550545679",
-                    "text": "Ataques consomem 1 carga de tolerância para causar um golpe crítico",
+                    "text": "Ataques danosos que já não consomem cargas de tolerância consomem 1 carga de tolerância se capazes de causar golpes críticos",
                     "type": "explicit"
                 },
                 {
@@ -11261,11 +11146,6 @@
                 {
                     "id": "explicit.stat_3561837752",
                     "text": "#% do roubo de recursos é instantâneo",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_3563080185",
-                    "text": "Resistência-limite a Golpe Aniquilador aumentada em #%",
                     "type": "explicit"
                 },
                 {
@@ -11600,12 +11480,12 @@
                 },
                 {
                     "id": "explicit.stat_3686997387",
-                    "text": "Resistência-limite a atordoamento dobrado enquanto o escudo estiver levantado",
+                    "text": "A resistência-limite a atordoamento é dobrada enquanto estiver em bloqueio ativo",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3694078435",
-                    "text": "Você sofre #% do dano de ataques bloqueados com o escudo levantado",
+                    "text": "Você sofre #% do dano de ataques bloqueados enquanto estiver em bloqueio ativo",
                     "type": "explicit"
                 },
                 {
@@ -11695,7 +11575,7 @@
                 },
                 {
                     "id": "explicit.stat_3751072557",
-                    "text": "Maldições não tem atraso de ativação",
+                    "text": "Maldições não têm tempo de espera de ativação",
                     "type": "explicit"
                 },
                 {
@@ -11945,7 +11825,7 @@
                 },
                 {
                     "id": "explicit.stat_3831171903|17",
-                    "text": "Dança com a Morte",
+                    "text": "Desintegração Fulminante",
                     "type": "explicit"
                 },
                 {
@@ -12120,7 +12000,7 @@
                 },
                 {
                     "id": "explicit.stat_3843734793",
-                    "text": "Magias não canalizadoras causam dano aumentado em #% por 100 de mana máximo",
+                    "text": "Habilidades não canalizadoras causam dano mágico aumentado em #% por 100 de mana máximo",
                     "type": "explicit"
                 },
                 {
@@ -12405,7 +12285,7 @@
                 },
                 {
                     "id": "explicit.stat_3950000557",
-                    "text": "#% de chance de as habilidades de pancada de maça usadas por você causarem um tremor secundário adicional",
+                    "text": "#% de chance superior de as habilidades de pancada de maça usadas por você causarem um tremor secundário",
                     "type": "explicit"
                 },
                 {
@@ -12600,7 +12480,12 @@
                 },
                 {
                     "id": "explicit.stat_4021234281",
-                    "text": "Qualquer quantidade de envenenamentos desta arma pode afetar um alvo ao mesmo tempo",
+                    "text": "O envenenamento infligido com esta arma é necrótico",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4029077262",
+                    "text": "Congela os alvos com Agressões Iniciais",
                     "type": "explicit"
                 },
                 {
@@ -12884,11 +12769,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_416040624",
-                    "text": "Ganhe resistência-limite a atordoamento adicional equivalente a #% do escudo de energia máximo",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_4162678661",
                     "text": "Habilidades passivas pequenas ao alcance também concedem Duração do efeito de habilidades de marca aumentada em #%",
                     "type": "explicit"
@@ -12900,7 +12780,7 @@
                 },
                 {
                     "id": "explicit.stat_4163415912",
-                    "text": "ㅤ+# de espírito por encaixe preenchido",
+                    "text": "ㅤ# de espírito por encaixe preenchido",
                     "type": "explicit"
                 },
                 {
@@ -13071,11 +12951,6 @@
                 {
                     "id": "explicit.stat_4255069232",
                     "text": "Raridade de itens largados por chefes de mapas aumentada em #%",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_4255854327",
-                    "text": "Precisão contra inimigos afetados por Devastação Abissal aumentada em #%",
                     "type": "explicit"
                 },
                 {
@@ -13345,7 +13220,7 @@
                 },
                 {
                     "id": "explicit.stat_448592698|117",
-                    "text": "ㅤ+# ao nível de todas as habilidades Fragmentos Galvânicos",
+                    "text": "ㅤ+# ao nível de todas as habilidades Estilhaços Eletrosivos",
                     "type": "explicit"
                 },
                 {
@@ -13880,7 +13755,7 @@
                 },
                 {
                     "id": "explicit.stat_448592698|213",
-                    "text": "ㅤ+# ao nível de todas as habilidades Arqueiro Miragem",
+                    "text": "ㅤ+# ao nível de todas as habilidades Miragem Projetada",
                     "type": "explicit"
                 },
                 {
@@ -14145,7 +14020,7 @@
                 },
                 {
                     "id": "explicit.stat_448592698|41",
-                    "text": "ㅤ+# ao nível de todas as habilidades Munições Eletrosivas",
+                    "text": "ㅤ+# ao nível de todas as habilidades Munições Galvânicas",
                     "type": "explicit"
                 },
                 {
@@ -14615,7 +14490,7 @@
                 },
                 {
                     "id": "explicit.stat_51994685",
-                    "text": "Recuperação de vida de frasco aumentada em #%",
+                    "text": "Velocidade de recuperação de vida de frasco aumentada em #%",
                     "type": "explicit"
                 },
                 {
@@ -14775,7 +14650,7 @@
                 },
                 {
                     "id": "explicit.stat_585231074",
-                    "text": "Sem penalidade de velocidade de movimento enquanto o escudo estiver levantado",
+                    "text": "As habilidades de bloqueio ativo não têm penalidade de velocidade de movimento",
                     "type": "explicit"
                 },
                 {
@@ -15024,11 +14899,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_693237939",
-                    "text": "Habilidades passivas pequenas ao alcance também concedem Ganha Resistência-limite a afecções adicional equivalente a #% do escudo de energia máximo",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_700317374",
                     "text": "Quantidade recuperada aumentada em #%",
                     "type": "explicit"
@@ -15190,7 +15060,7 @@
                 },
                 {
                     "id": "explicit.stat_774222208",
-                    "text": "Com o escudo erguido, inflige Desafio do Pai das Runas nos inimigos a # metros à sua frente, limitado a uma vez a cada 2 segundos",
+                    "text": "Enquanto estiver em bloqueio ativo, inflige Desafio do Pai das Runas nos inimigos a # m à sua frente, limitado a uma vez a cada 2 s",
                     "type": "explicit"
                 },
                 {
@@ -15630,7 +15500,7 @@
                 },
                 {
                     "id": "explicit.stat_95221307",
-                    "text": "Monstros têm uma chance de envenenar ao atingir",
+                    "text": "Monsters have #% chance to Poison on Hit",
                     "type": "explicit"
                 },
                 {
@@ -15650,7 +15520,7 @@
                 },
                 {
                     "id": "explicit.stat_965913123",
-                    "text": "#% de chance de não destruir cadáveres ao consumi-los.",
+                    "text": "#% de chance de não destruir cadáveres ao consumi-los",
                     "type": "explicit"
                 },
                 {
@@ -15665,7 +15535,7 @@
                 },
                 {
                     "id": "explicit.stat_971590056",
-                    "text": "Inflige Anemia ao atingir\nAnemia permite que sejam aplicadas # penalidades de Sangue Corrompido aos inimigos",
+                    "text": "Inflige Anemia ao atingir, aumentando a perda de vida ​​adicional causada por Sangue Corrompido em #%",
                     "type": "explicit"
                 },
                 {
@@ -15736,7 +15606,7 @@
             "entries": [
                 {
                     "id": "implicit.stat_1028592286",
-                    "text": "#% de chance de propagar mais uma vez",
+                    "text": "Ataques de projétil têm #% de chance de se propagar",
                     "type": "implicit"
                 },
                 {
@@ -16061,7 +15931,7 @@
                 },
                 {
                     "id": "implicit.stat_2321178454",
-                    "text": "#% de chance de perfurar um inimigo",
+                    "text": "#% Surpassing chance to Pierce a target",
                     "type": "implicit"
                 },
                 {
@@ -16091,7 +15961,7 @@
                 },
                 {
                     "id": "implicit.stat_2463230181",
-                    "text": "#% de chance superior de disparar uma flecha adicional",
+                    "text": "Ataques com arco têm #% de chance superior de disparar um projétil adicional",
                     "type": "implicit"
                 },
                 {
@@ -16687,7 +16557,7 @@
                 },
                 {
                     "id": "fractured.stat_1028592286",
-                    "text": "#% de chance de propagar mais uma vez",
+                    "text": "Ataques de projétil têm #% de chance de se propagar",
                     "type": "fractured"
                 },
                 {
@@ -17002,7 +16872,7 @@
                 },
                 {
                     "id": "fractured.stat_1412217137",
-                    "text": "Recuperação de mana de frasco aumentada em #%",
+                    "text": "Velocidade de recuperação de mana de frasco aumentada em #%",
                     "type": "fractured"
                 },
                 {
@@ -17191,11 +17061,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_1653682082",
-                    "text": "Habilidades passivas pequenas ao alcance também concedem Ganhe resistência-limite a atordoamento adicional equivalente a #% do escudo de energia máximo",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_1671376347",
                     "text": "#% à resistência a dano elétrico",
                     "type": "fractured"
@@ -17307,7 +17172,7 @@
                 },
                 {
                     "id": "fractured.stat_1800303440",
-                    "text": "Habilidades passivas notáveis ao alcance também concedem #% de chance de perfurar um inimigo",
+                    "text": "Habilidades passivas notáveis ao alcance também concedem #% Surpassing chance to Pierce a target",
                     "type": "fractured"
                 },
                 {
@@ -17322,7 +17187,7 @@
                 },
                 {
                     "id": "fractured.stat_1823942939",
-                    "text": "# ao número máximo de Totens Balista criados",
+                    "text": "# ao limite de Totens Balista",
                     "type": "fractured"
                 },
                 {
@@ -17707,7 +17572,7 @@
                 },
                 {
                     "id": "fractured.stat_2321178454",
-                    "text": "#% de chance de perfurar um inimigo",
+                    "text": "#% Surpassing chance to Pierce a target",
                     "type": "fractured"
                 },
                 {
@@ -17792,7 +17657,7 @@
                 },
                 {
                     "id": "fractured.stat_2463230181",
-                    "text": "#% de chance superior de disparar uma flecha adicional",
+                    "text": "Ataques com arco têm #% de chance superior de disparar um projétil adicional",
                     "type": "fractured"
                 },
                 {
@@ -18321,11 +18186,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|13407",
-                    "text": "Atribui Desgosto",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|13457",
                     "text": "Atribui Dança das Sombras",
                     "type": "fractured"
@@ -18357,17 +18217,12 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|13724",
-                    "text": "Atribui Força Mortal",
+                    "text": "Atribui Passos Silenciosos",
                     "type": "fractured"
                 },
                 {
                     "id": "fractured.stat_2954116742|13738",
                     "text": "Atribui Rapidez Relampejante",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|13823",
-                    "text": "Atribui Magia Controladora",
                     "type": "fractured"
                 },
                 {
@@ -18383,11 +18238,6 @@
                 {
                     "id": "fractured.stat_2954116742|13980",
                     "text": "Atribui Partir a Terra",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|14211",
-                    "text": "Atribui Dispositivos Destrutivos",
                     "type": "fractured"
                 },
                 {
@@ -18407,7 +18257,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|14383",
-                    "text": "Atribui Sufusão",
+                    "text": "Atribui Impulsionar a Luta",
                     "type": "fractured"
                 },
                 {
@@ -18531,11 +18381,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|16816",
-                    "text": "Atribui Disparo Preciso",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|16940",
                     "text": "Atribui Natureza Arcana",
                     "type": "fractured"
@@ -18602,7 +18447,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|17725",
-                    "text": "Atribui Precisão Vinculada",
+                    "text": "Atribui Presas Gélidas",
                     "type": "fractured"
                 },
                 {
@@ -18651,11 +18496,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|18485",
-                    "text": "Atribui Vínculo Instável",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|18496",
                     "text": "Atribui Trauma Duradouro",
                     "type": "fractured"
@@ -18692,7 +18532,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|19249",
-                    "text": "Atribui Ancestrais de Apoio",
+                    "text": "Atribui Tormenta de Valako",
                     "type": "fractured"
                 },
                 {
@@ -18772,7 +18612,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|20677",
-                    "text": "Atribui Na Jugular",
+                    "text": "Atribui Juramento da Irmandade",
                     "type": "fractured"
                 },
                 {
@@ -18857,7 +18697,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|22817",
-                    "text": "Atribui Ruptura Inevitável",
+                    "text": "Atribui Cabeça Farpada",
                     "type": "fractured"
                 },
                 {
@@ -18967,7 +18807,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|24438",
-                    "text": "Atribui Madeira Endurecida",
+                    "text": "Atribui Calcinação de Ngamahu",
                     "type": "fractured"
                 },
                 {
@@ -18992,17 +18832,12 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|24753",
-                    "text": "Atribui Precisão Determinada",
+                    "text": "Atribui Proeza de Combate",
                     "type": "fractured"
                 },
                 {
                     "id": "fractured.stat_2954116742|24764",
                     "text": "Atribui Imbuindo Poder",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|2486",
-                    "text": "Atribui Estrelas Alinhadas",
                     "type": "fractured"
                 },
                 {
@@ -19167,7 +19002,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|28329",
-                    "text": "Atribui Pontos de Pressão",
+                    "text": "Atribui Rugido Gélido",
                     "type": "fractured"
                 },
                 {
@@ -19427,12 +19262,12 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|33216",
-                    "text": "Atribui Ferimentos Profundos",
+                    "text": "Atribui Postura de Corte",
                     "type": "fractured"
                 },
                 {
                     "id": "fractured.stat_2954116742|33229",
-                    "text": "Atribui Cortes Hemorrágicos",
+                    "text": "Atribui Armadura Óssea",
                     "type": "fractured"
                 },
                 {
@@ -19582,7 +19417,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|36085",
-                    "text": "Atribui Lâminas Serrilhadas",
+                    "text": "Atribui Ponta Infundida",
                     "type": "fractured"
                 },
                 {
@@ -19612,7 +19447,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|36630",
-                    "text": "Atribui Incisão",
+                    "text": "Atribui Não Letal",
                     "type": "fractured"
                 },
                 {
@@ -19667,7 +19502,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|37742",
-                    "text": "Atribui Método Diversificado",
+                    "text": "Atribui Shuriken",
                     "type": "fractured"
                 },
                 {
@@ -19718,11 +19553,6 @@
                 {
                     "id": "fractured.stat_2954116742|38535",
                     "text": "Atribui Tempesfúlgido",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|38537",
-                    "text": "Atribui Parada Cardíaca",
                     "type": "fractured"
                 },
                 {
@@ -19788,11 +19618,6 @@
                 {
                     "id": "fractured.stat_2954116742|39347",
                     "text": "Atribui Golpes Fraturantes",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|39369",
-                    "text": "Atribui Transpassado",
                     "type": "fractured"
                 },
                 {
@@ -19977,7 +19802,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|42354",
-                    "text": "Atribui Clarão Ofuscante",
+                    "text": "Atribui Areia Movediça",
                     "type": "fractured"
                 },
                 {
@@ -20061,11 +19886,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|43944",
-                    "text": "Atribui Instabilidade",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|44005",
                     "text": "Atribui Conjuração Sequencial",
                     "type": "fractured"
@@ -20097,7 +19917,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|44765",
-                    "text": "Atribui Presença Distrativa",
+                    "text": "Atribui Embalo",
                     "type": "fractured"
                 },
                 {
@@ -20112,7 +19932,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|45013",
-                    "text": "Atribui Golpes Finalizadores",
+                    "text": "Atribui Aproveitar a Vantagem",
                     "type": "fractured"
                 },
                 {
@@ -20152,7 +19972,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|45751",
-                    "text": "Atribui Escudo Aterrorizante",
+                    "text": "Atribui Escudo Colossal",
                     "type": "fractured"
                 },
                 {
@@ -20173,11 +19993,6 @@
                 {
                     "id": "fractured.stat_2954116742|46124",
                     "text": "Atribui Vestígios Arcanos",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|46197",
-                    "text": "Atribui Assassino Cuidadoso",
                     "type": "fractured"
                 },
                 {
@@ -20291,11 +20106,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|47782",
-                    "text": "Atribui Passos Firmes",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|47853",
                     "text": "Atribui Vínculo da Mamba",
                     "type": "fractured"
@@ -20312,7 +20122,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|4810",
-                    "text": "Atribui Tolerância Sanguínea",
+                    "text": "Atribui Protetora da Cripta",
                     "type": "fractured"
                 },
                 {
@@ -20372,7 +20182,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|49088",
-                    "text": "Atribui Força Fragmentadora",
+                    "text": "Atribui Força Armada",
                     "type": "fractured"
                 },
                 {
@@ -20408,11 +20218,6 @@
                 {
                     "id": "fractured.stat_2954116742|49984",
                     "text": "Atribui Lâmina Mágica",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|50023",
-                    "text": "Atribui Grandeza Revigorante",
                     "type": "fractured"
                 },
                 {
@@ -20502,7 +20307,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|51820",
-                    "text": "Atribui Condutores Ancestrais",
+                    "text": "Atribui Crescente de Arohongui",
                     "type": "fractured"
                 },
                 {
@@ -20597,7 +20402,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|53150",
-                    "text": "Atribui Visão Aguçada",
+                    "text": "Atribui Lâmina Afiada",
                     "type": "fractured"
                 },
                 {
@@ -20648,11 +20453,6 @@
                 {
                     "id": "fractured.stat_2954116742|53853",
                     "text": "Atribui Plano B",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|53921",
-                    "text": "Atribui Inquebrável",
                     "type": "fractured"
                 },
                 {
@@ -20851,11 +20651,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|57204",
-                    "text": "Atribui Exploração Crítica",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|5728",
                     "text": "Atribui Égide Antiga",
                     "type": "fractured"
@@ -20881,11 +20676,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|57805",
-                    "text": "Atribui Abrir Espaço",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|58016",
                     "text": "Atribui Totalmente Natural",
                     "type": "fractured"
@@ -20902,7 +20692,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|58183",
-                    "text": "Atribui Dilaceramento Sangrento",
+                    "text": "Atribui Ossificação",
                     "type": "fractured"
                 },
                 {
@@ -20977,7 +20767,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|60034",
-                    "text": "Atribui Mergulho do Falcão",
+                    "text": "Atribui Adrenalina da Caçada",
                     "type": "fractured"
                 },
                 {
@@ -21057,7 +20847,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|61601",
-                    "text": "Atribui Golpe Certeiro",
+                    "text": "Atribui Conclua o Trabalho",
                     "type": "fractured"
                 },
                 {
@@ -21097,7 +20887,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|6229",
-                    "text": "Atribui Explorar a Vantagem",
+                    "text": "Atribui Rapieira",
                     "type": "fractured"
                 },
                 {
@@ -21107,7 +20897,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|62609",
-                    "text": "Atribui União Ancestral",
+                    "text": "Atribui Solstício de Ramako",
                     "type": "fractured"
                 },
                 {
@@ -21148,11 +20938,6 @@
                 {
                     "id": "fractured.stat_2954116742|63431",
                     "text": "Atribui Toxinas Drenantes",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|63579",
-                    "text": "Atribui Embalo",
                     "type": "fractured"
                 },
                 {
@@ -21307,7 +21092,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|7668",
-                    "text": "Atribui Sangramento Interno",
+                    "text": "Atribui Medo Devastador",
                     "type": "fractured"
                 },
                 {
@@ -21337,7 +21122,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|8531",
-                    "text": "Atribui Salto da Emboscada",
+                    "text": "Atribui Partida Planejada",
                     "type": "fractured"
                 },
                 {
@@ -21367,7 +21152,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|8827",
-                    "text": "Atribui Metabolismo Rápido",
+                    "text": "Atribui Recuperação Preparada",
                     "type": "fractured"
                 },
                 {
@@ -21427,7 +21212,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|9421",
-                    "text": "Atribui Fura-neve",
+                    "text": "Atribui Gelo Perfurante",
                     "type": "fractured"
                 },
                 {
@@ -21843,11 +21628,6 @@
                 {
                     "id": "fractured.stat_3395186672",
                     "text": "Habilidades passivas pequenas ao alcance também concedem Dano de ataques fortalecidos aumentado em #%",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_3398301358",
-                    "text": "Ganha Resistência-limite a afecções adicional equivalente a #% do escudo de energia máximo",
                     "type": "fractured"
                 },
                 {
@@ -22411,11 +22191,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_416040624",
-                    "text": "Ganhe resistência-limite a atordoamento adicional equivalente a #% do escudo de energia máximo",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_4162678661",
                     "text": "Habilidades passivas pequenas ao alcance também concedem Duração do efeito de habilidades de marca aumentada em #%",
                     "type": "fractured"
@@ -22577,7 +22352,7 @@
                 },
                 {
                     "id": "fractured.stat_51994685",
-                    "text": "Recuperação de vida de frasco aumentada em #%",
+                    "text": "Velocidade de recuperação de vida de frasco aumentada em #%",
                     "type": "fractured"
                 },
                 {
@@ -22723,11 +22498,6 @@
                 {
                     "id": "fractured.stat_691932474",
                     "text": "# de precisão (Local)",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_693237939",
-                    "text": "Habilidades passivas pequenas ao alcance também concedem Ganha Resistência-limite a afecções adicional equivalente a #% do escudo de energia máximo",
                     "type": "fractured"
                 },
                 {
@@ -22932,7 +22702,7 @@
                 },
                 {
                     "id": "fractured.stat_95221307",
-                    "text": "Monstros têm uma chance de envenenar ao atingir",
+                    "text": "Monsters have #% chance to Poison on Hit",
                     "type": "fractured"
                 },
                 {
@@ -22947,7 +22717,7 @@
                 },
                 {
                     "id": "fractured.stat_971590056",
-                    "text": "Inflige Anemia ao atingir\nAnemia permite que sejam aplicadas # penalidades de Sangue Corrompido aos inimigos",
+                    "text": "Inflige Anemia ao atingir, aumentando a perda de vida ​​adicional causada por Sangue Corrompido em #%",
                     "type": "fractured"
                 },
                 {
@@ -23003,7 +22773,7 @@
                 },
                 {
                     "id": "crafted.stat_1028592286",
-                    "text": "#% de chance de propagar mais uma vez",
+                    "text": "Ataques de projétil têm #% de chance de se propagar",
                     "type": "crafted"
                 },
                 {
@@ -23213,7 +22983,7 @@
                 },
                 {
                     "id": "crafted.stat_1823942939",
-                    "text": "# ao número máximo de Totens Balista criados",
+                    "text": "# ao limite de Totens Balista",
                     "type": "crafted"
                 },
                 {
@@ -23528,7 +23298,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|10500",
-                    "text": "Atribui Bloqueios Desorientadores",
+                    "text": "Atribui Torre Imponente",
                     "type": "crafted"
                 },
                 {
@@ -23692,11 +23462,6 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|13407",
-                    "text": "Atribui Desgosto",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|13457",
                     "text": "Atribui Dança das Sombras",
                     "type": "crafted"
@@ -23743,17 +23508,12 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|13724",
-                    "text": "Atribui Força Mortal",
+                    "text": "Atribui Passos Silenciosos",
                     "type": "crafted"
                 },
                 {
                     "id": "crafted.stat_2954116742|13738",
                     "text": "Atribui Rapidez Relampejante",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|13823",
-                    "text": "Atribui Magia Controladora",
                     "type": "crafted"
                 },
                 {
@@ -23777,13 +23537,8 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|14211",
-                    "text": "Atribui Dispositivos Destrutivos",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|14258",
-                    "text": "Atribui Chance de Mestre das Marionetes",
+                    "text": "Atribui Mão Oculta",
                     "type": "crafted"
                 },
                 {
@@ -23808,7 +23563,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|14383",
-                    "text": "Atribui Sufusão",
+                    "text": "Atribui Impulsionar a Luta",
                     "type": "crafted"
                 },
                 {
@@ -23962,11 +23717,6 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|16816",
-                    "text": "Atribui Disparo Preciso",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|16940",
                     "text": "Atribui Natureza Arcana",
                     "type": "crafted"
@@ -24023,7 +23773,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|17600",
-                    "text": "Atribui Aliado Sedento",
+                    "text": "Atribui Irmão de Armas",
                     "type": "crafted"
                 },
                 {
@@ -24038,7 +23788,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|17725",
-                    "text": "Atribui Precisão Vinculada",
+                    "text": "Atribui Presas Gélidas",
                     "type": "crafted"
                 },
                 {
@@ -24093,12 +23843,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|18419",
-                    "text": "Atribui Reparação Ancestral",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|18485",
-                    "text": "Atribui Vínculo Instável",
+                    "text": "Atribui Cultivo de Tawhoa",
                     "type": "crafted"
                 },
                 {
@@ -24143,7 +23888,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|19249",
-                    "text": "Atribui Ancestrais de Apoio",
+                    "text": "Atribui Tormenta de Valako",
                     "type": "crafted"
                 },
                 {
@@ -24243,7 +23988,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|20677",
-                    "text": "Atribui Na Jugular",
+                    "text": "Atribui Juramento da Irmandade",
                     "type": "crafted"
                 },
                 {
@@ -24343,7 +24088,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|22817",
-                    "text": "Atribui Ruptura Inevitável",
+                    "text": "Atribui Cabeça Farpada",
                     "type": "crafted"
                 },
                 {
@@ -24463,7 +24208,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|24438",
-                    "text": "Atribui Madeira Endurecida",
+                    "text": "Atribui Calcinação de Ngamahu",
                     "type": "crafted"
                 },
                 {
@@ -24498,7 +24243,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|24753",
-                    "text": "Atribui Precisão Determinada",
+                    "text": "Atribui Proeza de Combate",
                     "type": "crafted"
                 },
                 {
@@ -24509,11 +24254,6 @@
                 {
                     "id": "crafted.stat_2954116742|24766",
                     "text": "Atribui Paranoia",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|2486",
-                    "text": "Atribui Estrelas Alinhadas",
                     "type": "crafted"
                 },
                 {
@@ -24643,7 +24383,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|26563",
-                    "text": "Atribui Correntes Ósseas",
+                    "text": "Atribui Estaca Óssea",
                     "type": "crafted"
                 },
                 {
@@ -24748,7 +24488,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|28329",
-                    "text": "Atribui Pontos de Pressão",
+                    "text": "Atribui Rugido Gélido",
                     "type": "crafted"
                 },
                 {
@@ -24868,7 +24608,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|30395",
-                    "text": "Atribui Fera Uivante",
+                    "text": "Atribui Garras Devastadoras",
                     "type": "crafted"
                 },
                 {
@@ -24899,11 +24639,6 @@
                 {
                     "id": "crafted.stat_2954116742|30720",
                     "text": "Atribui Encarnação Entrópica",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|30748",
-                    "text": "Atribui Caos Controlado",
                     "type": "crafted"
                 },
                 {
@@ -25088,12 +24823,12 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|33216",
-                    "text": "Atribui Ferimentos Profundos",
+                    "text": "Atribui Postura de Corte",
                     "type": "crafted"
                 },
                 {
                     "id": "crafted.stat_2954116742|33229",
-                    "text": "Atribui Cortes Hemorrágicos",
+                    "text": "Atribui Armadura Óssea",
                     "type": "crafted"
                 },
                 {
@@ -25179,11 +24914,6 @@
                 {
                     "id": "crafted.stat_2954116742|34340",
                     "text": "Atribui Rejuvenescimento em Massa",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|34425",
-                    "text": "Atribui Volatilidade Precisa",
                     "type": "crafted"
                 },
                 {
@@ -25338,7 +25068,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|36085",
-                    "text": "Atribui Lâminas Serrilhadas",
+                    "text": "Atribui Ponta Infundida",
                     "type": "crafted"
                 },
                 {
@@ -25378,7 +25108,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|36630",
-                    "text": "Atribui Incisão",
+                    "text": "Atribui Não Letal",
                     "type": "crafted"
                 },
                 {
@@ -25453,7 +25183,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|37742",
-                    "text": "Atribui Método Diversificado",
+                    "text": "Atribui Shuriken",
                     "type": "crafted"
                 },
                 {
@@ -25522,11 +25252,6 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|38537",
-                    "text": "Atribui Parada Cardíaca",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|38570",
                     "text": "Atribui Demolidor",
                     "type": "crafted"
@@ -25589,11 +25314,6 @@
                 {
                     "id": "crafted.stat_2954116742|39347",
                     "text": "Atribui Golpes Fraturantes",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|39369",
-                    "text": "Atribui Transpassado",
                     "type": "crafted"
                 },
                 {
@@ -25818,7 +25538,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|42354",
-                    "text": "Atribui Clarão Ofuscante",
+                    "text": "Atribui Areia Movediça",
                     "type": "crafted"
                 },
                 {
@@ -25838,7 +25558,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|42714",
-                    "text": "Atribui Mil Cortes",
+                    "text": "Atribui Caçador Experiente",
                     "type": "crafted"
                 },
                 {
@@ -25898,7 +25618,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|43396",
-                    "text": "Atribui Alcance Ancestral",
+                    "text": "Atribui Torrente de Tasalio",
                     "type": "crafted"
                 },
                 {
@@ -25944,11 +25664,6 @@
                 {
                     "id": "crafted.stat_2954116742|43939",
                     "text": "Atribui Chamas Derretedoras",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|43944",
-                    "text": "Atribui Instabilidade",
                     "type": "crafted"
                 },
                 {
@@ -26003,7 +25718,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|44765",
-                    "text": "Atribui Presença Distrativa",
+                    "text": "Atribui Embalo",
                     "type": "crafted"
                 },
                 {
@@ -26023,7 +25738,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|45013",
-                    "text": "Atribui Golpes Finalizadores",
+                    "text": "Atribui Aproveitar a Vantagem",
                     "type": "crafted"
                 },
                 {
@@ -26053,7 +25768,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|4544",
-                    "text": "Atribui A Serpente Antiga",
+                    "text": "Atribui Poder Destilado",
                     "type": "crafted"
                 },
                 {
@@ -26088,12 +25803,12 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|45751",
-                    "text": "Atribui Escudo Aterrorizante",
+                    "text": "Atribui Escudo Colossal",
                     "type": "crafted"
                 },
                 {
                     "id": "crafted.stat_2954116742|45777",
-                    "text": "Atribui Farpa Oculta",
+                    "text": "Atribui Disparo Direto",
                     "type": "crafted"
                 },
                 {
@@ -26124,11 +25839,6 @@
                 {
                     "id": "crafted.stat_2954116742|46182",
                     "text": "Atribui Dose Intensa",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|46197",
-                    "text": "Atribui Assassino Cuidadoso",
                     "type": "crafted"
                 },
                 {
@@ -26257,11 +25967,6 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|47782",
-                    "text": "Atribui Passos Firmes",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|47853",
                     "text": "Atribui Vínculo da Mamba",
                     "type": "crafted"
@@ -26278,7 +25983,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|4810",
-                    "text": "Atribui Tolerância Sanguínea",
+                    "text": "Atribui Protetora da Cripta",
                     "type": "crafted"
                 },
                 {
@@ -26358,12 +26063,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|49088",
-                    "text": "Atribui Força Fragmentadora",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|49150",
-                    "text": "Atribui Invocações Precisas",
+                    "text": "Atribui Força Armada",
                     "type": "crafted"
                 },
                 {
@@ -26414,11 +26114,6 @@
                 {
                     "id": "crafted.stat_2954116742|49984",
                     "text": "Atribui Lâmina Mágica",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|50023",
-                    "text": "Atribui Grandeza Revigorante",
                     "type": "crafted"
                 },
                 {
@@ -26493,7 +26188,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|51105",
-                    "text": "Atribui Vínculo Espiritual",
+                    "text": "Atribui Ensinamentos de Ikiaho",
                     "type": "crafted"
                 },
                 {
@@ -26543,7 +26238,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|51820",
-                    "text": "Atribui Condutores Ancestrais",
+                    "text": "Atribui Crescente de Arohongui",
                     "type": "crafted"
                 },
                 {
@@ -26613,7 +26308,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|52348",
-                    "text": "Atribui Terra Entalhada",
+                    "text": "Atribui Furor de Tukohama",
                     "type": "crafted"
                 },
                 {
@@ -26643,7 +26338,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|52684",
-                    "text": "Atribui Correntes Desgastadas",
+                    "text": "Atribui Tempestade de Areia Abrasadora",
                     "type": "crafted"
                 },
                 {
@@ -26678,7 +26373,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|53150",
-                    "text": "Atribui Visão Aguçada",
+                    "text": "Atribui Lâmina Afiada",
                     "type": "crafted"
                 },
                 {
@@ -26744,11 +26439,6 @@
                 {
                     "id": "crafted.stat_2954116742|53853",
                     "text": "Atribui Plano B",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|53921",
-                    "text": "Atribui Inquebrável",
                     "type": "crafted"
                 },
                 {
@@ -26868,7 +26558,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|5580",
-                    "text": "Atribui Torres de Vigia",
+                    "text": "Atribui Voracidade de Kitava",
                     "type": "crafted"
                 },
                 {
@@ -27027,11 +26717,6 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|57204",
-                    "text": "Atribui Exploração Crítica",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|5728",
                     "text": "Atribui Égide Antiga",
                     "type": "crafted"
@@ -27053,7 +26738,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|57617",
-                    "text": "Atribui Golpes Transpostos",
+                    "text": "Atribui Dano em Transformação",
                     "type": "crafted"
                 },
                 {
@@ -27062,13 +26747,8 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|57805",
-                    "text": "Atribui Abrir Espaço",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|57921",
-                    "text": "Atribui Uivo do Lobo",
+                    "text": "Atribui Garra do Lobo",
                     "type": "crafted"
                 },
                 {
@@ -27088,7 +26768,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|58183",
-                    "text": "Atribui Dilaceramento Sangrento",
+                    "text": "Atribui Ossificação",
                     "type": "crafted"
                 },
                 {
@@ -27198,7 +26878,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|60034",
-                    "text": "Atribui Mergulho do Falcão",
+                    "text": "Atribui Adrenalina da Caçada",
                     "type": "crafted"
                 },
                 {
@@ -27303,7 +26983,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|61601",
-                    "text": "Atribui Golpe Certeiro",
+                    "text": "Atribui Conclua o Trabalho",
                     "type": "crafted"
                 },
                 {
@@ -27338,7 +27018,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|62210",
-                    "text": "Atribui Chance de Mestre das Marionetes",
+                    "text": "Atribui Dança Infindável",
                     "type": "crafted"
                 },
                 {
@@ -27353,7 +27033,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|6229",
-                    "text": "Atribui Explorar a Vantagem",
+                    "text": "Atribui Rapieira",
                     "type": "crafted"
                 },
                 {
@@ -27373,7 +27053,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|62609",
-                    "text": "Atribui União Ancestral",
+                    "text": "Atribui Solstício de Ramako",
                     "type": "crafted"
                 },
                 {
@@ -27434,11 +27114,6 @@
                 {
                     "id": "crafted.stat_2954116742|63541",
                     "text": "Atribui Repelir",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|63579",
-                    "text": "Atribui Embalo",
                     "type": "crafted"
                 },
                 {
@@ -27553,7 +27228,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|65256",
-                    "text": "Atribui Cobertura Ampla",
+                    "text": "Atribui Preparação Perfeita",
                     "type": "crafted"
                 },
                 {
@@ -27648,7 +27323,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|7668",
-                    "text": "Atribui Sangramento Interno",
+                    "text": "Atribui Medo Devastador",
                     "type": "crafted"
                 },
                 {
@@ -27658,7 +27333,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|7782",
-                    "text": "Atribui Pinos Dilacerantes",
+                    "text": "Atribui Toque do Túmulo",
                     "type": "crafted"
                 },
                 {
@@ -27688,7 +27363,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|8531",
-                    "text": "Atribui Salto da Emboscada",
+                    "text": "Atribui Partida Planejada",
                     "type": "crafted"
                 },
                 {
@@ -27723,7 +27398,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|8827",
-                    "text": "Atribui Metabolismo Rápido",
+                    "text": "Atribui Recuperação Preparada",
                     "type": "crafted"
                 },
                 {
@@ -27783,7 +27458,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|9290",
-                    "text": "Atribui Pinos Enferrujados",
+                    "text": "Atribui Coagulação",
                     "type": "crafted"
                 },
                 {
@@ -27808,7 +27483,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|9421",
-                    "text": "Atribui Fura-neve",
+                    "text": "Atribui Gelo Perfurante",
                     "type": "crafted"
                 },
                 {
@@ -28368,7 +28043,7 @@
                 },
                 {
                     "id": "crafted.stat_971590056",
-                    "text": "Inflige Anemia ao atingir\nAnemia permite que sejam aplicadas # penalidades de Sangue Corrompido aos inimigos",
+                    "text": "Inflige Anemia ao atingir, aumentando a perda de vida ​​adicional causada por Sangue Corrompido em #%",
                     "type": "crafted"
                 },
                 {
@@ -28604,7 +28279,7 @@
                 },
                 {
                     "id": "enchant.stat_2321178454",
-                    "text": "#% de chance de perfurar um inimigo",
+                    "text": "#% Surpassing chance to Pierce a target",
                     "type": "enchant"
                 },
                 {
@@ -28729,7 +28404,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|10500",
-                    "text": "Atribui Bloqueios Desorientadores",
+                    "text": "Atribui Torre Imponente",
                     "type": "enchant"
                 },
                 {
@@ -28893,11 +28568,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|13407",
-                    "text": "Atribui Desgosto",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|13457",
                     "text": "Atribui Dança das Sombras",
                     "type": "enchant"
@@ -28944,17 +28614,12 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|13724",
-                    "text": "Atribui Força Mortal",
+                    "text": "Atribui Passos Silenciosos",
                     "type": "enchant"
                 },
                 {
                     "id": "enchant.stat_2954116742|13738",
                     "text": "Atribui Rapidez Relampejante",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|13823",
-                    "text": "Atribui Magia Controladora",
                     "type": "enchant"
                 },
                 {
@@ -28978,13 +28643,8 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|14211",
-                    "text": "Atribui Dispositivos Destrutivos",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|14258",
-                    "text": "Atribui Chance de Mestre das Marionetes",
+                    "text": "Atribui Mão Oculta",
                     "type": "enchant"
                 },
                 {
@@ -29009,7 +28669,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|14383",
-                    "text": "Atribui Sufusão",
+                    "text": "Atribui Impulsionar a Luta",
                     "type": "enchant"
                 },
                 {
@@ -29163,11 +28823,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|16816",
-                    "text": "Atribui Disparo Preciso",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|16940",
                     "text": "Atribui Natureza Arcana",
                     "type": "enchant"
@@ -29224,7 +28879,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|17600",
-                    "text": "Atribui Aliado Sedento",
+                    "text": "Atribui Irmão de Armas",
                     "type": "enchant"
                 },
                 {
@@ -29239,7 +28894,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|17725",
-                    "text": "Atribui Precisão Vinculada",
+                    "text": "Atribui Presas Gélidas",
                     "type": "enchant"
                 },
                 {
@@ -29294,12 +28949,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|18419",
-                    "text": "Atribui Reparação Ancestral",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|18485",
-                    "text": "Atribui Vínculo Instável",
+                    "text": "Atribui Cultivo de Tawhoa",
                     "type": "enchant"
                 },
                 {
@@ -29344,7 +28994,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|19249",
-                    "text": "Atribui Ancestrais de Apoio",
+                    "text": "Atribui Tormenta de Valako",
                     "type": "enchant"
                 },
                 {
@@ -29444,7 +29094,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|20677",
-                    "text": "Atribui Na Jugular",
+                    "text": "Atribui Juramento da Irmandade",
                     "type": "enchant"
                 },
                 {
@@ -29544,7 +29194,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|22817",
-                    "text": "Atribui Ruptura Inevitável",
+                    "text": "Atribui Cabeça Farpada",
                     "type": "enchant"
                 },
                 {
@@ -29664,7 +29314,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|24438",
-                    "text": "Atribui Madeira Endurecida",
+                    "text": "Atribui Calcinação de Ngamahu",
                     "type": "enchant"
                 },
                 {
@@ -29699,7 +29349,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|24753",
-                    "text": "Atribui Precisão Determinada",
+                    "text": "Atribui Proeza de Combate",
                     "type": "enchant"
                 },
                 {
@@ -29710,11 +29360,6 @@
                 {
                     "id": "enchant.stat_2954116742|24766",
                     "text": "Atribui Paranoia",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|2486",
-                    "text": "Atribui Estrelas Alinhadas",
                     "type": "enchant"
                 },
                 {
@@ -29844,7 +29489,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|26563",
-                    "text": "Atribui Correntes Ósseas",
+                    "text": "Atribui Estaca Óssea",
                     "type": "enchant"
                 },
                 {
@@ -29868,6 +29513,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|27290",
+                    "text": "Atribui Lâmina Pesada",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|27303",
                     "text": "Atribui Métodos Vulgares",
                     "type": "enchant"
@@ -29875,6 +29525,11 @@
                 {
                     "id": "enchant.stat_2954116742|27388",
                     "text": "Atribui Aspirante a Gênio",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|27417",
+                    "text": "Atribui Pacto de Prospero",
                     "type": "enchant"
                 },
                 {
@@ -29949,7 +29604,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|28329",
-                    "text": "Atribui Pontos de Pressão",
+                    "text": "Atribui Rugido Gélido",
                     "type": "enchant"
                 },
                 {
@@ -30069,7 +29724,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|30395",
-                    "text": "Atribui Fera Uivante",
+                    "text": "Atribui Garras Devastadoras",
                     "type": "enchant"
                 },
                 {
@@ -30100,11 +29755,6 @@
                 {
                     "id": "enchant.stat_2954116742|30720",
                     "text": "Atribui Encarnação Entrópica",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|30748",
-                    "text": "Atribui Caos Controlado",
                     "type": "enchant"
                 },
                 {
@@ -30289,12 +29939,12 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|33216",
-                    "text": "Atribui Ferimentos Profundos",
+                    "text": "Atribui Postura de Corte",
                     "type": "enchant"
                 },
                 {
                     "id": "enchant.stat_2954116742|33229",
-                    "text": "Atribui Cortes Hemorrágicos",
+                    "text": "Atribui Armadura Óssea",
                     "type": "enchant"
                 },
                 {
@@ -30380,11 +30030,6 @@
                 {
                     "id": "enchant.stat_2954116742|34340",
                     "text": "Atribui Rejuvenescimento em Massa",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|34425",
-                    "text": "Atribui Volatilidade Precisa",
                     "type": "enchant"
                 },
                 {
@@ -30539,7 +30184,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|36085",
-                    "text": "Atribui Lâminas Serrilhadas",
+                    "text": "Atribui Ponta Infundida",
                     "type": "enchant"
                 },
                 {
@@ -30579,7 +30224,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|36630",
-                    "text": "Atribui Incisão",
+                    "text": "Atribui Não Letal",
                     "type": "enchant"
                 },
                 {
@@ -30653,8 +30298,13 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|37688",
+                    "text": "Atribui Dispositivos Devastadores",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|37742",
-                    "text": "Atribui Método Diversificado",
+                    "text": "Atribui Shuriken",
                     "type": "enchant"
                 },
                 {
@@ -30723,11 +30373,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|38537",
-                    "text": "Atribui Parada Cardíaca",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|38570",
                     "text": "Atribui Demolidor",
                     "type": "enchant"
@@ -30790,11 +30435,6 @@
                 {
                     "id": "enchant.stat_2954116742|39347",
                     "text": "Atribui Golpes Fraturantes",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|39369",
-                    "text": "Atribui Transpassado",
                     "type": "enchant"
                 },
                 {
@@ -31019,7 +30659,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|42354",
-                    "text": "Atribui Clarão Ofuscante",
+                    "text": "Atribui Areia Movediça",
                     "type": "enchant"
                 },
                 {
@@ -31039,7 +30679,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|42714",
-                    "text": "Atribui Mil Cortes",
+                    "text": "Atribui Caçador Experiente",
                     "type": "enchant"
                 },
                 {
@@ -31099,7 +30739,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|43396",
-                    "text": "Atribui Alcance Ancestral",
+                    "text": "Atribui Torrente de Tasalio",
                     "type": "enchant"
                 },
                 {
@@ -31148,13 +30788,13 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|43944",
-                    "text": "Atribui Instabilidade",
+                    "id": "enchant.stat_2954116742|44005",
+                    "text": "Atribui Conjuração Sequencial",
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|44005",
-                    "text": "Atribui Conjuração Sequencial",
+                    "id": "enchant.stat_2954116742|4423",
+                    "text": "Atribui Lâmina Infestada",
                     "type": "enchant"
                 },
                 {
@@ -31204,7 +30844,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|44765",
-                    "text": "Atribui Presença Distrativa",
+                    "text": "Atribui Embalo",
                     "type": "enchant"
                 },
                 {
@@ -31224,7 +30864,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|45013",
-                    "text": "Atribui Golpes Finalizadores",
+                    "text": "Atribui Aproveitar a Vantagem",
                     "type": "enchant"
                 },
                 {
@@ -31254,7 +30894,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|4544",
-                    "text": "Atribui A Serpente Antiga",
+                    "text": "Atribui Poder Destilado",
                     "type": "enchant"
                 },
                 {
@@ -31289,12 +30929,12 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|45751",
-                    "text": "Atribui Escudo Aterrorizante",
+                    "text": "Atribui Escudo Colossal",
                     "type": "enchant"
                 },
                 {
                     "id": "enchant.stat_2954116742|45777",
-                    "text": "Atribui Farpa Oculta",
+                    "text": "Atribui Disparo Direto",
                     "type": "enchant"
                 },
                 {
@@ -31328,11 +30968,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|46197",
-                    "text": "Atribui Assassino Cuidadoso",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|46224",
                     "text": "Atribui Alquimia Arcana",
                     "type": "enchant"
@@ -31360,6 +30995,11 @@
                 {
                     "id": "enchant.stat_2954116742|46499",
                     "text": "Atribui Estômago",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|46565",
+                    "text": "Atribui Espírito de Daresso",
                     "type": "enchant"
                 },
                 {
@@ -31458,11 +31098,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|47782",
-                    "text": "Atribui Passos Firmes",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|47853",
                     "text": "Atribui Vínculo da Mamba",
                     "type": "enchant"
@@ -31479,7 +31114,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|4810",
-                    "text": "Atribui Tolerância Sanguínea",
+                    "text": "Atribui Protetora da Cripta",
                     "type": "enchant"
                 },
                 {
@@ -31559,12 +31194,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|49088",
-                    "text": "Atribui Força Fragmentadora",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|49150",
-                    "text": "Atribui Invocações Precisas",
+                    "text": "Atribui Força Armada",
                     "type": "enchant"
                 },
                 {
@@ -31615,11 +31245,6 @@
                 {
                     "id": "enchant.stat_2954116742|49984",
                     "text": "Atribui Lâmina Mágica",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|50023",
-                    "text": "Atribui Grandeza Revigorante",
                     "type": "enchant"
                 },
                 {
@@ -31694,7 +31319,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|51105",
-                    "text": "Atribui Vínculo Espiritual",
+                    "text": "Atribui Ensinamentos de Ikiaho",
                     "type": "enchant"
                 },
                 {
@@ -31744,7 +31369,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|51820",
-                    "text": "Atribui Condutores Ancestrais",
+                    "text": "Atribui Crescente de Arohongui",
                     "type": "enchant"
                 },
                 {
@@ -31814,7 +31439,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|52348",
-                    "text": "Atribui Terra Entalhada",
+                    "text": "Atribui Furor de Tukohama",
                     "type": "enchant"
                 },
                 {
@@ -31844,7 +31469,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|52684",
-                    "text": "Atribui Correntes Desgastadas",
+                    "text": "Atribui Tempestade de Areia Abrasadora",
                     "type": "enchant"
                 },
                 {
@@ -31879,7 +31504,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|53150",
-                    "text": "Atribui Visão Aguçada",
+                    "text": "Atribui Lâmina Afiada",
                     "type": "enchant"
                 },
                 {
@@ -31945,11 +31570,6 @@
                 {
                     "id": "enchant.stat_2954116742|53853",
                     "text": "Atribui Plano B",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|53921",
-                    "text": "Atribui Inquebrável",
                     "type": "enchant"
                 },
                 {
@@ -32069,7 +31689,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|5580",
-                    "text": "Atribui Torres de Vigia",
+                    "text": "Atribui Voracidade de Kitava",
                     "type": "enchant"
                 },
                 {
@@ -32115,6 +31735,11 @@
                 {
                     "id": "enchant.stat_2954116742|56265",
                     "text": "Atribui Estrangulador",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|56366",
+                    "text": "Atribui Herança dos Perandus",
                     "type": "enchant"
                 },
                 {
@@ -32228,11 +31853,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|57204",
-                    "text": "Atribui Exploração Crítica",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|5728",
                     "text": "Atribui Égide Antiga",
                     "type": "enchant"
@@ -32254,7 +31874,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|57617",
-                    "text": "Atribui Golpes Transpostos",
+                    "text": "Atribui Dano em Transformação",
                     "type": "enchant"
                 },
                 {
@@ -32263,13 +31883,8 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|57805",
-                    "text": "Atribui Abrir Espaço",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|57921",
-                    "text": "Atribui Uivo do Lobo",
+                    "text": "Atribui Garra do Lobo",
                     "type": "enchant"
                 },
                 {
@@ -32289,7 +31904,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|58183",
-                    "text": "Atribui Dilaceramento Sangrento",
+                    "text": "Atribui Ossificação",
                     "type": "enchant"
                 },
                 {
@@ -32348,6 +31963,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|59263",
+                    "text": "Atribui Lâmina Dilacerante",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|59303",
                     "text": "Atribui Pé de Coelho da Sorte",
                     "type": "enchant"
@@ -32399,7 +32019,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|60034",
-                    "text": "Atribui Mergulho do Falcão",
+                    "text": "Atribui Adrenalina da Caçada",
                     "type": "enchant"
                 },
                 {
@@ -32504,7 +32124,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|61601",
-                    "text": "Atribui Golpe Certeiro",
+                    "text": "Atribui Conclua o Trabalho",
                     "type": "enchant"
                 },
                 {
@@ -32528,6 +32148,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|62001",
+                    "text": "Atribui Tempestade Afiada",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|62034",
                     "text": "Atribui Guarda Prismática",
                     "type": "enchant"
@@ -32539,7 +32164,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|62210",
-                    "text": "Atribui Chance de Mestre das Marionetes",
+                    "text": "Atribui Dança Infindável",
                     "type": "enchant"
                 },
                 {
@@ -32554,7 +32179,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|6229",
-                    "text": "Atribui Explorar a Vantagem",
+                    "text": "Atribui Rapieira",
                     "type": "enchant"
                 },
                 {
@@ -32574,7 +32199,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|62609",
-                    "text": "Atribui União Ancestral",
+                    "text": "Atribui Solstício de Ramako",
                     "type": "enchant"
                 },
                 {
@@ -32638,13 +32263,13 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|63579",
-                    "text": "Atribui Embalo",
+                    "id": "enchant.stat_2954116742|63585",
+                    "text": "Atribui Trovoada",
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|63585",
-                    "text": "Atribui Trovoada",
+                    "id": "enchant.stat_2954116742|63659",
+                    "text": "Atribui Construto Inteligente",
                     "type": "enchant"
                 },
                 {
@@ -32754,7 +32379,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|65256",
-                    "text": "Atribui Cobertura Ampla",
+                    "text": "Atribui Preparação Perfeita",
                     "type": "enchant"
                 },
                 {
@@ -32849,7 +32474,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|7668",
-                    "text": "Atribui Sangramento Interno",
+                    "text": "Atribui Medo Devastador",
                     "type": "enchant"
                 },
                 {
@@ -32859,7 +32484,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|7782",
-                    "text": "Atribui Pinos Dilacerantes",
+                    "text": "Atribui Toque do Túmulo",
                     "type": "enchant"
                 },
                 {
@@ -32889,7 +32514,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|8531",
-                    "text": "Atribui Salto da Emboscada",
+                    "text": "Atribui Partida Planejada",
                     "type": "enchant"
                 },
                 {
@@ -32924,7 +32549,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|8827",
-                    "text": "Atribui Metabolismo Rápido",
+                    "text": "Atribui Recuperação Preparada",
                     "type": "enchant"
                 },
                 {
@@ -32984,7 +32609,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|9290",
-                    "text": "Atribui Pinos Enferrujados",
+                    "text": "Atribui Coagulação",
                     "type": "enchant"
                 },
                 {
@@ -33009,7 +32634,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|9421",
-                    "text": "Atribui Fura-neve",
+                    "text": "Atribui Gelo Perfurante",
                     "type": "enchant"
                 },
                 {
@@ -33694,11 +33319,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_1419386315",
-                    "text": "Vinculado: Ganha Resistência-limite a afecções adicional equivalente a #% do escudo de energia máximo",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_1433756169",
                     "text": "Lacaios ganham #% do próprio dano físico como dano elétrico adicional",
                     "type": "augment"
@@ -33725,7 +33345,7 @@
                 },
                 {
                     "id": "rune.stat_1457312571",
-                    "text": "Vinculado: #% de chance de as habilidades de pancada usadas por você causarem um tremor secundário adicional",
+                    "text": "Vinculado: #% de chance superior de as habilidades de pancada usadas por você causarem um tremor secundário",
                     "type": "augment"
                 },
                 {
@@ -33985,7 +33605,7 @@
                 },
                 {
                     "id": "rune.stat_1787822486",
-                    "text": "Vinculado: Recuperação de mana de frasco aumentada em #%",
+                    "text": "Vinculado: Velocidade de recuperação de mana de frasco aumentada em #%",
                     "type": "augment"
                 },
                 {
@@ -34031,6 +33651,11 @@
                 {
                     "id": "rune.stat_1823959929",
                     "text": "Vinculado: Recupera #% de vida máxima quando um dos seus lacaios é revivido",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_183811881",
+                    "text": "# ao atordoamento e à resistência-limite a afecções",
                     "type": "augment"
                 },
                 {
@@ -34090,7 +33715,7 @@
                 },
                 {
                     "id": "rune.stat_1919509054",
-                    "text": "Sua recarga do escudo de energia se inicia quando seus lacaios são reformados",
+                    "text": "Sua recarga do escudo de energia se inicia quando seus lacaios são revividos pelo temporizador",
                     "type": "augment"
                 },
                 {
@@ -34179,11 +33804,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_2001460689",
-                    "text": "Vinculado: Ganhe resistência-limite a atordoamento adicional equivalente a #% do escudo de energia máximo",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_201058524",
                     "text": "Vinculado: Duração do bônus de arconte aumentada em #%",
                     "type": "augment"
@@ -34220,7 +33840,7 @@
                 },
                 {
                     "id": "rune.stat_2045949233",
-                    "text": "#% de chance de as habilidades de pancada usadas por você causarem um tremor secundário adicional",
+                    "text": "#% de chance superior de as habilidades de pancada usadas por você causarem um tremor secundário",
                     "type": "augment"
                 },
                 {
@@ -34349,11 +33969,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_2248594298",
-                    "text": "Vinculado: Quando a Volatilidade em você explode, você recupera uma quantidade equivalente de Volatilidade",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_2250533757",
                     "text": "Velocidade de movimento aumentada em #%",
                     "type": "augment"
@@ -34396,11 +34011,6 @@
                 {
                     "id": "rune.stat_2296009672",
                     "text": "# ao nível de todas as habilidades de planta",
-                    "type": "augment"
-                },
-                {
-                    "id": "rune.stat_2301852600",
-                    "text": "Causa #% de dano de massacre aos inimigos a até 2 metros do inimigo morto",
                     "type": "augment"
                 },
                 {
@@ -34535,7 +34145,7 @@
                 },
                 {
                     "id": "rune.stat_2463230181",
-                    "text": "#% de chance superior de disparar uma flecha adicional",
+                    "text": "Ataques com arco têm #% de chance superior de disparar um projétil adicional",
                     "type": "augment"
                 },
                 {
@@ -35264,11 +34874,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_3398301358",
-                    "text": "Ganha Resistência-limite a afecções adicional equivalente a #% do escudo de energia máximo",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_3398787959",
                     "text": "Ganha #% do dano como dano de caos adicional",
                     "type": "augment"
@@ -35410,7 +35015,7 @@
                 },
                 {
                     "id": "rune.stat_3617372509",
-                    "text": "#% de chance de bloqueio máxima, se você bloqueou com um escudo erguido recentemente",
+                    "text": "#% de chance de bloqueio máxima, se você bloqueou um ataque com uma habilidade de bloqueio ativo recentemente",
                     "type": "augment"
                 },
                 {
@@ -35425,7 +35030,7 @@
                 },
                 {
                     "id": "rune.stat_3639405795",
-                    "text": "Velocidade de movimento ao correr aumentada em #% por lacaio recorrente",
+                    "text": "Velocidade de movimento durante a corrida aumentada em #% por lacaio recorrente",
                     "type": "augment"
                 },
                 {
@@ -35454,13 +35059,8 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_368025119",
-                    "text": "Vinculado: Ataques têm #% de chance de causar sangramento",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_3686997387",
-                    "text": "Resistência-limite a atordoamento dobrado enquanto o escudo estiver levantado",
+                    "text": "A resistência-limite a atordoamento é dobrada enquanto estiver em bloqueio ativo",
                     "type": "augment"
                 },
                 {
@@ -35669,11 +35269,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_3990135792",
-                    "text": "Vinculado: Quebra a armadura ao causar golpes críticos com magias equivalente a #% do dano físico causado",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_4010677958",
                     "text": "Aliados em sua presença regeneram # de vida por segundo",
                     "type": "augment"
@@ -35781,11 +35376,6 @@
                 {
                     "id": "rune.stat_4129869957",
                     "text": "Vinculado: Duração das cargas de tolerância, frenesi e poder aumentada em #%",
-                    "type": "augment"
-                },
-                {
-                    "id": "rune.stat_416040624",
-                    "text": "Ganhe resistência-limite a atordoamento adicional equivalente a #% do escudo de energia máximo",
                     "type": "augment"
                 },
                 {
@@ -36079,11 +35669,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_726496846",
-                    "text": "Ídolos encaixados neste item ganham os benefícios de seus modificadores vinculados",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_731403740",
                     "text": "Ganha #% do dano como dano adicional de todos os elementos",
                     "type": "augment"
@@ -36231,11 +35816,6 @@
                 {
                     "id": "rune.stat_839375491",
                     "text": "Vinculado: Lacaios revivem #% mais rápido",
-                    "type": "augment"
-                },
-                {
-                    "id": "rune.stat_841463428",
-                    "text": "Vinculado: Intensidade dos sangramentos infligidos por você aumentada em #%",
                     "type": "augment"
                 },
                 {
@@ -36472,11 +36052,6 @@
                 {
                     "id": "desecrated.stat_1062710370",
                     "text": "Duração de incêndios, eletrificações e esfriamentos nos inimigos aumentada em #%",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_1078309513",
-                    "text": "Magias invocadas causam dano aumentado em #%",
                     "type": "desecrated"
                 },
                 {
@@ -36771,7 +36346,7 @@
                 },
                 {
                     "id": "desecrated.stat_1365232741",
-                    "text": "Duração de granada aumentada em #%",
+                    "text": "Duração do efeito de habilidade para habilidades de granada aumentada em #%",
                     "type": "desecrated"
                 },
                 {
@@ -36826,7 +36401,7 @@
                 },
                 {
                     "id": "desecrated.stat_1412217137",
-                    "text": "Recuperação de mana de frasco aumentada em #%",
+                    "text": "Velocidade de recuperação de mana de frasco aumentada em #%",
                     "type": "desecrated"
                 },
                 {
@@ -37025,11 +36600,6 @@
                     "type": "desecrated"
                 },
                 {
-                    "id": "desecrated.stat_1653682082",
-                    "text": "Habilidades passivas pequenas ao alcance também concedem Ganhe resistência-limite a atordoamento adicional equivalente a #% do escudo de energia máximo",
-                    "type": "desecrated"
-                },
-                {
                     "id": "desecrated.stat_1658498488",
                     "text": "Você não pode sofrer Sangue Corrompido",
                     "type": "desecrated"
@@ -37091,7 +36661,7 @@
                 },
                 {
                     "id": "desecrated.stat_1740229525",
-                    "text": "Ataques com esta arma ignoram #% da resistência a dano de frio",
+                    "text": "Acertos com esta arma ignoram #% da resistência a dano de frio",
                     "type": "desecrated"
                 },
                 {
@@ -37176,7 +36746,7 @@
                 },
                 {
                     "id": "desecrated.stat_1800303440",
-                    "text": "Habilidades passivas notáveis ao alcance também concedem #% de chance de perfurar um inimigo",
+                    "text": "Habilidades passivas notáveis ao alcance também concedem #% Surpassing chance to Pierce a target",
                     "type": "desecrated"
                 },
                 {
@@ -37196,7 +36766,7 @@
                 },
                 {
                     "id": "desecrated.stat_1823942939",
-                    "text": "# ao número máximo de Totens Balista criados",
+                    "text": "# ao limite de Totens Balista",
                     "type": "desecrated"
                 },
                 {
@@ -37402,11 +36972,6 @@
                 {
                     "id": "desecrated.stat_2011656677",
                     "text": "Duração de venenos aumentada em #%",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_2013356568",
-                    "text": "Habilidades de ataque corpo a corpo têm # à quantidade máxima de totens criados",
                     "type": "desecrated"
                 },
                 {
@@ -37646,7 +37211,7 @@
                 },
                 {
                     "id": "desecrated.stat_2321178454",
-                    "text": "#% de chance de perfurar um inimigo",
+                    "text": "#% Surpassing chance to Pierce a target",
                     "type": "desecrated"
                 },
                 {
@@ -37701,7 +37266,7 @@
                 },
                 {
                     "id": "desecrated.stat_2387539034",
-                    "text": "Ataques com esta arma ignoram #% da resistência a dano elétrico",
+                    "text": "Acertos com esta arma ignoram #% da resistência a dano elétrico",
                     "type": "desecrated"
                 },
                 {
@@ -37781,7 +37346,7 @@
                 },
                 {
                     "id": "desecrated.stat_2463230181",
-                    "text": "#% de chance superior de disparar uma flecha adicional",
+                    "text": "Ataques com arco têm #% de chance superior de disparar um projétil adicional",
                     "type": "desecrated"
                 },
                 {
@@ -37797,11 +37362,6 @@
                 {
                     "id": "desecrated.stat_2468595624",
                     "text": "Projéteis causam dano com ataques aumentado em #% contra inimigos a até 2 m",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_2474424958",
-                    "text": "Habilidades de magia têm # à quantidade máxima de totens criados",
                     "type": "desecrated"
                 },
                 {
@@ -38546,7 +38106,7 @@
                 },
                 {
                     "id": "desecrated.stat_321970274",
-                    "text": "#% do dano físico sofrido como dano elétrico enquanto seu escudo estiver levantado",
+                    "text": "#% do dano físico é sofrido como dano elétrico enquanto estiver em bloqueio ativo",
                     "type": "desecrated"
                 },
                 {
@@ -38741,12 +38301,7 @@
                 },
                 {
                     "id": "desecrated.stat_3398283493",
-                    "text": "Ataques com esta arma ignoram #% da resistência a dano de fogo",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_3398301358",
-                    "text": "Ganha Resistência-limite a afecções adicional equivalente a #% do escudo de energia máximo",
+                    "text": "Acertos com esta arma ignoram #% da resistência a dano de fogo",
                     "type": "desecrated"
                 },
                 {
@@ -38910,11 +38465,6 @@
                     "type": "desecrated"
                 },
                 {
-                    "id": "desecrated.stat_3563080185",
-                    "text": "Resistência-limite a Golpe Aniquilador aumentada em #%",
-                    "type": "desecrated"
-                },
-                {
                     "id": "desecrated.stat_3566150527",
                     "text": "Habilidades passivas notáveis ao alcance também concedem Regenera #% de vida máxima por segundo",
                     "type": "desecrated"
@@ -39026,7 +38576,7 @@
                 },
                 {
                     "id": "desecrated.stat_3694078435",
-                    "text": "Você sofre #% do dano de ataques bloqueados com o escudo levantado",
+                    "text": "Você sofre #% do dano de ataques bloqueados enquanto estiver em bloqueio ativo",
                     "type": "desecrated"
                 },
                 {
@@ -39271,7 +38821,7 @@
                 },
                 {
                     "id": "desecrated.stat_3950000557",
-                    "text": "#% de chance de as habilidades de pancada de maça usadas por você causarem um tremor secundário adicional",
+                    "text": "#% de chance superior de as habilidades de pancada de maça usadas por você causarem um tremor secundário",
                     "type": "desecrated"
                 },
                 {
@@ -39452,11 +39002,6 @@
                 {
                     "id": "desecrated.stat_4159248054",
                     "text": "Velocidade de recarga de clamor aumentada em #%",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_416040624",
-                    "text": "Ganhe resistência-limite a atordoamento adicional equivalente a #% do escudo de energia máximo",
                     "type": "desecrated"
                 },
                 {
@@ -39691,7 +39236,7 @@
                 },
                 {
                     "id": "desecrated.stat_51994685",
-                    "text": "Recuperação de vida de frasco aumentada em #%",
+                    "text": "Velocidade de recuperação de vida de frasco aumentada em #%",
                     "type": "desecrated"
                 },
                 {
@@ -39857,11 +39402,6 @@
                 {
                     "id": "desecrated.stat_693180608",
                     "text": "Dano aumentado em #% enquanto seu companheiro estiver em sua presença",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_693237939",
-                    "text": "Habilidades passivas pequenas ao alcance também concedem Ganha Resistência-limite a afecções adicional equivalente a #% do escudo de energia máximo",
                     "type": "desecrated"
                 },
                 {
@@ -40101,7 +39641,7 @@
                 },
                 {
                     "id": "desecrated.stat_95221307",
-                    "text": "Monstros têm uma chance de envenenar ao atingir",
+                    "text": "Monsters have #% chance to Poison on Hit",
                     "type": "desecrated"
                 },
                 {
@@ -40126,7 +39666,7 @@
                 },
                 {
                     "id": "desecrated.stat_971590056",
-                    "text": "Inflige Anemia ao atingir\nAnemia permite que sejam aplicadas # penalidades de Sangue Corrompido aos inimigos",
+                    "text": "Inflige Anemia ao atingir, aumentando a perda de vida ​​adicional causada por Sangue Corrompido em #%",
                     "type": "desecrated"
                 },
                 {
@@ -40632,7 +40172,7 @@
                 },
                 {
                     "id": "sanctum.stat_1040593638",
-                    "text": "# metro de alcance da cambalhota evasiva",
+                    "text": "# m de alcance da cambalhota evasiva",
                     "type": "sanctum"
                 },
                 {
@@ -41358,7 +40898,7 @@
                 },
                 {
                     "id": "skill.mirage_archer",
-                    "text": "Concede Habilidade: Arqueiro Miragem nível #",
+                    "text": "Concede Habilidade: Miragem Projetada nível #",
                     "type": "skill"
                 },
                 {

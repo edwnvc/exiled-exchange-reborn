@@ -12,7 +12,7 @@ class GameDataProvider:
     def run_export(self):
         try:
             _ = subprocess.run(
-                ["npx", "--yes", "pathofexile-dat"],
+                ["npx", "--yes", "-p", "pathofexile-dat@16.1.0", "node", "../../export-game.mjs"],
                 cwd=self.vendor_dir,
                 check=True,
                 shell=True,

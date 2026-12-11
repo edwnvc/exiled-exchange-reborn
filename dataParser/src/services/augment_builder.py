@@ -31,7 +31,9 @@ _MARTIAL = [
     "Warstaff",
 ]
 _CASTER = ["Staff", "Wand"]
-_ARMOUR = ["Helmet", "Body Armour", "Boots", "Gloves", "Buckler", "Focus", "Shield"]
+_ARMOUR = [
+    "Helmet", "Body Armour", "Boots", "Gloves", "Buckler", "Focus", "Shield", "Targe", "CrestShield",
+]
 _TWO_HANDED = [
     "Bow",
     "Crossbow",
@@ -55,7 +57,12 @@ SOUL_CORE_CLASS_MAPPINGS = {
     "Martial Or Caster Weapon": [*_MARTIAL, *_CASTER],
     "Martial Weapon Wand or Staff": [*_MARTIAL, *_CASTER],
     "Armour": _ARMOUR,
-    "Shield or Buckler": ["Shield", "Buckler"],
+    "Shield or Buckler": ["Shield", "Buckler", "Targe", "CrestShield"],
+    # Dec 2026 patch split shields into Shield (tower), CrestShield and Targe, and added traps
+    "Buckler or Targe": ["Buckler", "Targe"],
+    "Non-parrying Shields": ["Shield", "CrestShield"],
+    "Sword": ["One Hand Sword", "Two Hand Sword"],
+    "Trap": ["TrapTool"],
     "Quarterstaff": ["Warstaff"],
     "Quarterstaff or Spear": ["Warstaff", "Spear"],
     "Two Handed Weapon": _TWO_HANDED,
@@ -63,7 +70,7 @@ SOUL_CORE_CLASS_MAPPINGS = {
     "Crossbow Bow or Spear": ["Crossbow", "Bow", "Spear"],
     "One Hand Mace or Quarterstaff": ["One Hand Mace", "Warstaff"],
 }
-KNOWN_CLASSES = set(SOUL_CORE_CLASS_MAPPINGS["All"])
+KNOWN_CLASSES = set(SOUL_CORE_CLASS_MAPPINGS["All"]) | {"TrapTool"}
 
 logger = logging.getLogger(__name__)
 

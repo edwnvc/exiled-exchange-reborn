@@ -143,6 +143,10 @@
                                 "text": "낚싯대"
                             },
                             {
+                                "id": "weapon.trap",
+                                "text": "덫"
+                            },
+                            {
                                 "id": "armour",
                                 "text": "모든 방어구"
                             },
@@ -506,16 +510,6 @@
                 {
                     "id": "map_bonus",
                     "text": "경로석 출현 확률",
-                    "minMax": true
-                },
-                {
-                    "id": "map_gold",
-                    "text": "경로석 금",
-                    "minMax": true
-                },
-                {
-                    "id": "map_experience",
-                    "text": "경로석 경험치",
                     "minMax": true
                 },
                 {

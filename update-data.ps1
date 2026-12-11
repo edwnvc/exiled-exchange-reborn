@@ -27,7 +27,7 @@ try {
     Step "2/5 Exporting game files, downloading trade data, building, copying to app"
     $pyArgs = @("src/main.py", "--push")
     if (-not $SkipPull) { $pyArgs += "--pull" }
-    if ($IconLeague) { $pyArgs += @("--image-mode", "missing", "--image-league", $IconLeague) }
+    if ($IconLeague) { $pyArgs += @("--image-mode", "missing", "--image-league", "`"$IconLeague`"") }
     # cmd keeps python's stderr (logging) out of PowerShell's error stream
     cmd /c "`"$py`" $($pyArgs -join ' ') > `"$log`" 2>&1"
     $pyExit = $LASTEXITCODE

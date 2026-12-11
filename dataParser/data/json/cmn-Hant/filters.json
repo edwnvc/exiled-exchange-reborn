@@ -143,6 +143,10 @@
                                 "text": "釣竿"
                             },
                             {
+                                "id": "weapon.trap",
+                                "text": "陷阱"
+                            },
+                            {
                                 "id": "armour",
                                 "text": "任意護甲"
                             },
@@ -506,16 +510,6 @@
                 {
                     "id": "map_bonus",
                     "text": "換界石掉落機率",
-                    "minMax": true
-                },
-                {
-                    "id": "map_gold",
-                    "text": "換界石金幣數量",
-                    "minMax": true
-                },
-                {
-                    "id": "map_experience",
-                    "text": "換界石經驗值獲取",
                     "minMax": true
                 },
                 {

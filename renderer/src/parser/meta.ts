@@ -61,6 +61,9 @@ export enum ItemCategory {
   Spear = "Spear",
   Flail = "Flail",
   Buckler = "Buckler",
+  Targe = "Targe",
+  CrestShield = "CrestShield",
+  Trap = "TrapTool",
   MapFragment = "MapFragment",
   Talisman = "Talisman",
   Augment = "Augment",
@@ -114,6 +117,8 @@ export const ARMOUR = new Set([
   ItemCategory.Shield,
   ItemCategory.Focus,
   ItemCategory.Buckler,
+  ItemCategory.Targe,
+  ItemCategory.CrestShield,
 ]);
 
 export const ACCESSORY = new Set([
@@ -135,6 +140,8 @@ export const GRANTS_SKILL = new Set([
   ItemCategory.Spear,
   ItemCategory.Shield,
   ItemCategory.Buckler,
+  ItemCategory.Targe,
+  ItemCategory.CrestShield,
 ]);
 
 export const GEM = new Set([

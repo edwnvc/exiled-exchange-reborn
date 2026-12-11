@@ -143,6 +143,10 @@
                                 "text": "Fishing Rod"
                             },
                             {
+                                "id": "weapon.trap",
+                                "text": "Trap"
+                            },
+                            {
                                 "id": "armour",
                                 "text": "Any Armour"
                             },
@@ -506,16 +510,6 @@
                 {
                     "id": "map_bonus",
                     "text": "Waystone Drop Chance",
-                    "minMax": true
-                },
-                {
-                    "id": "map_gold",
-                    "text": "Waystone Gold",
-                    "minMax": true
-                },
-                {
-                    "id": "map_experience",
-                    "text": "Waystone Experience",
                     "minMax": true
                 },
                 {

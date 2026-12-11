@@ -80,6 +80,10 @@ export const CATEGORY_TO_TRADE_ID = new Map([
   [ItemCategory.Spear, "weapon.spear"],
   [ItemCategory.Flail, "weapon.flail"],
   [ItemCategory.Buckler, "armour.buckler"],
+  // shortcut: trade has no targe/crest categories; Targe grouped with bucklers as its soul cores are (unverified until listings exist)
+  [ItemCategory.Targe, "armour.buckler"],
+  [ItemCategory.CrestShield, "armour.shield"],
+  [ItemCategory.Trap, "weapon.trap"],
   [ItemCategory.Tablet, "map.tablet"],
   [ItemCategory.MapFragment, "map.fragment"],
   [ItemCategory.Talisman, "weapon.talisman"],

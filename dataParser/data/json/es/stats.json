@@ -290,12 +290,12 @@
                 },
                 {
                     "id": "explicit.stat_1027889455",
-                    "text": "Los hechizos que no son de canalización infligen el daño aumentado un #% por cada 100 de vida máxima",
+                    "text": "Las habilidades que no son de canalización infligen el daño de hechizos aumentado un #% por cada 100 de vida máxima",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1028592286",
-                    "text": "#% de probabilidad de encadenarse una vez adicional",
+                    "text": "Los ataques de proyectiles tienen un #% de probabilidad de encadenarse",
                     "type": "explicit"
                 },
                 {
@@ -426,11 +426,6 @@
                 {
                     "id": "explicit.stat_1076031760",
                     "text": "El alcance de la parada es infinito",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_1078309513",
-                    "text": "Los hechizos conjurados infligen el daño aumentado un #%",
                     "type": "explicit"
                 },
                 {
@@ -665,7 +660,7 @@
                 },
                 {
                     "id": "explicit.stat_1157523820",
-                    "text": "#% de probabilidad de que las habilidades de embate creen una réplica adicional",
+                    "text": "#% de probabilidad sobrepasante de que las habilidades de embate creen una réplica",
                     "type": "explicit"
                 },
                 {
@@ -1044,11 +1039,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1306791873",
-                    "text": "Pierdes todos tus rebrotes frágiles al recibir impactan",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1309799717",
                     "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño de caos aumentado un #%",
                     "type": "explicit"
@@ -1215,12 +1205,12 @@
                 },
                 {
                     "id": "explicit.stat_1365232741",
-                    "text": "Duración de las granadas aumentada un #%",
+                    "text": "Duración del efecto de las habilidades aumentada un #% para las habilidades de granadas",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1366840608",
-                    "text": "Cargas aumentadas un #%",
+                    "text": "Cargas máximas aumentadas un #%",
                     "type": "explicit"
                 },
                 {
@@ -1436,11 +1426,6 @@
                 {
                     "id": "explicit.stat_145598447",
                     "text": "Sacrificio eterno",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_1457411584",
-                    "text": "Cada 4 segundos, recuperas 1 de vida por cada # de recuperación de vida por segundo de la regeneración",
                     "type": "explicit"
                 },
                 {
@@ -1909,11 +1894,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1653682082",
-                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Ganas umbral de aturdimiento adicional equivalente al #% de tu escudo de energía máximo",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1658498488",
                     "text": "No te pueden aplicar sangre corrupta",
                     "type": "explicit"
@@ -1999,11 +1979,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1695767482",
-                    "text": "Aplicas sangre corrupta durante # segundo al bloquear para infligir el #% de\ntu vida máxima como daño físico por segundo",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1697191405",
                     "text": "Eficiencia de la reserva de las habilidades de heraldos aumentada un #%",
                     "type": "explicit"
@@ -2030,7 +2005,7 @@
                 },
                 {
                     "id": "explicit.stat_170426423",
-                    "text": "Los hechizos que no son de canalización tienen la probabilidad de impacto crítico aumentada un #% por cada 100 de vida máxima",
+                    "text": "Las habilidades que no son de canalización tienen la probabilidad de impacto crítico de los hechizos aumentada un #% por cada 100 de vida máxima",
                     "type": "explicit"
                 },
                 {
@@ -2105,7 +2080,7 @@
                 },
                 {
                     "id": "explicit.stat_1740229525",
-                    "text": "Los ataques con esta arma penetran el #% de la resistencia al hielo",
+                    "text": "Los impactos con esta arma penetran el #% de la resistencia al hielo",
                     "type": "explicit"
                 },
                 {
@@ -2154,8 +2129,8 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1761741119",
-                    "text": "Los estandartes siempre tienen el valor máximo",
+                    "id": "explicit.stat_175767143",
+                    "text": "Cada 4 segundos, recuperas 4 de vida por cada # de recuperación de vida por segundo de la regeneración",
                     "type": "explicit"
                 },
                 {
@@ -2260,7 +2235,7 @@
                 },
                 {
                     "id": "explicit.stat_1800303440",
-                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% de probabilidad de perforar a un enemigo",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% Surpassing chance to Pierce a target",
                     "type": "explicit"
                 },
                 {
@@ -2310,7 +2285,7 @@
                 },
                 {
                     "id": "explicit.stat_1823942939",
-                    "text": "# a la cantidad máxima de tótems balista que puedes invocar",
+                    "text": "# al límite de tótems balista",
                     "type": "explicit"
                 },
                 {
@@ -2489,11 +2464,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_1896726125",
-                    "text": "# al máximo de valor",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1898978455",
                     "text": "El daño de los monstruos penetra el #% de las resistencias elementales",
                     "type": "explicit"
@@ -2506,11 +2476,6 @@
                 {
                     "id": "explicit.stat_1910039112",
                     "text": "Cada 3 segundos durante su efecto, infliges el #% del maná gastado durante esos segundos como daño de caos a los enemigos que estén a menos de 3 metros",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_1910297038",
-                    "text": "El marchitamiento que aplicas también aumenta el daño de fuego recibido",
                     "type": "explicit"
                 },
                 {
@@ -2649,6 +2614,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1993713050",
+                    "text": "Inflige un #% del daño excesivo a los enemigos que estén a menos de 2 metros del enemigo asesinado",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1993950627",
                     "text": "De # a # de daño de fuego de las espinas",
                     "type": "explicit"
@@ -2686,11 +2656,6 @@
                 {
                     "id": "explicit.stat_2011656677",
                     "text": "Duración del veneno aumentada un #%",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2013356568",
-                    "text": "Las habilidades de ataque cuerpo a cuerpo tienen # a la cantidad máxima de tótems que se pueden invocar",
                     "type": "explicit"
                 },
                 {
@@ -2745,7 +2710,7 @@
                 },
                 {
                     "id": "explicit.stat_2045949233",
-                    "text": "#% de probabilidad de que las habilidades de embate que usas tú mismo creen una réplica adicional",
+                    "text": "#% de probabilidad sobrepasante de que las habilidades de embate que usas tú mismo creen una réplica",
                     "type": "explicit"
                 },
                 {
@@ -2771,11 +2736,6 @@
                 {
                     "id": "explicit.stat_2066964205",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Cargas de frasco ganadas aumentadas un #%",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2070837434",
-                    "text": "Las habilidades de viento que se pueden mejorar con superficies de suelo elemental se pueden mejorar con varias superficies de suelo elemental",
                     "type": "explicit"
                 },
                 {
@@ -3150,7 +3110,7 @@
                 },
                 {
                     "id": "explicit.stat_223138829",
-                    "text": "Aplica exposición elemental a los enemigos que estén 3 metros adelante de ti\ndurante 4 segundos, cada 0.25 segundos mientras está levantado",
+                    "text": "Aplica exposición elemental a los enemigos que están hasta a 3 metros delante de ti\ndurante 4 segundos, cada 0.25 segundos mientras está levantado",
                     "type": "explicit"
                 },
                 {
@@ -3274,11 +3234,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2301852600",
-                    "text": "Inflige un #% del daño excesivo a los enemigos que estén a menos de 2 metros del enemigo asesinado",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2306002879",
                     "text": "La rareza de los objetos que caen en el mapa está aumentada un #%",
                     "type": "explicit"
@@ -3350,7 +3305,7 @@
                 },
                 {
                     "id": "explicit.stat_2321178454",
-                    "text": "#% de probabilidad de perforar a un enemigo",
+                    "text": "#% Surpassing chance to Pierce a target",
                     "type": "explicit"
                 },
                 {
@@ -3495,7 +3450,7 @@
                 },
                 {
                     "id": "explicit.stat_2387539034",
-                    "text": "Los ataques con esta arma penetran el #% de la resistencia al rayo",
+                    "text": "Los impactos con esta arma penetran el #% de la resistencia al rayo",
                     "type": "explicit"
                 },
                 {
@@ -3616,11 +3571,6 @@
                 {
                     "id": "explicit.stat_2422708892|11230",
                     "text": "Las pasivas en un radio de Cadencia del ritual se pueden asignar\nsin que estén conectadas a tu árbol",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2422708892|14226",
-                    "text": "Las pasivas en un radio de Baile con la muerte se pueden asignar\nsin que estén conectadas a tu árbol",
                     "type": "explicit"
                 },
                 {
@@ -3895,7 +3845,7 @@
                 },
                 {
                     "id": "explicit.stat_2463230181",
-                    "text": "#% de probabilidad sobrepasante de disparar una flecha adicional",
+                    "text": "Los ataques con arco tienen #% de probabilidad sobrepasante de disparar un proyectil adicional",
                     "type": "explicit"
                 },
                 {
@@ -3916,11 +3866,6 @@
                 {
                     "id": "explicit.stat_2469544361",
                     "text": "Ganas un #% del daño de hielo como daño de fuego extra por cada 1% de magnitud del escarchamiento que tenga el enemigo",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2474424958",
-                    "text": "Las habilidades de hechizos tienen # a la cantidad máxima de tótems invocados",
                     "type": "explicit"
                 },
                 {
@@ -4190,7 +4135,7 @@
                 },
                 {
                     "id": "explicit.stat_2582079000",
-                    "text": "# espacio para viales",
+                    "text": "Tiene # espacio para vial",
                     "type": "explicit"
                 },
                 {
@@ -4715,7 +4660,7 @@
                 },
                 {
                     "id": "explicit.stat_2771095426",
-                    "text": "Ganas el #% del daño como fuego por cada 1% de probabilidad de bloqueo",
+                    "text": "Ganas el #% del daño como daño de fuego por cada 1% de probabilidad de bloqueo",
                     "type": "explicit"
                 },
                 {
@@ -4854,13 +4799,13 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2833226514",
-                    "text": "# al requisito de fuerza",
+                    "id": "explicit.stat_2830644599",
+                    "text": "Umbral de golpe de gracia aumentado un #%",
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2836928993",
-                    "text": "Los enemigos que están en tu presencia cuentan como que tienen el doble de poder",
+                    "id": "explicit.stat_2833226514",
+                    "text": "# al requisito de fuerza",
                     "type": "explicit"
                 },
                 {
@@ -5030,7 +4975,7 @@
                 },
                 {
                     "id": "explicit.stat_289086688",
-                    "text": "Los impactos rompen # de armadura",
+                    "text": "Rompes # de armadura al impactar",
                     "type": "explicit"
                 },
                 {
@@ -5189,6 +5134,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2940260479",
+                    "text": "Las habilidades de embate que usas tú mismo crean una réplica adicional",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2942439603",
                     "text": "Las habilidades tienen un #% de probabilidad de no eliminar cargas, pero que sigan contando como cargas consumidas",
                     "type": "explicit"
@@ -5270,7 +5220,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|10500",
-                    "text": "Asigna Bloqueos desorientadores",
+                    "text": "Asigna Torre poderosa",
                     "type": "explicit"
                 },
                 {
@@ -5434,11 +5384,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|13407",
-                    "text": "Asigna Impactante",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|13457",
                     "text": "Asigna Baile de sombras",
                     "type": "explicit"
@@ -5485,17 +5430,12 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|13724",
-                    "text": "Asigna Fuerza letal",
+                    "text": "Asigna Pasos silenciosos",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2954116742|13738",
                     "text": "Asigna Rayo rápido",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|13823",
-                    "text": "Asigna Control de la magia",
                     "type": "explicit"
                 },
                 {
@@ -5519,13 +5459,8 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|14211",
-                    "text": "Asigna Artilugios trituradores",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|14258",
-                    "text": "Asigna Probabilidad de Titiritero",
+                    "text": "Asigna Mano oculta",
                     "type": "explicit"
                 },
                 {
@@ -5550,7 +5485,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|14383",
-                    "text": "Asigna Sufusión",
+                    "text": "Asigna Impulsar la lucha",
                     "type": "explicit"
                 },
                 {
@@ -5704,11 +5639,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|16816",
-                    "text": "Asigna Disparo exacto",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|16940",
                     "text": "Asigna Naturaleza arcana",
                     "type": "explicit"
@@ -5765,7 +5695,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|17600",
-                    "text": "Asigna Aliado sediento",
+                    "text": "Asigna Hermano de armas",
                     "type": "explicit"
                 },
                 {
@@ -5780,7 +5710,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|17725",
-                    "text": "Asigna Precisión unida",
+                    "text": "Asigna Colmillos gélidos",
                     "type": "explicit"
                 },
                 {
@@ -5835,12 +5765,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|18419",
-                    "text": "Asigna Reparación ancestral",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|18485",
-                    "text": "Asigna Unión inestable",
+                    "text": "Asigna Cultivación de Tawhoa",
                     "type": "explicit"
                 },
                 {
@@ -5885,7 +5810,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|19249",
-                    "text": "Asigna Ancestros alentadores",
+                    "text": "Asigna Tempestad de Valako",
                     "type": "explicit"
                 },
                 {
@@ -5985,7 +5910,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|20677",
-                    "text": "Asigna A la yugular",
+                    "text": "Asigna Juramento de la hermandad",
                     "type": "explicit"
                 },
                 {
@@ -6085,7 +6010,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|22817",
-                    "text": "Asigna Rotura inevitable",
+                    "text": "Asigna Cabeza de púas",
                     "type": "explicit"
                 },
                 {
@@ -6205,7 +6130,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|24438",
-                    "text": "Asigna Madera endurecida",
+                    "text": "Asigna Calcinación de Ngamahu",
                     "type": "explicit"
                 },
                 {
@@ -6240,7 +6165,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|24753",
-                    "text": "Asigna Precisión determinada",
+                    "text": "Asigna Proeza en el combate",
                     "type": "explicit"
                 },
                 {
@@ -6251,11 +6176,6 @@
                 {
                     "id": "explicit.stat_2954116742|24766",
                     "text": "Asigna Paranoia",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|2486",
-                    "text": "Asigna Estrellas alineadas",
                     "type": "explicit"
                 },
                 {
@@ -6385,7 +6305,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|26563",
-                    "text": "Asigna Encadenamientos de hueso",
+                    "text": "Asigna Estaca de hueso",
                     "type": "explicit"
                 },
                 {
@@ -6409,6 +6329,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|27290",
+                    "text": "Asigna Filo pesado",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|27303",
                     "text": "Asigna Métodos vulgares",
                     "type": "explicit"
@@ -6416,6 +6341,11 @@
                 {
                     "id": "explicit.stat_2954116742|27388",
                     "text": "Asigna Aspirante a genio",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|27417",
+                    "text": "Asigna El pacto de Prospero",
                     "type": "explicit"
                 },
                 {
@@ -6490,7 +6420,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|28329",
-                    "text": "Asigna Puntos de presión",
+                    "text": "Asigna Helada blanca",
                     "type": "explicit"
                 },
                 {
@@ -6610,7 +6540,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|30395",
-                    "text": "Asigna Bestia aulladora",
+                    "text": "Asigna Garras fragmentadoras",
                     "type": "explicit"
                 },
                 {
@@ -6641,11 +6571,6 @@
                 {
                     "id": "explicit.stat_2954116742|30720",
                     "text": "Asigna Encarnación entrópica",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|30748",
-                    "text": "Asigna Caos controlado",
                     "type": "explicit"
                 },
                 {
@@ -6830,12 +6755,12 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|33216",
-                    "text": "Asigna Heridas profundas",
+                    "text": "Asigna Postura de corte",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2954116742|33229",
-                    "text": "Asigna Cortes hemorrágicos",
+                    "text": "Asigna Armadura de hueso",
                     "type": "explicit"
                 },
                 {
@@ -6921,11 +6846,6 @@
                 {
                     "id": "explicit.stat_2954116742|34340",
                     "text": "Asigna Rejuvenecimiento masivo",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|34425",
-                    "text": "Asigna Volatilidad precisa",
                     "type": "explicit"
                 },
                 {
@@ -7080,7 +7000,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|36085",
-                    "text": "Asigna Filos dentados",
+                    "text": "Asigna Filo infundido",
                     "type": "explicit"
                 },
                 {
@@ -7120,7 +7040,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|36630",
-                    "text": "Asigna Incisión",
+                    "text": "Asigna No letal",
                     "type": "explicit"
                 },
                 {
@@ -7194,8 +7114,13 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|37688",
+                    "text": "Asigna Dispositivos devastadores ",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|37742",
-                    "text": "Asigna Método colector",
+                    "text": "Asigna Shuriken ",
                     "type": "explicit"
                 },
                 {
@@ -7264,11 +7189,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|38537",
-                    "text": "Asigna Infartante",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|38570",
                     "text": "Asigna Demoledor",
                     "type": "explicit"
@@ -7331,11 +7251,6 @@
                 {
                     "id": "explicit.stat_2954116742|39347",
                     "text": "Asigna Impactos quebrantadores",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|39369",
-                    "text": "Asigna Ensartado",
                     "type": "explicit"
                 },
                 {
@@ -7560,7 +7475,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|42354",
-                    "text": "Asigna Destello cegador",
+                    "text": "Asigna Arenas movedizas",
                     "type": "explicit"
                 },
                 {
@@ -7580,7 +7495,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|42714",
-                    "text": "Asigna Mil cortes",
+                    "text": "Asigna Cazador experimentado",
                     "type": "explicit"
                 },
                 {
@@ -7640,7 +7555,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|43396",
-                    "text": "Asigna Alcance ancestral",
+                    "text": "Asigna Torrente de Tasalio",
                     "type": "explicit"
                 },
                 {
@@ -7689,13 +7604,13 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|43944",
-                    "text": "Asigna Inestabilidad",
+                    "id": "explicit.stat_2954116742|44005",
+                    "text": "Asigna Cascada de hechizos",
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|44005",
-                    "text": "Asigna Cascada de hechizos",
+                    "id": "explicit.stat_2954116742|4423",
+                    "text": "Asigna Filo infestado",
                     "type": "explicit"
                 },
                 {
@@ -7745,7 +7660,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|44765",
-                    "text": "Asigna Presencia distractiva",
+                    "text": "Asigna Impulso",
                     "type": "explicit"
                 },
                 {
@@ -7765,7 +7680,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|45013",
-                    "text": "Asigna Impactos rematadores",
+                    "text": "Asigna Aprovechar la ventaja",
                     "type": "explicit"
                 },
                 {
@@ -7795,7 +7710,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|4544",
-                    "text": "Asigna La serpiente antigua",
+                    "text": "Asigna Poder destilado",
                     "type": "explicit"
                 },
                 {
@@ -7830,12 +7745,12 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|45751",
-                    "text": "Asigna Escudo atemorizante",
+                    "text": "Asigna Escudo colosal",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2954116742|45777",
-                    "text": "Asigna Dardo oculto",
+                    "text": "Asigna Disparo recto",
                     "type": "explicit"
                 },
                 {
@@ -7869,11 +7784,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|46197",
-                    "text": "Asigna Asesino cuidadoso",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|46224",
                     "text": "Asigna Alquimia arcana",
                     "type": "explicit"
@@ -7901,6 +7811,11 @@
                 {
                     "id": "explicit.stat_2954116742|46499",
                     "text": "Asigna Agallas",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|46565",
+                    "text": "Asigna Espíritu de Daresso",
                     "type": "explicit"
                 },
                 {
@@ -7999,11 +7914,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|47782",
-                    "text": "Asigna Pies firmes",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|47853",
                     "text": "Asigna Vínculo de la mamba",
                     "type": "explicit"
@@ -8020,7 +7930,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|4810",
-                    "text": "Asigna Tolerancia sanguina",
+                    "text": "Asigna Guardián de la cripta",
                     "type": "explicit"
                 },
                 {
@@ -8100,12 +8010,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|49088",
-                    "text": "Asigna Fuerza fragmentadora",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|49150",
-                    "text": "Asigna Conjuraciones precisas",
+                    "text": "Asigna Fuerzas armadas",
                     "type": "explicit"
                 },
                 {
@@ -8156,11 +8061,6 @@
                 {
                     "id": "explicit.stat_2954116742|49984",
                     "text": "Asigna Filo encantado",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|50023",
-                    "text": "Asigna Grandeza vigorizante",
                     "type": "explicit"
                 },
                 {
@@ -8235,7 +8135,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|51105",
-                    "text": "Asigna Unión espiritual",
+                    "text": "Asigna Enseñanzas de Ikiaho",
                     "type": "explicit"
                 },
                 {
@@ -8285,7 +8185,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|51820",
-                    "text": "Asigna Conductos ancestrales",
+                    "text": "Asigna Medialuna de Arohongui",
                     "type": "explicit"
                 },
                 {
@@ -8355,7 +8255,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|52348",
-                    "text": "Asigna Tierra esculpida",
+                    "text": "Asigna Furia de Tukohama",
                     "type": "explicit"
                 },
                 {
@@ -8385,7 +8285,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|52684",
-                    "text": "Asigna Cadenas erosionadas",
+                    "text": "Asigna Tormenta de arena abrasadora",
                     "type": "explicit"
                 },
                 {
@@ -8420,7 +8320,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|53150",
-                    "text": "Asigna Vista aguda",
+                    "text": "Asigna Filo pulido",
                     "type": "explicit"
                 },
                 {
@@ -8486,11 +8386,6 @@
                 {
                     "id": "explicit.stat_2954116742|53853",
                     "text": "Asigna Plan alternativo",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_2954116742|53921",
-                    "text": "Asigna Irrompibilidad",
                     "type": "explicit"
                 },
                 {
@@ -8610,7 +8505,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|5580",
-                    "text": "Asigna Torres de vigilancia",
+                    "text": "Asigna Voracidad de Kitava",
                     "type": "explicit"
                 },
                 {
@@ -8656,6 +8551,11 @@
                 {
                     "id": "explicit.stat_2954116742|56265",
                     "text": "Asigna Buscagargantas",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|56366",
+                    "text": "Asigna Reliquia de la familia Perandus",
                     "type": "explicit"
                 },
                 {
@@ -8769,11 +8669,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|57204",
-                    "text": "Asigna Hazaña crítica",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|5728",
                     "text": "Asigna Égida antigua",
                     "type": "explicit"
@@ -8795,7 +8690,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|57617",
-                    "text": "Asigna Golpes transformados",
+                    "text": "Asigna Daño mientras estás transformado",
                     "type": "explicit"
                 },
                 {
@@ -8804,13 +8699,8 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|57805",
-                    "text": "Asigna Liberar espacio",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_2954116742|57921",
-                    "text": "Asigna Aullido del lobo",
+                    "text": "Asigna Garra del lobo",
                     "type": "explicit"
                 },
                 {
@@ -8830,7 +8720,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|58183",
-                    "text": "Asigna Desgarro sangriento",
+                    "text": "Asigna Osificación",
                     "type": "explicit"
                 },
                 {
@@ -8889,6 +8779,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|59263",
+                    "text": "Asigna Filo desgarrador",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|59303",
                     "text": "Asigna Pata de conejo de la suerte",
                     "type": "explicit"
@@ -8940,7 +8835,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|60034",
-                    "text": "Asigna Descenso de halcón",
+                    "text": "Asigna Emoción de la caza",
                     "type": "explicit"
                 },
                 {
@@ -9045,7 +8940,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|61601",
-                    "text": "Asigna Golpe verdadero",
+                    "text": "Asigna Acabar el trabajo",
                     "type": "explicit"
                 },
                 {
@@ -9069,6 +8964,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|62001",
+                    "text": "Asigna Tormenta afilada",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|62034",
                     "text": "Asigna Guardia prismático",
                     "type": "explicit"
@@ -9080,7 +8980,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|62210",
-                    "text": "Asigna Probabilidad de Titiritero",
+                    "text": "Asigna Baile eterno",
                     "type": "explicit"
                 },
                 {
@@ -9095,7 +8995,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|6229",
-                    "text": "Asigna Aprovechar la ventaja",
+                    "text": "Asigna Estoque",
                     "type": "explicit"
                 },
                 {
@@ -9115,7 +9015,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|62609",
-                    "text": "Asigna Unidad ancestral",
+                    "text": "Asigna Solsticio de Ramako",
                     "type": "explicit"
                 },
                 {
@@ -9179,13 +9079,13 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|63579",
-                    "text": "Asigna Impulso",
+                    "id": "explicit.stat_2954116742|63585",
+                    "text": "Asigna Golpeado por el rayo",
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_2954116742|63585",
-                    "text": "Asigna Golpeado por el rayo",
+                    "id": "explicit.stat_2954116742|63659",
+                    "text": "Asigna Construcción inteligente",
                     "type": "explicit"
                 },
                 {
@@ -9295,7 +9195,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|65256",
-                    "text": "Asigna Cobertura amplia",
+                    "text": "Asigna Preparación perfeccionada",
                     "type": "explicit"
                 },
                 {
@@ -9390,7 +9290,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|7668",
-                    "text": "Asigna Sangrado interno",
+                    "text": "Asigna Miedo devastador",
                     "type": "explicit"
                 },
                 {
@@ -9400,7 +9300,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|7782",
-                    "text": "Asigna Clavos desgarradores",
+                    "text": "Asigna Toque de la tumba",
                     "type": "explicit"
                 },
                 {
@@ -9430,7 +9330,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|8531",
-                    "text": "Asigna Emboscada de salto",
+                    "text": "Asigna Salida planificada",
                     "type": "explicit"
                 },
                 {
@@ -9465,7 +9365,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|8827",
-                    "text": "Asigna Metabolismo rápido",
+                    "text": "Asigna Recuperación preparada",
                     "type": "explicit"
                 },
                 {
@@ -9525,7 +9425,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|9290",
-                    "text": "Asigna Clavos oxidados",
+                    "text": "Asigna Coagulación",
                     "type": "explicit"
                 },
                 {
@@ -9550,7 +9450,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|9421",
-                    "text": "Asigna Rompenieves",
+                    "text": "Asigna Hielo perforador",
                     "type": "explicit"
                 },
                 {
@@ -9844,11 +9744,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_3058238353",
-                    "text": "Los impactos críticos aplican empalamiento",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_3063814459",
                     "text": "Retienes a los enemigos que están listos para ser retenidos",
                     "type": "explicit"
@@ -10021,6 +9916,11 @@
                 {
                     "id": "explicit.stat_310246444",
                     "text": "Daño aumentado un #% mientras absorbes",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3102607795",
+                    "text": "Agrega el #% de tu escudo de energía máximo a tu umbral de aturdimiento",
                     "type": "explicit"
                 },
                 {
@@ -10234,11 +10134,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_3175722882",
-                    "text": "#% de vida regenerada por segundo por cada rebrote frágil",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_3176481473",
                     "text": "Daño de hechizos aumentado un #% mientras tengas el escudo de energía lleno",
                     "type": "explicit"
@@ -10335,7 +10230,7 @@
                 },
                 {
                     "id": "explicit.stat_321970274",
-                    "text": "Recibes el #% del daño físico como rayo mientras tengas el escudo levantado",
+                    "text": "El #% del daño físico se recibe como daño de rayo mientras bloqueas",
                     "type": "explicit"
                 },
                 {
@@ -10361,6 +10256,11 @@
                 {
                     "id": "explicit.stat_3226351972",
                     "text": "La niebla de delirio del mapa dura # segundos adicionales antes de disiparse",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3231324164",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Agrega el #% de tu escudo de energía máximo a tu umbral de aturdimiento",
                     "type": "explicit"
                 },
                 {
@@ -10565,7 +10465,7 @@
                 },
                 {
                     "id": "explicit.stat_3314057862",
-                    "text": "Las quemaduras que aplicas se propagan a otros enemigos que permanezcan en un radio de 1.5 metros durante 1 segundo",
+                    "text": "Las quemaduras que aplicas se propagan a otros enemigos que\npermanezcan en un radio de 1.5 metros durante 0.5 segundos",
                     "type": "explicit"
                 },
                 {
@@ -10780,12 +10680,7 @@
                 },
                 {
                     "id": "explicit.stat_3398283493",
-                    "text": "Los ataques con esta arma penetran el #% de la resistencia al fuego",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_3398301358",
-                    "text": "Ganas umbral de estados alterados adicional equivalente al #% de tu escudo de energía máximo",
+                    "text": "Los impactos con esta arma penetran el #% de la resistencia al fuego",
                     "type": "explicit"
                 },
                 {
@@ -10841,11 +10736,6 @@
                 {
                     "id": "explicit.stat_3414243317",
                     "text": "Las espinas pueden tomar represalias contra todos los impactos",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_3414998042",
-                    "text": "Los impactos críticos no pueden extraer empalamientos",
                     "type": "explicit"
                 },
                 {
@@ -10961,11 +10851,6 @@
                 {
                     "id": "explicit.stat_3441651621",
                     "text": "# de daño físico recibido de los impactos de ataques",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_344174146",
-                    "text": "Velocidad de regeneración de maná aumentada un #% por cada rebrote frágil",
                     "type": "explicit"
                 },
                 {
@@ -11245,7 +11130,7 @@
                 },
                 {
                     "id": "explicit.stat_3550545679",
-                    "text": "Los ataques consumen una carga de aguante para infligir un impacto crítico",
+                    "text": "Los ataques que infligen daño y que no consumen cargas de aguante consumen una carga de aguante si es posible para impactar críticamente",
                     "type": "explicit"
                 },
                 {
@@ -11266,11 +11151,6 @@
                 {
                     "id": "explicit.stat_3561837752",
                     "text": "El #% de la absorción es instantánea",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_3563080185",
-                    "text": "Umbral de golpe de gracia aumentado un #%",
                     "type": "explicit"
                 },
                 {
@@ -11605,12 +11485,12 @@
                 },
                 {
                     "id": "explicit.stat_3686997387",
-                    "text": "Umbral de aturdimiento duplicado mientras tengas el escudo levantado",
+                    "text": "El umbral de aturdimiento está duplicado mientras estés bloqueando",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3694078435",
-                    "text": "Recibes el #% del daño de los impactos bloqueados con un escudo levantado",
+                    "text": "Recibes #% de daño de los impactos bloqueados mientras bloqueas",
                     "type": "explicit"
                 },
                 {
@@ -11950,7 +11830,7 @@
                 },
                 {
                     "id": "explicit.stat_3831171903|17",
-                    "text": "Baile con la muerte",
+                    "text": "Desintegración marchitante",
                     "type": "explicit"
                 },
                 {
@@ -12125,7 +12005,7 @@
                 },
                 {
                     "id": "explicit.stat_3843734793",
-                    "text": "Los hechizos que no son de canalización infligen el daño aumentado un #% por cada 100 de maná máximo",
+                    "text": "Las habilidades que no son de canalización infligen el daño de hechizos aumentado un #% por cada 100 de maná máximo",
                     "type": "explicit"
                 },
                 {
@@ -12176,6 +12056,11 @@
                 {
                     "id": "explicit.stat_3860150265",
                     "text": "Los jefes de mapas otorgan un #% más de experiencia",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3860150265",
+                    "text": "Los jefes de los mapas otorgan la experiencia aumentada un #%",
                     "type": "explicit"
                 },
                 {
@@ -12410,7 +12295,7 @@
                 },
                 {
                     "id": "explicit.stat_3950000557",
-                    "text": "#% de probabilidad de que las habilidades de embate de maza que usas tú mismo creen una réplica adicional",
+                    "text": "#% de probabilidad sobrepasante de que las habilidades de embate de maza que usas tú mismo creen una réplica",
                     "type": "explicit"
                 },
                 {
@@ -12605,7 +12490,12 @@
                 },
                 {
                     "id": "explicit.stat_4021234281",
-                    "text": "Cualquier cantidad de venenos de esta arma puede afectar a un mismo objetivo a la vez",
+                    "text": "El veneno que aplica esta arma es necrótico",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4029077262",
+                    "text": "Congela a los objetivos con los golpes iniciales",
                     "type": "explicit"
                 },
                 {
@@ -12775,7 +12665,7 @@
                 },
                 {
                     "id": "explicit.stat_4117005593",
-                    "text": "Las habilidades ganan un #% del daño como daño de caos por cada 3 de costo de vida",
+                    "text": "Las habilidades ganan el #% del daño como daño de caos por cada 3 de costo de vida",
                     "type": "explicit"
                 },
                 {
@@ -12889,11 +12779,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_416040624",
-                    "text": "Ganas umbral de aturdimiento adicional equivalente al #% de tu escudo de energía máximo",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_4162678661",
                     "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Las habilidades de señal tienen la duración del efecto de la habilidad aumentada un #%",
                     "type": "explicit"
@@ -12905,7 +12790,7 @@
                 },
                 {
                     "id": "explicit.stat_4163415912",
-                    "text": "+# al espíritu por cada engarce ocupado",
+                    "text": "# al espíritu por cada engarce ocupado",
                     "type": "explicit"
                 },
                 {
@@ -13076,11 +12961,6 @@
                 {
                     "id": "explicit.stat_4255069232",
                     "text": "Rareza de los objetos arrojados por los jefes de mapa aumentada un #%",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_4255854327",
-                    "text": "Precisión aumentada un #% contra los enemigos afectados por el Desgaste abisal",
                     "type": "explicit"
                 },
                 {
@@ -13350,7 +13230,7 @@
                 },
                 {
                     "id": "explicit.stat_448592698|117",
-                    "text": "+# al nivel de todas las habilidades de Esquirlas galvánicas",
+                    "text": "+# al nivel de todas las habilidades de Esquirlas de estallido eléctrico",
                     "type": "explicit"
                 },
                 {
@@ -13885,7 +13765,7 @@
                 },
                 {
                     "id": "explicit.stat_448592698|213",
-                    "text": "+# al nivel de todas las habilidades de Arquero ilusorio",
+                    "text": "+# al nivel de todas las habilidades de Ilusión proyectada",
                     "type": "explicit"
                 },
                 {
@@ -14150,7 +14030,7 @@
                 },
                 {
                     "id": "explicit.stat_448592698|41",
-                    "text": "+# al nivel de todas las habilidades de Saetas de estallido eléctrico",
+                    "text": "+# al nivel de todas las habilidades de Saetas galvánicas",
                     "type": "explicit"
                 },
                 {
@@ -14780,7 +14660,7 @@
                 },
                 {
                     "id": "explicit.stat_585231074",
-                    "text": "No tienes penalización de velocidad de movimiento mientras tengas el escudo levantado",
+                    "text": "No hay penalización de velocidad de movimiento por las habilidades de bloqueo",
                     "type": "explicit"
                 },
                 {
@@ -15026,11 +14906,6 @@
                 {
                     "id": "explicit.stat_693180608",
                     "text": "Daño aumentado un #% mientras tu compañero esté en tu presencia",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_693237939",
-                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Ganas umbral de estados alterados adicional equivalente al #% de tu escudo de energía máximo",
                     "type": "explicit"
                 },
                 {
@@ -15565,7 +15440,7 @@
                 },
                 {
                     "id": "explicit.stat_933355817",
-                    "text": "Ganas Arconte de la no muerte cuando creas una ofrenda",
+                    "text": "#% de probabilidad de ganar Arconte de la no muerte cuando creas una ofrenda",
                     "type": "explicit"
                 },
                 {
@@ -15655,7 +15530,7 @@
                 },
                 {
                     "id": "explicit.stat_965913123",
-                    "text": "#% de probabilidad de no destruir cadáveres al consumir cadáveres",
+                    "text": "#% de probabilidad de no destruir cadáveres al consumirlos",
                     "type": "explicit"
                 },
                 {
@@ -15670,7 +15545,7 @@
                 },
                 {
                     "id": "explicit.stat_971590056",
-                    "text": "Aplicas anemia al impactar\nLa anemia permite aplicar # efectos nocivos de sangre corrupta a los enemigos",
+                    "text": "Aplicas anemia al impactar, lo que aumenta la pérdida de vida adicional de la sangre corrupta en un #%",
                     "type": "explicit"
                 },
                 {
@@ -15741,7 +15616,7 @@
             "entries": [
                 {
                     "id": "implicit.stat_1028592286",
-                    "text": "#% de probabilidad de encadenarse una vez adicional",
+                    "text": "Los ataques de proyectiles tienen un #% de probabilidad de encadenarse",
                     "type": "implicit"
                 },
                 {
@@ -16061,12 +15936,12 @@
                 },
                 {
                     "id": "implicit.stat_2264295449",
-                    "text": "# metros al alcance de los golpes cuerpo a cuerpo",
+                    "text": "# m al alcance de los golpes cuerpo a cuerpo",
                     "type": "implicit"
                 },
                 {
                     "id": "implicit.stat_2321178454",
-                    "text": "#% de probabilidad de perforar a un enemigo",
+                    "text": "#% Surpassing chance to Pierce a target",
                     "type": "implicit"
                 },
                 {
@@ -16096,7 +15971,7 @@
                 },
                 {
                     "id": "implicit.stat_2463230181",
-                    "text": "#% de probabilidad sobrepasante de disparar una flecha adicional",
+                    "text": "Los ataques con arco tienen #% de probabilidad sobrepasante de disparar un proyectil adicional",
                     "type": "implicit"
                 },
                 {
@@ -16511,7 +16386,7 @@
                 },
                 {
                     "id": "implicit.stat_4270348114",
-                    "text": "Rompe # de armadura al infligir un impacto crítico",
+                    "text": "Rompes # de armadura al infligir un impacto crítico",
                     "type": "implicit"
                 },
                 {
@@ -16692,7 +16567,7 @@
                 },
                 {
                     "id": "fractured.stat_1028592286",
-                    "text": "#% de probabilidad de encadenarse una vez adicional",
+                    "text": "Los ataques de proyectiles tienen un #% de probabilidad de encadenarse",
                     "type": "fractured"
                 },
                 {
@@ -17196,11 +17071,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_1653682082",
-                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Ganas umbral de aturdimiento adicional equivalente al #% de tu escudo de energía máximo",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_1671376347",
                     "text": "#% a la resistencia al rayo",
                     "type": "fractured"
@@ -17312,7 +17182,7 @@
                 },
                 {
                     "id": "fractured.stat_1800303440",
-                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% de probabilidad de perforar a un enemigo",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% Surpassing chance to Pierce a target",
                     "type": "fractured"
                 },
                 {
@@ -17327,7 +17197,7 @@
                 },
                 {
                     "id": "fractured.stat_1823942939",
-                    "text": "# a la cantidad máxima de tótems balista que puedes invocar",
+                    "text": "# al límite de tótems balista",
                     "type": "fractured"
                 },
                 {
@@ -17712,7 +17582,7 @@
                 },
                 {
                     "id": "fractured.stat_2321178454",
-                    "text": "#% de probabilidad de perforar a un enemigo",
+                    "text": "#% Surpassing chance to Pierce a target",
                     "type": "fractured"
                 },
                 {
@@ -17797,7 +17667,7 @@
                 },
                 {
                     "id": "fractured.stat_2463230181",
-                    "text": "#% de probabilidad sobrepasante de disparar una flecha adicional",
+                    "text": "Los ataques con arco tienen #% de probabilidad sobrepasante de disparar un proyectil adicional",
                     "type": "fractured"
                 },
                 {
@@ -18326,11 +18196,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|13407",
-                    "text": "Asigna Impactante",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|13457",
                     "text": "Asigna Baile de sombras",
                     "type": "fractured"
@@ -18362,17 +18227,12 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|13724",
-                    "text": "Asigna Fuerza letal",
+                    "text": "Asigna Pasos silenciosos",
                     "type": "fractured"
                 },
                 {
                     "id": "fractured.stat_2954116742|13738",
                     "text": "Asigna Rayo rápido",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|13823",
-                    "text": "Asigna Control de la magia",
                     "type": "fractured"
                 },
                 {
@@ -18388,11 +18248,6 @@
                 {
                     "id": "fractured.stat_2954116742|13980",
                     "text": "Asigna Partir la tierra",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|14211",
-                    "text": "Asigna Artilugios trituradores",
                     "type": "fractured"
                 },
                 {
@@ -18412,7 +18267,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|14383",
-                    "text": "Asigna Sufusión",
+                    "text": "Asigna Impulsar la lucha",
                     "type": "fractured"
                 },
                 {
@@ -18536,11 +18391,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|16816",
-                    "text": "Asigna Disparo exacto",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|16940",
                     "text": "Asigna Naturaleza arcana",
                     "type": "fractured"
@@ -18607,7 +18457,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|17725",
-                    "text": "Asigna Precisión unida",
+                    "text": "Asigna Colmillos gélidos",
                     "type": "fractured"
                 },
                 {
@@ -18656,11 +18506,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|18485",
-                    "text": "Asigna Unión inestable",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|18496",
                     "text": "Asigna Trauma duradero",
                     "type": "fractured"
@@ -18697,7 +18542,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|19249",
-                    "text": "Asigna Ancestros alentadores",
+                    "text": "Asigna Tempestad de Valako",
                     "type": "fractured"
                 },
                 {
@@ -18777,7 +18622,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|20677",
-                    "text": "Asigna A la yugular",
+                    "text": "Asigna Juramento de la hermandad",
                     "type": "fractured"
                 },
                 {
@@ -18862,7 +18707,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|22817",
-                    "text": "Asigna Rotura inevitable",
+                    "text": "Asigna Cabeza de púas",
                     "type": "fractured"
                 },
                 {
@@ -18972,7 +18817,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|24438",
-                    "text": "Asigna Madera endurecida",
+                    "text": "Asigna Calcinación de Ngamahu",
                     "type": "fractured"
                 },
                 {
@@ -18997,17 +18842,12 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|24753",
-                    "text": "Asigna Precisión determinada",
+                    "text": "Asigna Proeza en el combate",
                     "type": "fractured"
                 },
                 {
                     "id": "fractured.stat_2954116742|24764",
                     "text": "Asigna Infusión de poder",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|2486",
-                    "text": "Asigna Estrellas alineadas",
                     "type": "fractured"
                 },
                 {
@@ -19172,7 +19012,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|28329",
-                    "text": "Asigna Puntos de presión",
+                    "text": "Asigna Helada blanca",
                     "type": "fractured"
                 },
                 {
@@ -19432,12 +19272,12 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|33216",
-                    "text": "Asigna Heridas profundas",
+                    "text": "Asigna Postura de corte",
                     "type": "fractured"
                 },
                 {
                     "id": "fractured.stat_2954116742|33229",
-                    "text": "Asigna Cortes hemorrágicos",
+                    "text": "Asigna Armadura de hueso",
                     "type": "fractured"
                 },
                 {
@@ -19587,7 +19427,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|36085",
-                    "text": "Asigna Filos dentados",
+                    "text": "Asigna Filo infundido",
                     "type": "fractured"
                 },
                 {
@@ -19617,7 +19457,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|36630",
-                    "text": "Asigna Incisión",
+                    "text": "Asigna No letal",
                     "type": "fractured"
                 },
                 {
@@ -19672,7 +19512,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|37742",
-                    "text": "Asigna Método colector",
+                    "text": "Asigna Shuriken ",
                     "type": "fractured"
                 },
                 {
@@ -19723,11 +19563,6 @@
                 {
                     "id": "fractured.stat_2954116742|38535",
                     "text": "Asigna Tormenta cargada",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|38537",
-                    "text": "Asigna Infartante",
                     "type": "fractured"
                 },
                 {
@@ -19793,11 +19628,6 @@
                 {
                     "id": "fractured.stat_2954116742|39347",
                     "text": "Asigna Impactos quebrantadores",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|39369",
-                    "text": "Asigna Ensartado",
                     "type": "fractured"
                 },
                 {
@@ -19982,7 +19812,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|42354",
-                    "text": "Asigna Destello cegador",
+                    "text": "Asigna Arenas movedizas",
                     "type": "fractured"
                 },
                 {
@@ -20066,11 +19896,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|43944",
-                    "text": "Asigna Inestabilidad",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|44005",
                     "text": "Asigna Cascada de hechizos",
                     "type": "fractured"
@@ -20102,7 +19927,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|44765",
-                    "text": "Asigna Presencia distractiva",
+                    "text": "Asigna Impulso",
                     "type": "fractured"
                 },
                 {
@@ -20117,7 +19942,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|45013",
-                    "text": "Asigna Impactos rematadores",
+                    "text": "Asigna Aprovechar la ventaja",
                     "type": "fractured"
                 },
                 {
@@ -20157,7 +19982,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|45751",
-                    "text": "Asigna Escudo atemorizante",
+                    "text": "Asigna Escudo colosal",
                     "type": "fractured"
                 },
                 {
@@ -20178,11 +20003,6 @@
                 {
                     "id": "fractured.stat_2954116742|46124",
                     "text": "Asigna Remanentes arcanos",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|46197",
-                    "text": "Asigna Asesino cuidadoso",
                     "type": "fractured"
                 },
                 {
@@ -20296,11 +20116,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|47782",
-                    "text": "Asigna Pies firmes",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|47853",
                     "text": "Asigna Vínculo de la mamba",
                     "type": "fractured"
@@ -20317,7 +20132,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|4810",
-                    "text": "Asigna Tolerancia sanguina",
+                    "text": "Asigna Guardián de la cripta",
                     "type": "fractured"
                 },
                 {
@@ -20377,7 +20192,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|49088",
-                    "text": "Asigna Fuerza fragmentadora",
+                    "text": "Asigna Fuerzas armadas",
                     "type": "fractured"
                 },
                 {
@@ -20413,11 +20228,6 @@
                 {
                     "id": "fractured.stat_2954116742|49984",
                     "text": "Asigna Filo encantado",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|50023",
-                    "text": "Asigna Grandeza vigorizante",
                     "type": "fractured"
                 },
                 {
@@ -20507,7 +20317,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|51820",
-                    "text": "Asigna Conductos ancestrales",
+                    "text": "Asigna Medialuna de Arohongui",
                     "type": "fractured"
                 },
                 {
@@ -20602,7 +20412,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|53150",
-                    "text": "Asigna Vista aguda",
+                    "text": "Asigna Filo pulido",
                     "type": "fractured"
                 },
                 {
@@ -20653,11 +20463,6 @@
                 {
                     "id": "fractured.stat_2954116742|53853",
                     "text": "Asigna Plan alternativo",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|53921",
-                    "text": "Asigna Irrompibilidad",
                     "type": "fractured"
                 },
                 {
@@ -20856,11 +20661,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|57204",
-                    "text": "Asigna Hazaña crítica",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|5728",
                     "text": "Asigna Égida antigua",
                     "type": "fractured"
@@ -20886,11 +20686,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_2954116742|57805",
-                    "text": "Asigna Liberar espacio",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_2954116742|58016",
                     "text": "Asigna Totalmente natural",
                     "type": "fractured"
@@ -20907,7 +20702,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|58183",
-                    "text": "Asigna Desgarro sangriento",
+                    "text": "Asigna Osificación",
                     "type": "fractured"
                 },
                 {
@@ -20982,7 +20777,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|60034",
-                    "text": "Asigna Descenso de halcón",
+                    "text": "Asigna Emoción de la caza",
                     "type": "fractured"
                 },
                 {
@@ -21062,7 +20857,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|61601",
-                    "text": "Asigna Golpe verdadero",
+                    "text": "Asigna Acabar el trabajo",
                     "type": "fractured"
                 },
                 {
@@ -21102,7 +20897,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|6229",
-                    "text": "Asigna Aprovechar la ventaja",
+                    "text": "Asigna Estoque",
                     "type": "fractured"
                 },
                 {
@@ -21112,7 +20907,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|62609",
-                    "text": "Asigna Unidad ancestral",
+                    "text": "Asigna Solsticio de Ramako",
                     "type": "fractured"
                 },
                 {
@@ -21153,11 +20948,6 @@
                 {
                     "id": "fractured.stat_2954116742|63431",
                     "text": "Asigna Toxinas drenadoras",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_2954116742|63579",
-                    "text": "Asigna Impulso",
                     "type": "fractured"
                 },
                 {
@@ -21312,7 +21102,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|7668",
-                    "text": "Asigna Sangrado interno",
+                    "text": "Asigna Miedo devastador",
                     "type": "fractured"
                 },
                 {
@@ -21342,7 +21132,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|8531",
-                    "text": "Asigna Emboscada de salto",
+                    "text": "Asigna Salida planificada",
                     "type": "fractured"
                 },
                 {
@@ -21372,7 +21162,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|8827",
-                    "text": "Asigna Metabolismo rápido",
+                    "text": "Asigna Recuperación preparada",
                     "type": "fractured"
                 },
                 {
@@ -21432,7 +21222,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|9421",
-                    "text": "Asigna Rompenieves",
+                    "text": "Asigna Hielo perforador",
                     "type": "fractured"
                 },
                 {
@@ -21848,11 +21638,6 @@
                 {
                     "id": "fractured.stat_3395186672",
                     "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Los ataques potenciados infligen el daño aumentado un #%",
-                    "type": "fractured"
-                },
-                {
-                    "id": "fractured.stat_3398301358",
-                    "text": "Ganas umbral de estados alterados adicional equivalente al #% de tu escudo de energía máximo",
                     "type": "fractured"
                 },
                 {
@@ -22416,11 +22201,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_416040624",
-                    "text": "Ganas umbral de aturdimiento adicional equivalente al #% de tu escudo de energía máximo",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_4162678661",
                     "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Las habilidades de señal tienen la duración del efecto de la habilidad aumentada un #%",
                     "type": "fractured"
@@ -22731,11 +22511,6 @@
                     "type": "fractured"
                 },
                 {
-                    "id": "fractured.stat_693237939",
-                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Ganas umbral de estados alterados adicional equivalente al #% de tu escudo de energía máximo",
-                    "type": "fractured"
-                },
-                {
                     "id": "fractured.stat_707457662",
                     "text": "El #% del daño físico de los ataques se absorbe como maná",
                     "type": "fractured"
@@ -22912,7 +22687,7 @@
                 },
                 {
                     "id": "fractured.stat_933355817",
-                    "text": "Ganas Arconte de la no muerte cuando creas una ofrenda",
+                    "text": "#% de probabilidad de ganar Arconte de la no muerte cuando creas una ofrenda",
                     "type": "fractured"
                 },
                 {
@@ -22952,7 +22727,7 @@
                 },
                 {
                     "id": "fractured.stat_971590056",
-                    "text": "Aplicas anemia al impactar\nLa anemia permite aplicar # efectos nocivos de sangre corrupta a los enemigos",
+                    "text": "Aplicas anemia al impactar, lo que aumenta la pérdida de vida adicional de la sangre corrupta en un #%",
                     "type": "fractured"
                 },
                 {
@@ -23008,7 +22783,7 @@
                 },
                 {
                     "id": "crafted.stat_1028592286",
-                    "text": "#% de probabilidad de encadenarse una vez adicional",
+                    "text": "Los ataques de proyectiles tienen un #% de probabilidad de encadenarse",
                     "type": "crafted"
                 },
                 {
@@ -23218,7 +22993,7 @@
                 },
                 {
                     "id": "crafted.stat_1823942939",
-                    "text": "# a la cantidad máxima de tótems balista que puedes invocar",
+                    "text": "# al límite de tótems balista",
                     "type": "crafted"
                 },
                 {
@@ -23533,7 +23308,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|10500",
-                    "text": "Asigna Bloqueos desorientadores",
+                    "text": "Asigna Torre poderosa",
                     "type": "crafted"
                 },
                 {
@@ -23697,11 +23472,6 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|13407",
-                    "text": "Asigna Impactante",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|13457",
                     "text": "Asigna Baile de sombras",
                     "type": "crafted"
@@ -23748,17 +23518,12 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|13724",
-                    "text": "Asigna Fuerza letal",
+                    "text": "Asigna Pasos silenciosos",
                     "type": "crafted"
                 },
                 {
                     "id": "crafted.stat_2954116742|13738",
                     "text": "Asigna Rayo rápido",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|13823",
-                    "text": "Asigna Control de la magia",
                     "type": "crafted"
                 },
                 {
@@ -23782,13 +23547,8 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|14211",
-                    "text": "Asigna Artilugios trituradores",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|14258",
-                    "text": "Asigna Probabilidad de Titiritero",
+                    "text": "Asigna Mano oculta",
                     "type": "crafted"
                 },
                 {
@@ -23813,7 +23573,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|14383",
-                    "text": "Asigna Sufusión",
+                    "text": "Asigna Impulsar la lucha",
                     "type": "crafted"
                 },
                 {
@@ -23967,11 +23727,6 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|16816",
-                    "text": "Asigna Disparo exacto",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|16940",
                     "text": "Asigna Naturaleza arcana",
                     "type": "crafted"
@@ -24028,7 +23783,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|17600",
-                    "text": "Asigna Aliado sediento",
+                    "text": "Asigna Hermano de armas",
                     "type": "crafted"
                 },
                 {
@@ -24043,7 +23798,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|17725",
-                    "text": "Asigna Precisión unida",
+                    "text": "Asigna Colmillos gélidos",
                     "type": "crafted"
                 },
                 {
@@ -24098,12 +23853,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|18419",
-                    "text": "Asigna Reparación ancestral",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|18485",
-                    "text": "Asigna Unión inestable",
+                    "text": "Asigna Cultivación de Tawhoa",
                     "type": "crafted"
                 },
                 {
@@ -24148,7 +23898,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|19249",
-                    "text": "Asigna Ancestros alentadores",
+                    "text": "Asigna Tempestad de Valako",
                     "type": "crafted"
                 },
                 {
@@ -24248,7 +23998,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|20677",
-                    "text": "Asigna A la yugular",
+                    "text": "Asigna Juramento de la hermandad",
                     "type": "crafted"
                 },
                 {
@@ -24348,7 +24098,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|22817",
-                    "text": "Asigna Rotura inevitable",
+                    "text": "Asigna Cabeza de púas",
                     "type": "crafted"
                 },
                 {
@@ -24468,7 +24218,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|24438",
-                    "text": "Asigna Madera endurecida",
+                    "text": "Asigna Calcinación de Ngamahu",
                     "type": "crafted"
                 },
                 {
@@ -24503,7 +24253,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|24753",
-                    "text": "Asigna Precisión determinada",
+                    "text": "Asigna Proeza en el combate",
                     "type": "crafted"
                 },
                 {
@@ -24514,11 +24264,6 @@
                 {
                     "id": "crafted.stat_2954116742|24766",
                     "text": "Asigna Paranoia",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|2486",
-                    "text": "Asigna Estrellas alineadas",
                     "type": "crafted"
                 },
                 {
@@ -24648,7 +24393,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|26563",
-                    "text": "Asigna Encadenamientos de hueso",
+                    "text": "Asigna Estaca de hueso",
                     "type": "crafted"
                 },
                 {
@@ -24753,7 +24498,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|28329",
-                    "text": "Asigna Puntos de presión",
+                    "text": "Asigna Helada blanca",
                     "type": "crafted"
                 },
                 {
@@ -24873,7 +24618,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|30395",
-                    "text": "Asigna Bestia aulladora",
+                    "text": "Asigna Garras fragmentadoras",
                     "type": "crafted"
                 },
                 {
@@ -24904,11 +24649,6 @@
                 {
                     "id": "crafted.stat_2954116742|30720",
                     "text": "Asigna Encarnación entrópica",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|30748",
-                    "text": "Asigna Caos controlado",
                     "type": "crafted"
                 },
                 {
@@ -25093,12 +24833,12 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|33216",
-                    "text": "Asigna Heridas profundas",
+                    "text": "Asigna Postura de corte",
                     "type": "crafted"
                 },
                 {
                     "id": "crafted.stat_2954116742|33229",
-                    "text": "Asigna Cortes hemorrágicos",
+                    "text": "Asigna Armadura de hueso",
                     "type": "crafted"
                 },
                 {
@@ -25184,11 +24924,6 @@
                 {
                     "id": "crafted.stat_2954116742|34340",
                     "text": "Asigna Rejuvenecimiento masivo",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|34425",
-                    "text": "Asigna Volatilidad precisa",
                     "type": "crafted"
                 },
                 {
@@ -25343,7 +25078,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|36085",
-                    "text": "Asigna Filos dentados",
+                    "text": "Asigna Filo infundido",
                     "type": "crafted"
                 },
                 {
@@ -25383,7 +25118,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|36630",
-                    "text": "Asigna Incisión",
+                    "text": "Asigna No letal",
                     "type": "crafted"
                 },
                 {
@@ -25458,7 +25193,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|37742",
-                    "text": "Asigna Método colector",
+                    "text": "Asigna Shuriken ",
                     "type": "crafted"
                 },
                 {
@@ -25527,11 +25262,6 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|38537",
-                    "text": "Asigna Infartante",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|38570",
                     "text": "Asigna Demoledor",
                     "type": "crafted"
@@ -25594,11 +25324,6 @@
                 {
                     "id": "crafted.stat_2954116742|39347",
                     "text": "Asigna Impactos quebrantadores",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|39369",
-                    "text": "Asigna Ensartado",
                     "type": "crafted"
                 },
                 {
@@ -25823,7 +25548,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|42354",
-                    "text": "Asigna Destello cegador",
+                    "text": "Asigna Arenas movedizas",
                     "type": "crafted"
                 },
                 {
@@ -25843,7 +25568,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|42714",
-                    "text": "Asigna Mil cortes",
+                    "text": "Asigna Cazador experimentado",
                     "type": "crafted"
                 },
                 {
@@ -25903,7 +25628,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|43396",
-                    "text": "Asigna Alcance ancestral",
+                    "text": "Asigna Torrente de Tasalio",
                     "type": "crafted"
                 },
                 {
@@ -25949,11 +25674,6 @@
                 {
                     "id": "crafted.stat_2954116742|43939",
                     "text": "Asigna Llamas derretidoras",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|43944",
-                    "text": "Asigna Inestabilidad",
                     "type": "crafted"
                 },
                 {
@@ -26008,7 +25728,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|44765",
-                    "text": "Asigna Presencia distractiva",
+                    "text": "Asigna Impulso",
                     "type": "crafted"
                 },
                 {
@@ -26028,7 +25748,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|45013",
-                    "text": "Asigna Impactos rematadores",
+                    "text": "Asigna Aprovechar la ventaja",
                     "type": "crafted"
                 },
                 {
@@ -26058,7 +25778,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|4544",
-                    "text": "Asigna La serpiente antigua",
+                    "text": "Asigna Poder destilado",
                     "type": "crafted"
                 },
                 {
@@ -26093,12 +25813,12 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|45751",
-                    "text": "Asigna Escudo atemorizante",
+                    "text": "Asigna Escudo colosal",
                     "type": "crafted"
                 },
                 {
                     "id": "crafted.stat_2954116742|45777",
-                    "text": "Asigna Dardo oculto",
+                    "text": "Asigna Disparo recto",
                     "type": "crafted"
                 },
                 {
@@ -26129,11 +25849,6 @@
                 {
                     "id": "crafted.stat_2954116742|46182",
                     "text": "Asigna Dosis intensa",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|46197",
-                    "text": "Asigna Asesino cuidadoso",
                     "type": "crafted"
                 },
                 {
@@ -26262,11 +25977,6 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|47782",
-                    "text": "Asigna Pies firmes",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|47853",
                     "text": "Asigna Vínculo de la mamba",
                     "type": "crafted"
@@ -26283,7 +25993,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|4810",
-                    "text": "Asigna Tolerancia sanguina",
+                    "text": "Asigna Guardián de la cripta",
                     "type": "crafted"
                 },
                 {
@@ -26363,12 +26073,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|49088",
-                    "text": "Asigna Fuerza fragmentadora",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|49150",
-                    "text": "Asigna Conjuraciones precisas",
+                    "text": "Asigna Fuerzas armadas",
                     "type": "crafted"
                 },
                 {
@@ -26419,11 +26124,6 @@
                 {
                     "id": "crafted.stat_2954116742|49984",
                     "text": "Asigna Filo encantado",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|50023",
-                    "text": "Asigna Grandeza vigorizante",
                     "type": "crafted"
                 },
                 {
@@ -26498,7 +26198,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|51105",
-                    "text": "Asigna Unión espiritual",
+                    "text": "Asigna Enseñanzas de Ikiaho",
                     "type": "crafted"
                 },
                 {
@@ -26548,7 +26248,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|51820",
-                    "text": "Asigna Conductos ancestrales",
+                    "text": "Asigna Medialuna de Arohongui",
                     "type": "crafted"
                 },
                 {
@@ -26618,7 +26318,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|52348",
-                    "text": "Asigna Tierra esculpida",
+                    "text": "Asigna Furia de Tukohama",
                     "type": "crafted"
                 },
                 {
@@ -26648,7 +26348,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|52684",
-                    "text": "Asigna Cadenas erosionadas",
+                    "text": "Asigna Tormenta de arena abrasadora",
                     "type": "crafted"
                 },
                 {
@@ -26683,7 +26383,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|53150",
-                    "text": "Asigna Vista aguda",
+                    "text": "Asigna Filo pulido",
                     "type": "crafted"
                 },
                 {
@@ -26749,11 +26449,6 @@
                 {
                     "id": "crafted.stat_2954116742|53853",
                     "text": "Asigna Plan alternativo",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|53921",
-                    "text": "Asigna Irrompibilidad",
                     "type": "crafted"
                 },
                 {
@@ -26873,7 +26568,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|5580",
-                    "text": "Asigna Torres de vigilancia",
+                    "text": "Asigna Voracidad de Kitava",
                     "type": "crafted"
                 },
                 {
@@ -27032,11 +26727,6 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|57204",
-                    "text": "Asigna Hazaña crítica",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|5728",
                     "text": "Asigna Égida antigua",
                     "type": "crafted"
@@ -27058,7 +26748,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|57617",
-                    "text": "Asigna Golpes transformados",
+                    "text": "Asigna Daño mientras estás transformado",
                     "type": "crafted"
                 },
                 {
@@ -27067,13 +26757,8 @@
                     "type": "crafted"
                 },
                 {
-                    "id": "crafted.stat_2954116742|57805",
-                    "text": "Asigna Liberar espacio",
-                    "type": "crafted"
-                },
-                {
                     "id": "crafted.stat_2954116742|57921",
-                    "text": "Asigna Aullido del lobo",
+                    "text": "Asigna Garra del lobo",
                     "type": "crafted"
                 },
                 {
@@ -27093,7 +26778,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|58183",
-                    "text": "Asigna Desgarro sangriento",
+                    "text": "Asigna Osificación",
                     "type": "crafted"
                 },
                 {
@@ -27203,7 +26888,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|60034",
-                    "text": "Asigna Descenso de halcón",
+                    "text": "Asigna Emoción de la caza",
                     "type": "crafted"
                 },
                 {
@@ -27308,7 +26993,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|61601",
-                    "text": "Asigna Golpe verdadero",
+                    "text": "Asigna Acabar el trabajo",
                     "type": "crafted"
                 },
                 {
@@ -27343,7 +27028,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|62210",
-                    "text": "Asigna Probabilidad de Titiritero",
+                    "text": "Asigna Baile eterno",
                     "type": "crafted"
                 },
                 {
@@ -27358,7 +27043,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|6229",
-                    "text": "Asigna Aprovechar la ventaja",
+                    "text": "Asigna Estoque",
                     "type": "crafted"
                 },
                 {
@@ -27378,7 +27063,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|62609",
-                    "text": "Asigna Unidad ancestral",
+                    "text": "Asigna Solsticio de Ramako",
                     "type": "crafted"
                 },
                 {
@@ -27439,11 +27124,6 @@
                 {
                     "id": "crafted.stat_2954116742|63541",
                     "text": "Asigna Rechazo",
-                    "type": "crafted"
-                },
-                {
-                    "id": "crafted.stat_2954116742|63579",
-                    "text": "Asigna Impulso",
                     "type": "crafted"
                 },
                 {
@@ -27558,7 +27238,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|65256",
-                    "text": "Asigna Cobertura amplia",
+                    "text": "Asigna Preparación perfeccionada",
                     "type": "crafted"
                 },
                 {
@@ -27653,7 +27333,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|7668",
-                    "text": "Asigna Sangrado interno",
+                    "text": "Asigna Miedo devastador",
                     "type": "crafted"
                 },
                 {
@@ -27663,7 +27343,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|7782",
-                    "text": "Asigna Clavos desgarradores",
+                    "text": "Asigna Toque de la tumba",
                     "type": "crafted"
                 },
                 {
@@ -27693,7 +27373,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|8531",
-                    "text": "Asigna Emboscada de salto",
+                    "text": "Asigna Salida planificada",
                     "type": "crafted"
                 },
                 {
@@ -27728,7 +27408,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|8827",
-                    "text": "Asigna Metabolismo rápido",
+                    "text": "Asigna Recuperación preparada",
                     "type": "crafted"
                 },
                 {
@@ -27788,7 +27468,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|9290",
-                    "text": "Asigna Clavos oxidados",
+                    "text": "Asigna Coagulación",
                     "type": "crafted"
                 },
                 {
@@ -27813,7 +27493,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|9421",
-                    "text": "Asigna Rompenieves",
+                    "text": "Asigna Hielo perforador",
                     "type": "crafted"
                 },
                 {
@@ -28363,7 +28043,7 @@
                 },
                 {
                     "id": "crafted.stat_933355817",
-                    "text": "Ganas Arconte de la no muerte cuando creas una ofrenda",
+                    "text": "#% de probabilidad de ganar Arconte de la no muerte cuando creas una ofrenda",
                     "type": "crafted"
                 },
                 {
@@ -28373,7 +28053,7 @@
                 },
                 {
                     "id": "crafted.stat_971590056",
-                    "text": "Aplicas anemia al impactar\nLa anemia permite aplicar # efectos nocivos de sangre corrupta a los enemigos",
+                    "text": "Aplicas anemia al impactar, lo que aumenta la pérdida de vida adicional de la sangre corrupta en un #%",
                     "type": "crafted"
                 },
                 {
@@ -28609,7 +28289,7 @@
                 },
                 {
                     "id": "enchant.stat_2321178454",
-                    "text": "#% de probabilidad de perforar a un enemigo",
+                    "text": "#% Surpassing chance to Pierce a target",
                     "type": "enchant"
                 },
                 {
@@ -28734,7 +28414,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|10500",
-                    "text": "Asigna Bloqueos desorientadores",
+                    "text": "Asigna Torre poderosa",
                     "type": "enchant"
                 },
                 {
@@ -28898,11 +28578,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|13407",
-                    "text": "Asigna Impactante",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|13457",
                     "text": "Asigna Baile de sombras",
                     "type": "enchant"
@@ -28949,17 +28624,12 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|13724",
-                    "text": "Asigna Fuerza letal",
+                    "text": "Asigna Pasos silenciosos",
                     "type": "enchant"
                 },
                 {
                     "id": "enchant.stat_2954116742|13738",
                     "text": "Asigna Rayo rápido",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|13823",
-                    "text": "Asigna Control de la magia",
                     "type": "enchant"
                 },
                 {
@@ -28983,13 +28653,8 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|14211",
-                    "text": "Asigna Artilugios trituradores",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|14258",
-                    "text": "Asigna Probabilidad de Titiritero",
+                    "text": "Asigna Mano oculta",
                     "type": "enchant"
                 },
                 {
@@ -29014,7 +28679,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|14383",
-                    "text": "Asigna Sufusión",
+                    "text": "Asigna Impulsar la lucha",
                     "type": "enchant"
                 },
                 {
@@ -29168,11 +28833,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|16816",
-                    "text": "Asigna Disparo exacto",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|16940",
                     "text": "Asigna Naturaleza arcana",
                     "type": "enchant"
@@ -29229,7 +28889,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|17600",
-                    "text": "Asigna Aliado sediento",
+                    "text": "Asigna Hermano de armas",
                     "type": "enchant"
                 },
                 {
@@ -29244,7 +28904,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|17725",
-                    "text": "Asigna Precisión unida",
+                    "text": "Asigna Colmillos gélidos",
                     "type": "enchant"
                 },
                 {
@@ -29299,12 +28959,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|18419",
-                    "text": "Asigna Reparación ancestral",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|18485",
-                    "text": "Asigna Unión inestable",
+                    "text": "Asigna Cultivación de Tawhoa",
                     "type": "enchant"
                 },
                 {
@@ -29349,7 +29004,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|19249",
-                    "text": "Asigna Ancestros alentadores",
+                    "text": "Asigna Tempestad de Valako",
                     "type": "enchant"
                 },
                 {
@@ -29449,7 +29104,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|20677",
-                    "text": "Asigna A la yugular",
+                    "text": "Asigna Juramento de la hermandad",
                     "type": "enchant"
                 },
                 {
@@ -29549,7 +29204,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|22817",
-                    "text": "Asigna Rotura inevitable",
+                    "text": "Asigna Cabeza de púas",
                     "type": "enchant"
                 },
                 {
@@ -29669,7 +29324,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|24438",
-                    "text": "Asigna Madera endurecida",
+                    "text": "Asigna Calcinación de Ngamahu",
                     "type": "enchant"
                 },
                 {
@@ -29704,7 +29359,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|24753",
-                    "text": "Asigna Precisión determinada",
+                    "text": "Asigna Proeza en el combate",
                     "type": "enchant"
                 },
                 {
@@ -29715,11 +29370,6 @@
                 {
                     "id": "enchant.stat_2954116742|24766",
                     "text": "Asigna Paranoia",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|2486",
-                    "text": "Asigna Estrellas alineadas",
                     "type": "enchant"
                 },
                 {
@@ -29849,7 +29499,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|26563",
-                    "text": "Asigna Encadenamientos de hueso",
+                    "text": "Asigna Estaca de hueso",
                     "type": "enchant"
                 },
                 {
@@ -29873,6 +29523,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|27290",
+                    "text": "Asigna Filo pesado",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|27303",
                     "text": "Asigna Métodos vulgares",
                     "type": "enchant"
@@ -29880,6 +29535,11 @@
                 {
                     "id": "enchant.stat_2954116742|27388",
                     "text": "Asigna Aspirante a genio",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|27417",
+                    "text": "Asigna El pacto de Prospero",
                     "type": "enchant"
                 },
                 {
@@ -29954,7 +29614,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|28329",
-                    "text": "Asigna Puntos de presión",
+                    "text": "Asigna Helada blanca",
                     "type": "enchant"
                 },
                 {
@@ -30074,7 +29734,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|30395",
-                    "text": "Asigna Bestia aulladora",
+                    "text": "Asigna Garras fragmentadoras",
                     "type": "enchant"
                 },
                 {
@@ -30105,11 +29765,6 @@
                 {
                     "id": "enchant.stat_2954116742|30720",
                     "text": "Asigna Encarnación entrópica",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|30748",
-                    "text": "Asigna Caos controlado",
                     "type": "enchant"
                 },
                 {
@@ -30294,12 +29949,12 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|33216",
-                    "text": "Asigna Heridas profundas",
+                    "text": "Asigna Postura de corte",
                     "type": "enchant"
                 },
                 {
                     "id": "enchant.stat_2954116742|33229",
-                    "text": "Asigna Cortes hemorrágicos",
+                    "text": "Asigna Armadura de hueso",
                     "type": "enchant"
                 },
                 {
@@ -30385,11 +30040,6 @@
                 {
                     "id": "enchant.stat_2954116742|34340",
                     "text": "Asigna Rejuvenecimiento masivo",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|34425",
-                    "text": "Asigna Volatilidad precisa",
                     "type": "enchant"
                 },
                 {
@@ -30544,7 +30194,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|36085",
-                    "text": "Asigna Filos dentados",
+                    "text": "Asigna Filo infundido",
                     "type": "enchant"
                 },
                 {
@@ -30584,7 +30234,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|36630",
-                    "text": "Asigna Incisión",
+                    "text": "Asigna No letal",
                     "type": "enchant"
                 },
                 {
@@ -30658,8 +30308,13 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|37688",
+                    "text": "Asigna Dispositivos devastadores ",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|37742",
-                    "text": "Asigna Método colector",
+                    "text": "Asigna Shuriken ",
                     "type": "enchant"
                 },
                 {
@@ -30728,11 +30383,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|38537",
-                    "text": "Asigna Infartante",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|38570",
                     "text": "Asigna Demoledor",
                     "type": "enchant"
@@ -30795,11 +30445,6 @@
                 {
                     "id": "enchant.stat_2954116742|39347",
                     "text": "Asigna Impactos quebrantadores",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|39369",
-                    "text": "Asigna Ensartado",
                     "type": "enchant"
                 },
                 {
@@ -31024,7 +30669,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|42354",
-                    "text": "Asigna Destello cegador",
+                    "text": "Asigna Arenas movedizas",
                     "type": "enchant"
                 },
                 {
@@ -31044,7 +30689,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|42714",
-                    "text": "Asigna Mil cortes",
+                    "text": "Asigna Cazador experimentado",
                     "type": "enchant"
                 },
                 {
@@ -31104,7 +30749,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|43396",
-                    "text": "Asigna Alcance ancestral",
+                    "text": "Asigna Torrente de Tasalio",
                     "type": "enchant"
                 },
                 {
@@ -31153,13 +30798,13 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|43944",
-                    "text": "Asigna Inestabilidad",
+                    "id": "enchant.stat_2954116742|44005",
+                    "text": "Asigna Cascada de hechizos",
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|44005",
-                    "text": "Asigna Cascada de hechizos",
+                    "id": "enchant.stat_2954116742|4423",
+                    "text": "Asigna Filo infestado",
                     "type": "enchant"
                 },
                 {
@@ -31209,7 +30854,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|44765",
-                    "text": "Asigna Presencia distractiva",
+                    "text": "Asigna Impulso",
                     "type": "enchant"
                 },
                 {
@@ -31229,7 +30874,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|45013",
-                    "text": "Asigna Impactos rematadores",
+                    "text": "Asigna Aprovechar la ventaja",
                     "type": "enchant"
                 },
                 {
@@ -31259,7 +30904,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|4544",
-                    "text": "Asigna La serpiente antigua",
+                    "text": "Asigna Poder destilado",
                     "type": "enchant"
                 },
                 {
@@ -31294,12 +30939,12 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|45751",
-                    "text": "Asigna Escudo atemorizante",
+                    "text": "Asigna Escudo colosal",
                     "type": "enchant"
                 },
                 {
                     "id": "enchant.stat_2954116742|45777",
-                    "text": "Asigna Dardo oculto",
+                    "text": "Asigna Disparo recto",
                     "type": "enchant"
                 },
                 {
@@ -31333,11 +30978,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|46197",
-                    "text": "Asigna Asesino cuidadoso",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|46224",
                     "text": "Asigna Alquimia arcana",
                     "type": "enchant"
@@ -31365,6 +31005,11 @@
                 {
                     "id": "enchant.stat_2954116742|46499",
                     "text": "Asigna Agallas",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|46565",
+                    "text": "Asigna Espíritu de Daresso",
                     "type": "enchant"
                 },
                 {
@@ -31463,11 +31108,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|47782",
-                    "text": "Asigna Pies firmes",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|47853",
                     "text": "Asigna Vínculo de la mamba",
                     "type": "enchant"
@@ -31484,7 +31124,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|4810",
-                    "text": "Asigna Tolerancia sanguina",
+                    "text": "Asigna Guardián de la cripta",
                     "type": "enchant"
                 },
                 {
@@ -31564,12 +31204,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|49088",
-                    "text": "Asigna Fuerza fragmentadora",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|49150",
-                    "text": "Asigna Conjuraciones precisas",
+                    "text": "Asigna Fuerzas armadas",
                     "type": "enchant"
                 },
                 {
@@ -31620,11 +31255,6 @@
                 {
                     "id": "enchant.stat_2954116742|49984",
                     "text": "Asigna Filo encantado",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|50023",
-                    "text": "Asigna Grandeza vigorizante",
                     "type": "enchant"
                 },
                 {
@@ -31699,7 +31329,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|51105",
-                    "text": "Asigna Unión espiritual",
+                    "text": "Asigna Enseñanzas de Ikiaho",
                     "type": "enchant"
                 },
                 {
@@ -31749,7 +31379,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|51820",
-                    "text": "Asigna Conductos ancestrales",
+                    "text": "Asigna Medialuna de Arohongui",
                     "type": "enchant"
                 },
                 {
@@ -31819,7 +31449,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|52348",
-                    "text": "Asigna Tierra esculpida",
+                    "text": "Asigna Furia de Tukohama",
                     "type": "enchant"
                 },
                 {
@@ -31849,7 +31479,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|52684",
-                    "text": "Asigna Cadenas erosionadas",
+                    "text": "Asigna Tormenta de arena abrasadora",
                     "type": "enchant"
                 },
                 {
@@ -31884,7 +31514,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|53150",
-                    "text": "Asigna Vista aguda",
+                    "text": "Asigna Filo pulido",
                     "type": "enchant"
                 },
                 {
@@ -31950,11 +31580,6 @@
                 {
                     "id": "enchant.stat_2954116742|53853",
                     "text": "Asigna Plan alternativo",
-                    "type": "enchant"
-                },
-                {
-                    "id": "enchant.stat_2954116742|53921",
-                    "text": "Asigna Irrompibilidad",
                     "type": "enchant"
                 },
                 {
@@ -32074,7 +31699,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|5580",
-                    "text": "Asigna Torres de vigilancia",
+                    "text": "Asigna Voracidad de Kitava",
                     "type": "enchant"
                 },
                 {
@@ -32120,6 +31745,11 @@
                 {
                     "id": "enchant.stat_2954116742|56265",
                     "text": "Asigna Buscagargantas",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|56366",
+                    "text": "Asigna Reliquia de la familia Perandus",
                     "type": "enchant"
                 },
                 {
@@ -32233,11 +31863,6 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|57204",
-                    "text": "Asigna Hazaña crítica",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|5728",
                     "text": "Asigna Égida antigua",
                     "type": "enchant"
@@ -32259,7 +31884,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|57617",
-                    "text": "Asigna Golpes transformados",
+                    "text": "Asigna Daño mientras estás transformado",
                     "type": "enchant"
                 },
                 {
@@ -32268,13 +31893,8 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|57805",
-                    "text": "Asigna Liberar espacio",
-                    "type": "enchant"
-                },
-                {
                     "id": "enchant.stat_2954116742|57921",
-                    "text": "Asigna Aullido del lobo",
+                    "text": "Asigna Garra del lobo",
                     "type": "enchant"
                 },
                 {
@@ -32294,7 +31914,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|58183",
-                    "text": "Asigna Desgarro sangriento",
+                    "text": "Asigna Osificación",
                     "type": "enchant"
                 },
                 {
@@ -32353,6 +31973,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|59263",
+                    "text": "Asigna Filo desgarrador",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|59303",
                     "text": "Asigna Pata de conejo de la suerte",
                     "type": "enchant"
@@ -32404,7 +32029,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|60034",
-                    "text": "Asigna Descenso de halcón",
+                    "text": "Asigna Emoción de la caza",
                     "type": "enchant"
                 },
                 {
@@ -32509,7 +32134,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|61601",
-                    "text": "Asigna Golpe verdadero",
+                    "text": "Asigna Acabar el trabajo",
                     "type": "enchant"
                 },
                 {
@@ -32533,6 +32158,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|62001",
+                    "text": "Asigna Tormenta afilada",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|62034",
                     "text": "Asigna Guardia prismático",
                     "type": "enchant"
@@ -32544,7 +32174,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|62210",
-                    "text": "Asigna Probabilidad de Titiritero",
+                    "text": "Asigna Baile eterno",
                     "type": "enchant"
                 },
                 {
@@ -32559,7 +32189,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|6229",
-                    "text": "Asigna Aprovechar la ventaja",
+                    "text": "Asigna Estoque",
                     "type": "enchant"
                 },
                 {
@@ -32579,7 +32209,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|62609",
-                    "text": "Asigna Unidad ancestral",
+                    "text": "Asigna Solsticio de Ramako",
                     "type": "enchant"
                 },
                 {
@@ -32643,13 +32273,13 @@
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|63579",
-                    "text": "Asigna Impulso",
+                    "id": "enchant.stat_2954116742|63585",
+                    "text": "Asigna Golpeado por el rayo",
                     "type": "enchant"
                 },
                 {
-                    "id": "enchant.stat_2954116742|63585",
-                    "text": "Asigna Golpeado por el rayo",
+                    "id": "enchant.stat_2954116742|63659",
+                    "text": "Asigna Construcción inteligente",
                     "type": "enchant"
                 },
                 {
@@ -32759,7 +32389,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|65256",
-                    "text": "Asigna Cobertura amplia",
+                    "text": "Asigna Preparación perfeccionada",
                     "type": "enchant"
                 },
                 {
@@ -32854,7 +32484,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|7668",
-                    "text": "Asigna Sangrado interno",
+                    "text": "Asigna Miedo devastador",
                     "type": "enchant"
                 },
                 {
@@ -32864,7 +32494,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|7782",
-                    "text": "Asigna Clavos desgarradores",
+                    "text": "Asigna Toque de la tumba",
                     "type": "enchant"
                 },
                 {
@@ -32894,7 +32524,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|8531",
-                    "text": "Asigna Emboscada de salto",
+                    "text": "Asigna Salida planificada",
                     "type": "enchant"
                 },
                 {
@@ -32929,7 +32559,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|8827",
-                    "text": "Asigna Metabolismo rápido",
+                    "text": "Asigna Recuperación preparada",
                     "type": "enchant"
                 },
                 {
@@ -32989,7 +32619,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|9290",
-                    "text": "Asigna Clavos oxidados",
+                    "text": "Asigna Coagulación",
                     "type": "enchant"
                 },
                 {
@@ -33014,7 +32644,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|9421",
-                    "text": "Asigna Rompenieves",
+                    "text": "Asigna Hielo perforador",
                     "type": "enchant"
                 },
                 {
@@ -33699,11 +33329,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_1419386315",
-                    "text": "Chamánico: Ganas umbral de estados alterados adicional equivalente al #% de tu escudo de energía máximo",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_1433756169",
                     "text": "Los esbirros ganan el #% de su daño físico como daño de rayo extra",
                     "type": "augment"
@@ -33730,7 +33355,7 @@
                 },
                 {
                     "id": "rune.stat_1457312571",
-                    "text": "Chamánico: #% de probabilidad de que las habilidades de embate que usas tú mismo creen una réplica adicional",
+                    "text": "Chamánico: #% de probabilidad sobrepasante de que las habilidades de embate que usas tú mismo creen una réplica",
                     "type": "augment"
                 },
                 {
@@ -34039,6 +33664,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_183811881",
+                    "text": "# al umbral de aturdimiento y de estados alterados",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_1839315243",
                     "text": "# al nivel de todas las gemas de habilidad de embate",
                     "type": "augment"
@@ -34095,7 +33725,7 @@
                 },
                 {
                     "id": "rune.stat_1919509054",
-                    "text": "La recarga de tu escudo de energía comienza cuando tus esbirros se reforman",
+                    "text": "La recarga de tu escudo de energía comienza cuando el contador revive a tus esbirros",
                     "type": "augment"
                 },
                 {
@@ -34184,11 +33814,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_2001460689",
-                    "text": "Chamánico: Ganas umbral de aturdimiento adicional equivalente al #% de tu escudo de energía máximo",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_201058524",
                     "text": "Chamánico: Duración de los arcontes aumentada un #%",
                     "type": "augment"
@@ -34225,7 +33850,7 @@
                 },
                 {
                     "id": "rune.stat_2045949233",
-                    "text": "#% de probabilidad de que las habilidades de embate que usas tú mismo creen una réplica adicional",
+                    "text": "#% de probabilidad sobrepasante de que las habilidades de embate que usas tú mismo creen una réplica",
                     "type": "augment"
                 },
                 {
@@ -34354,11 +33979,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_2248594298",
-                    "text": "Chamánico: Cuando la Volatilidad que tienes sobre ti detona, recuperas una cantidad equivalente de Volatilidad",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_2250533757",
                     "text": "Velocidad de movimiento aumentada un #%",
                     "type": "augment"
@@ -34401,11 +34021,6 @@
                 {
                     "id": "rune.stat_2296009672",
                     "text": "# al nivel de todas las gemas de habilidad de planta",
-                    "type": "augment"
-                },
-                {
-                    "id": "rune.stat_2301852600",
-                    "text": "Inflige un #% del daño excesivo a los enemigos que estén a menos de 2 metros del enemigo asesinado",
                     "type": "augment"
                 },
                 {
@@ -34540,7 +34155,7 @@
                 },
                 {
                     "id": "rune.stat_2463230181",
-                    "text": "#% de probabilidad sobrepasante de disparar una flecha adicional",
+                    "text": "Los ataques con arco tienen #% de probabilidad sobrepasante de disparar un proyectil adicional",
                     "type": "augment"
                 },
                 {
@@ -34665,7 +34280,7 @@
                 },
                 {
                     "id": "rune.stat_2621116283",
-                    "text": "Ganas el #% del daño como fuego por cada 2% de probabilidad de bloqueo",
+                    "text": "Ganas el #% del daño como daño de fuego por cada 2% de probabilidad de bloqueo",
                     "type": "augment"
                 },
                 {
@@ -35269,11 +34884,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_3398301358",
-                    "text": "Ganas umbral de estados alterados adicional equivalente al #% de tu escudo de energía máximo",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_3398787959",
                     "text": "Ganas el #% del daño como daño de caos extra",
                     "type": "augment"
@@ -35415,7 +35025,7 @@
                 },
                 {
                     "id": "rune.stat_3617372509",
-                    "text": "#% a la probabilidad de bloqueo máxima si has bloqueado con un escudo levantado recientemente",
+                    "text": "#% a la probabilidad de bloqueo máxima si has bloqueado un impacto con una habilidad de bloqueo recientemente",
                     "type": "augment"
                 },
                 {
@@ -35459,13 +35069,8 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_368025119",
-                    "text": "Chamánico: Los ataques tienen un #% de probabilidad de aplicar sangrado",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_3686997387",
-                    "text": "Umbral de aturdimiento duplicado mientras tengas el escudo levantado",
+                    "text": "El umbral de aturdimiento está duplicado mientras estés bloqueando",
                     "type": "augment"
                 },
                 {
@@ -35674,11 +35279,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_3990135792",
-                    "text": "Chamánico: Rompes una cantidad de armadura equivalente al #% del daño físico infligido al asestar un impacto crítico con hechizos",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_4010677958",
                     "text": "Los aliados que están en tu presencia regeneran # de vida por segundo",
                     "type": "augment"
@@ -35786,11 +35386,6 @@
                 {
                     "id": "rune.stat_4129869957",
                     "text": "Chamánico: Duración de las cargas de aguante, frenesí y poder aumentada un #%",
-                    "type": "augment"
-                },
-                {
-                    "id": "rune.stat_416040624",
-                    "text": "Ganas umbral de aturdimiento adicional equivalente al #% de tu escudo de energía máximo",
                     "type": "augment"
                 },
                 {
@@ -36084,11 +35679,6 @@
                     "type": "augment"
                 },
                 {
-                    "id": "rune.stat_726496846",
-                    "text": "Los ídolos engarzados en este objeto ganan los beneficios de sus modificadores chamánicos",
-                    "type": "augment"
-                },
-                {
                     "id": "rune.stat_731403740",
                     "text": "Ganas el #% del daño como daño extra de todos los elementos",
                     "type": "augment"
@@ -36236,11 +35826,6 @@
                 {
                     "id": "rune.stat_839375491",
                     "text": "Chamánico: Los esbirros reviven un #% más rápido",
-                    "type": "augment"
-                },
-                {
-                    "id": "rune.stat_841463428",
-                    "text": "Chamánico: Magnitud del sangrado que aplicas aumentada un #%",
                     "type": "augment"
                 },
                 {
@@ -36477,11 +36062,6 @@
                 {
                     "id": "desecrated.stat_1062710370",
                     "text": "Duración de la quemadura, la electrocución y el escarchamiento en los enemigos aumentada un #%",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_1078309513",
-                    "text": "Los hechizos conjurados infligen el daño aumentado un #%",
                     "type": "desecrated"
                 },
                 {
@@ -36776,7 +36356,7 @@
                 },
                 {
                     "id": "desecrated.stat_1365232741",
-                    "text": "Duración de las granadas aumentada un #%",
+                    "text": "Duración del efecto de las habilidades aumentada un #% para las habilidades de granadas",
                     "type": "desecrated"
                 },
                 {
@@ -37030,11 +36610,6 @@
                     "type": "desecrated"
                 },
                 {
-                    "id": "desecrated.stat_1653682082",
-                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Ganas umbral de aturdimiento adicional equivalente al #% de tu escudo de energía máximo",
-                    "type": "desecrated"
-                },
-                {
                     "id": "desecrated.stat_1658498488",
                     "text": "No te pueden aplicar sangre corrupta",
                     "type": "desecrated"
@@ -37096,7 +36671,7 @@
                 },
                 {
                     "id": "desecrated.stat_1740229525",
-                    "text": "Los ataques con esta arma penetran el #% de la resistencia al hielo",
+                    "text": "Los impactos con esta arma penetran el #% de la resistencia al hielo",
                     "type": "desecrated"
                 },
                 {
@@ -37181,7 +36756,7 @@
                 },
                 {
                     "id": "desecrated.stat_1800303440",
-                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% de probabilidad de perforar a un enemigo",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% Surpassing chance to Pierce a target",
                     "type": "desecrated"
                 },
                 {
@@ -37201,7 +36776,7 @@
                 },
                 {
                     "id": "desecrated.stat_1823942939",
-                    "text": "# a la cantidad máxima de tótems balista que puedes invocar",
+                    "text": "# al límite de tótems balista",
                     "type": "desecrated"
                 },
                 {
@@ -37407,11 +36982,6 @@
                 {
                     "id": "desecrated.stat_2011656677",
                     "text": "Duración del veneno aumentada un #%",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_2013356568",
-                    "text": "Las habilidades de ataque cuerpo a cuerpo tienen # a la cantidad máxima de tótems que se pueden invocar",
                     "type": "desecrated"
                 },
                 {
@@ -37651,7 +37221,7 @@
                 },
                 {
                     "id": "desecrated.stat_2321178454",
-                    "text": "#% de probabilidad de perforar a un enemigo",
+                    "text": "#% Surpassing chance to Pierce a target",
                     "type": "desecrated"
                 },
                 {
@@ -37706,7 +37276,7 @@
                 },
                 {
                     "id": "desecrated.stat_2387539034",
-                    "text": "Los ataques con esta arma penetran el #% de la resistencia al rayo",
+                    "text": "Los impactos con esta arma penetran el #% de la resistencia al rayo",
                     "type": "desecrated"
                 },
                 {
@@ -37786,7 +37356,7 @@
                 },
                 {
                     "id": "desecrated.stat_2463230181",
-                    "text": "#% de probabilidad sobrepasante de disparar una flecha adicional",
+                    "text": "Los ataques con arco tienen #% de probabilidad sobrepasante de disparar un proyectil adicional",
                     "type": "desecrated"
                 },
                 {
@@ -37802,11 +37372,6 @@
                 {
                     "id": "desecrated.stat_2468595624",
                     "text": "Los proyectiles infligen el daño con impactos aumentado un #% contra enemigos que estén a menos de 2m",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_2474424958",
-                    "text": "Las habilidades de hechizos tienen # a la cantidad máxima de tótems invocados",
                     "type": "desecrated"
                 },
                 {
@@ -38551,7 +38116,7 @@
                 },
                 {
                     "id": "desecrated.stat_321970274",
-                    "text": "Recibes el #% del daño físico como rayo mientras tengas el escudo levantado",
+                    "text": "El #% del daño físico se recibe como daño de rayo mientras bloqueas",
                     "type": "desecrated"
                 },
                 {
@@ -38746,12 +38311,7 @@
                 },
                 {
                     "id": "desecrated.stat_3398283493",
-                    "text": "Los ataques con esta arma penetran el #% de la resistencia al fuego",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_3398301358",
-                    "text": "Ganas umbral de estados alterados adicional equivalente al #% de tu escudo de energía máximo",
+                    "text": "Los impactos con esta arma penetran el #% de la resistencia al fuego",
                     "type": "desecrated"
                 },
                 {
@@ -38915,11 +38475,6 @@
                     "type": "desecrated"
                 },
                 {
-                    "id": "desecrated.stat_3563080185",
-                    "text": "Umbral de golpe de gracia aumentado un #%",
-                    "type": "desecrated"
-                },
-                {
                     "id": "desecrated.stat_3566150527",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Regeneras el #% de tu vida máxima por segundo",
                     "type": "desecrated"
@@ -39031,7 +38586,7 @@
                 },
                 {
                     "id": "desecrated.stat_3694078435",
-                    "text": "Recibes el #% del daño de los impactos bloqueados con un escudo levantado",
+                    "text": "Recibes #% de daño de los impactos bloqueados mientras bloqueas",
                     "type": "desecrated"
                 },
                 {
@@ -39276,7 +38831,7 @@
                 },
                 {
                     "id": "desecrated.stat_3950000557",
-                    "text": "#% de probabilidad de que las habilidades de embate de maza que usas tú mismo creen una réplica adicional",
+                    "text": "#% de probabilidad sobrepasante de que las habilidades de embate de maza que usas tú mismo creen una réplica",
                     "type": "desecrated"
                 },
                 {
@@ -39457,11 +39012,6 @@
                 {
                     "id": "desecrated.stat_4159248054",
                     "text": "Velocidad de recuperación del enfriamiento de los gritos de guerra aumentada un #%",
-                    "type": "desecrated"
-                },
-                {
-                    "id": "desecrated.stat_416040624",
-                    "text": "Ganas umbral de aturdimiento adicional equivalente al #% de tu escudo de energía máximo",
                     "type": "desecrated"
                 },
                 {
@@ -39865,11 +39415,6 @@
                     "type": "desecrated"
                 },
                 {
-                    "id": "desecrated.stat_693237939",
-                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Ganas umbral de estados alterados adicional equivalente al #% de tu escudo de energía máximo",
-                    "type": "desecrated"
-                },
-                {
                     "id": "desecrated.stat_707457662",
                     "text": "El #% del daño físico de los ataques se absorbe como maná",
                     "type": "desecrated"
@@ -40066,7 +39611,7 @@
                 },
                 {
                     "id": "desecrated.stat_933355817",
-                    "text": "Ganas Arconte de la no muerte cuando creas una ofrenda",
+                    "text": "#% de probabilidad de ganar Arconte de la no muerte cuando creas una ofrenda",
                     "type": "desecrated"
                 },
                 {
@@ -40131,7 +39676,7 @@
                 },
                 {
                     "id": "desecrated.stat_971590056",
-                    "text": "Aplicas anemia al impactar\nLa anemia permite aplicar # efectos nocivos de sangre corrupta a los enemigos",
+                    "text": "Aplicas anemia al impactar, lo que aumenta la pérdida de vida adicional de la sangre corrupta en un #%",
                     "type": "desecrated"
                 },
                 {
@@ -41088,7 +40633,7 @@
                 },
                 {
                     "id": "skill.cast_on_dodge",
-                    "text": "Otorga la habilidad: Lanzar al esquivar de nivel # ",
+                    "text": "Otorga la habilidad: Lanzar al esquivar rodando de nivel # ",
                     "type": "skill"
                 },
                 {
@@ -41363,7 +40908,7 @@
                 },
                 {
                     "id": "skill.mirage_archer",
-                    "text": "Otorga la habilidad: Arquero ilusorio de nivel # ",
+                    "text": "Otorga la habilidad: Ilusión proyectada de nivel # ",
                     "type": "skill"
                 },
                 {
@@ -41563,7 +41108,7 @@
                 },
                 {
                     "id": "skill.summon_spiraling_conspiracy",
-                    "text": "Otorga la habilidad: Cuervos amenazantes de nivel # ",
+                    "text": "Otorga la habilidad: Cuervos amenazantes  de nivel # ",
                     "type": "skill"
                 },
                 {

@@ -143,6 +143,10 @@
                                 "text": "Удочка"
                             },
                             {
+                                "id": "weapon.trap",
+                                "text": "Trap"
+                            },
+                            {
                                 "id": "armour",
                                 "text": "Любой доспех"
                             },
@@ -506,16 +510,6 @@
                 {
                     "id": "map_bonus",
                     "text": "Шанс выпадения путевого камня",
-                    "minMax": true
-                },
-                {
-                    "id": "map_gold",
-                    "text": "Путевой камень: золото",
-                    "minMax": true
-                },
-                {
-                    "id": "map_experience",
-                    "text": "Путевой камень: опыт",
                     "minMax": true
                 },
                 {
