@@ -49,6 +49,40 @@ Gain Arcane Surge when you use a Mana Flask — Unscalable Value
   );
 });
 
+describe("Granted skills", () => {
+  const trap = (skill: string) =>
+    parseClipboard(`Item Class: Traps
+Rarity: Normal
+Clay Trap
+--------
+Item Level: 60
+--------
+Grants Skill: ${skill}
+`)._unsafeUnwrap();
+
+  beforeEach(async () => {
+    setupTests();
+    await init("en");
+  });
+
+  it("skips builtin skills without a level", () => {
+    const item = trap("Shrapnel Trap");
+    expect(item.unknownModifiers).toEqual([]);
+    expect(item.statsByType).toEqual([]);
+  });
+
+  it("keeps skills trade can filter by", () => {
+    const item = trap("Level 11 Discipline");
+    expect(item.statsByType[0].stat.ref).toBe(
+      "Grants Skill: Level # Discipline",
+    );
+  });
+
+  it("still reports unknown skills with a level", () => {
+    expect(trap("Level 11 Not A Real Skill").unknownModifiers.length).toBe(1);
+  });
+});
+
 describe("Parse Item Properties", () => {
   // Tests almost everything on items, except for modifiers themselves
   beforeEach(async () => {

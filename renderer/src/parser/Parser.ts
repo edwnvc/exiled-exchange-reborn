@@ -1876,11 +1876,12 @@ export function parseStatsFromMod(
       item.category,
     );
 
-    // fully skip builtin skills
+    // fully skip builtin skills (Parry, Shrapnel Trap...): every item of the class
+    // has them, so they have no level and trade has no filter for them
     if (
-      parsedStat?.stat.ref === "Grants Skill: Parry" ||
-      parsedStat?.stat.ref === "Grants Skill: Raise Shield" ||
-      parsedStat?.stat.ref === "Grants Skill: Spear Throw"
+      stat.value.string.startsWith(_$.GRANTS_SKILL) &&
+      !/\d/.test(stat.value.string) &&
+      !parsedStat?.stat.trade.ids
     ) {
       stat = statIterator.next(true);
       continue;
