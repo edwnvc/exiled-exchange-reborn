@@ -74,6 +74,9 @@
                     "type": "Runenveredelte Veridikale Kette"
                 },
                 {
+                    "type": "Prosperos Münze"
+                },
+                {
                     "type": "Rohleder-Gürtel"
                 },
                 {
@@ -288,6 +291,14 @@
                     }
                 },
                 {
+                    "type": "Goldamulett",
+                    "text": "Knochenverschmelzung Goldamulett",
+                    "name": "Knochenverschmelzung",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Breiter Gürtel",
                     "text": "Byrnabas Breiter Gürtel",
                     "name": "Byrnabas",
@@ -384,6 +395,14 @@
                     }
                 },
                 {
+                    "type": "Blutsteinamulett",
+                    "text": "Schreckensbrüllen Blutsteinamulett",
+                    "name": "Schreckensbrüllen",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Saphirring",
                     "text": "Traumfragmente Saphirring",
                     "name": "Traumfragmente",
@@ -419,6 +438,14 @@
                     "type": "Goldamulett",
                     "text": "Auge des Chayula Goldamulett",
                     "name": "Auge des Chayula",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Sternamulett",
+                    "text": "Fallflug Sternamulett",
+                    "name": "Fallflug",
                     "flags": {
                         "unique": true
                     }
@@ -592,6 +619,14 @@
                     }
                 },
                 {
+                    "type": "Leinengürtel",
+                    "text": "Mitternachtsband Leinengürtel",
+                    "name": "Mitternachtsband",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Rohleder-Gürtel",
                     "text": "Mitternachtsband Rohleder-Gürtel (Legacy)",
                     "name": "Mitternachtsband",
@@ -604,6 +639,14 @@
                     "type": "Amethystring",
                     "text": "Mings Herz Amethystring",
                     "name": "Mings Herz",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Mondamulett",
+                    "text": "Nächtliches Heulen Mondamulett",
+                    "name": "Nächtliches Heulen",
                     "flags": {
                         "unique": true
                     }
@@ -713,9 +756,25 @@
                     }
                 },
                 {
+                    "type": "Verzierter Gürtel",
+                    "text": "Zermürber Verzierter Gürtel",
+                    "name": "Zermürber",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Perlenring",
                     "text": "Schlangengrube Perlenring",
                     "name": "Schlangengrube",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Plattengürtel",
+                    "text": "Solerais Glanz Plattengürtel",
+                    "name": "Solerais Glanz",
                     "flags": {
                         "unique": true
                     }
@@ -809,6 +868,14 @@
                     }
                 },
                 {
+                    "type": "Rohleder-Gürtel",
+                    "text": "Umbilicus Immortalis Rohleder-Gürtel",
+                    "name": "Umbilicus Immortalis",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Leinengürtel",
                     "text": "Umbilicus Immortalis Leinengürtel (Legacy)",
                     "name": "Umbilicus Immortalis",
@@ -853,6 +920,14 @@
                     "type": "Smaragdring",
                     "text": "Wachsamer Blick Smaragdring",
                     "name": "Wachsamer Blick",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Lapisamulett",
+                    "text": "Schändliche Gemeinschaft Lapisamulett",
+                    "name": "Schändliche Gemeinschaft",
                     "flags": {
                         "unique": true
                     }
@@ -933,13 +1008,31 @@
                     "type": "Streicher-Weste"
                 },
                 {
+                    "type": "Runengeschmiedete Streicher-Weste"
+                },
+                {
                     "type": "Runenveredelte Streicher-Weste"
+                },
+                {
+                    "type": "Hartleder-Wams"
+                },
+                {
+                    "type": "Runengeschmiedetes Hartleder-Wams"
                 },
                 {
                     "type": "Exquisite Weste"
                 },
                 {
+                    "type": "Runengeschmiedete Exquisite Weste"
+                },
+                {
                     "type": "Runenveredelte Exquisite Weste"
+                },
+                {
+                    "type": "Gürtelwams"
+                },
+                {
+                    "type": "Runengeschmiedetes Gürtelwams"
                 },
                 {
                     "type": "Verziertes Wams"
@@ -1071,6 +1164,21 @@
                     "type": "Eremiten-Gewandung"
                 },
                 {
+                    "type": "Klösterliche Gewandung"
+                },
+                {
+                    "type": "Runengeschmiedete Klösterliche Gewandung"
+                },
+                {
+                    "type": "Kalkulatorrock"
+                },
+                {
+                    "type": "Runengeschmiedeter Kalkulatorrock"
+                },
+                {
+                    "type": "Schattengewandung"
+                },
+                {
                     "type": "Assassinen-Gewandung"
                 },
                 {
@@ -1188,6 +1296,12 @@
                     "type": "Runengeschmiedete Asketische Gewandung"
                 },
                 {
+                    "type": "Tarnrock"
+                },
+                {
+                    "type": "Runengeschmiedeter Tarnrock"
+                },
+                {
                     "type": "Urzeitliche Markierungen"
                 },
                 {
@@ -1209,13 +1323,25 @@
                     "type": "Runengeschmiedetes Mystisches Gewand"
                 },
                 {
+                    "type": "Kaiserliche Robe"
+                },
+                {
+                    "type": "Runengeschmiedetes Kaiserliches Gewand"
+                },
+                {
                     "type": "Gelehrtengewand"
+                },
+                {
+                    "type": "Runengeschmiedetes Gelehrtengewand"
                 },
                 {
                     "type": "Runenveredeltes Gelehrtengewand"
                 },
                 {
                     "type": "Zerzaustes Gewand"
+                },
+                {
+                    "type": "Runengeschmiedetes Zerzaustes Gewand"
                 },
                 {
                     "type": "Runenveredeltes Zerzaustes Gewand"
@@ -1225,6 +1351,9 @@
                 },
                 {
                     "type": "Runenveredeltes Arkanes Gewand"
+                },
+                {
+                    "type": "Erleuchtete Robe"
                 },
                 {
                     "type": "Runengeschmiedete Zerrissene Robe"
@@ -1365,16 +1494,31 @@
                     "type": "Runengeschmiedeter Stammesführerkürass"
                 },
                 {
+                    "type": "Kolosseumspanzer"
+                },
+                {
+                    "type": "Runengeschmiedeter Kolosseumspanzer"
+                },
+                {
                     "type": "Streiterkürass"
                 },
                 {
                     "type": "Runengeschmiedeter Streiterkürass"
                 },
                 {
+                    "type": "Prachtpanzer"
+                },
+                {
+                    "type": "Runengeschmiedeter Prachtpanzer"
+                },
+                {
                     "type": "Erobererpanzer"
                 },
                 {
                     "type": "Runengeschmiedeter Erobererpanzer"
+                },
+                {
+                    "type": "Abgrund-Kürass"
                 },
                 {
                     "type": "Runengeschmiedeter Verrosteter Kürass"
@@ -1494,10 +1638,22 @@
                     "type": "Kettenpanzer"
                 },
                 {
+                    "type": "Gladiatorrüstung"
+                },
+                {
                     "type": "Heroische Rüstung"
                 },
                 {
                     "type": "Runenveredelte Heroische Rüstung"
+                },
+                {
+                    "type": "Turnierpanzer"
+                },
+                {
+                    "type": "Runengeschmiedeter Turnierpanzer"
+                },
+                {
+                    "type": "Mehrschichtige Rüstung"
                 },
                 {
                     "type": "Kettenhemd"
@@ -1623,6 +1779,9 @@
                     "type": "Lamellenpanzer"
                 },
                 {
+                    "type": "Runengeschmiedeter Lamellenpanzer"
+                },
+                {
                     "type": "Großes Gewand"
                 },
                 {
@@ -1656,10 +1815,19 @@
                     "type": "Runengeschmiedetes Gewand"
                 },
                 {
+                    "type": "Maji-Plattenpanzer"
+                },
+                {
                     "type": "Pilgergewand"
                 },
                 {
+                    "type": "Ehrenmantel"
+                },
+                {
                     "type": "Ehrengewand"
+                },
+                {
+                    "type": "Runengeschmiedetes Ehrengewand"
                 },
                 {
                     "type": "Runenveredeltes Ehrengewand"
@@ -1669,6 +1837,12 @@
                 },
                 {
                     "type": "Runenveredelter Rabenmantel"
+                },
+                {
+                    "type": "Zenitgewand"
+                },
+                {
+                    "type": "Runengeschmiedetes Zenitgewand"
                 },
                 {
                     "type": "Templergewand"
@@ -1791,6 +1965,9 @@
                     "type": "Vergoldetes Gewand"
                 },
                 {
+                    "type": "Runengeschmiedetes Vergoldetes Gewand"
+                },
+                {
                     "type": "Runenveredeltes Vergoldetes Gewand"
                 },
                 {
@@ -1890,6 +2067,18 @@
                     "type": "Runengeschmiedete Ausgestellte Stiefel"
                 },
                 {
+                    "type": "Lederplattenstiefel"
+                },
+                {
+                    "type": "Runengeschmiedete Lederplattenstiefel"
+                },
+                {
+                    "type": "Bestickte Stiefel"
+                },
+                {
+                    "type": "Runengeschmiedete Bestickte Stiefel"
+                },
+                {
                     "type": "Ausgefranste Schuhe"
                 },
                 {
@@ -1959,7 +2148,16 @@
                     "type": "Veloursschuhe"
                 },
                 {
+                    "type": "Runengeschmiedete Veloursschuhe"
+                },
+                {
                     "type": "Runenveredelte Veloursschuhe"
+                },
+                {
+                    "type": "Klingenschuhe"
+                },
+                {
+                    "type": "Federleichte Stiefel"
                 },
                 {
                     "type": "Strohsandalen"
@@ -2050,6 +2248,18 @@
                 },
                 {
                     "type": "Runengeschmiedete Leinensandalen"
+                },
+                {
+                    "type": "Beschlagene Sandalen"
+                },
+                {
+                    "type": "Runengeschmiedete Beschlagene Sandalen"
+                },
+                {
+                    "type": "Kunstvolle Sandalen"
+                },
+                {
+                    "type": "Runengeschmiedete Kunstvolle Sandalen"
                 },
                 {
                     "type": "Robuste Beinschienen"
@@ -2145,6 +2355,18 @@
                     "type": "Runengeschmiedete Riffstahl-Beinschienen"
                 },
                 {
+                    "type": "Monumentbeinschienen"
+                },
+                {
+                    "type": "Runengeschmiedete Monumentbeinschienen"
+                },
+                {
+                    "type": "Totem-Beinschienen"
+                },
+                {
+                    "type": "Runengeschmiedete Totem-Beinschienen"
+                },
+                {
                     "type": "Kettenpanzer-Eisenschuhe"
                 },
                 {
@@ -2217,6 +2439,18 @@
                     "type": "Runenveredelte Bedeckte Eisenschuhe"
                 },
                 {
+                    "type": "Flexible Eisenschuhe"
+                },
+                {
+                    "type": "Runengeschmiedete Flexible Eisenschuhe"
+                },
+                {
+                    "type": "Robuste Eisenschuhe"
+                },
+                {
+                    "type": "Runengeschmiedete Robuste Eisenschuhe"
+                },
+                {
                     "type": "Große Beinschienen"
                 },
                 {
@@ -2286,6 +2520,18 @@
                     "type": "Runengeschmiedete Weber-Beinlinge"
                 },
                 {
+                    "type": "Vergoldete Beinlinge"
+                },
+                {
+                    "type": "Runengeschmiedete Vergoldete Beinlinge"
+                },
+                {
+                    "type": "Fromme Beinlinge"
+                },
+                {
+                    "type": "Runengeschmiedete Fromme Beinlinge"
+                },
+                {
                     "type": "Uralte Beinlinge"
                 },
                 {
@@ -2305,6 +2551,21 @@
                 },
                 {
                     "type": "Runengeschmiedeter Spiralfokus"
+                },
+                {
+                    "type": "Abgestimmter Fokus"
+                },
+                {
+                    "type": "Runengeschmiedeter Eleganter Fokus"
+                },
+                {
+                    "type": "Strahlender Fokus"
+                },
+                {
+                    "type": "Runengeschmiedeter Robuster Fokus"
+                },
+                {
+                    "type": "Orakelhafter Fokus"
                 },
                 {
                     "type": "Runengeschmiedeter Zweig-Fokus"
@@ -2520,7 +2781,16 @@
                     "type": "Runenveredelte Edle Armschienen"
                 },
                 {
+                    "type": "Gehärtete Armschienen"
+                },
+                {
+                    "type": "Runengeschmiedete Gehärtete Armschienen"
+                },
+                {
                     "type": "Gravierte Armschienen"
+                },
+                {
+                    "type": "Runengeschmiedete Gravierte Armschienen"
                 },
                 {
                     "type": "Mullwickel"
@@ -2595,10 +2865,16 @@
                     "type": "Verstohlene Wickel"
                 },
                 {
+                    "type": "Runengeschmiedete Verstohlene Wickel"
+                },
+                {
                     "type": "Runenveredelte Verstohlene Wickel"
                 },
                 {
                     "type": "Nützliche Wickel"
+                },
+                {
+                    "type": "Runengeschmiedete Nützliche Wickel"
                 },
                 {
                     "type": "Runenveredelte Nützliche Wickel"
@@ -2703,7 +2979,16 @@
                     "type": "Bestickte Handschuhe"
                 },
                 {
+                    "type": "Runengeschmiedete Bestickte Handschuhe"
+                },
+                {
                     "type": "Runenveredelte Bestickte Handschuhe"
+                },
+                {
+                    "type": "Geschmückte Handschuhe"
+                },
+                {
+                    "type": "Runengeschmiedete Geschmückte Handschuhe"
                 },
                 {
                     "type": "Robuste Stulpenhandschuhe"
@@ -2802,7 +3087,16 @@
                     "type": "Titanen-Stulpenhandschuhe"
                 },
                 {
+                    "type": "Runengeschmiedete Titanen-Stulpenhandschuhe"
+                },
+                {
                     "type": "Runenveredelte Titanen-Stulpenhandschuhe"
+                },
+                {
+                    "type": "Zerstörer-Stulpenhandschuhe"
+                },
+                {
+                    "type": "Runengeschmiedete Große Stulpenhandschuhe"
                 },
                 {
                     "type": "Ringpanzerhandschuhe"
@@ -2880,10 +3174,16 @@
                     "type": "Gebürstete Panzerhandschuhe"
                 },
                 {
+                    "type": "Runengeschmiedete Gebürstete Panzerhandschuhe"
+                },
+                {
                     "type": "Runenveredelte Gebürstete Panzerhandschuhe"
                 },
                 {
                     "type": "Verzierte Panzerhandschuhe"
+                },
+                {
+                    "type": "Runengeschmiedete Verzierte Panzerhandschuhe"
                 },
                 {
                     "type": "Große Manschetten"
@@ -2964,6 +3264,15 @@
                     "type": "Runenveredelte Verisium-Stulpen"
                 },
                 {
+                    "type": "Rechtschaffene Stulpen"
+                },
+                {
+                    "type": "Runengeschmiedete Rechtschaffene Stulpen"
+                },
+                {
+                    "type": "Siegelstulpen"
+                },
+                {
                     "type": "Zusammenhaltende Bänder"
                 },
                 {
@@ -2976,10 +3285,16 @@
                     "type": "Verdeckende Haube"
                 },
                 {
+                    "type": "Runengeschmiedete Verdeckende Haube"
+                },
+                {
                     "type": "Runenveredelte Verdeckende Haube"
                 },
                 {
                     "type": "Federkappe"
+                },
+                {
+                    "type": "Runengeschmiedete Federkappe"
                 },
                 {
                     "type": "Runenveredelte Federkappe"
@@ -3099,6 +3414,9 @@
                     "type": "Samtkappe"
                 },
                 {
+                    "type": "Runengeschmiedete Samtkappe"
+                },
+                {
                     "type": "Runenveredelte Samtkappe"
                 },
                 {
@@ -3201,7 +3519,16 @@
                     "type": "Runenveredelte Vollmaske"
                 },
                 {
+                    "type": "Schattenmaske"
+                },
+                {
+                    "type": "Runengeschmiedete Schattenmaske"
+                },
+                {
                     "type": "Todesmaske"
+                },
+                {
+                    "type": "Runengeschmiedete Todesmaske"
                 },
                 {
                     "type": "Runenveredelte Todesmaske"
@@ -3210,7 +3537,13 @@
                     "type": "Zweigdiadem"
                 },
                 {
+                    "type": "Zwielichttiara"
+                },
+                {
                     "type": "Magustiara"
+                },
+                {
+                    "type": "Runengeschmiedete Magustiara"
                 },
                 {
                     "type": "Runenveredelte Magustiara"
@@ -3330,7 +3663,25 @@
                     "type": "Runenveredelte Jadetiara"
                 },
                 {
+                    "type": "Edles Diadem"
+                },
+                {
+                    "type": "Runengeschmiedetes Edles Diadem"
+                },
+                {
                     "type": "Verrosteter Großhelm"
+                },
+                {
+                    "type": "Goliath-Großhelm"
+                },
+                {
+                    "type": "Runengeschmiedeter Goliath-Großhelm"
+                },
+                {
+                    "type": "Wächter-Großhelm"
+                },
+                {
+                    "type": "Runengeschmiedeter Wächter-Großhelm"
                 },
                 {
                     "type": "Korrodierter Großhelm"
@@ -3444,6 +3795,12 @@
                     "type": "Runenveredelter Kämpfer-Großhelm"
                 },
                 {
+                    "type": "Wache-Großhelm"
+                },
+                {
+                    "type": "Runengeschmiedeter Wache-Großhelm"
+                },
+                {
                     "type": "Tellerhelm"
                 },
                 {
@@ -3540,7 +3897,16 @@
                     "type": "Dekorierter Helm"
                 },
                 {
+                    "type": "Runengeschmiedeter Dekorierter Helm"
+                },
+                {
                     "type": "Runenveredelter Dekorierter Helm"
+                },
+                {
+                    "type": "Kavaliershelm"
+                },
+                {
+                    "type": "Runengeschmiedeter Kavaliershelm"
                 },
                 {
                     "type": "Großes Antlitz"
@@ -3654,6 +4020,18 @@
                     "type": "Runenveredelte Geisterknochen-Krone"
                 },
                 {
+                    "type": "Üppige Krone"
+                },
+                {
+                    "type": "Runengeschmiedete Üppige Krone"
+                },
+                {
+                    "type": "Archon-Krone"
+                },
+                {
+                    "type": "Runengeschmiedete Archon-Krone"
+                },
+                {
                     "type": "Dunkelheit-Krone"
                 },
                 {
@@ -3679,6 +4057,9 @@
                 },
                 {
                     "type": "Runenveredelter Geschmückter Faustschild"
+                },
+                {
+                    "type": "Ägis-Faustschild"
                 },
                 {
                     "type": "Runengeschmiedeter Leder-Faustschild"
@@ -3811,6 +4192,15 @@
                 },
                 {
                     "type": "Runengeschmiedeter Ahnen-Turmschild"
+                },
+                {
+                    "type": "Phalanx-Turmschild"
+                },
+                {
+                    "type": "Runengeschmiedeter Phalanx-Turmschild"
+                },
+                {
+                    "type": "Kühner Turmschild"
                 },
                 {
                     "type": "Schwarzstahl-Turmschild"
@@ -3948,6 +4338,9 @@
                     "type": "Runengeschmiedete Goldene Tartsche"
                 },
                 {
+                    "type": "Große Tartsche"
+                },
+                {
                     "type": "Eisenholz-Tartsche"
                 },
                 {
@@ -4044,6 +4437,9 @@
                     "type": "Runengeschmiedete Geschnitzte Tartsche"
                 },
                 {
+                    "type": "Mosaik-Tartsche"
+                },
+                {
                     "type": "Ehrwürdiger Verteidiger"
                 },
                 {
@@ -4051,6 +4447,12 @@
                 },
                 {
                     "type": "Geschmückter Wappenschild"
+                },
+                {
+                    "type": "Himmlischer Wappenschild"
+                },
+                {
+                    "type": "Vergötterter Wappenschild"
                 },
                 {
                     "type": "Bemalter Wappenschild"
@@ -4086,7 +4488,7 @@
                     "type": "Emblem-Wappenschild"
                 },
                 {
-                    "type": "Entdecker Wappenschild"
+                    "type": "Entdecker-Wappenschild"
                 },
                 {
                     "type": "Runengeschmiedeter Emblem-Wappenschild"
@@ -4167,6 +4569,9 @@
                     "type": "Runengeschmiedeter Seher-Wappenschild"
                 },
                 {
+                    "type": "Stoiker-Wappenschild"
+                },
+                {
                     "type": "Gletscherfestung"
                 },
                 {
@@ -4217,6 +4622,22 @@
                     "type": "Runenveredelte Große Beinschienen",
                     "text": "Ab Aeterno Runenveredelte Große Beinschienen",
                     "name": "Ab Aeterno",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Goliath-Großhelm",
+                    "text": "Abyssus Goliath-Großhelm",
+                    "name": "Abyssus",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Vergötterter Wappenschild",
+                    "text": "Aegis Aurora Vergötterter Wappenschild",
+                    "name": "Aegis Aurora",
                     "flags": {
                         "unique": true
                     }
@@ -4441,6 +4862,22 @@
                     "type": "Runenveredelte Schichten-Panzerhandschuhe",
                     "text": "Goldgreifer Runenveredelte Schichten-Panzerhandschuhe",
                     "name": "Goldgreifer",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Gefädelte Schuhe",
+                    "text": "Käferstich Gefädelte Schuhe",
+                    "name": "Käferstich",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runenveredelte Gefädelte Schuhe",
+                    "text": "Käferstich Runenveredelte Gefädelte Schuhe",
+                    "name": "Käferstich",
                     "flags": {
                         "unique": true
                     }
@@ -4736,6 +5173,14 @@
                     }
                 },
                 {
+                    "type": "Titanen-Stulpenhandschuhe",
+                    "text": "Caged Mammoth Titanen-Stulpenhandschuhe",
+                    "name": "Caged Mammoth",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Verzierter Faustschild",
                     "text": "Calgyras Arkus Verzierter Faustschild",
                     "name": "Calgyras Arkus",
@@ -5024,6 +5469,14 @@
                     }
                 },
                 {
+                    "type": "Gladiatorrüstung",
+                    "text": "Daressos Ungehorsam Gladiatorrüstung",
+                    "name": "Daressos Ungehorsam",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Verstärkte Eisenschuhe",
                     "text": "Dunkelschimmervektoren Verstärkte Eisenschuhe",
                     "name": "Dunkelschimmervektoren",
@@ -5248,6 +5701,14 @@
                     }
                 },
                 {
+                    "type": "Gewundene Wickel",
+                    "text": "Segen des Träumers Gewundene Wickel",
+                    "name": "Segen des Träumers",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Durchdringender Köcher",
                     "text": "Genickbohrer Durchdringender Köcher",
                     "name": "Genickbohrer",
@@ -5267,6 +5728,14 @@
                     "type": "Runenveredelter Leder-Faustschild",
                     "text": "Dunkelhalt Runenveredelter Leder-Faustschild",
                     "name": "Dunkelhalt",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Robuste Eisenschuhe",
+                    "text": "Dämmerschritt Robuste Eisenschuhe",
+                    "name": "Dämmerschritt",
                     "flags": {
                         "unique": true
                     }
@@ -5459,6 +5928,14 @@
                     "type": "Runenveredelte Halbmondtartsche",
                     "text": "Gefiederte Festung Runenveredelte Halbmondtartsche",
                     "name": "Gefiederte Festung",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Schattenmaske",
+                    "text": "Fidelio Schattenmaske",
+                    "name": "Fidelio",
                     "flags": {
                         "unique": true
                     }
@@ -5865,6 +6342,22 @@
                     }
                 },
                 {
+                    "type": "Ritterrüstung",
+                    "text": "Eisenumklammerung Ritterrüstung",
+                    "name": "Eisenumklammerung",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runenveredelte Ritterrüstung",
+                    "text": "Eisenumklammerung Runenveredelte Ritterrüstung",
+                    "name": "Eisenumklammerung",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Vagabunden-Rüstung",
                     "text": "Eisenumklammerung Vagabunden-Rüstung (Legacy)",
                     "name": "Eisenumklammerung",
@@ -5947,6 +6440,14 @@
                     }
                 },
                 {
+                    "type": "Monumentbeinschienen",
+                    "text": "Kaoms Wurzeln Monumentbeinschienen",
+                    "name": "Kaoms Wurzeln",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Geisterknochen-Krone",
                     "text": "Hüter des Arkus Geisterknochen-Krone",
                     "name": "Hüter des Arkus",
@@ -5958,6 +6459,14 @@
                     "type": "Runenveredelte Geisterknochen-Krone",
                     "text": "Hüter des Arkus Runenveredelte Geisterknochen-Krone",
                     "name": "Hüter des Arkus",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Schnallenwickel",
+                    "text": "Mordlust Schnallenwickel",
+                    "name": "Mordlust",
                     "flags": {
                         "unique": true
                     }
@@ -6309,6 +6818,14 @@
                     }
                 },
                 {
+                    "type": "Ausgefranste Schuhe",
+                    "text": "Nachtläufer Ausgefranste Schuhe",
+                    "name": "Nachtläufer",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Hölzerner Faustschild",
                     "text": "Nokturne Hölzerner Faustschild",
                     "name": "Nokturne",
@@ -6455,6 +6972,14 @@
                 {
                     "type": "Runenveredelte Entdecker-Rüstung",
                     "text": "Pragmatismus Runenveredelte Entdecker-Rüstung",
+                    "name": "Pragmatismus",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Maji-Plattenpanzer",
+                    "text": "Pragmatismus Maji-Plattenpanzer",
                     "name": "Pragmatismus",
                     "flags": {
                         "unique": true
@@ -6734,6 +7259,14 @@
                     }
                 },
                 {
+                    "type": "Federleichte Stiefel",
+                    "text": "Sieben-Meilen-Schritt Federleichte Stiefel",
+                    "name": "Sieben-Meilen-Schritt",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Alte Stulpen",
                     "text": "Fesseln des Elends Alte Stulpen",
                     "name": "Fesseln des Elends",
@@ -6878,6 +7411,14 @@
                     }
                 },
                 {
+                    "type": "Asketische Gewandung",
+                    "text": "Trauerschleier Asketische Gewandung",
+                    "name": "Trauerschleier",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Opfermantel",
                     "text": "Seelenmantel Opfermantel",
                     "name": "Seelenmantel",
@@ -6889,6 +7430,22 @@
                     "type": "Runenveredelter Opfermantel",
                     "text": "Seelenmantel Runenveredelter Opfermantel",
                     "name": "Seelenmantel",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Durchdringender Köcher",
+                    "text": "Wirbelsäulenhagel Durchdringender Köcher",
+                    "name": "Wirbelsäulenhagel",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Laminierter Faustschild",
+                    "text": "Standhafte Ode Laminierter Faustschild",
+                    "name": "Standhafte Ode",
                     "flags": {
                         "unique": true
                     }
@@ -7086,6 +7643,14 @@
                     }
                 },
                 {
+                    "type": "Zerstörer-Stulpenhandschuhe",
+                    "text": "Himmlischer Griff Zerstörer-Stulpenhandschuhe",
+                    "name": "Himmlischer Griff",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Heroische Rüstung",
                     "text": "Das nahende Unheil Heroische Rüstung",
                     "name": "Das nahende Unheil",
@@ -7182,6 +7747,14 @@
                     }
                 },
                 {
+                    "type": "Üppige Krone",
+                    "text": "Der geheiligte Monarch Üppige Krone",
+                    "name": "Der geheiligte Monarch",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Behauene Maske",
                     "text": "Die ausgehöhlte Maske Behauene Maske",
                     "name": "Die ausgehöhlte Maske",
@@ -7193,6 +7766,14 @@
                     "type": "Runenveredelte Behauene Maske",
                     "text": "Die ausgehöhlte Maske Runenveredelte Behauene Maske",
                     "name": "Die ausgehöhlte Maske",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Geschlossener Helm",
+                    "text": "Die ehrwürdigen Toten Geschlossener Helm",
+                    "name": "Die ehrwürdigen Toten",
                     "flags": {
                         "unique": true
                     }
@@ -7241,6 +7822,14 @@
                     "type": "Sakraler Köcher",
                     "text": "Der tödliche Zug Sakraler Köcher",
                     "name": "Der tödliche Zug",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Stammesführerkürass",
+                    "text": "Der Leviathan Stammesführerkürass",
+                    "name": "Der Leviathan",
                     "flags": {
                         "unique": true
                     }
@@ -7359,6 +7948,14 @@
                     }
                 },
                 {
+                    "type": "Flugköcher",
+                    "text": "Der thaumische Sog Flugköcher",
+                    "name": "Der thaumische Sog",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Vollmaske",
                     "text": "Die drei Drachen Vollmaske",
                     "name": "Die drei Drachen",
@@ -7431,6 +8028,14 @@
                     }
                 },
                 {
+                    "type": "Lederweste",
+                    "text": "Die Wanderin Lederweste",
+                    "name": "Die Wanderin",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Gewobener Fokus",
                     "text": "Gefädeltes Licht Gewobener Fokus",
                     "name": "Gefädeltes Licht",
@@ -7498,6 +8103,14 @@
                     "type": "Runenveredelter Maraketh-Kürass",
                     "text": "Titanenfäulnis-Kataphrakt Runenveredelter Maraketh-Kürass",
                     "name": "Titanenfäulnis-Kataphrakt",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Riffstahl-Beinschienen",
+                    "text": "Eichenschritt Riffstahl-Beinschienen",
+                    "name": "Eichenschritt",
                     "flags": {
                         "unique": true
                     }
@@ -7816,6 +8429,14 @@
                     }
                 },
                 {
+                    "type": "Kalkulatorrock",
+                    "text": "Zerphis Umhang Kalkulatorrock",
+                    "name": "Zerphis Umhang",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Händlerrock",
                     "text": "Zerphis Umhang Händlerrock (Legacy)",
                     "name": "Zerphis Umhang",
@@ -7874,6 +8495,48 @@
                 },
                 {
                     "type": "Angenagter Kieferknochen"
+                },
+                {
+                    "type": "Abgewetztes Leder"
+                },
+                {
+                    "type": "Blutiges Leder"
+                },
+                {
+                    "type": "Blutleder"
+                },
+                {
+                    "type": "Blutviole von Eldra"
+                },
+                {
+                    "type": "Roher Blutstein"
+                },
+                {
+                    "type": "Aurisches Gold"
+                },
+                {
+                    "type": "Zinnobergold"
+                },
+                {
+                    "type": "Blutsilber"
+                },
+                {
+                    "type": "Blutviole von Komaki"
+                },
+                {
+                    "type": "Blutviole von Rithva"
+                },
+                {
+                    "type": "Blutüberzogenes Eisen"
+                },
+                {
+                    "type": "Reines Eisen"
+                },
+                {
+                    "type": "Bluteisen"
+                },
+                {
+                    "type": "Blutkupfer"
                 },
                 {
                     "type": "Handwerkersphäre"
@@ -9061,6 +9724,15 @@
                     "type": "Rune der Konfrontation"
                 },
                 {
+                    "type": "Uralte Rune der Extraktion"
+                },
+                {
+                    "type": "Uralte Rune der Klingen"
+                },
+                {
+                    "type": "Uralte Rune der Mechanismen"
+                },
+                {
                     "type": "Uralte Rune des Titanen"
                 },
                 {
@@ -9169,6 +9841,9 @@
                     "type": "Vermächtnis: Fuchsschatten"
                 },
                 {
+                    "type": "Vermächtnis: Pfortenbrecher"
+                },
+                {
                     "type": "Vermächtnis: Vergrauung"
                 },
                 {
@@ -9221,6 +9896,9 @@
                 },
                 {
                     "type": "Vermächtnis: Serles Durchhaltevermögen"
+                },
+                {
+                    "type": "Vermächtnis: Stechender Frost"
                 },
                 {
                     "type": "Vermächtnis: Boshafte Knospe"
@@ -9943,6 +10621,9 @@
                     "type": "Schrei der Ahnen"
                 },
                 {
+                    "type": "Arkanes Parieren"
+                },
+                {
                     "type": "Erzmagier"
                 },
                 {
@@ -9989,6 +10670,9 @@
                 },
                 {
                     "type": "Die Schwachen ausmerzen"
+                },
+                {
+                    "type": "Wirbelsturm"
                 },
                 {
                     "type": "Dunkles Abbild"
@@ -10144,6 +10828,9 @@
                     "type": "Geschmolzene Explosion"
                 },
                 {
+                    "type": "Glühender Amboss"
+                },
+                {
                     "type": "Mörserkanone"
                 },
                 {
@@ -10196,6 +10883,12 @@
                 },
                 {
                     "type": "Geplünderte Panzerung"
+                },
+                {
+                    "type": "Schrottsammler"
+                },
+                {
+                    "type": "Schattenangriff"
                 },
                 {
                     "type": "Splitterverschlinger"
@@ -10414,10 +11107,28 @@
                     "type": "Bitterer Tod"
                 },
                 {
+                    "type": "Klingenleitung"
+                },
+                {
+                    "type": "Klinge der Nacht"
+                },
+                {
+                    "type": "Klingenstich"
+                },
+                {
+                    "type": "Klingenwirbel"
+                },
+                {
                     "type": "Blasphemie"
                 },
                 {
                     "type": "Blutjagd"
+                },
+                {
+                    "type": "Blutige Klinge"
+                },
+                {
+                    "type": "Blutrausch"
                 },
                 {
                     "type": "Knochenopfer"
@@ -10450,10 +11161,22 @@
                     "type": "Zaubern bei Schock"
                 },
                 {
+                    "type": "Geladener Schlag"
+                },
+                {
                     "type": "Aufgeladener Stab"
                 },
                 {
+                    "type": "Sprengfalle"
+                },
+                {
+                    "type": "Kobraschlag"
+                },
+                {
                     "type": "Komet"
+                },
+                {
+                    "type": "Erschütternde Falle"
                 },
                 {
                     "type": "Leitfähige Runen"
@@ -10465,7 +11188,13 @@
                     "type": "Verseuchung"
                 },
                 {
+                    "type": "Notfallplan"
+                },
+                {
                     "type": "Verzweiflung"
+                },
+                {
+                    "type": "Detonieren"
                 },
                 {
                     "type": "Leichenexplosion"
@@ -10477,16 +11206,34 @@
                     "type": "Rückzug"
                 },
                 {
+                    "type": "Duplizität"
+                },
+                {
                     "type": "Erdbeben"
                 },
                 {
+                    "type": "Erdklingen"
+                },
+                {
                     "type": "Erdspalter"
+                },
+                {
+                    "type": "Widerhallende Schläge"
+                },
+                {
+                    "type": "Eklipse"
+                },
+                {
+                    "type": "Elektrisierungsfalle"
                 },
                 {
                     "type": "Glühende Salve"
                 },
                 {
                     "type": "Schwächen"
+                },
+                {
+                    "type": "Eingreifen"
                 },
                 {
                     "type": "Deckungsfeuer"
@@ -10499,6 +11246,12 @@
                 },
                 {
                     "type": "Ewiger Rausch"
+                },
+                {
+                    "type": "Ätherische Klingen"
+                },
+                {
+                    "type": "Ausweiden"
                 },
                 {
                     "type": "Explosive Umwandlung"
@@ -10516,6 +11269,9 @@
                     "type": "Feuerregen"
                 },
                 {
+                    "type": "Feuerfalle"
+                },
+                {
                     "type": "Flammenexplosion"
                 },
                 {
@@ -10529,6 +11285,9 @@
                 },
                 {
                     "type": "Fragmente der Vergangenheit"
+                },
+                {
+                    "type": "Eisfalle"
                 },
                 {
                     "type": "Frostkugel"
@@ -10555,7 +11314,16 @@
                     "type": "Eislanze"
                 },
                 {
+                    "type": "Kampfkunst des Gladiators"
+                },
+                {
+                    "type": "Düstere Übereinkunft"
+                },
+                {
                     "type": "Düstere Säulen"
+                },
+                {
+                    "type": "Verbluten"
                 },
                 {
                     "type": "Herold der Asche"
@@ -10588,6 +11356,12 @@
                     "type": "Höllischer Schrei"
                 },
                 {
+                    "type": "Einschüchtern"
+                },
+                {
+                    "type": "Geriffelte Klinge"
+                },
+                {
                     "type": "Tödliche Hand"
                 },
                 {
@@ -10615,13 +11389,28 @@
                     "type": "Manasturm"
                 },
                 {
+                    "type": "Albtraum"
+                },
+                {
+                    "type": "Leerenfalle"
+                },
+                {
                     "type": "Gewittersphäre"
                 },
                 {
                     "type": "Schmerzopfer"
                 },
                 {
+                    "type": "Perforieren"
+                },
+                {
+                    "type": "Giftsalve"
+                },
+                {
                     "type": "Pestbringer"
+                },
+                {
+                    "type": "Giftfalle"
                 },
                 {
                     "type": "Angetrieben von Verisium"
@@ -10631,6 +11420,9 @@
                 },
                 {
                     "type": "Klingenregen"
+                },
+                {
+                    "type": "Regen aus Stahl"
                 },
                 {
                     "type": "Zombie erwecken"
@@ -10643,6 +11435,9 @@
                 },
                 {
                     "type": "Relikte der Kalguur"
+                },
+                {
+                    "type": "Reißender Spurt"
                 },
                 {
                     "type": "Abstoßung"
@@ -10663,10 +11458,22 @@
                     "type": "Runen-Barriere"
                 },
                 {
+                    "type": "Sandexplosion"
+                },
+                {
+                    "type": "Sandabrieb"
+                },
+                {
                     "type": "Wilde Wut"
                 },
                 {
+                    "type": "Schmelzendes Metall"
+                },
+                {
                     "type": "Seismischer Schrei"
+                },
+                {
+                    "type": "Schattenextraktion"
                 },
                 {
                     "type": "Zerschmetternde Hand"
@@ -10675,7 +11482,13 @@
                     "type": "Schildansturm"
                 },
                 {
+                    "type": "Schock und Furcht"
+                },
+                {
                     "type": "Schockwellen-Totem"
+                },
+                {
+                    "type": "Schleier"
                 },
                 {
                     "type": "Skelett-Brandstifter"
@@ -10699,10 +11512,19 @@
                     "type": "Skelett-Sturmmagier"
                 },
                 {
+                    "type": "Zerfleischen"
+                },
+                {
                     "type": "Himmelssturz"
                 },
                 {
+                    "type": "Schneidende Winde"
+                },
+                {
                     "type": "Mal des Scharfschützen"
+                },
+                {
+                    "type": "Seelenentzug"
                 },
                 {
                     "type": "Funken"
@@ -10715,6 +11537,9 @@
                 },
                 {
                     "type": "Spiralsalve"
+                },
+                {
+                    "type": "Geister von Solerai"
                 },
                 {
                     "type": "Wuchtige Hand"
@@ -10810,6 +11635,12 @@
                     "type": "Verisium-Manifestationen"
                 },
                 {
+                    "type": "Vipernbiss"
+                },
+                {
+                    "type": "Vipernschlag"
+                },
+                {
                     "type": "Vulkanische Spalte"
                 },
                 {
@@ -10834,10 +11665,19 @@
                     "type": "Kältewelle"
                 },
                 {
+                    "type": "Weberfalle"
+                },
+                {
                     "type": "Wirbelnder Angriff"
                 },
                 {
+                    "type": "Wirbelnde Klingen"
+                },
+                {
                     "type": "Wirbelnder Schlag"
+                },
+                {
+                    "type": "Flüstern der Verdammten"
                 },
                 {
                     "type": "Windstoß"
@@ -10849,6 +11689,9 @@
                     "type": "Sprung"
                 },
                 {
+                    "type": "Weltenschnitzer"
+                },
+                {
                     "type": "Projektilbeschleunigung"
                 },
                 {
@@ -10856,6 +11699,12 @@
                 },
                 {
                     "type": "Schemenform"
+                },
+                {
+                    "type": "Üppige Überreste I"
+                },
+                {
+                    "type": "Üppige Überreste II"
                 },
                 {
                     "type": "Nachbeben I"
@@ -10873,6 +11722,12 @@
                     "type": "Schwachstellen finden"
                 },
                 {
+                    "type": "Amplifikation"
+                },
+                {
+                    "type": "Ahnenvorteil"
+                },
+                {
                     "type": "Arkane Woge"
                 },
                 {
@@ -10886,6 +11741,9 @@
                 },
                 {
                     "type": "Ataluis Aderlass"
+                },
+                {
+                    "type": "Täuschende Schatten"
                 },
                 {
                     "type": "Enthaupten I"
@@ -10903,6 +11761,9 @@
                     "type": "Beißender Frost II"
                 },
                 {
+                    "type": "Klingeneruption"
+                },
+                {
                     "type": "Flammende kritische Treffer"
                 },
                 {
@@ -10915,6 +11776,12 @@
                     "type": "Blutlust"
                 },
                 {
+                    "type": "Blutdurst"
+                },
+                {
+                    "type": "Bluträuber"
+                },
+                {
                     "type": "Zurückstoßen"
                 },
                 {
@@ -10922,6 +11789,9 @@
                 },
                 {
                     "type": "Kopfgeld II"
+                },
+                {
+                    "type": "Zerstörerisches Festsetzen"
                 },
                 {
                     "type": "Haltung brechen"
@@ -10954,6 +11824,9 @@
                     "type": "Pestausbruch"
                 },
                 {
+                    "type": "Kalkulierte Fallen"
+                },
+                {
                     "type": "Kannibalismus I"
                 },
                 {
@@ -10964,6 +11837,9 @@
                 },
                 {
                     "type": "Verkettung I"
+                },
+                {
+                    "type": "Kettenreaktion"
                 },
                 {
                     "type": "Verkettung III"
@@ -10987,10 +11863,16 @@
                     "type": "Klarheit II"
                 },
                 {
+                    "type": "Spaltende Haltung"
+                },
+                {
                     "type": "Gefecht I"
                 },
                 {
                     "type": "Gefecht II"
+                },
+                {
+                    "type": "Wolke aus Vipern"
                 },
                 {
                     "type": "Kälte-Anfälligkeit"
@@ -11009,6 +11891,9 @@
                 },
                 {
                     "type": "Kombo-Finisher II"
+                },
+                {
+                    "type": "Verbrennung"
                 },
                 {
                     "type": "Eskalierendes Gift"
@@ -11062,6 +11947,9 @@
                     "type": "Crescendo II"
                 },
                 {
+                    "type": "Dunkle Folter"
+                },
+                {
                     "type": "Jagender Strom"
                 },
                 {
@@ -11072,6 +11960,9 @@
                 },
                 {
                     "type": "Tödliches Gift II"
+                },
+                {
+                    "type": "Verfall"
                 },
                 {
                     "type": "Schwere Projektile I"
@@ -11089,6 +11980,9 @@
                     "type": "Tieffrieren"
                 },
                 {
+                    "type": "Defensivhaltung"
+                },
+                {
                     "type": "Rüstungszerstörer I"
                 },
                 {
@@ -11104,7 +11998,13 @@
                     "type": "Benommenheit"
                 },
                 {
+                    "type": "Zerstückeln I"
+                },
+                {
                     "type": "Beeinträchtigungen entziehen"
+                },
+                {
+                    "type": "Haltbarkeit II"
                 },
                 {
                     "type": "Widerhallender Schrei"
@@ -11155,6 +12055,9 @@
                     "type": "Eonyrs Donner"
                 },
                 {
+                    "type": "Erodierende Sande"
+                },
+                {
                     "type": "Essenzernte"
                 },
                 {
@@ -11168,6 +12071,9 @@
                 },
                 {
                     "type": "Ewiges Mal"
+                },
+                {
+                    "type": "Exzision"
                 },
                 {
                     "type": "Hinrichten I"
@@ -11189,6 +12095,9 @@
                 },
                 {
                     "type": "Bösartiges Wachstum"
+                },
+                {
+                    "type": "Explosiver Rückzug"
                 },
                 {
                     "type": "Anfälliger Schrei"
@@ -11239,6 +12148,9 @@
                     "type": "Faust des Krieges II"
                 },
                 {
+                    "type": "Wutfontäne"
+                },
+                {
                     "type": "Blutfontäne"
                 },
                 {
@@ -11263,10 +12175,22 @@
                     "type": "Frostnexus"
                 },
                 {
+                    "type": "Galvanisierende Klingen I"
+                },
+                {
+                    "type": "Galvanisierende Klingen II"
+                },
+                {
                     "type": "Einfrieren"
                 },
                 {
+                    "type": "Ruhmreiches Gemetzel"
+                },
+                {
                     "type": "Fressen"
+                },
+                {
+                    "type": "Ausstechen"
                 },
                 {
                     "type": "Heilende Runen"
@@ -11311,13 +12235,25 @@
                     "type": "Aufprallschockwelle"
                 },
                 {
+                    "type": "Aufspießende Klinge I"
+                },
+                {
+                    "type": "Aufspießende Klinge II"
+                },
+                {
                     "type": "Drohendes Unheil"
+                },
+                {
+                    "type": "Nahendes Unheil"
                 },
                 {
                     "type": "Erbarmungslose kritische Treffer"
                 },
                 {
                     "type": "Unausweichliche kritische Treffer"
+                },
+                {
+                    "type": "Höllische Ermächtigung"
                 },
                 {
                     "type": "Legion des Höllenfeuers I"
@@ -11333,6 +12269,9 @@
                 },
                 {
                     "type": "Abklingzeit II"
+                },
+                {
+                    "type": "Innerer Rausch"
                 },
                 {
                     "type": "Effizienz I"
@@ -11398,6 +12337,9 @@
                     "type": "Fernschuss II"
                 },
                 {
+                    "type": "Mondfeuer"
+                },
+                {
                     "type": "Vergrößerter Bereich I"
                 },
                 {
@@ -11449,6 +12391,9 @@
                     "type": "Momentum"
                 },
                 {
+                    "type": "Mehrzweckfalle"
+                },
+                {
                     "type": "Mörderische Absichten"
                 },
                 {
@@ -11470,16 +12415,25 @@
                     "type": "Auftaktaktion"
                 },
                 {
+                    "type": "Wunde aufreißen"
+                },
+                {
                     "type": "Fülle I"
                 },
                 {
                     "type": "Fülle II"
                 },
                 {
+                    "type": "Überkanalisierung"
+                },
+                {
                     "type": "Übermäßige Verstärkung"
                 },
                 {
                     "type": "Betäuben I"
+                },
+                {
+                    "type": "Überwältigende Wut"
                 },
                 {
                     "type": "Erbarmungsloses Betäuben"
@@ -11512,6 +12466,9 @@
                     "type": "Festsetzen"
                 },
                 {
+                    "type": "Festgesetzt"
+                },
+                {
                     "type": "Kritisch festsetzen"
                 },
                 {
@@ -11519,6 +12476,9 @@
                 },
                 {
                     "type": "Festsetzen II"
+                },
+                {
+                    "type": "Vorbereitete Zündschnur"
                 },
                 {
                     "type": "Praktische Magie"
@@ -11548,6 +12508,15 @@
                     "type": "Ladungsfülle II"
                 },
                 {
+                    "type": "Strippenzieher I"
+                },
+                {
+                    "type": "Strippenzieher II"
+                },
+                {
+                    "type": "Abkühlen"
+                },
+                {
                     "type": "Rausch I"
                 },
                 {
@@ -11558,6 +12527,12 @@
                 },
                 {
                     "type": "Reißender Apex"
+                },
+                {
+                    "type": "Gnadenfrist"
+                },
+                {
+                    "type": "Widerstandsfähige Schatten I"
                 },
                 {
                     "type": "Zunehmender Sturm"
@@ -11575,6 +12550,9 @@
                     "type": "Unbarmherzigkeit"
                 },
                 {
+                    "type": "Sandsturm"
+                },
+                {
                     "type": "Mehrfachschuss I"
                 },
                 {
@@ -11585,6 +12563,9 @@
                 },
                 {
                     "type": "Sengende Flamme I"
+                },
+                {
+                    "type": "Sengende Flamme III"
                 },
                 {
                     "type": "Sengende Flamme II"
@@ -11599,13 +12580,22 @@
                     "type": "Zweite Luft II"
                 },
                 {
+                    "type": "Geschärfte Klingen"
+                },
+                {
+                    "type": "Zerschmetterndes Parieren"
+                },
+                {
                     "type": "Schockrückführung"
                 },
                 {
-                    "type": "Tektonische Hiebe"
+                    "type": "Leichte Beute"
                 },
                 {
-                    "type": "Seelenentzug"
+                    "type": "Arachnobots"
+                },
+                {
+                    "type": "Tektonische Hiebe"
                 },
                 {
                     "type": "Manaraub"
@@ -11624,6 +12614,9 @@
                 },
                 {
                     "type": "Sturmfeuer"
+                },
+                {
+                    "type": "Betäubunggestählt"
                 },
                 {
                     "type": "Superkritisch"
@@ -11662,6 +12655,9 @@
                     "type": "Uruks Verhüttung"
                 },
                 {
+                    "type": "Vampirismus"
+                },
+                {
                     "type": "Vilentas Antrieb"
                 },
                 {
@@ -11671,7 +12667,13 @@
                     "type": "Vitalität II"
                 },
                 {
+                    "type": "Explosive Schatten"
+                },
+                {
                     "type": "Wildfeuer"
+                },
+                {
+                    "type": "Windklingen"
                 },
                 {
                     "type": "Zeitfenster I"
@@ -11771,6 +12773,9 @@
                 },
                 {
                     "type": "Rüstungsexplosion"
+                },
+                {
+                    "type": "Rüstungsimplosion"
                 },
                 {
                     "type": "Armlänge"
@@ -11888,6 +12893,9 @@
                 },
                 {
                     "type": "Bedauern"
+                },
+                {
+                    "type": "Verbergen"
                 },
                 {
                     "type": "Zusammenbrauen I"
@@ -12106,6 +13114,9 @@
                     "type": "Großholz II"
                 },
                 {
+                    "type": "Erdungsstab"
+                },
+                {
                     "type": "Guatelitzis Ablation"
                 },
                 {
@@ -12155,6 +13166,9 @@
                 },
                 {
                     "type": "Einschnitt"
+                },
+                {
+                    "type": "Infusionshemmer"
                 },
                 {
                     "type": "Ladungshemmer"
@@ -12427,6 +13441,9 @@
                     "type": "Zauberkaskade"
                 },
                 {
+                    "type": "Zersplitterndes Eis"
+                },
+                {
                     "type": "Splittertotem I"
                 },
                 {
@@ -12607,6 +13624,9 @@
                     "type": "Warmblüter"
                 },
                 {
+                    "type": "Verschwenderischer Fluch"
+                },
+                {
                     "type": "Wilde Splitter I"
                 },
                 {
@@ -12742,6 +13762,14 @@
                     "type": "Diamant",
                     "text": "Megalomaniac Diamant",
                     "name": "Megalomaniac",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Diamant",
+                    "text": "Forderung der Blassen Herrscherin Diamant",
+                    "name": "Forderung der Blassen Herrscherin",
                     "flags": {
                         "unique": true
                     }
@@ -13044,10 +14072,16 @@
                     "type": "Phantom-Kris"
                 },
                 {
+                    "type": "Geister-Kris"
+                },
+                {
                     "type": "Parierdolch"
                 },
                 {
                     "type": "Geladener Langdolch"
+                },
+                {
+                    "type": "Sturmdolch"
                 },
                 {
                     "type": "Cinquedea"
@@ -13056,7 +14090,13 @@
                     "type": "Küchenmesser"
                 },
                 {
+                    "type": "Verfluchte Klinge"
+                },
+                {
                     "type": "Einfacher Dolch"
+                },
+                {
+                    "type": "Geschliffener Dolch"
                 },
                 {
                     "type": "Kürschnermesser"
@@ -13065,16 +14105,31 @@
                     "type": "Monddolch"
                 },
                 {
+                    "type": "Halbmonddolch"
+                },
+                {
                     "type": "Graviertes Messer"
+                },
+                {
+                    "type": "Verziertes Messer"
                 },
                 {
                     "type": "Obsidiandolch"
                 },
                 {
+                    "type": "Mitternachtslangdolch"
+                },
+                {
                     "type": "Aderlass-Dolch"
                 },
                 {
+                    "type": "Ritualdolch"
+                },
+                {
                     "type": "Kettenbrecher"
+                },
+                {
+                    "type": "Plattendurchbohrer"
                 },
                 {
                     "type": "Splitterflegel"
@@ -13162,6 +14217,9 @@
                 },
                 {
                     "type": "Akoya-Keule"
+                },
+                {
+                    "type": "Leuchtende Keule"
                 },
                 {
                     "type": "Execratus-Hammer"
@@ -13275,6 +14333,9 @@
                     "type": "Scharfkantiger Speer"
                 },
                 {
+                    "type": "Tempelspeer"
+                },
+                {
                     "type": "Helix-Speer"
                 },
                 {
@@ -13374,13 +14435,28 @@
                     "type": "Runenbesetztes Kurzschwert"
                 },
                 {
+                    "type": "Kalguur-Kurzschwert"
+                },
+                {
                     "type": "Kopis"
                 },
                 {
                     "type": "Kommandantenschwert"
                 },
                 {
+                    "type": "Kaiserliches Schwert"
+                },
+                {
                     "type": "Falchion"
+                },
+                {
+                    "type": "Gotisches Schwert"
+                },
+                {
+                    "type": "Vampirschwert"
+                },
+                {
+                    "type": "Dunkle Klinge"
                 },
                 {
                     "type": "Breitschwert"
@@ -13389,10 +14465,19 @@
                     "type": "Heiliges Schwert"
                 },
                 {
+                    "type": "Todesschwert"
+                },
+                {
                     "type": "Krummsäbel"
                 },
                 {
+                    "type": "Säbel"
+                },
+                {
                     "type": "Verkohltes Kurzschwert"
+                },
+                {
+                    "type": "Geschmolzenes Kurzschwert"
                 },
                 {
                     "type": "Sichelschwert"
@@ -13401,16 +14486,25 @@
                     "type": "Schlachtklinge"
                 },
                 {
+                    "type": "Machete"
+                },
+                {
                     "type": "Geschätzte Klinge"
                 },
                 {
                     "type": "Entermesser"
                 },
                 {
+                    "type": "Messer"
+                },
+                {
                     "type": "Rasselndes Zepter"
                 },
                 {
                     "type": "Zornzepter"
+                },
+                {
+                    "type": "Chronales Zepter"
                 },
                 {
                     "type": "Stoisches Zepter"
@@ -13420,6 +14514,9 @@
                 },
                 {
                     "type": "Schreinzepter"
+                },
+                {
+                    "type": "Umklammerndes Zepter"
                 },
                 {
                     "type": "Verkümmerter Zauberstab"
@@ -13446,6 +14543,12 @@
                     "type": "Ätzender Zauberstab"
                 },
                 {
+                    "type": "Frostzauberstab"
+                },
+                {
+                    "type": "Sengender Zauberstab"
+                },
+                {
                     "type": "Gewundener Zauberstab"
                 },
                 {
@@ -13459,6 +14562,18 @@
                 },
                 {
                     "type": "Stammesbogen"
+                },
+                {
+                    "type": "Stammesführerbogen"
+                },
+                {
+                    "type": "Doppelwurfarm-Bogen"
+                },
+                {
+                    "type": "Großbogen"
+                },
+                {
+                    "type": "Kriegsbogen"
                 },
                 {
                     "type": "Schwerer Bogen"
@@ -13560,6 +14675,18 @@
                     "type": "Elegante Armbrust"
                 },
                 {
+                    "type": "Schwerfällige Armbrust"
+                },
+                {
+                    "type": "Kunstvolle Armbrust"
+                },
+                {
+                    "type": "Esoterische Armbrust"
+                },
+                {
+                    "type": "Extravagante Armbrust"
+                },
+                {
                     "type": "Trarthanische Kanone"
                 },
                 {
@@ -13599,6 +14726,9 @@
                     "type": "Legierte Armbrust"
                 },
                 {
+                    "type": "Ausgeklügelte Armbrust"
+                },
+                {
                     "type": "Bombardier-Armbrust"
                 },
                 {
@@ -13618,6 +14748,9 @@
                 },
                 {
                     "type": "Schwarzfeuer-Armbrust"
+                },
+                {
+                    "type": "Höllische Armbrust"
                 },
                 {
                     "type": "Runengeschmiedete Einfache Armbrust"
@@ -13642,6 +14775,15 @@
                 },
                 {
                     "type": "Träumender Kampfstab"
+                },
+                {
+                    "type": "Animakampfstab"
+                },
+                {
+                    "type": "Frommer Kampfstab"
+                },
+                {
+                    "type": "Anmutiger Kampfstab"
                 },
                 {
                     "type": "Äonenkampfstab"
@@ -13755,10 +14897,16 @@
                     "type": "Voltaischer Stab"
                 },
                 {
+                    "type": "Druidischer Stab"
+                },
+                {
                     "type": "Pyrophyt-Stab"
                 },
                 {
                     "type": "Klangstab"
+                },
+                {
+                    "type": "Entzweireißender Stab"
                 },
                 {
                     "type": "Sensenstab"
@@ -13773,6 +14921,9 @@
                     "type": "Gefiederter Stab"
                 },
                 {
+                    "type": "Rotholz-Ruder"
+                },
+                {
                     "type": "Wechselbalg-Talisman"
                 },
                 {
@@ -13780,6 +14931,15 @@
                 },
                 {
                     "type": "Jade-Talisman"
+                },
+                {
+                    "type": "Brüllender Talisman"
+                },
+                {
+                    "type": "Flügelschlag-Talisman"
+                },
+                {
+                    "type": "Verurteilter Talisman"
                 },
                 {
                     "type": "Nessel-Talisman"
@@ -13857,6 +15017,72 @@
                     "type": "Runengeschmiedeter Boshafter Talisman"
                 },
                 {
+                    "type": "Korbfalle"
+                },
+                {
+                    "type": "Bleifalle"
+                },
+                {
+                    "type": "Schwere Falle"
+                },
+                {
+                    "type": "Medaillon-Falle"
+                },
+                {
+                    "type": "Zahnradfalle"
+                },
+                {
+                    "type": "Mechanische Falle"
+                },
+                {
+                    "type": "Raffinierte Falle"
+                },
+                {
+                    "type": "Meisterhafte Falle"
+                },
+                {
+                    "type": "Tonfalle"
+                },
+                {
+                    "type": "Klemmfalle"
+                },
+                {
+                    "type": "Schnappfalle"
+                },
+                {
+                    "type": "Urnenfalle"
+                },
+                {
+                    "type": "Amphorenfalle"
+                },
+                {
+                    "type": "Feuerschalenfalle"
+                },
+                {
+                    "type": "Brandstifterfalle"
+                },
+                {
+                    "type": "Klingenfalle"
+                },
+                {
+                    "type": "Tödliche Falle"
+                },
+                {
+                    "type": "Stachelfalle"
+                },
+                {
+                    "type": "Leitungsfalle"
+                },
+                {
+                    "type": "Voltaische Falle"
+                },
+                {
+                    "type": "Schlingenfalle"
+                },
+                {
+                    "type": "Hakenfalle"
+                },
+                {
                     "type": "Spaltende Großaxt"
                 },
                 {
@@ -13903,6 +15129,12 @@
                 },
                 {
                     "type": "Tawhoa-Großhammer"
+                },
+                {
+                    "type": "Große Keule"
+                },
+                {
+                    "type": "Präziser Großhammer"
                 },
                 {
                     "type": "Riesenhammer"
@@ -14013,13 +15245,31 @@
                     "type": "Stammesführerschwert"
                 },
                 {
+                    "type": "Ahnenschwert"
+                },
+                {
                     "type": "Claymore"
                 },
                 {
                     "type": "Zwielicht-Langschwert"
                 },
                 {
+                    "type": "Verziertes Langschwert"
+                },
+                {
                     "type": "Montante"
+                },
+                {
+                    "type": "Heiliges Lanfschwert"
+                },
+                {
+                    "type": "Schreckenslangschwert"
+                },
+                {
+                    "type": "Tyrannenklinge"
+                },
+                {
+                    "type": "Großschwert"
                 },
                 {
                     "type": "Anderthalbhänder"
@@ -14028,16 +15278,28 @@
                     "type": "Vampirisches Langschwert"
                 },
                 {
+                    "type": "Hungerndes Langschwert"
+                },
+                {
                     "type": "Geriffeltes Langschwert"
+                },
+                {
+                    "type": "Flamberg"
                 },
                 {
                     "type": "Ritualschwert"
                 },
                 {
+                    "type": "Khanda"
+                },
+                {
                     "type": "Gebogene Klinge"
                 },
                 {
-                    "type": "Verziertes Langschwert"
+                    "type": "Geschmeidige Klinge"
+                },
+                {
+                    "type": "Ausgewogenes Langschwert"
                 },
                 {
                     "type": "Sägeklinge"
@@ -14046,9 +15308,42 @@
                     "type": "Geschärftes Langschwert"
                 },
                 {
+                    "type": "Runengeschmiedeter Anderthalbhänder"
+                },
+                {
+                    "type": "Runenveredeltes Vampirisches Langschwert"
+                },
+                {
+                    "type": "Runengeschmiedete Gebogene Klinge"
+                },
+                {
                     "type": "Auslaugender Zauberstab",
                     "text": "Adonias Ego Auslaugender Zauberstab",
                     "name": "Adonias Ego",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Vampirisches Langschwert",
+                    "text": "Agnar Vampirisches Langschwert",
+                    "name": "Agnar",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runenveredeltes Vampirisches Langschwert",
+                    "text": "Agnar Runenveredeltes Vampirisches Langschwert",
+                    "name": "Agnar",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Barrieren-Kampfstab",
+                    "text": "Akos Antwort Barrieren-Kampfstab",
+                    "name": "Akos Antwort",
                     "flags": {
                         "unique": true
                     }
@@ -14070,6 +15365,22 @@
                     }
                 },
                 {
+                    "type": "Durchbohrende Armbrust",
+                    "text": "Armbrustschütze der Ahnen Durchbohrende Armbrust",
+                    "name": "Armbrustschütze der Ahnen",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Sengender Zauberstab",
+                    "text": "Aschenbringer Sengender Zauberstab",
+                    "name": "Aschenbringer",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Zackenspeer",
                     "text": "Atziris Verachtung Zackenspeer",
                     "name": "Atziris Verachtung",
@@ -14081,6 +15392,14 @@
                     "type": "Reflektierender Stab",
                     "text": "Atziris Macht Reflektierender Stab",
                     "name": "Atziris Macht",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Kommandantenschwert",
+                    "text": "Güte Kommandantenschwert",
+                    "name": "Güte",
                     "flags": {
                         "unique": true
                     }
@@ -14102,16 +15421,16 @@
                     }
                 },
                 {
-                    "type": "Runengeschmiedete Beschlagene Großkeule",
-                    "text": "Hirnschleuder Runengeschmiedete Beschlagene Großkeule",
+                    "type": "Runenveredelte Beschlagene Großkeule",
+                    "text": "Hirnschleuder Runenveredelte Beschlagene Großkeule",
                     "name": "Hirnschleuder",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runenveredelte Beschlagene Großkeule",
-                    "text": "Hirnschleuder Runenveredelte Beschlagene Großkeule",
+                    "type": "Runengeschmiedete Beschlagene Großkeule",
+                    "text": "Hirnschleuder Runengeschmiedete Beschlagene Großkeule",
                     "name": "Hirnschleuder",
                     "flags": {
                         "unique": true
@@ -14222,6 +15541,14 @@
                     }
                 },
                 {
+                    "type": "Umklammerndes Zepter",
+                    "text": "Hand des Todes Umklammerndes Zepter",
+                    "name": "Hand des Todes",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Doppelsehnenbogen",
                     "text": "Harfe des Todes Doppelsehnenbogen",
                     "name": "Harfe des Todes",
@@ -14310,9 +15637,33 @@
                     }
                 },
                 {
+                    "type": "Gebogene Klinge",
+                    "text": "Klinge der Vereinigung Gebogene Klinge",
+                    "name": "Klinge der Vereinigung",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Sichelschwert",
+                    "text": "Elysium Sichelschwert",
+                    "name": "Elysium",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Explosiver Zauberstab",
                     "text": "Enezuns Aufladung Explosiver Zauberstab",
                     "name": "Enezuns Aufladung",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Druidischer Stab",
+                    "text": "Ervigs Stock Druidischer Stab",
+                    "name": "Ervigs Stock",
                     "flags": {
                         "unique": true
                     }
@@ -14358,6 +15709,22 @@
                     }
                 },
                 {
+                    "type": "Galvanischer Zauberstab",
+                    "text": "Griff der Untoten Galvanischer Zauberstab",
+                    "name": "Griff der Untoten",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Heiliges Schwert",
+                    "text": "Grüner Stoßzahn Heiliges Schwert",
+                    "name": "Grüner Stoßzahn",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Schreinzepter",
                     "text": "Führende Hand Schreinzepter (Legacy)",
                     "name": "Führende Hand",
@@ -14386,6 +15753,30 @@
                     "type": "Schreinzepter",
                     "text": "Führende Hand des Verstands Schreinzepter",
                     "name": "Führende Hand des Verstands",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Rasselndes Zepter",
+                    "text": "Hand der Triefenden Schwärze Rasselndes Zepter",
+                    "name": "Hand der Triefenden Schwärze",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Gebogene Klinge",
+                    "text": "Grifflos Gebogene Klinge",
+                    "name": "Grifflos",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runengeschmiedete Gebogene Klinge",
+                    "text": "Grifflos Runengeschmiedete Gebogene Klinge",
+                    "name": "Grifflos",
                     "flags": {
                         "unique": true
                     }
@@ -14833,6 +16224,14 @@
                     }
                 },
                 {
+                    "type": "Zwielicht-Langschwert",
+                    "text": "Oros Opfer Zwielicht-Langschwert",
+                    "name": "Oros Opfer",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Schreinzepter",
                     "text": "Hand des Träumers Schreinzepter",
                     "name": "Hand des Träumers",
@@ -14945,6 +16344,14 @@
                     }
                 },
                 {
+                    "type": "Seeglas-Speer",
+                    "text": "Reißende Flut Seeglas-Speer",
+                    "name": "Reißende Flut",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Runenveredelte Runengabel",
                     "text": "Ruf des Runensuchers Runenveredelte Runengabel",
                     "name": "Ruf des Runensuchers",
@@ -14996,6 +16403,14 @@
                     "type": "Knochenzauberstab",
                     "text": "Wohlgemuter Wahrsager Knochenzauberstab",
                     "name": "Wohlgemuter Wahrsager",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Brüllender Stab",
+                    "text": "Schreifänger Brüllender Stab",
+                    "name": "Schreifänger",
                     "flags": {
                         "unique": true
                     }
@@ -15053,6 +16468,38 @@
                     "type": "Runengeschmiedeter Kalguurischer Schmiedehammer",
                     "text": "Serles Durchhaltevermögen Runengeschmiedeter Kalguurischer Schmiedehammer",
                     "name": "Serles Durchhaltevermögen",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Küchenmesser",
+                    "text": "Seskes Löffel Küchenmesser",
+                    "name": "Seskes Löffel",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Frostzauberstab",
+                    "text": "Zerschmetterter Mond Frostzauberstab",
+                    "name": "Zerschmetterter Mond",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Anderthalbhänder",
+                    "text": "Stechender Frost Anderthalbhänder",
+                    "name": "Stechender Frost",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runengeschmiedeter Anderthalbhänder",
+                    "text": "Stechender Frost Runengeschmiedeter Anderthalbhänder",
+                    "name": "Stechender Frost",
                     "flags": {
                         "unique": true
                     }
@@ -15274,6 +16721,14 @@
                     }
                 },
                 {
+                    "type": "Stammesbogen",
+                    "text": "Die Flamme der Hoffnung Stammesbogen",
+                    "name": "Die Flamme der Hoffnung",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Boshafter Talisman",
                     "text": "Das Fleischpüppchen Boshafter Talisman",
                     "name": "Das Fleischpüppchen",
@@ -15322,6 +16777,14 @@
                     }
                 },
                 {
+                    "type": "Chronales Zepter",
+                    "text": "Die Sande der Zeit Chronales Zepter",
+                    "name": "Die Sande der Zeit",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Pyrophyt-Stab",
                     "text": "Sengende Berührung Pyrophyt-Stab",
                     "name": "Sengende Berührung",
@@ -15357,6 +16820,14 @@
                     "type": "Unersättlicher Stab",
                     "text": "Der Ungeborene Lich Unersättlicher Stab",
                     "name": "Der Ungeborene Lich",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Rotholz-Ruder",
+                    "text": "Der Wächter in der Dunkelheit Rotholz-Ruder",
+                    "name": "Der Wächter in der Dunkelheit",
                     "flags": {
                         "unique": true
                     }
@@ -15466,6 +16937,14 @@
                     }
                 },
                 {
+                    "type": "Aderlass-Dolch",
+                    "text": "Gelübde der Viper Aderlass-Dolch",
+                    "name": "Gelübde der Viper",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Fanatikerbogen",
                     "text": "Voltaxische Kluft Fanatikerbogen",
                     "name": "Voltaxische Kluft",
@@ -15485,6 +16964,14 @@
                     "type": "Runengeschmiedeter Einfacher Bogen",
                     "text": "Witwenhagel Runengeschmiedeter Einfacher Bogen",
                     "name": "Witwenhagel",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Großbogen",
+                    "text": "Windschlitzer Großbogen",
+                    "name": "Windschlitzer",
                     "flags": {
                         "unique": true
                     }

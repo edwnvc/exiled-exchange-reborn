@@ -74,6 +74,9 @@
                     "type": "Chaîne de vérité runomaîtrisée"
                 },
                 {
+                    "type": "Prospero's Coin"
+                },
+                {
                     "type": "Ceinture en cuir brut"
                 },
                 {
@@ -288,6 +291,14 @@
                     }
                 },
                 {
+                    "type": "Amulette en or",
+                    "text": "Amalgos Amulette en or",
+                    "name": "Amalgos",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Ceinture ample",
                     "text": "Byrnabas Ceinture ample",
                     "name": "Byrnabas",
@@ -384,6 +395,14 @@
                     }
                 },
                 {
+                    "type": "Amulette de pierre de sang",
+                    "text": "Hurleffroi Amulette de pierre de sang",
+                    "name": "Hurleffroi",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Bague de saphir",
                     "text": "Fragments de rêve Bague de saphir",
                     "name": "Fragments de rêve",
@@ -419,6 +438,14 @@
                     "type": "Amulette en or",
                     "text": "Œil de Chayula Amulette en or",
                     "name": "Œil de Chayula",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Amulette stellaire",
+                    "text": "Funestevol Amulette stellaire",
+                    "name": "Funestevol",
                     "flags": {
                         "unique": true
                     }
@@ -592,6 +619,14 @@
                     }
                 },
                 {
+                    "type": "Ceinture en lin",
+                    "text": "Tresse de minuit Ceinture en lin",
+                    "name": "Tresse de minuit",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Ceinture en cuir brut",
                     "text": "Tresse de minuit Ceinture en cuir brut (Legacy)",
                     "name": "Tresse de minuit",
@@ -604,6 +639,14 @@
                     "type": "Bague d'améthyste",
                     "text": "Cœur de Ming Bague d'améthyste",
                     "name": "Cœur de Ming",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Amulette lunaire",
+                    "text": "Hurlenuit Amulette lunaire",
+                    "name": "Hurlenuit",
                     "flags": {
                         "unique": true
                     }
@@ -713,9 +756,25 @@
                     }
                 },
                 {
+                    "type": "Ceinture ornée",
+                    "text": "Brise-siège Ceinture ornée",
+                    "name": "Brise-siège",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Bague de perle",
                     "text": "Fosse à Serpents Bague de perle",
                     "name": "Fosse à Serpents",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Ceinture à plaques",
+                    "text": "Éclat de Soléraï Ceinture à plaques",
+                    "name": "Éclat de Soléraï",
                     "flags": {
                         "unique": true
                     }
@@ -809,6 +868,14 @@
                     }
                 },
                 {
+                    "type": "Ceinture en cuir brut",
+                    "text": "Umbilicus Immortalis Ceinture en cuir brut",
+                    "name": "Umbilicus Immortalis",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Ceinture en lin",
                     "text": "Umbilicus Immortalis Ceinture en lin (Legacy)",
                     "name": "Umbilicus Immortalis",
@@ -853,6 +920,14 @@
                     "type": "Bague d'émeraude",
                     "text": "Vision vigilante Bague d'émeraude",
                     "name": "Vision vigilante",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Amulette de lapis",
+                    "text": "Vile Communion Amulette de lapis",
+                    "name": "Vile Communion",
                     "flags": {
                         "unique": true
                     }
@@ -933,13 +1008,31 @@
                     "type": "Tunique d'arpenteur"
                 },
                 {
+                    "type": "Tunique d'arpenteur runeforgée"
+                },
+                {
                     "type": "Tunique d'arpenteur runomaîtrisée"
+                },
+                {
+                    "type": "Pardessus en cuir durci"
+                },
+                {
+                    "type": "Pardessus en cuir durci runeforgé"
                 },
                 {
                     "type": "Tunique exquise"
                 },
                 {
+                    "type": "Tunique exquise runeforgée"
+                },
+                {
                     "type": "Tunique exquise runomaîtrisée"
+                },
+                {
+                    "type": "Pardessus ceinturé"
+                },
+                {
+                    "type": "Pardessus ceinturé runeforgé"
                 },
                 {
                     "type": "Pardessus adorné"
@@ -1071,6 +1164,21 @@
                     "type": "Tenue d'ermite"
                 },
                 {
+                    "type": "Tenue monastique"
+                },
+                {
+                    "type": "Tenue monastique runeforgée"
+                },
+                {
+                    "type": "Veste de justicier"
+                },
+                {
+                    "type": "Veste de justicier runeforgée"
+                },
+                {
+                    "type": "Tenue de l'Umbra"
+                },
+                {
                     "type": "Tenue d'assassin"
                 },
                 {
@@ -1191,6 +1299,12 @@
                     "type": "Tenue ascétique runeforgée"
                 },
                 {
+                    "type": "Veste de clandestinité"
+                },
+                {
+                    "type": "Veste de clandestinité runeforgée"
+                },
+                {
                     "type": "Motifs primitifs"
                 },
                 {
@@ -1212,13 +1326,25 @@
                     "type": "Vêtement mystique runeforgé"
                 },
                 {
+                    "type": "Robe impériale"
+                },
+                {
+                    "type": "Robe impériale runeforgée"
+                },
+                {
                     "type": "Vêtement d'érudit"
+                },
+                {
+                    "type": "Vêtement d'érudit runeforgé"
                 },
                 {
                     "type": "Vêtement d'érudit runomaîtrisé"
                 },
                 {
                     "type": "Vêtement dévastateur"
+                },
+                {
+                    "type": "Vêtement dévastateur runeforgé"
                 },
                 {
                     "type": "Vêtement dévastateur runomaîtrisé"
@@ -1228,6 +1354,9 @@
                 },
                 {
                     "type": "Vêtement arcanique runomaîtrisée"
+                },
+                {
+                    "type": "Robe éclairée"
                 },
                 {
                     "type": "Robe déchirée runeforgée"
@@ -1368,16 +1497,31 @@
                     "type": "Cuirasse de chef tribal runeforgée"
                 },
                 {
+                    "type": "Plastron du colisée"
+                },
+                {
+                    "type": "Plastron du colisée runeforgé"
+                },
+                {
                     "type": "Cuirasse de champion"
                 },
                 {
                     "type": "Cuirasse de champion runeforgée"
                 },
                 {
+                    "type": "Cuirasse glorieuse"
+                },
+                {
+                    "type": "Cuirasse glorieuse runeforgée"
+                },
+                {
                     "type": "Plastron de conquérant"
                 },
                 {
                     "type": "Plastron de conquérant runeforgé"
+                },
+                {
+                    "type": "Cuirasse abyssale"
                 },
                 {
                     "type": "Cuirasse rouillée runeforgée"
@@ -1500,10 +1644,22 @@
                     "type": "Cotte de mailles"
                 },
                 {
+                    "type": "Armure de gladiateur"
+                },
+                {
                     "type": "Armure héroïque"
                 },
                 {
                     "type": "Armure héroïque runomaîtrisée"
+                },
+                {
+                    "type": "Cotte de mailles de tournoi"
+                },
+                {
+                    "type": "Cotte de mailles de tournoi runeforgée"
+                },
+                {
+                    "type": "Armure surblindée"
                 },
                 {
                     "type": "Cotte à anneaux"
@@ -1629,6 +1785,9 @@
                     "type": "Cotte de mailles lamellaire"
                 },
                 {
+                    "type": "Cotte de mailles lamellaire runeforgée"
+                },
+                {
                     "type": "Grand apparat"
                 },
                 {
@@ -1662,10 +1821,19 @@
                     "type": "Habillement runeforgé"
                 },
                 {
+                    "type": "Harnois maji"
+                },
+                {
                     "type": "Habits de pèlerin"
                 },
                 {
+                    "type": "Manteau vénéré"
+                },
+                {
                     "type": "Habits révérés"
+                },
+                {
+                    "type": "Habits révérés runeforgés"
                 },
                 {
                     "type": "Habits révérés runomaîtrisés"
@@ -1675,6 +1843,12 @@
                 },
                 {
                     "type": "Manteau de corbeau runomaîtrisé"
+                },
+                {
+                    "type": "Habits du zénith"
+                },
+                {
+                    "type": "Habits du zénith runeforgés"
                 },
                 {
                     "type": "Habits de templier"
@@ -1794,6 +1968,9 @@
                     "type": "Habits dorés"
                 },
                 {
+                    "type": "Habits dorés runeforgés"
+                },
+                {
                     "type": "Habits dorés runomaîtrisés"
                 },
                 {
@@ -1893,6 +2070,18 @@
                     "type": "Bottes évasées runeforgées"
                 },
                 {
+                    "type": "Bottes en plaques de cuir"
+                },
+                {
+                    "type": "Bottes en plaques de cuir runeforgées"
+                },
+                {
+                    "type": "Bottes brodées"
+                },
+                {
+                    "type": "Bottes brodées runeforgées"
+                },
+                {
                     "type": "Chaussures usées"
                 },
                 {
@@ -1962,7 +2151,16 @@
                     "type": "Chaussures en velours"
                 },
                 {
+                    "type": "Chaussures en velours runeforgées"
+                },
+                {
                     "type": "Chaussures en velours runomaîtrisées"
+                },
+                {
+                    "type": "Chaussures à lames"
+                },
+                {
+                    "type": "Featherweight Boots"
                 },
                 {
                     "type": "Sandales en paille"
@@ -2058,6 +2256,18 @@
                     "type": "Sandales en lin runeforgées"
                 },
                 {
+                    "type": "Sandales cloutées"
+                },
+                {
+                    "type": "Sandales cloutées runeforgées"
+                },
+                {
+                    "type": "Sandales élaborées"
+                },
+                {
+                    "type": "Sandales élaborées runeforgées"
+                },
+                {
                     "type": "Grèves rêches"
                 },
                 {
@@ -2151,6 +2361,18 @@
                     "type": "Grèves en acier récifal runeforgées"
                 },
                 {
+                    "type": "Grèves monumentales"
+                },
+                {
+                    "type": "Grèves monumentales runeforgées"
+                },
+                {
+                    "type": "Grèves totémiques"
+                },
+                {
+                    "type": "Grèves totémiques runeforgées"
+                },
+                {
                     "type": "Solerets en mailles"
                 },
                 {
@@ -2223,6 +2445,18 @@
                     "type": "Solerets recouverts runomaîtrisés"
                 },
                 {
+                    "type": "Solerets flexibles"
+                },
+                {
+                    "type": "Solerets flexibles runeforgés"
+                },
+                {
+                    "type": "Solerets massifs"
+                },
+                {
+                    "type": "Solerets massifs runeforgés"
+                },
+                {
                     "type": "Grandes cuissardes"
                 },
                 {
@@ -2292,6 +2526,18 @@
                     "type": "Jambières de tisserand runeforgées"
                 },
                 {
+                    "type": "Jambières dorées"
+                },
+                {
+                    "type": "Jambières dorées runeforgées"
+                },
+                {
+                    "type": "Jambières pieuses"
+                },
+                {
+                    "type": "Jambières pieuses runeforgées"
+                },
+                {
                     "type": "Jambières antiques"
                 },
                 {
@@ -2311,6 +2557,21 @@
                 },
                 {
                     "type": "Focus spiralé runeforgé"
+                },
+                {
+                    "type": "Focus harmonique"
+                },
+                {
+                    "type": "Focus élégant runeforgé"
+                },
+                {
+                    "type": "Focus radieux"
+                },
+                {
+                    "type": "Focus harmonique runeforgé"
+                },
+                {
+                    "type": "Focus oraculaire"
                 },
                 {
                     "type": "Focus en brindilles runeforgé"
@@ -2520,7 +2781,16 @@
                     "type": "Brassards raffinés runomaîtrisés"
                 },
                 {
+                    "type": "Brassards durcis"
+                },
+                {
+                    "type": "Brassards durcis runeforgés"
+                },
+                {
                     "type": "Brassards gravés"
+                },
+                {
+                    "type": "Brassards gravés runeforgés"
                 },
                 {
                     "type": "Mitaines en gaze"
@@ -2595,10 +2865,16 @@
                     "type": "Mitaines furtives"
                 },
                 {
+                    "type": "Mitaines furtives runeforgées"
+                },
+                {
                     "type": "Mitaines furtives runomaîtrisées"
                 },
                 {
                     "type": "Mitaines utilitaires"
+                },
+                {
+                    "type": "Mitaines utilitaires runeforgées"
                 },
                 {
                     "type": "Mitaines utilitaires runomaîtrisées"
@@ -2703,7 +2979,16 @@
                     "type": "Gants brodés"
                 },
                 {
+                    "type": "Gants brodés runeforgés"
+                },
+                {
                     "type": "Gants brodés runomaîtrisés"
+                },
+                {
+                    "type": "Gants adornés"
+                },
+                {
+                    "type": "Gants adornés runeforgés"
                 },
                 {
                     "type": "Paumelles épaisses"
@@ -2802,7 +3087,16 @@
                     "type": "Paumelles de titan"
                 },
                 {
+                    "type": "Paumelles de titan runeforgées"
+                },
+                {
                     "type": "Paumelles de titan runomaîtrisées"
+                },
+                {
+                    "type": "Paumelles de destructeur"
+                },
+                {
+                    "type": "Paumelles de destructeur runeforgées"
                 },
                 {
                     "type": "Gantelets de mailles"
@@ -2880,10 +3174,16 @@
                     "type": "Gantelets brunis"
                 },
                 {
+                    "type": "Gantelets brunis runeforgés"
+                },
+                {
                     "type": "Gantelets brunis runomaîtrisés"
                 },
                 {
                     "type": "Gantelets ornés"
+                },
+                {
+                    "type": "Gantelets ornés runeforgés"
                 },
                 {
                     "type": "Grandes manchettes"
@@ -2964,6 +3264,15 @@
                     "type": "Manchettes en vérisium runomaîtrisées"
                 },
                 {
+                    "type": "Manchettes vertueuses"
+                },
+                {
+                    "type": "Manchettes vertueuses runeforgées"
+                },
+                {
+                    "type": "Manchettes à signet"
+                },
+                {
                     "type": "Bracelets entravants"
                 },
                 {
@@ -2976,10 +3285,16 @@
                     "type": "Capuche secrète"
                 },
                 {
+                    "type": "Capuche secrète runeforgée"
+                },
+                {
                     "type": "Capuche secrète runomaîtrisée"
                 },
                 {
                     "type": "Capuchon à plumes"
+                },
+                {
+                    "type": "Capuchon à plumes runeforgé"
                 },
                 {
                     "type": "Capuchon à plumes runomaîtrisé"
@@ -3099,6 +3414,9 @@
                     "type": "Capuchon en velours"
                 },
                 {
+                    "type": "Capuchon en velours runeforgé"
+                },
+                {
                     "type": "Capuchon en velours runomaîtrisé"
                 },
                 {
@@ -3201,7 +3519,16 @@
                     "type": "Masque solide runomaîtrisé"
                 },
                 {
+                    "type": "Masque nuancé"
+                },
+                {
+                    "type": "Masque nuancé runeforgé"
+                },
+                {
                     "type": "Masque mortuaire"
+                },
+                {
+                    "type": "Masque mortuaire runeforgé"
                 },
                 {
                     "type": "Masque mortuaire runomaîtrisé"
@@ -3210,7 +3537,13 @@
                     "type": "Diadème en brindilles"
                 },
                 {
+                    "type": "Tiare du crépuscule"
+                },
+                {
                     "type": "Tiare de mage"
+                },
+                {
+                    "type": "Tiare de mage runeforgée"
                 },
                 {
                     "type": "Tiare de mage runomaîtrisée"
@@ -3330,7 +3663,25 @@
                     "type": "Tiare en jade runomaîtrisée"
                 },
                 {
+                    "type": "Diadème noble"
+                },
+                {
+                    "type": "Diadème noble runeforgé"
+                },
+                {
                     "type": "Heaume rouillé"
+                },
+                {
+                    "type": "Heaume de goliath"
+                },
+                {
+                    "type": "Heaume de goliath runeforgé"
+                },
+                {
+                    "type": "Heaume de gardien"
+                },
+                {
+                    "type": "Heaume de gardien runeforgé"
                 },
                 {
                     "type": "Heaume corrodé"
@@ -3444,6 +3795,12 @@
                     "type": "Heaume intimidant runomaîtrisé"
                 },
                 {
+                    "type": "Heaume de sentinelle"
+                },
+                {
+                    "type": "Heaume de sentinelle runeforgé"
+                },
+                {
                     "type": "Casque cabasset"
                 },
                 {
@@ -3543,7 +3900,16 @@
                     "type": "Casque décoré"
                 },
                 {
+                    "type": "Casque décoré runeforgé"
+                },
+                {
                     "type": "Casque décoré runomaîtrisé"
+                },
+                {
+                    "type": "Casque galant"
+                },
+                {
+                    "type": "Casque galant runeforgé"
                 },
                 {
                     "type": "Grand visage"
@@ -3657,6 +4023,18 @@
                     "type": "Couronne spirituelle runomaîtrisée"
                 },
                 {
+                    "type": "Couronne somptueuse"
+                },
+                {
+                    "type": "Couronne somptueuse runeforgée"
+                },
+                {
+                    "type": "Couronne d'archonte"
+                },
+                {
+                    "type": "Couronne d'archonte runeforgée"
+                },
+                {
                     "type": "Couronne ténébreuse"
                 },
                 {
@@ -3682,6 +4060,9 @@
                 },
                 {
                     "type": "Bocle en arceaux runomaîtrisé"
+                },
+                {
+                    "type": "Bocle égide"
                 },
                 {
                     "type": "Bocle en cuir runeforgé"
@@ -3816,6 +4197,15 @@
                     "type": "Pavois des ancêtres runeforgé"
                 },
                 {
+                    "type": "Pavois de phalange"
+                },
+                {
+                    "type": "Pavois de phalange runeforgé"
+                },
+                {
+                    "type": "Pavois de défiance"
+                },
+                {
                     "type": "Pavois en acier noir"
                 },
                 {
@@ -3945,10 +4335,16 @@
                     "type": "Targe en bois dur"
                 },
                 {
+                    "type": "Targe aurifère"
+                },
+                {
                     "type": "Targe dorée"
                 },
                 {
                     "type": "Targe dorée runeforgée"
+                },
+                {
+                    "type": "Targe majestueuse"
                 },
                 {
                     "type": "Targe en bois de fer"
@@ -4047,6 +4443,9 @@
                     "type": "Targe sculptée runeforgée"
                 },
                 {
+                    "type": "Targe mosaïque"
+                },
+                {
                     "type": "Défenseur vénérable"
                 },
                 {
@@ -4054,6 +4453,12 @@
                 },
                 {
                     "type": "Écu blasonné"
+                },
+                {
+                    "type": "Écu empyréen"
+                },
+                {
+                    "type": "Écu déifié"
                 },
                 {
                     "type": "Écu peint"
@@ -4170,6 +4575,9 @@
                     "type": "Écu de prophète runeforgé"
                 },
                 {
+                    "type": "Écu stoïque"
+                },
+                {
                     "type": "Forteresse glaciale"
                 },
                 {
@@ -4220,6 +4628,22 @@
                     "type": "Grandes cuissardes runomaîtrisées",
                     "text": "Ab Aeterno Grandes cuissardes runomaîtrisées",
                     "name": "Ab Aeterno",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Heaume de goliath",
+                    "text": "Abyssus Heaume de goliath",
+                    "name": "Abyssus",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Écu déifié",
+                    "text": "Égide de l'aurore Écu déifié",
+                    "name": "Égide de l'aurore",
                     "flags": {
                         "unique": true
                     }
@@ -4444,6 +4868,22 @@
                     "type": "Gantelets imbriqués runomaîtrisés",
                     "text": "Aurpoigne Gantelets imbriqués runomaîtrisés",
                     "name": "Aurpoigne",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Chaussures brodées",
+                    "text": "Morsure de scarabée Chaussures brodées",
+                    "name": "Morsure de scarabée",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Chaussures brodées runomaîtrisées",
+                    "text": "Morsure de scarabée Chaussures brodées runomaîtrisées",
+                    "name": "Morsure de scarabée",
                     "flags": {
                         "unique": true
                     }
@@ -4739,6 +5179,14 @@
                     }
                 },
                 {
+                    "type": "Paumelles de titan",
+                    "text": "Caged Mammoth Paumelles de titan",
+                    "name": "Caged Mammoth",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Bocle orné",
                     "text": "Demi-cercle de Calgyra Bocle orné",
                     "name": "Demi-cercle de Calgyra",
@@ -5027,6 +5475,14 @@
                     }
                 },
                 {
+                    "type": "Armure de gladiateur",
+                    "text": "Défi de Daresso Armure de gladiateur",
+                    "name": "Défi de Daresso",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Solerets solidifiés",
                     "text": "Vecteurs de Sombrerai Solerets solidifiés",
                     "name": "Vecteurs de Sombrerai",
@@ -5251,6 +5707,14 @@
                     }
                 },
                 {
+                    "type": "Mitaines en spirale",
+                    "text": "Bénédiction du Rêveur Mitaines en spirale",
+                    "name": "Bénédiction du Rêveur",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Carquois pénétrant",
                     "text": "Perce-cou Carquois pénétrant",
                     "name": "Perce-cou",
@@ -5270,6 +5734,14 @@
                     "type": "Bocle en cuir runomaîtrisé",
                     "text": "Dunkelhalt Bocle en cuir runomaîtrisé",
                     "name": "Dunkelhalt",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Solerets massifs",
+                    "text": "Peste-nuit Solerets massifs",
+                    "name": "Peste-nuit",
                     "flags": {
                         "unique": true
                     }
@@ -5462,6 +5934,14 @@
                     "type": "Targe falciforme runomaîtrisée",
                     "text": "Forteresse emplumée Targe falciforme runomaîtrisée",
                     "name": "Forteresse emplumée",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Masque nuancé",
+                    "text": "Fidelio Masque nuancé",
+                    "name": "Fidelio",
                     "flags": {
                         "unique": true
                     }
@@ -5868,6 +6348,22 @@
                     }
                 },
                 {
+                    "type": "Armure de chevalier",
+                    "text": "Poignefer Armure de chevalier",
+                    "name": "Poignefer",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Armure de chevalier runomaîtrisée",
+                    "text": "Poignefer Armure de chevalier runomaîtrisée",
+                    "name": "Poignefer",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Armure de vagabond",
                     "text": "Poignefer Armure de vagabond (Legacy)",
                     "name": "Poignefer",
@@ -5950,6 +6446,14 @@
                     }
                 },
                 {
+                    "type": "Grèves monumentales",
+                    "text": "Racines de Kaom Grèves monumentales",
+                    "name": "Racines de Kaom",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Couronne spirituelle",
                     "text": "Gardien de la destinée Couronne spirituelle",
                     "name": "Gardien de la destinée",
@@ -5961,6 +6465,14 @@
                     "type": "Couronne spirituelle runomaîtrisée",
                     "text": "Gardien de la destinée Couronne spirituelle runomaîtrisée",
                     "name": "Gardien de la destinée",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Mitaines à boucles",
+                    "text": "Trouble-fête Mitaines à boucles",
+                    "name": "Trouble-fête",
                     "flags": {
                         "unique": true
                     }
@@ -6312,6 +6824,14 @@
                     }
                 },
                 {
+                    "type": "Chaussures usées",
+                    "text": "Rôdenuit Chaussures usées",
+                    "name": "Rôdenuit",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Bocle en bois",
                     "text": "Nocturne Bocle en bois",
                     "name": "Nocturne",
@@ -6458,6 +6978,14 @@
                 {
                     "type": "Armure d'explorateur runomaîtrisée",
                     "text": "Pragmatisme Armure d'explorateur runomaîtrisée",
+                    "name": "Pragmatisme",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Harnois maji",
+                    "text": "Pragmatisme Harnois maji",
                     "name": "Pragmatisme",
                     "flags": {
                         "unique": true
@@ -6737,6 +7265,14 @@
                     }
                 },
                 {
+                    "type": "Featherweight Boots",
+                    "text": "Foulées de sept lieues Featherweight Boots",
+                    "name": "Foulées de sept lieues",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Manchettes vieillies",
                     "text": "Fers des misérables Manchettes vieillies",
                     "name": "Fers des misérables",
@@ -6881,6 +7417,14 @@
                     }
                 },
                 {
+                    "type": "Tenue ascétique",
+                    "text": "Linceul du chagrin Tenue ascétique",
+                    "name": "Linceul du chagrin",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Manteau sacrificiel",
                     "text": "Mante animique Manteau sacrificiel",
                     "name": "Mante animique",
@@ -6892,6 +7436,22 @@
                     "type": "Manteau sacrificiel runomaîtrisé",
                     "text": "Mante animique Manteau sacrificiel runomaîtrisé",
                     "name": "Mante animique",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Carquois pénétrant",
+                    "text": "Grêlépines Carquois pénétrant",
+                    "name": "Grêlépines",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Bocle laminé",
+                    "text": "Ode au fidèle Bocle laminé",
+                    "name": "Ode au fidèle",
                     "flags": {
                         "unique": true
                     }
@@ -7089,6 +7649,14 @@
                     }
                 },
                 {
+                    "type": "Paumelles de destructeur",
+                    "text": "L'Attache céleste Paumelles de destructeur",
+                    "name": "L'Attache céleste",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Armure héroïque",
                     "text": "Le Désastre annoncé Armure héroïque",
                     "name": "Le Désastre annoncé",
@@ -7185,6 +7753,14 @@
                     }
                 },
                 {
+                    "type": "Couronne somptueuse",
+                    "text": "Le Monarque sacré Couronne somptueuse",
+                    "name": "Le Monarque sacré",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Masque taillé",
                     "text": "Le Masque creux Masque taillé",
                     "name": "Le Masque creux",
@@ -7196,6 +7772,14 @@
                     "type": "Masque taillé runomaîtrisé",
                     "text": "Le Masque creux Masque taillé runomaîtrisé",
                     "name": "Le Masque creux",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Casque fermé",
+                    "text": "Les Défunts honorés Casque fermé",
+                    "name": "Les Défunts honorés",
                     "flags": {
                         "unique": true
                     }
@@ -7244,6 +7828,14 @@
                     "type": "Carquois sacral",
                     "text": "Le Tir mortel Carquois sacral",
                     "name": "Le Tir mortel",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Cuirasse de chef tribal",
+                    "text": "Le Léviathan Cuirasse de chef tribal",
+                    "name": "Le Léviathan",
                     "flags": {
                         "unique": true
                     }
@@ -7362,6 +7954,14 @@
                     }
                 },
                 {
+                    "type": "Carquois fulgurant",
+                    "text": "La Traction thaumique Carquois fulgurant",
+                    "name": "La Traction thaumique",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Masque solide",
                     "text": "Les trois Dragons Masque solide",
                     "name": "Les trois Dragons",
@@ -7434,6 +8034,14 @@
                     }
                 },
                 {
+                    "type": "Tunique en cuir",
+                    "text": "Le Vagabond Tunique en cuir",
+                    "name": "Le Vagabond",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Focus tressé",
                     "text": "Fil de lumière Focus tressé",
                     "name": "Fil de lumière",
@@ -7501,6 +8109,14 @@
                     "type": "Cuirasse maraketh runomaîtrisée",
                     "text": "Cataphracte titanpourrit Cuirasse maraketh runomaîtrisée",
                     "name": "Cataphracte titanpourrit",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Grèves en acier récifal",
+                    "text": "Foulées de Boisbrasier Grèves en acier récifal",
+                    "name": "Foulées de Boisbrasier",
                     "flags": {
                         "unique": true
                     }
@@ -7819,6 +8435,14 @@
                     }
                 },
                 {
+                    "type": "Veste de justicier",
+                    "text": "Sarape de Zerphi Veste de justicier",
+                    "name": "Sarape de Zerphi",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Veste de scalpeur",
                     "text": "Sarape de Zerphi Veste de scalpeur (Legacy)",
                     "name": "Sarape de Zerphi",
@@ -7877,6 +8501,48 @@
                 },
                 {
                     "type": "Mâchoire rongée"
+                },
+                {
+                    "type": "Peau incurable"
+                },
+                {
+                    "type": "Peau écarlate"
+                },
+                {
+                    "type": "Cuir cramoisi"
+                },
+                {
+                    "type": "Fiole de sang d'Eldra"
+                },
+                {
+                    "type": "Pierre de sang brute"
+                },
+                {
+                    "type": "Or aurique"
+                },
+                {
+                    "type": "Or vermillon"
+                },
+                {
+                    "type": "Argent cramoisi"
+                },
+                {
+                    "type": "Fiole de sang de Komaki"
+                },
+                {
+                    "type": "Fiole de sang de Rithva"
+                },
+                {
+                    "type": "Fer sanguin"
+                },
+                {
+                    "type": "Fer souverain"
+                },
+                {
+                    "type": "Fer cramoisi"
+                },
+                {
+                    "type": "Cuivre cramoisi"
                 },
                 {
                     "type": "Orbe d'artificier"
@@ -9064,6 +9730,15 @@
                     "type": "Rune de Portée"
                 },
                 {
+                    "type": "Ancient Rune of Extraction"
+                },
+                {
+                    "type": "Ancient Rune of Blades"
+                },
+                {
+                    "type": "Ancient Rune of Mechanism"
+                },
+                {
                     "type": "Rune antique du Titan"
                 },
                 {
@@ -9172,6 +9847,9 @@
                     "type": "Héritage de « Ombrenard »"
                 },
                 {
+                    "type": "Legacy of Gatecrasher"
+                },
+                {
                     "type": "Héritage de « Grisaille »"
                 },
                 {
@@ -9224,6 +9902,9 @@
                 },
                 {
                     "type": "Héritage de « Détermination de Serle »"
+                },
+                {
+                    "type": "Legacy of Shiversting"
                 },
                 {
                     "type": "Héritage de « Fleuron malveillant »"
@@ -9946,6 +10627,9 @@
                     "type": "Cri ancestral"
                 },
                 {
+                    "type": "Arcane Parry"
+                },
+                {
                     "type": "Archimage"
                 },
                 {
@@ -9992,6 +10676,9 @@
                 },
                 {
                     "type": "Exécution des faibles"
+                },
+                {
+                    "type": "Cyclone"
                 },
                 {
                     "type": "Sombre effigie"
@@ -10147,6 +10834,9 @@
                     "type": "Déflagration volcanique"
                 },
                 {
+                    "type": "Molten Forge"
+                },
+                {
                     "type": "Canon mortier"
                 },
                 {
@@ -10199,6 +10889,12 @@
                 },
                 {
                     "type": "Armure de récupération"
+                },
+                {
+                    "type": "Scrap Collector"
+                },
+                {
+                    "type": "Assaut ombreux"
                 },
                 {
                     "type": "Rechargement opportun"
@@ -10417,10 +11113,28 @@
                     "type": "Morts glaçants"
                 },
                 {
+                    "type": "Blade Conduit"
+                },
+                {
+                    "type": "Lame de la nuit"
+                },
+                {
+                    "type": "Plongée de lame"
+                },
+                {
+                    "type": "Blade Vortex"
+                },
+                {
                     "type": "Blasphème"
                 },
                 {
                     "type": "Traque sanguinaire"
+                },
+                {
+                    "type": "Lame ensanglantée"
+                },
+                {
+                    "type": "Blood Rage"
                 },
                 {
                     "type": "Offrande d'os"
@@ -10453,10 +11167,22 @@
                     "type": "Déclenchement en Électrocutant"
                 },
                 {
+                    "type": "Taillade chargée"
+                },
+                {
                     "type": "Bâton chargé"
                 },
                 {
+                    "type": "Cluster Trap"
+                },
+                {
+                    "type": "Cobra Lash"
+                },
+                {
                     "type": "Comète"
+                },
+                {
+                    "type": "Piège percutant"
                 },
                 {
                     "type": "Runes conductrices"
@@ -10468,7 +11194,13 @@
                     "type": "Contagion"
                 },
                 {
+                    "type": "Contingency Plan"
+                },
+                {
                     "type": "Désespoir"
+                },
+                {
+                    "type": "Detonate"
                 },
                 {
                     "type": "Explosion cadavérique"
@@ -10480,16 +11212,34 @@
                     "type": "Désengagement"
                 },
                 {
+                    "type": "Duplicity"
+                },
+                {
                     "type": "Séisme"
                 },
                 {
+                    "type": "Entaille tellurique"
+                },
+                {
                     "type": "Pieux telluriques"
+                },
+                {
+                    "type": "Echoing Strikes"
+                },
+                {
+                    "type": "Eclipse"
+                },
+                {
+                    "type": "Electrocution Trap"
                 },
                 {
                     "type": "Fusillade de braises"
                 },
                 {
                     "type": "Affaiblissement"
+                },
+                {
+                    "type": "Engagement"
                 },
                 {
                     "type": "Tir de fuite"
@@ -10502,6 +11252,12 @@
                 },
                 {
                     "type": "Rage éternelle"
+                },
+                {
+                    "type": "Couteaux éthérés"
+                },
+                {
+                    "type": "Eviscerate"
                 },
                 {
                     "type": "Transmutation explosive"
@@ -10519,6 +11275,9 @@
                     "type": "Tempête de feu"
                 },
                 {
+                    "type": "Fire Trap"
+                },
+                {
                     "type": "Conflagration"
                 },
                 {
@@ -10532,6 +11291,9 @@
                 },
                 {
                     "type": "Fragments du passé"
+                },
+                {
+                    "type": "Piège gelant"
                 },
                 {
                     "type": "Globe de givre"
@@ -10558,7 +11320,16 @@
                     "type": "Lance glaciale"
                 },
                 {
+                    "type": "Gladiator's Prowess"
+                },
+                {
+                    "type": "Grim Bargain"
+                },
+                {
                     "type": "Piliers sinistres"
+                },
+                {
+                    "type": "Hémorragie"
                 },
                 {
                     "type": "Héraut de la cendre"
@@ -10591,6 +11362,12 @@
                     "type": "Cri infernal"
                 },
                 {
+                    "type": "Intimidate"
+                },
+                {
+                    "type": "Jagged Edge"
+                },
+                {
                     "type": "Paume meurtrière"
                 },
                 {
@@ -10618,13 +11395,28 @@
                     "type": "Tempête de mana"
                 },
                 {
+                    "type": "Cauchemar"
+                },
+                {
+                    "type": "Null Trap"
+                },
+                {
                     "type": "Orbe des orages"
                 },
                 {
                     "type": "Offrande de douleur"
                 },
                 {
+                    "type": "Perforation"
+                },
+                {
+                    "type": "Pestilent Volley"
+                },
+                {
                     "type": "Porte-peste"
+                },
+                {
+                    "type": "Poison Trap"
                 },
                 {
                     "type": "Alimenté par le Vérisium"
@@ -10634,6 +11426,9 @@
                 },
                 {
                     "type": "Pluie de lames"
+                },
+                {
+                    "type": "Rain of Steel"
                 },
                 {
                     "type": "Réanimation en Zombie"
@@ -10646,6 +11441,9 @@
                 },
                 {
                     "type": "Reliquats de Kalguur"
+                },
+                {
+                    "type": "Ruée lacérante"
                 },
                 {
                     "type": "Répulsion"
@@ -10666,10 +11464,22 @@
                     "type": "Sursis runique"
                 },
                 {
+                    "type": "Sandblast"
+                },
+                {
+                    "type": "Balayage de sable"
+                },
+                {
                     "type": "Fureur sauvage"
                 },
                 {
+                    "type": "Seething Metal"
+                },
+                {
                     "type": "Cri sismique"
+                },
+                {
+                    "type": "Shadow Extraction"
                 },
                 {
                     "type": "Paume fracassante"
@@ -10678,7 +11488,13 @@
                     "type": "Charge au bouclier"
                 },
                 {
+                    "type": "Shock and Awe"
+                },
+                {
                     "type": "Totem sismique"
+                },
+                {
+                    "type": "Linceul"
                 },
                 {
                     "type": "Incendiaires squelettiques"
@@ -10702,10 +11518,19 @@
                     "type": "Mages de l'orage squelettiques"
                 },
                 {
+                    "type": "Skewer"
+                },
+                {
                     "type": "Chute céleste"
                 },
                 {
+                    "type": "Slicing Winds"
+                },
+                {
                     "type": "Marque du tireur d'élite"
+                },
+                {
+                    "type": "Soul Extraction"
                 },
                 {
                     "type": "Étincelle"
@@ -10718,6 +11543,9 @@
                 },
                 {
                     "type": "Volée en spirale"
+                },
+                {
+                    "type": "Spirits of Solerai"
                 },
                 {
                     "type": "Paume stupéfiante"
@@ -10813,6 +11641,12 @@
                     "type": "Manifestations de Vérisium"
                 },
                 {
+                    "type": "Viper's Bite"
+                },
+                {
+                    "type": "Frappe de vipère"
+                },
+                {
                     "type": "Fissure volcanique"
                 },
                 {
@@ -10837,10 +11671,19 @@
                     "type": "Vague de givre"
                 },
                 {
+                    "type": "Weaver's Trap"
+                },
+                {
                     "type": "Assaut tourbillonnant"
                 },
                 {
+                    "type": "Whirling Blades"
+                },
+                {
                     "type": "Taillade tourbillonnante"
+                },
+                {
+                    "type": "Whispers of the Damned"
                 },
                 {
                     "type": "Rafale de vent"
@@ -10852,6 +11695,9 @@
                     "type": "Bondissement"
                 },
                 {
+                    "type": "Worldcutter"
+                },
+                {
                     "type": "Accélération des projectiles"
                 },
                 {
@@ -10859,6 +11705,12 @@
                 },
                 {
                     "type": "Déphasage"
+                },
+                {
+                    "type": "Reliquats abondants I"
+                },
+                {
+                    "type": "Reliquats abondants II"
                 },
                 {
                     "type": "Réplique I"
@@ -10876,6 +11728,12 @@
                     "type": "Exploitation des faiblesses"
                 },
                 {
+                    "type": "Amplification"
+                },
+                {
+                    "type": "Avantage ancestral"
+                },
+                {
                     "type": "Éruption arcanique"
                 },
                 {
@@ -10889,6 +11747,9 @@
                 },
                 {
                     "type": "Saignée d'Atalui"
+                },
+                {
+                    "type": "Ombres enjôleuses"
                 },
                 {
                     "type": "Décapitation I"
@@ -10906,6 +11767,9 @@
                     "type": "Froid glacial II"
                 },
                 {
+                    "type": "Jaillissement de lames"
+                },
+                {
                     "type": "Critiques ardents"
                 },
                 {
@@ -10918,6 +11782,12 @@
                     "type": "Soif de sang"
                 },
                 {
+                    "type": "Fureur sanguinaire"
+                },
+                {
+                    "type": "Ravage sanglant"
+                },
+                {
                     "type": "Repoussement"
                 },
                 {
@@ -10925,6 +11795,9 @@
                 },
                 {
                     "type": "Prime II"
+                },
+                {
+                    "type": "Verrouillage destructeur"
                 },
                 {
                     "type": "Brise posture"
@@ -10957,6 +11830,9 @@
                     "type": "Explosion pestilentielle"
                 },
                 {
+                    "type": "Calculated Traps"
+                },
+                {
                     "type": "Cannibalisme I"
                 },
                 {
@@ -10967,6 +11843,9 @@
                 },
                 {
                     "type": "Ricochet I"
+                },
+                {
+                    "type": "Chain Reaction"
                 },
                 {
                     "type": "Ricochet III"
@@ -10990,10 +11869,16 @@
                     "type": "Clarté II"
                 },
                 {
+                    "type": "Posture d'envergure"
+                },
+                {
                     "type": "Combat rapproché I"
                 },
                 {
                     "type": "Combat rapproché II"
+                },
+                {
+                    "type": "Cloud Of Vipers"
                 },
                 {
                     "type": "Exposition au froid"
@@ -11012,6 +11897,9 @@
                 },
                 {
                     "type": "Enchaînement destructeur II"
+                },
+                {
+                    "type": "Combustion"
                 },
                 {
                     "type": "Surempoisonnement"
@@ -11065,6 +11953,9 @@
                     "type": "Crescendo II"
                 },
                 {
+                    "type": "Dark Torture"
+                },
+                {
                     "type": "Courant conducteur"
                 },
                 {
@@ -11075,6 +11966,9 @@
                 },
                 {
                     "type": "Poison mortel II"
+                },
+                {
+                    "type": "Décomposition "
                 },
                 {
                     "type": "Projectiles lourds I"
@@ -11092,6 +11986,9 @@
                     "type": "Congélation"
                 },
                 {
+                    "type": "Posture défensive"
+                },
+                {
                     "type": "Démolisseur d'armure I"
                 },
                 {
@@ -11107,7 +12004,13 @@
                     "type": "Hébétement"
                 },
                 {
+                    "type": "Démembrement I"
+                },
+                {
                     "type": "Drain d'altérations"
+                },
+                {
+                    "type": "Durabilité II"
                 },
                 {
                     "type": "Cri résonnant"
@@ -11126,6 +12029,9 @@
                 },
                 {
                     "type": "Focalisation élémentaire"
+                },
+                {
+                    "type": "Elemental Penetration"
                 },
                 {
                     "type": "Étincelles chargées"
@@ -11158,6 +12064,9 @@
                     "type": "Tonnerre d'Éonyr"
                 },
                 {
+                    "type": "Sables abrasifs"
+                },
+                {
                     "type": "Moisson d'essence"
                 },
                 {
@@ -11171,6 +12080,9 @@
                 },
                 {
                     "type": "Marque éternelle"
+                },
+                {
+                    "type": "Excision"
                 },
                 {
                     "type": "Exécution I"
@@ -11192,6 +12104,9 @@
                 },
                 {
                     "type": "Croissance maligne"
+                },
+                {
+                    "type": "Repli explosif"
                 },
                 {
                     "type": "Cri exposant"
@@ -11242,6 +12157,9 @@
                     "type": "Poing de guerre II"
                 },
                 {
+                    "type": "Fontaine de Colère"
+                },
+                {
                     "type": "Fontaine de Sang"
                 },
                 {
@@ -11266,10 +12184,22 @@
                     "type": "Nexus gelé"
                 },
                 {
+                    "type": "Lames galvanisantes I"
+                },
+                {
+                    "type": "Lames galvanisantes II"
+                },
+                {
                     "type": "Gel"
                 },
                 {
+                    "type": "Carnage glorieux"
+                },
+                {
                     "type": "Gavage"
+                },
+                {
+                    "type": "Entaille"
                 },
                 {
                     "type": "Runes réparatrices"
@@ -11314,13 +12244,25 @@
                     "type": "Contrecoup"
                 },
                 {
+                    "type": "Lame empalante I"
+                },
+                {
+                    "type": "Lame empalante II"
+                },
+                {
                     "type": "Fatalité imminente"
+                },
+                {
+                    "type": "Fatalité inexorable"
                 },
                 {
                     "type": "Critique inexorable"
                 },
                 {
                     "type": "Critique inexorable assumée"
+                },
+                {
+                    "type": "Amélioration infernale"
                 },
                 {
                     "type": "Légion infernale I"
@@ -11336,6 +12278,9 @@
                 },
                 {
                     "type": "Vitesse de recharge II"
+                },
+                {
+                    "type": "Inner Rage"
                 },
                 {
                     "type": "Efficacité I"
@@ -11401,6 +12346,9 @@
                     "type": "Tir à longue distance II"
                 },
                 {
+                    "type": "Bombardement lunaire"
+                },
+                {
                     "type": "Zone agrandie I"
                 },
                 {
@@ -11452,6 +12400,9 @@
                     "type": "Accélération"
                 },
                 {
+                    "type": "Multitrap"
+                },
+                {
                     "type": "Intention meurtrière"
                 },
                 {
@@ -11473,16 +12424,25 @@
                     "type": "Manœuvre d'ouverture"
                 },
                 {
+                    "type": "Plaie béante"
+                },
+                {
                     "type": "Surabondance I"
                 },
                 {
                     "type": "Surabondance II"
                 },
                 {
+                    "type": "Surcanalisation"
+                },
+                {
                     "type": "Suramplification"
                 },
                 {
                     "type": "Étourdissement I"
+                },
+                {
+                    "type": "Fureur écrasante"
                 },
                 {
                     "type": "Étourdissement incessant"
@@ -11515,6 +12475,9 @@
                     "type": "Verrouillage"
                 },
                 {
+                    "type": "Verrouillage prolongé"
+                },
+                {
                     "type": "Critiques névralgiques"
                 },
                 {
@@ -11522,6 +12485,9 @@
                 },
                 {
                     "type": "Verrouillage II"
+                },
+                {
+                    "type": "Détonation contrôlée"
                 },
                 {
                     "type": "Magie pratique"
@@ -11542,7 +12508,7 @@
                     "type": "Armement élémentaire I"
                 },
                 {
-                    "type": "Confluence élémentaire"
+                    "type": "Confluence élémentaire "
                 },
                 {
                     "type": "Armement élémentaire II"
@@ -11552,6 +12518,15 @@
                 },
                 {
                     "type": "Charges abondantes II"
+                },
+                {
+                    "type": "Marionnettiste I"
+                },
+                {
+                    "type": "Marionnettiste II"
+                },
+                {
+                    "type": "Trempe"
                 },
                 {
                     "type": "Rage I"
@@ -11564,6 +12539,12 @@
                 },
                 {
                     "type": "Apex déchirant"
+                },
+                {
+                    "type": "Répit"
+                },
+                {
+                    "type": "Ombres résistantes I"
                 },
                 {
                     "type": "Tempête grandissante"
@@ -11581,6 +12562,9 @@
                     "type": "Impitoyabilité"
                 },
                 {
+                    "type": "Tempête de sable"
+                },
+                {
                     "type": "Tir multiple I"
                 },
                 {
@@ -11591,6 +12575,9 @@
                 },
                 {
                     "type": "Flamme calcinante I"
+                },
+                {
+                    "type": "Flamme calcinante III"
                 },
                 {
                     "type": "Flamme calcinante II"
@@ -11605,7 +12592,19 @@
                     "type": "Second souffle II"
                 },
                 {
+                    "type": "Lames affûtées"
+                },
+                {
+                    "type": "Parade fracassante"
+                },
+                {
                     "type": "Siphon d'énergie"
+                },
+                {
+                    "type": "Cible facile"
+                },
+                {
+                    "type": "Arachnobots"
                 },
                 {
                     "type": "Fracas tectoniques"
@@ -11630,6 +12629,9 @@
                 },
                 {
                     "type": "Feu conducteur"
+                },
+                {
+                    "type": "Stunforged"
                 },
                 {
                     "type": "Supercritique"
@@ -11668,6 +12670,9 @@
                     "type": "Fonderie d'Uruk"
                 },
                 {
+                    "type": "Vampirisme"
+                },
+                {
                     "type": "Propulsion de Vilenta"
                 },
                 {
@@ -11677,7 +12682,13 @@
                     "type": "Vitalité II"
                 },
                 {
+                    "type": "Ombres instables"
+                },
+                {
                     "type": "Incendie"
+                },
+                {
+                    "type": "Lames de vent"
                 },
                 {
                     "type": "Intervalle stratégique I"
@@ -11777,6 +12788,9 @@
                 },
                 {
                     "type": "Explosion d'armure"
+                },
+                {
+                    "type": "Implosion d'armure"
                 },
                 {
                     "type": "Recul"
@@ -11894,6 +12908,9 @@
                 },
                 {
                     "type": "Compassion"
+                },
+                {
+                    "type": "Dissimulation"
                 },
                 {
                     "type": "Philtre I"
@@ -12043,9 +13060,6 @@
                     "type": "Radiance d'Esh"
                 },
                 {
-                    "type": "Excision"
-                },
-                {
                     "type": "Excoriation"
                 },
                 {
@@ -12115,6 +13129,9 @@
                     "type": "Bois massif II"
                 },
                 {
+                    "type": "Tige conductrice"
+                },
+                {
                     "type": "Ablation de Guatelitzi"
                 },
                 {
@@ -12164,6 +13181,9 @@
                 },
                 {
                     "type": "Incision"
+                },
+                {
+                    "type": "Inhibiteur d'infusions"
                 },
                 {
                     "type": "Inhibiteur de charges"
@@ -12439,6 +13459,9 @@
                     "type": "Cascade de sorts"
                 },
                 {
+                    "type": "Glace à fragmentation"
+                },
+                {
                     "type": "Fragmentation totémique I"
                 },
                 {
@@ -12622,6 +13645,9 @@
                     "type": "Sang chaud"
                 },
                 {
+                    "type": "Wasting Hex"
+                },
+                {
                     "type": "Éclats sauvages I"
                 },
                 {
@@ -12757,6 +13783,14 @@
                     "type": "Diamant",
                     "text": "Mégalomane Diamant",
                     "name": "Mégalomane",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Diamant",
+                    "text": "Exigence de la Souveraine pâle Diamant",
+                    "name": "Exigence de la Souveraine pâle",
                     "flags": {
                         "unique": true
                     }
@@ -13059,10 +14093,16 @@
                     "type": "Kriss fantôme"
                 },
                 {
+                    "type": "Spectral Kris"
+                },
+                {
                     "type": "Dague de parade"
                 },
                 {
                     "type": "Poignard chargé"
+                },
+                {
+                    "type": "Storm Dagger"
                 },
                 {
                     "type": "Cinquedea"
@@ -13071,7 +14111,13 @@
                     "type": "Couteau de mégère"
                 },
                 {
+                    "type": "Hexed Blade"
+                },
+                {
                     "type": "Dague simple"
+                },
+                {
+                    "type": "Honed Dagger"
                 },
                 {
                     "type": "Couteau à dépecer"
@@ -13080,16 +14126,31 @@
                     "type": "Dague lunaire"
                 },
                 {
+                    "type": "Crescent Dagger"
+                },
+                {
                     "type": "Couteau gravé"
+                },
+                {
+                    "type": "Ornate Knife"
                 },
                 {
                     "type": "Dague en obsidienne"
                 },
                 {
+                    "type": "Midnight Dirk"
+                },
+                {
                     "type": "Dague de saignée"
                 },
                 {
+                    "type": "Ritual Dagger"
+                },
+                {
                     "type": "Brise-mailles"
+                },
+                {
+                    "type": "Plate Piercer"
                 },
                 {
                     "type": "Fléau d'armes esquilleux"
@@ -13174,6 +14235,9 @@
                 },
                 {
                     "type": "Gourdin akoyien"
+                },
+                {
+                    "type": "Masse radieuse"
                 },
                 {
                     "type": "Marteau execratus"
@@ -13284,6 +14348,9 @@
                     "type": "Lance de frappe"
                 },
                 {
+                    "type": "Temple Spear"
+                },
+                {
                     "type": "Lance spiralée"
                 },
                 {
@@ -13383,13 +14450,28 @@
                     "type": "Épée courte runique"
                 },
                 {
+                    "type": "Kalguuran Shortsword"
+                },
+                {
                     "type": "Kopis"
                 },
                 {
                     "type": "Épée de commandant"
                 },
                 {
+                    "type": "Imperial Sword"
+                },
+                {
                     "type": "Fauchon"
+                },
+                {
+                    "type": "Gothic Sword"
+                },
+                {
+                    "type": "Vampiric Sword"
+                },
+                {
+                    "type": "Dark Blade"
                 },
                 {
                     "type": "Épée large"
@@ -13398,10 +14480,19 @@
                     "type": "Lame du sanctuaire"
                 },
                 {
+                    "type": "Mortuary Sword"
+                },
+                {
                     "type": "Cimeterre"
                 },
                 {
+                    "type": "Sabre"
+                },
+                {
                     "type": "Épée courte roussie"
+                },
+                {
+                    "type": "Molten Shortsword"
                 },
                 {
                     "type": "Épée falciforme"
@@ -13410,16 +14501,25 @@
                     "type": "Lame meurtrière"
                 },
                 {
+                    "type": "Machete"
+                },
+                {
                     "type": "Lame précieuse"
                 },
                 {
                     "type": "Sabre d'abordage"
                 },
                 {
+                    "type": "Messer"
+                },
+                {
                     "type": "Sceptre cliquetant"
                 },
                 {
                     "type": "Sceptre courroucé"
+                },
+                {
+                    "type": "Sceptre chronal"
                 },
                 {
                     "type": "Sceptre stoïque"
@@ -13429,6 +14529,9 @@
                 },
                 {
                     "type": "Sceptre sanctuaire"
+                },
+                {
+                    "type": "Sceptre serré"
                 },
                 {
                     "type": "Baguette flétrie"
@@ -13455,6 +14558,12 @@
                     "type": "Baguette âcre"
                 },
                 {
+                    "type": "Baguette frigide"
+                },
+                {
+                    "type": "Searing Wand"
+                },
+                {
                     "type": "Baguette entortillée"
                 },
                 {
@@ -13468,6 +14577,18 @@
                 },
                 {
                     "type": "Arc tribal"
+                },
+                {
+                    "type": "Chieftain Bow"
+                },
+                {
+                    "type": "Arc double-branche"
+                },
+                {
+                    "type": "Grand arc"
+                },
+                {
+                    "type": "Warbow"
                 },
                 {
                     "type": "Arc lourd"
@@ -13566,6 +14687,18 @@
                     "type": "Arbalète élégante"
                 },
                 {
+                    "type": "Arbalète encombrante"
+                },
+                {
+                    "type": "Arbalète dédaléenne"
+                },
+                {
+                    "type": "Arbalète ésotérique"
+                },
+                {
+                    "type": "Extravagant Crossbow"
+                },
+                {
                     "type": "Canon trarthien"
                 },
                 {
@@ -13605,6 +14738,9 @@
                     "type": "Arbalète en alliage"
                 },
                 {
+                    "type": "Intricate Crossbow"
+                },
+                {
                     "type": "Arbalète de bombardement"
                 },
                 {
@@ -13624,6 +14760,9 @@
                 },
                 {
                     "type": "Arbalète sombrefeu"
+                },
+                {
+                    "type": "Infernal Crossbow"
                 },
                 {
                     "type": "Arbalète de fortune runeforgée"
@@ -13648,6 +14787,15 @@
                 },
                 {
                     "type": "Bâton de combat onirique"
+                },
+                {
+                    "type": "Bâton de combat animique"
+                },
+                {
+                    "type": "Pious Quarterstaff"
+                },
+                {
+                    "type": "Bâton de combat gracieux"
                 },
                 {
                     "type": "Bâton de combat éonique"
@@ -13764,10 +14912,16 @@
                     "type": "Bâton voltaïque"
                 },
                 {
+                    "type": "Bâton druidique"
+                },
+                {
                     "type": "Bâton pyrophyte"
                 },
                 {
                     "type": "Bâton carillonnant"
+                },
+                {
+                    "type": "Bâton déchirant"
                 },
                 {
                     "type": "Bâton de fauche"
@@ -13782,6 +14936,9 @@
                     "type": "Bâton perchoir"
                 },
                 {
+                    "type": "Rame de bois-pourri"
+                },
+                {
                     "type": "Talisman changelin"
                 },
                 {
@@ -13789,6 +14946,15 @@
                 },
                 {
                     "type": "Talisman de jade"
+                },
+                {
+                    "type": "Talisman rugissant"
+                },
+                {
+                    "type": "Talisman ailebattue"
+                },
+                {
+                    "type": "Talisman condamné"
                 },
                 {
                     "type": "Talisman urticant"
@@ -13866,6 +15032,72 @@
                     "type": "Talisman vicieux runeforgé"
                 },
                 {
+                    "type": "Piège-panier"
+                },
+                {
+                    "type": "Piège en plomb"
+                },
+                {
+                    "type": "Heavy Trap"
+                },
+                {
+                    "type": "Piège médaillon"
+                },
+                {
+                    "type": "Piège mécanique"
+                },
+                {
+                    "type": "Mechanised Trap"
+                },
+                {
+                    "type": "Piège raffiné"
+                },
+                {
+                    "type": "Masterwork Trap"
+                },
+                {
+                    "type": "Piège d'argile"
+                },
+                {
+                    "type": "Piège à mâchoires"
+                },
+                {
+                    "type": "Jaw Trap"
+                },
+                {
+                    "type": "Piège urne"
+                },
+                {
+                    "type": "Amphora Trap"
+                },
+                {
+                    "type": "Piège brasero"
+                },
+                {
+                    "type": "Arsonist's Trap"
+                },
+                {
+                    "type": "Piège à lames"
+                },
+                {
+                    "type": "Lethal Trap"
+                },
+                {
+                    "type": "Piège à pointes"
+                },
+                {
+                    "type": "Piège conducteur"
+                },
+                {
+                    "type": "Voltaic Trap"
+                },
+                {
+                    "type": "Piège entravant"
+                },
+                {
+                    "type": "Hook Trap"
+                },
+                {
                     "type": "Grande hache à fendre"
                 },
                 {
@@ -13912,6 +15144,12 @@
                 },
                 {
                     "type": "Grand gourdin tawhoien"
+                },
+                {
+                    "type": "Grande masse"
+                },
+                {
+                    "type": "Grand marteau précis"
                 },
                 {
                     "type": "Massue gigantesque"
@@ -14025,13 +15263,34 @@
                     "type": "Épée de chef tribal"
                 },
                 {
+                    "type": "Ancestral Sword"
+                },
+                {
                     "type": "Claymore"
                 },
                 {
                     "type": "Épée longue du crépuscule"
                 },
                 {
+                    "type": "Ornate Longsword"
+                },
+                {
                     "type": "Montante"
+                },
+                {
+                    "type": "Regalia Longsword"
+                },
+                {
+                    "type": "Holy Longsword"
+                },
+                {
+                    "type": "Dread Longsword"
+                },
+                {
+                    "type": "Tyrant Blade"
+                },
+                {
+                    "type": "Greatsword"
                 },
                 {
                     "type": "Épée bâtarde"
@@ -14040,16 +15299,31 @@
                     "type": "Épée longue vampirique"
                 },
                 {
+                    "type": "Hungering Longsword"
+                },
+                {
                     "type": "Épée longue ondulée"
+                },
+                {
+                    "type": "Flamberge"
                 },
                 {
                     "type": "Épée rituelle"
                 },
                 {
+                    "type": "Khanda"
+                },
+                {
                     "type": "Épée longue arquée"
                 },
                 {
+                    "type": "Lithe Blade"
+                },
+                {
                     "type": "Épée longue ornée"
+                },
+                {
+                    "type": "Balanced Longsword"
                 },
                 {
                     "type": "Lame de scie"
@@ -14058,9 +15332,42 @@
                     "type": "Épée longue d'armement"
                 },
                 {
+                    "type": "Runeforged Bastard Sword"
+                },
+                {
+                    "type": "Runemastered Vampiric Longsword"
+                },
+                {
+                    "type": "Runeforged Arced Blade"
+                },
+                {
                     "type": "Baguette siphonnante",
                     "text": "Ego d'Adonia Baguette siphonnante",
                     "name": "Ego d'Adonia",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Épée longue vampirique",
+                    "text": "Agnar Épée longue vampirique",
+                    "name": "Agnar",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runemastered Vampiric Longsword",
+                    "text": "Agnar Runemastered Vampiric Longsword",
+                    "name": "Agnar",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Bâton de combat barrière",
+                    "text": "Ako's Answer Bâton de combat barrière",
+                    "name": "Ako's Answer",
                     "flags": {
                         "unique": true
                     }
@@ -14082,6 +15389,22 @@
                     }
                 },
                 {
+                    "type": "Arbalète transperçante",
+                    "text": "Arbalète ancestrale Arbalète transperçante",
+                    "name": "Arbalète ancestrale",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Searing Wand",
+                    "text": "Mande-cendres Searing Wand",
+                    "name": "Mande-cendres",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Lance à dents",
                     "text": "Mépris d'Atziri Lance à dents",
                     "name": "Mépris d'Atziri",
@@ -14093,6 +15416,14 @@
                     "type": "Bâton réfléchissant",
                     "text": "Souveraineté d'Atziri Bâton réfléchissant",
                     "name": "Souveraineté d'Atziri",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Épée de commandant",
+                    "text": "Bienveillance Épée de commandant",
+                    "name": "Bienveillance",
                     "flags": {
                         "unique": true
                     }
@@ -14114,16 +15445,16 @@
                     }
                 },
                 {
-                    "type": "Grand gourdin clouté runeforgé",
-                    "text": "Secoueur de Cervelle Grand gourdin clouté runeforgé",
+                    "type": "Grand gourdin clouté runomaîtrisé",
+                    "text": "Secoueur de Cervelle Grand gourdin clouté runomaîtrisé",
                     "name": "Secoueur de Cervelle",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Grand gourdin clouté runomaîtrisé",
-                    "text": "Secoueur de Cervelle Grand gourdin clouté runomaîtrisé",
+                    "type": "Grand gourdin clouté runeforgé",
+                    "text": "Secoueur de Cervelle Grand gourdin clouté runeforgé",
                     "name": "Secoueur de Cervelle",
                     "flags": {
                         "unique": true
@@ -14234,6 +15565,14 @@
                     }
                 },
                 {
+                    "type": "Sceptre serré",
+                    "text": "Main de la Mort Sceptre serré",
+                    "name": "Main de la Mort",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Arc double-corde",
                     "text": "Harpe de la Mort Arc double-corde",
                     "name": "Harpe de la Mort",
@@ -14322,9 +15661,33 @@
                     }
                 },
                 {
+                    "type": "Épée longue arquée",
+                    "text": "Lame de la Confluence Épée longue arquée",
+                    "name": "Lame de la Confluence",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Épée falciforme",
+                    "text": "Elysium Épée falciforme",
+                    "name": "Elysium",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Baguette instable",
                     "text": "Charge d'Énezun Baguette instable",
                     "name": "Charge d'Énezun",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Bâton druidique",
+                    "text": "Canne d'Ervig Bâton druidique",
+                    "name": "Canne d'Ervig",
                     "flags": {
                         "unique": true
                     }
@@ -14370,6 +15733,22 @@
                     }
                 },
                 {
+                    "type": "Baguette galvanique",
+                    "text": "Étreinte de la Non-mort Baguette galvanique",
+                    "name": "Étreinte de la Non-mort",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Lame du sanctuaire",
+                    "text": "Défenseverte Lame du sanctuaire",
+                    "name": "Défenseverte",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Sceptre sanctuaire",
                     "text": "Paume directrice Sceptre sanctuaire (Legacy)",
                     "name": "Paume directrice",
@@ -14398,6 +15777,30 @@
                     "type": "Sceptre sanctuaire",
                     "text": "Paume directrice de l'Esprit Sceptre sanctuaire",
                     "name": "Paume directrice de l'Esprit",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Sceptre cliquetant",
+                    "text": "Main de la Noirceur purulente Sceptre cliquetant",
+                    "name": "Main de la Noirceur purulente",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Épée longue arquée",
+                    "text": "Lame nue Épée longue arquée",
+                    "name": "Lame nue",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runeforged Arced Blade",
+                    "text": "Lame nue Runeforged Arced Blade",
+                    "name": "Lame nue",
                     "flags": {
                         "unique": true
                     }
@@ -14845,6 +16248,14 @@
                     }
                 },
                 {
+                    "type": "Épée longue du crépuscule",
+                    "text": "Sacrifice d'Oro Épée longue du crépuscule",
+                    "name": "Sacrifice d'Oro",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Sceptre sanctuaire",
                     "text": "Paume du Rêveur Sceptre sanctuaire",
                     "name": "Paume du Rêveur",
@@ -14957,6 +16368,14 @@
                     }
                 },
                 {
+                    "type": "Lance en verre de mer",
+                    "text": "Déferlance Lance en verre de mer",
+                    "name": "Déferlance",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Rameau runique runomaîtrisé",
                     "text": "Appel du Chercheur de runes Rameau runique runomaîtrisé",
                     "name": "Appel du Chercheur de runes",
@@ -15008,6 +16427,14 @@
                     "type": "Baguette en os",
                     "text": "Devin sanguin Baguette en os",
                     "name": "Devin sanguin",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Bâton rugissant",
+                    "text": "Attrape-cris Bâton rugissant",
+                    "name": "Attrape-cris",
                     "flags": {
                         "unique": true
                     }
@@ -15065,6 +16492,38 @@
                     "type": "Marteau de forge kalguurien runeforgé",
                     "text": "Détermination de Serle Marteau de forge kalguurien runeforgé",
                     "name": "Détermination de Serle",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Couteau de mégère",
+                    "text": "Seske's Spoon Couteau de mégère",
+                    "name": "Seske's Spoon",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Baguette frigide",
+                    "text": "Lune brisée Baguette frigide",
+                    "name": "Lune brisée",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Épée bâtarde",
+                    "text": "Piqûre frissonnante Épée bâtarde",
+                    "name": "Piqûre frissonnante",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runeforged Bastard Sword",
+                    "text": "Piqûre frissonnante Runeforged Bastard Sword",
+                    "name": "Piqûre frissonnante",
                     "flags": {
                         "unique": true
                     }
@@ -15286,6 +16745,14 @@
                     }
                 },
                 {
+                    "type": "Arc tribal",
+                    "text": "La Flamme de l'Espoir Arc tribal",
+                    "name": "La Flamme de l'Espoir",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Talisman vicieux",
                     "text": "Poupée de chair Talisman vicieux",
                     "name": "Poupée de chair",
@@ -15334,6 +16801,14 @@
                     }
                 },
                 {
+                    "type": "Sceptre chronal",
+                    "text": "Les Sables du Temps Sceptre chronal",
+                    "name": "Les Sables du Temps",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Bâton pyrophyte",
                     "text": "Le Toucher incandescent Bâton pyrophyte",
                     "name": "Le Toucher incandescent",
@@ -15369,6 +16844,14 @@
                     "type": "Bâton vorace",
                     "text": "La Liche non-née Bâton vorace",
                     "name": "La Liche non-née",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Rame de bois-pourri",
+                    "text": "Le Guetteur dans l'Obscurité Rame de bois-pourri",
+                    "name": "Le Guetteur dans l'Obscurité",
                     "flags": {
                         "unique": true
                     }
@@ -15478,6 +16961,14 @@
                     }
                 },
                 {
+                    "type": "Dague de saignée",
+                    "text": "Viper's Pledge Dague de saignée",
+                    "name": "Viper's Pledge",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Arc de fanatique",
                     "text": "Faille voltaxique Arc de fanatique",
                     "name": "Faille voltaxique",
@@ -15497,6 +16988,14 @@
                     "type": "Arc sommaire runeforgé",
                     "text": "Veuve Vengeresse Arc sommaire runeforgé",
                     "name": "Veuve Vengeresse",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Grand arc",
+                    "text": "Tranchevent Grand arc",
+                    "name": "Tranchevent",
                     "flags": {
                         "unique": true
                     }

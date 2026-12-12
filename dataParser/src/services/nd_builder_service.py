@@ -213,8 +213,9 @@ class NdBuilderService:
 
     def value_trade_stats_df(self) -> pd.DataFrame:
         stats_df = self.stats_combined_df()
+        # skips site-only filters without a stat hash (explicit.forgemarked|1)
         value_trade_stats_df: DataFrame = stats_df[
-            stats_df["id"].str.contains("\\|")
+            stats_df["id"].str.contains(r"_\d+\|")
         ].copy()
         value_trade_stats_df["value"] = (
             value_trade_stats_df["id"].str.split("\\|").str[-1]

@@ -8,6 +8,47 @@ import { beforeEach, describe, expect, it } from "vitest";
 import { setupTests } from "@specs/vitest.setup";
 import { init } from "@/assets/data";
 
+describe("Uniques whose base changed in a patch", () => {
+  beforeEach(async () => {
+    setupTests();
+    await init("en");
+  });
+
+  it.each(["Linen Belt", "Rawhide Belt", "Heavy Belt"])(
+    "parses Midnight Braid on %s",
+    (base) => {
+      const item = parseClipboard(`Item Class: Belts
+Rarity: Unique
+Midnight Braid
+${base}
+--------
+Item Level: 52
+--------
+{ Implicit Modifier — Mana }
+38(30-40)% increased Mana Recovery from Flasks
+{ Implicit Modifier — Charm }
+Has 2(1-2) Charm Slots
+--------
+{ Unique Modifier — Mana }
++38(30-50) to maximum Mana
+{ Unique Modifier — Elemental, Fire, Cold, Lightning, Resistance }
++14(10-15)% to all Elemental Resistances
+{ Unique Modifier — Life, Mana }
+50% of Damage taken Recouped as Mana
+{ Unique Modifier }
+Gain Arcane Surge when you use a Mana Flask — Unscalable Value
+--------
+"Gaius did not reckon on our appetite for rebellion."
+`)._unsafeUnwrap();
+
+      expect(item.info.refName).toBe("Midnight Braid");
+      expect(item.info.unique!.base).toBe(base);
+      expect(item.statsByType.length).toBeGreaterThanOrEqual(5);
+      expect(item.unknownModifiers).toEqual([]);
+    },
+  );
+});
+
 describe("Parse Item Properties", () => {
   // Tests almost everything on items, except for modifiers themselves
   beforeEach(async () => {

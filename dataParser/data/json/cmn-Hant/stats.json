@@ -189,6 +189,31 @@
         {
             "entries": [
                 {
+                    "id": "explicit.forgemarked|1",
+                    "text": "熔爐標記 (武器)",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|16",
+                    "text": "升階熔爐標記",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|17",
+                    "text": "升階熔爐標記 (武器)",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|18",
+                    "text": "升階熔爐標記 (護甲)",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|7",
+                    "text": "熔爐標記 (飾品)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1000566389",
                     "text": "元素異常狀態門檻會根據未限混沌抗性增加",
                     "type": "explicit"
@@ -234,6 +259,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1010044143",
+                    "text": "#陷阱上限",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1010703902",
                     "text": "顛倒作用於你的致盲效果",
                     "type": "explicit"
@@ -264,6 +294,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1015911408",
+                    "text": "原先不會消耗耐力球的傷害性攻擊若允許，則會消耗1顆耐力球以獲得等同於#%傷害的混沌傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1016759424",
                     "text": "你施加的流血造成火焰傷害而非物理傷害",
                     "type": "explicit"
@@ -281,6 +316,11 @@
                 {
                     "id": "explicit.stat_1022759479",
                     "text": "範圍內核心天賦也會賦予 增加#%施法速度",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1024202721",
+                    "text": "使用戰吼時失去所有盛怒，每失去 # 點盛怒便額外賦能 1 次攻擊",
                     "type": "explicit"
                 },
                 {
@@ -391,6 +431,11 @@
                 {
                     "id": "explicit.stat_1062710370",
                     "text": "增加#%敵人身上的點燃、感電和冰緩持續時間",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1066797965",
+                    "text": "若一名召喚物以此方式被擊殺，則觸發喚醒軀殼",
                     "type": "explicit"
                 },
                 {
@@ -584,6 +629,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_113503923",
+                    "text": "增加#%近戰技能的引爆時間",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1135194732",
                     "text": "可擁有額外#個滴注詞綴",
                     "type": "explicit"
@@ -646,6 +696,11 @@
                 {
                     "id": "explicit.stat_115425161",
                     "text": "增加#%怪物的暈眩累積",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1156833964",
+                    "text": "受招架減益會額外#秒持續時間",
                     "type": "explicit"
                 },
                 {
@@ -739,6 +794,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1181142821",
+                    "text": "你承受的擊中會破壞等同於#%物理傷害的護甲",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1181419800",
                     "text": "增加#%錘傷害",
                     "type": "explicit"
@@ -756,6 +816,16 @@
                 {
                     "id": "explicit.stat_1185341308",
                     "text": "範圍內核心天賦也會賦予 增加#%生命回復率",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1188823771",
+                    "text": "每一護符#最大生命",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1189760108",
+                    "text": "承受#%的擊中冰冷傷害視為火焰傷害",
                     "type": "explicit"
                 },
                 {
@@ -789,6 +859,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1202697865",
+                    "text": "範圍內小型天賦也會賦予 增加#%伏擊技能的傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1207006772",
                     "text": "每失去50能量護盾，#偏斜值",
                     "type": "explicit"
@@ -801,6 +876,11 @@
                 {
                     "id": "explicit.stat_120737942",
                     "text": "地圖內的祭祀神壇可以額外重骰一次",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1207517985",
+                    "text": "當你偏斜一次擊中使用一個隨機護符",
                     "type": "explicit"
                 },
                 {
@@ -849,6 +929,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1228682002",
+                    "text": "當你獲得一顆耐力球時，有#%機率獲得一顆額外的耐力球",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1237409891",
                     "text": "無法被手動使用",
                     "type": "explicit"
@@ -856,6 +941,11 @@
                 {
                     "id": "explicit.stat_1238227257",
                     "text": "你身上的減益效果加快#%失效",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1240366329",
+                    "text": "獲得等同於#%失去護甲的偏斜值",
                     "type": "explicit"
                 },
                 {
@@ -919,6 +1009,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1264234372",
+                    "text": "增加#%對遭沉重暈眩的敵人的傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1265767008",
                     "text": "若你的召喚物近期被復甦，則為極大狀態",
                     "type": "explicit"
@@ -936,6 +1031,11 @@
                 {
                     "id": "explicit.stat_1269971728",
                     "text": "減少#%你身上的點燃效果",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1270348759",
+                    "text": "消耗屍體時獲得#魔力藥劑充能",
                     "type": "explicit"
                 },
                 {
@@ -1036,6 +1136,11 @@
                 {
                     "id": "explicit.stat_1309819744",
                     "text": "怪物發射#個額外投射物",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_130984807",
+                    "text": "每一適應賦予#%更少相應元素傷害類型的承受傷害",
                     "type": "explicit"
                 },
                 {
@@ -1154,6 +1259,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1350284505",
+                    "text": "你施放的法術會從附近一個召喚物身上移除\n等同於你最大生命 #% 的生命，使該法術造成 #% 更多傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1352561456",
                     "text": "範圍內核心天賦也會賦予 增加#%攻擊傷害的暴擊傷害加成",
                     "type": "explicit"
@@ -1171,6 +1281,11 @@
                 {
                     "id": "explicit.stat_1354656031",
                     "text": "你造成的凋零有無限的持續時間",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1356652854",
+                    "text": "會創造鐘的打擊技能會被先祖強化",
                     "type": "explicit"
                 },
                 {
@@ -1196,6 +1311,11 @@
                 {
                     "id": "explicit.stat_1365232741",
                     "text": "增加#%擲彈技能的持續時間",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1365966703",
+                    "text": "伏擊技能增加#%禁錮累積",
                     "type": "explicit"
                 },
                 {
@@ -1274,6 +1394,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1390227996",
+                    "text": "你沙盤的擊中會施加#疾風刀刃",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1393838912",
                     "text": "當你擊中一名擁有暴露破綻時吞噬一個靈魂",
                     "type": "explicit"
@@ -1329,6 +1454,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1417549986",
+                    "text": "範圍內小型天賦也會賦予 增加#%劍的傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1419390131",
                     "text": "若能量護盾充能於近期開始生效，則不會被傷害阻斷",
                     "type": "explicit"
@@ -1341,6 +1471,11 @@
                 {
                     "id": "explicit.stat_1426522529",
                     "text": "範圍內小型天賦也會賦予 增加#%攻擊傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1428343098",
+                    "text": "獲得等同於已裝備身體護甲的物品能量護盾#%的額外最大生命",
                     "type": "explicit"
                 },
                 {
@@ -1366,6 +1501,11 @@
                 {
                     "id": "explicit.stat_1435496528",
                     "text": "獲得等同於你#%最大魔力的冰冷荊棘傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1435748744",
+                    "text": "增加#%詛咒技能的技能效果持續時間",
                     "type": "explicit"
                 },
                 {
@@ -1474,6 +1614,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1482170859",
+                    "text": "貧魔時增加#%傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1484026495",
                     "text": "+#最大魁儡大師層數",
                     "type": "explicit"
@@ -1519,6 +1664,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1499447468",
+                    "text": "每#秒消耗你存在範圍的一具屍體",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1500744699",
                     "text": "最大閃避機率為50%",
                     "type": "explicit"
@@ -1559,6 +1709,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_151300265",
+                    "text": "弓攻擊會獻祭一名隨機的復甦召喚物以發射#枚額外箭矢",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1513447578",
+                    "text": "貧血狀態時增加#%傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1514844108",
                     "text": "範圍內核心天賦也會賦予 增加#%受招架減益效果持續時間",
                     "type": "explicit"
@@ -1594,8 +1754,23 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1524607418",
+                    "text": "額外鮮血",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1526933524",
                     "text": "立即恢復",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1527117256",
+                    "text": "對被點燃敵人偷取#%物理攻擊傷害為生命",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_153446468",
+                    "text": "施放掩體爆彈時-#秒復甦召喚物的倒數",
                     "type": "explicit"
                 },
                 {
@@ -1611,6 +1786,11 @@
                 {
                     "id": "explicit.stat_153777645",
                     "text": "增加#%詛咒範圍效果",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1538237135",
+                    "text": "沒有精魂",
                     "type": "explicit"
                 },
                 {
@@ -1654,6 +1834,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1545988421",
+                    "text": "#%更多法術冰冷傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1546580830",
                     "text": "敵人處於你的存在範圍之中時，其閃電抗性與你相同",
                     "type": "explicit"
@@ -1666,6 +1851,11 @@
                 {
                     "id": "explicit.stat_1548338404",
                     "text": "目標每受一個詛咒影響，法術擊中即獲得#%傷害的額外物理傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1549929584",
+                    "text": "會施加疾風刀刃的擊中會為傳奇目標施加#把疾風刀刃",
                     "type": "explicit"
                 },
                 {
@@ -1684,8 +1874,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1555892157",
+                    "text": "可以被元素地面強化的疾風技能有#%機率\n視為受到點燃地面強化",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1555918911",
                     "text": "右手戒指欄位：法術的投射物+#次連鎖",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1559012627",
+                    "text": "來自藥劑#%的生命恢復同時套用至魔力",
                     "type": "explicit"
                 },
                 {
@@ -1729,8 +1929,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1572579203",
+                    "text": "處於最大獻祭之火層數時，每#秒獲得1顆狂怒球",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1573130764",
                     "text": "攻擊附加#至#火焰傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_157422034",
+                    "text": "以此武器造成的擊中總是會點燃滿血的目標",
                     "type": "explicit"
                 },
                 {
@@ -1766,6 +1976,11 @@
                 {
                     "id": "explicit.stat_1588049749",
                     "text": "怪物增加#%命中值",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1589610893",
+                    "text": "當你以暴擊擊殺一名敵人時，恢復#魔力",
                     "type": "explicit"
                 },
                 {
@@ -1824,6 +2039,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1614925008",
+                    "text": "增加#%施加於被招架目標的冰凍累積",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1615901249",
                     "text": "增加#%祈願技能的最大能量",
                     "type": "explicit"
@@ -1856,6 +2076,11 @@
                 {
                     "id": "explicit.stat_1633735772",
                     "text": "#%更少最大生命",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1637915465",
+                    "text": "在施加總數為#的疾風刀刃後，獲得沙埋",
                     "type": "explicit"
                 },
                 {
@@ -1929,6 +2154,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1687516250",
+                    "text": "不死召喚物無法被擊殺",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1688294122",
                     "text": "可以從聖堂武僧的起點配置天賦",
                     "type": "explicit"
@@ -1981,6 +2211,11 @@
                 {
                     "id": "explicit.stat_1702195217",
                     "text": "#%至格擋率",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1702986429",
+                    "text": "當你擊殺一名敵人時生成#榮耀",
                     "type": "explicit"
                 },
                 {
@@ -2064,8 +2299,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1742371845",
+                    "text": "殭屍復甦不會消耗屍體或暴擊球",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1742651309",
                     "text": "承受的#%火焰傷害補償為生命",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1745542449",
+                    "text": "增加#%在型態之間變形所獲得的加成",
                     "type": "explicit"
                 },
                 {
@@ -2089,6 +2334,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1752964332",
+                    "text": "消耗屍體時有#%機率獲得一顆狂怒球",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1754445556",
                     "text": "攻擊附加#至#閃電傷害",
                     "type": "explicit"
@@ -2101,6 +2351,11 @@
                 {
                     "id": "explicit.stat_1756380435",
                     "text": "範圍內小型天賦也會賦予 召喚物#%混沌抗性",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_175767143",
+                    "text": "每4秒，根據每#每秒回復的生命恢復4生命",
                     "type": "explicit"
                 },
                 {
@@ -2164,6 +2419,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_177874018",
+                    "text": "無視主手武器的裝備力量需求",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1781372024",
                     "text": "擊殺一個中毒的敵人時，恢復#%最大生命",
                     "type": "explicit"
@@ -2204,6 +2464,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1799386149",
+                    "text": "投射物對最初3.5公尺內目標造成#%更多擊中傷害，隨飛行距離減少，在7公尺後為0%",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1800303440",
                     "text": "範圍內核心天賦也會賦予 #% Surpassing chance to Pierce a target",
                     "type": "explicit"
@@ -2231,6 +2496,11 @@
                 {
                     "id": "explicit.stat_1810907437",
                     "text": "存在範圍的範圍加倍",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1811098987",
+                    "text": "在副手時，無畏突刺在擊中時會施加受招架\n在主手時，擊中不會移除受招架減益效果\n在主手時，所有擊中皆視為消耗受招架減益效果",
                     "type": "explicit"
                 },
                 {
@@ -2299,6 +2569,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_183811881",
+                    "text": "#暈眩和異常狀態門檻",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1839076647",
                     "text": "增加#%投射物傷害",
                     "type": "explicit"
@@ -2341,6 +2616,11 @@
                 {
                     "id": "explicit.stat_1854213750",
                     "text": "召喚物增加#%暴擊傷害加成",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1854619184",
+                    "text": "你近期內每施加一個點燃，你所施加的點燃\n造成傷害的速度便加快 #%，最多加快 200%",
                     "type": "explicit"
                 },
                 {
@@ -2389,6 +2669,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1875900720",
+                    "text": "增加#%觸電持續時間",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1876670776",
+                    "text": "沙盤增加#%範圍效果",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1879206848",
                     "text": "增加#%完全破甲的效果",
                     "type": "explicit"
@@ -2404,8 +2694,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1885303552",
+                    "text": "以此武器造成的投射物攻擊會推進冥使和弦",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1888024332",
                     "text": "你可以擁有兩個不同類型的盟友",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1888494262",
+                    "text": "擊中造成的冰冷傷害也會貢獻至易燃和點燃幅度",
                     "type": "explicit"
                 },
                 {
@@ -2416,6 +2716,11 @@
                 {
                     "id": "explicit.stat_1892122971",
                     "text": "範圍內小型天賦也會賦予 若你近期消耗過屍體，增加#%傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1893592604",
+                    "text": "每一玩家等級，以此武器造成的擊中即擁有#至#附加冰冷傷害",
                     "type": "explicit"
                 },
                 {
@@ -2441,6 +2746,21 @@
                 {
                     "id": "explicit.stat_1902409192",
                     "text": "使用一個技能時，失去#生命",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1903717236",
+                    "text": "被你阻礙的敵人會目眩",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1908417550",
+                    "text": "當你擁有耐力球時，偏斜所有你承受的擊中",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1909899819",
+                    "text": "#%的閃避值同時會賦予混沌傷害減免",
                     "type": "explicit"
                 },
                 {
@@ -2489,8 +2809,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1943936136",
+                    "text": "增加#%每個連接的綠色輔助寶石使技能技能速度",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1944020877",
                     "text": "範圍內核心天賦也會賦予 增加#%釘身累積",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1948890843",
+                    "text": "你視為貧血",
                     "type": "explicit"
                 },
                 {
@@ -2511,6 +2841,11 @@
                 {
                     "id": "explicit.stat_195270549",
                     "text": "召喚物破壞的護甲值等同於所造成物理傷害的#%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1953405407",
+                    "text": "#最大黑暗",
                     "type": "explicit"
                 },
                 {
@@ -2584,6 +2919,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1993713050",
+                    "text": "對被擊殺敵人2公尺內的敵人造成等同於溢出傷害#%的傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1993950627",
                     "text": "#至#點火焰荊棘傷害",
                     "type": "explicit"
@@ -2619,6 +2959,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2004772241",
+                    "text": "增加#%施加的暴擊弱點幅度",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2011656677",
                     "text": "增加#%中毒持續時間",
                     "type": "explicit"
@@ -2631,6 +2976,11 @@
                 {
                     "id": "explicit.stat_2020463573",
                     "text": "使用生命藥劑所消耗充能的#%會充能你的護符",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_202130147",
+                    "text": "#%滿溢機率創造一個額外裂縫",
                     "type": "explicit"
                 },
                 {
@@ -2659,6 +3009,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2037855018",
+                    "text": "增加#%空手攻擊傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2039822488",
                     "text": "#%最大品質",
                     "type": "explicit"
@@ -2684,6 +3039,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2053574682",
+                    "text": "魔力不足仍然可以使用劍技能",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2056107438",
                     "text": "範圍內核心天賦也會賦予 增加#%戰吼冷卻時間恢復率",
                     "type": "explicit"
@@ -2701,6 +3061,26 @@
                 {
                     "id": "explicit.stat_2066964205",
                     "text": "範圍內核心天賦也會賦予 增加#%藥劑充能獲取",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2069349537",
+                    "text": "魔力暴風賦予的加成同時會套用至攻擊",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2069915863",
+                    "text": "伏擊技能增加#%暴擊率",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2070767599",
+                    "text": "獻祭了一名召喚物的弓攻擊會施加釘身",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_207478342",
+                    "text": "當你於滿盛怒時戰吼時，會於4秒內根據每1最大盛怒恢復#%最大生命",
                     "type": "explicit"
                 },
                 {
@@ -2729,6 +3109,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2087242495",
+                    "text": "範圍內核心天賦也會賦予 沙盤增加#%範圍效果",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2089152298",
                     "text": "#%的招架物理傷害轉換為冰冷傷害",
                     "type": "explicit"
@@ -2736,6 +3121,11 @@
                 {
                     "id": "explicit.stat_2091621414",
                     "text": "擊中時會造成流血",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2091914619",
+                    "text": "當你脫離潛行時使你存在範圍內的敵人驚嚇",
                     "type": "explicit"
                 },
                 {
@@ -2799,6 +3189,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2111569791",
+                    "text": "殭屍復甦擁有無限的持續時間",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2112395885",
                     "text": "增加#%生命偷取量",
                     "type": "explicit"
@@ -2829,6 +3224,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2127869466",
+                    "text": "當你釘身一名目標時觸發永恆尖嘯",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_21302430",
                     "text": "你只能在這件物品上鑲嵌藍寶石珠寶",
                     "type": "explicit"
@@ -2856,6 +3256,11 @@
                 {
                     "id": "explicit.stat_2138799639",
                     "text": "箭矢分裂後會穿透所有目標",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2143941402",
+                    "text": "消耗屍體時獲得#生命藥劑充能",
                     "type": "explicit"
                 },
                 {
@@ -2924,6 +3329,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2158964500",
+                    "text": "#%滿溢機率穿刺可以被額外抽取一次",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2160282525",
                     "text": "減少#%你身上的冰凍持續時間",
                     "type": "explicit"
@@ -2954,6 +3364,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2166516938",
+                    "text": "你擁有處刑者",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2173791158",
                     "text": "在你存在範圍內的友方獲得等同於#%傷害的額外火焰傷害",
                     "type": "explicit"
@@ -2961,6 +3376,16 @@
                 {
                     "id": "explicit.stat_2174054121",
                     "text": "擊中時有#%機率造成流血",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2177148618",
+                    "text": "你受到絕望詛咒",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_218095694",
+                    "text": "增加#%幽影所造成的傷害",
                     "type": "explicit"
                 },
                 {
@@ -3019,8 +3444,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_221714616",
+                    "text": "你在過去 8 秒內每消耗一名敵人的冰凍一次，即增加#%其承受的冰冷傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2217513089",
                     "text": "範圍內核心天賦也會賦予 #%最大閃電抗性",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_22175330",
+                    "text": "暴擊會破壞#護甲",
                     "type": "explicit"
                 },
                 {
@@ -3074,8 +3509,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2239359438",
+                    "text": "起手打擊會沉重暈眩目標",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2241560081",
                     "text": "每25點敏捷，增加#%攻擊速度",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2244366478",
+                    "text": "判定穿刺幅度時會將冰冷傷害視同為物理",
                     "type": "explicit"
                 },
                 {
@@ -3149,6 +3594,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2280697754",
+                    "text": "對敵人消耗印記時，施加#層暴擊弱點",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2282052746",
                     "text": "增加#%在區域中祭祀神壇重骰恩惠的貢禮消耗",
                     "type": "explicit"
@@ -3166,6 +3616,16 @@
                 {
                     "id": "explicit.stat_2285766967",
                     "text": "承受來自擁有暴露破綻敵人的#%傷害會補償為生命",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2287006936",
+                    "text": "重擊技能的餘震有#%機率創造碎裂地面",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2288454660",
+                    "text": "潛行時增加#%移動速度",
                     "type": "explicit"
                 },
                 {
@@ -3221,6 +3681,11 @@
                 {
                     "id": "explicit.stat_2312741059",
                     "text": "以此武器加劇任何流血也會使目標加劇所有點燃",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2314406354",
+                    "text": "所有由召喚物造成的傷害都會貢獻至冰凍累積",
                     "type": "explicit"
                 },
                 {
@@ -3299,6 +3764,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2337511657",
+                    "text": "當你的印記啟動時觸發終章謝幕",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2339757871",
                     "text": "增加#%能量護盾充能率",
                     "type": "explicit"
@@ -3334,6 +3804,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2353271269",
+                    "text": "當你復甦一名殭屍時，承受等同於你#%最大生命和最大能量護盾的物理傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2353576063",
                     "text": "增加#%詛咒幅度",
                     "type": "explicit"
@@ -3364,6 +3839,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2366265328",
+                    "text": "你被血浸",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_23669307",
                     "text": "若你近期有消耗一顆暴擊球，增加#%暴擊傷害加成",
                     "type": "explicit"
@@ -3389,8 +3869,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2375316951",
+                    "text": "增加#%暴擊率",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2378065031",
                     "text": "增加#%詛咒技能的施法速度",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2380815789",
+                    "text": "以此武器所造成的擊中會穿刺冰凍敵人",
                     "type": "explicit"
                 },
                 {
@@ -3444,8 +3934,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_239953100",
+                    "text": "全部陷阱技能寶石的等級#",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2399592398",
                     "text": "深淵能通往一名深淵頭目",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2401517567",
+                    "text": "增加#%幽影持續時間",
                     "type": "explicit"
                 },
                 {
@@ -3729,6 +4229,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2439995214",
+                    "text": "裂縫會額外分支一次",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2440073079",
                     "text": "變形期間增加#%傷害",
                     "type": "explicit"
@@ -3759,6 +4264,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2443492284",
+                    "text": "加快#%你造成的點燃造成傷害的速度",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2448633171",
                     "text": "所受傷害的#%會穿透能量護盾",
                     "type": "explicit"
@@ -3781,6 +4291,11 @@
                 {
                     "id": "explicit.stat_2458962764",
                     "text": "#%最大生命轉換為能量護盾",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2459521163",
+                    "text": "賦能攻擊的擊中會穿刺",
                     "type": "explicit"
                 },
                 {
@@ -3809,6 +4324,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2468063514",
+                    "text": "當你的召喚物復甦時，獲得不潔之力，持續#秒",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2468595624",
                     "text": "增加#%投射物對距離2公尺內的敵人造成的擊中傷害",
                     "type": "explicit"
@@ -3816,6 +4336,16 @@
                 {
                     "id": "explicit.stat_2469544361",
                     "text": "敵人身上每有1%冰緩幅度，便獲得等同於#%冰冷傷害的額外火焰傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2472650718",
+                    "text": "裝備中每擁有一個魔偶，即增加#%盟友造成的傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2473123772",
+                    "text": "使點燃更快造成傷害的詞綴同時會影響其擴散的速度",
                     "type": "explicit"
                 },
                 {
@@ -3949,6 +4479,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2519878906",
+                    "text": "增加#%危險暴擊率",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2523933828",
                     "text": "增加#%來自裝備盾牌的護甲、閃避與能量護盾",
                     "type": "explicit"
@@ -3966,6 +4501,11 @@
                 {
                     "id": "explicit.stat_2527686725",
                     "text": "增加#%你所施加之感電的幅度",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2530234429",
+                    "text": "伏擊擊中為腐化",
                     "type": "explicit"
                 },
                 {
@@ -4014,6 +4554,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2544310707",
+                    "text": "以擊中使敵人流血時，有#%機率擊退敵人",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2544540062",
                     "text": "創造裂縫的技能有#%機率創造額外一道裂縫",
                     "type": "explicit"
@@ -4021,6 +4566,11 @@
                 {
                     "id": "explicit.stat_2549889921",
                     "text": "減少#%玩家獲得的藥劑充能",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2550130596",
+                    "text": "暴擊無視敵方怪物的非負值元素抗性",
                     "type": "explicit"
                 },
                 {
@@ -4071,6 +4621,16 @@
                 {
                     "id": "explicit.stat_2573406169",
                     "text": "增加#%投射物對2公尺內敵人的暴擊傷害加成",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2577026752",
+                    "text": "若你近期施放過一個法術，每秒回復#生命",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2578739902",
+                    "text": "生命偷取的恢復同時會基於你的冰冷和物理傷害",
                     "type": "explicit"
                 },
                 {
@@ -4149,6 +4709,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2601181360",
+                    "text": "從準備姿態下使用技能後獲得沙埋",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2603051299",
                     "text": "範圍內核心天賦也會賦予 獲得等同於傷害#%的額外混沌傷害",
                     "type": "explicit"
@@ -4169,6 +4734,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2614054500",
+                    "text": "對照亮範圍的增減同時\n套用至點燃幅度",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2614251226",
                     "text": "擊中受深淵耗損影響的目標時有#%率施加凋零",
                     "type": "explicit"
@@ -4179,8 +4749,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2619717864",
+                    "text": "由此武器施加的點燃會擴散至在2 公尺內停留\n0.5 秒的其他敵人",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2620375641",
                     "text": "護符不使用充能",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2624631072",
+                    "text": "#秒法術總施法時間",
                     "type": "explicit"
                 },
                 {
@@ -4334,6 +4914,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_265561984",
+                    "text": "處於你存在範圍中的敵人視為擁有兩倍強度",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_265717301",
                     "text": "藥劑無法恢復生命",
                     "type": "explicit"
@@ -4401,6 +4986,16 @@
                 {
                     "id": "explicit.stat_2678930256",
                     "text": "抵禦遭擊中所承受的混沌傷害時，其#%會補償為生命和魔力",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2679696726",
+                    "text": "對冰凍目標獲得等同於#%傷害的額外冰冷傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2689440364",
+                    "text": "當你的召喚物復甦時獲得不潔之力，持續#秒",
                     "type": "explicit"
                 },
                 {
@@ -4524,6 +5119,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2725099819",
+                    "text": "滿魔力時增加#%技能速度",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2725205297",
                     "text": "增加#%你所賦予的不潔之力增益效果幅度",
                     "type": "explicit"
@@ -4544,6 +5144,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2736592050",
+                    "text": "增加#%生命和魔力回復率",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2739148464",
                     "text": "無能力值需求",
                     "type": "explicit"
@@ -4556,6 +5161,11 @@
                 {
                     "id": "explicit.stat_2741291867",
                     "text": "區域被深淵佔據",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2745872050",
+                    "text": "增加#%沙盤的移動距離",
                     "type": "explicit"
                 },
                 {
@@ -4581,6 +5191,11 @@
                 {
                     "id": "explicit.stat_275498888",
                     "text": "最大品質為#%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2759547262",
+                    "text": "每有5%偏斜該擊中的機率，#%護甲同時會套用至元素傷害",
                     "type": "explicit"
                 },
                 {
@@ -4619,6 +5234,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_277471322",
+                    "text": "會創造鐘的技能擁有#上限",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2777224821",
                     "text": "增加#%地圖內找到的換界石數量",
                     "type": "explicit"
@@ -4636,6 +5256,11 @@
                 {
                     "id": "explicit.stat_2780670304",
                     "text": "被征服的小型天賦也會賦予增加#%能量護盾",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2781016368",
+                    "text": "擊殺的稀有或傳奇敵人每1強度獲得#死神之觸",
                     "type": "explicit"
                 },
                 {
@@ -4684,6 +5309,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2808883319",
+                    "text": "若你在過去#秒內達到貧血狀態，你視為處於貧血狀態",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_280890192",
                     "text": "使用時賦予一顆狂怒球",
                     "type": "explicit"
@@ -4729,6 +5359,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2819922232",
+                    "text": "#%更多法術火焰傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_28208665",
                     "text": "區域中祭祀神壇推遲的恩惠再次出現的速度加快#%",
                     "type": "explicit"
@@ -4749,8 +5384,23 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2830644599",
+                    "text": "增加#%撲殺門檻",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2831903641",
+                    "text": "每一不死召喚物#護甲",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2833226514",
                     "text": "#點力量需求",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_283649372",
+                    "text": "不能被冰緩",
                     "type": "explicit"
                 },
                 {
@@ -4781,6 +5431,11 @@
                 {
                     "id": "explicit.stat_2839557359",
                     "text": "使用時會被貓之魂附身，持續#秒",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2839577586",
+                    "text": "擊中有#%機率無視敵人的物理傷害減免",
                     "type": "explicit"
                 },
                 {
@@ -4871,6 +5526,11 @@
                 {
                     "id": "explicit.stat_2886108529",
                     "text": "持續傷害無法穿透你的能量護盾",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2886964002",
+                    "text": "#%更多法術傷害",
                     "type": "explicit"
                 },
                 {
@@ -5014,6 +5674,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2916861134",
+                    "text": "當你獲得一顆狂怒球時，有#%機率獲得一顆額外的狂怒球",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2918129907",
                     "text": "當你的圖騰死亡時，會對你施加一個隨機的詛咒，並無視詛咒數量上限",
                     "type": "explicit"
@@ -5074,6 +5739,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2940260479",
+                    "text": "你自身使用的重擊技能會造成額外一次餘震",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2941585404",
+                    "text": "增加#%陷阱傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2942439603",
                     "text": "技能有#%的機率不會移除能量球，但依然會視為將其消耗",
                     "type": "explicit"
@@ -5081,6 +5756,11 @@
                 {
                     "id": "explicit.stat_2942704390",
                     "text": "技能上限+#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2945444968",
+                    "text": "增加#%詛咒的魔力消耗效用",
                     "type": "explicit"
                 },
                 {
@@ -5099,6 +5779,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2949855061",
+                    "text": "當你的戰吼視為擁有至少#強度時，獲得紅刃殘惡，持續#秒",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_295075366",
                     "text": "增加#%力量需求",
                     "type": "explicit"
@@ -5106,6 +5791,11 @@
                 {
                     "id": "explicit.stat_2951965588",
                     "text": "若插槽中的鑲嵌紅寶石和綠寶石，擊中時施加元素曝曬",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2952321065",
+                    "text": "範圍內小型天賦也會賦予 增加#%幽影最大生命",
                     "type": "explicit"
                 },
                 {
@@ -6719,6 +7409,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_300027826",
+                    "text": "衝刺時無法被沉重暈眩",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3000747923",
+                    "text": "以此武器造成的擊中不會被記入鐘被摧毀所需的擊中次數",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_300107724",
                     "text": "使用時會被貓頭鷹之魂附身，持續#秒",
                     "type": "explicit"
@@ -6726,6 +7426,11 @@
                 {
                     "id": "explicit.stat_3003542304",
                     "text": "投射物分裂時有#%機率發射1個額外投射物",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3004635554",
+                    "text": "蠻野",
                     "type": "explicit"
                 },
                 {
@@ -6741,6 +7446,16 @@
                 {
                     "id": "explicit.stat_3007552094",
                     "text": "你具有不潔之力",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3011624672",
+                    "text": "施加受招架時造成等同於#%目標腐化之血的物理傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3013194536",
+                    "text": "衝刺時閃避值會加倍",
                     "type": "explicit"
                 },
                 {
@@ -6766,6 +7481,11 @@
                 {
                     "id": "explicit.stat_3028809864",
                     "text": "如果你在過去8秒內以投射物攻擊擊中，增加#%近戰傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3031500682",
+                    "text": "當你使用藥劑時觸發噴泉技能",
                     "type": "explicit"
                 },
                 {
@@ -6811,6 +7531,11 @@
                 {
                     "id": "explicit.stat_3040603554",
                     "text": "地圖內含有額外的一個保險箱",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3041288981",
+                    "text": "當你格擋時，你恢復#%最大魔力",
                     "type": "explicit"
                 },
                 {
@@ -6989,6 +7714,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3076544644",
+                    "text": "#%更多來自藥劑的魔力恢復",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3078574625",
                     "text": "增加#%區域中的遺物效果",
                     "type": "explicit"
@@ -7031,6 +7761,11 @@
                 {
                     "id": "explicit.stat_310246444",
                     "text": "偷取時增加#%傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3102607795",
+                    "text": "增加等同於你#%最大能量護盾的暈眩門檻",
                     "type": "explicit"
                 },
                 {
@@ -7079,6 +7814,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3117350999",
+                    "text": "引導施放時增加#%傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3119172063",
                     "text": "增加#%地圖頭目掉落物品數量",
                     "type": "explicit"
@@ -7119,6 +7859,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3127297696",
+                    "text": "增加#%碎片技能的傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3128077011",
                     "text": "增加#%含有已汙染稀有珠寶的\n珠寶插槽天賦效果",
                     "type": "explicit"
@@ -7146,6 +7891,11 @@
                 {
                     "id": "explicit.stat_3138344128",
                     "text": "在效果期間，以200%護甲值防禦",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3140122343",
+                    "text": "當你承受擊中傷害時，失去#德瑞索之舞",
                     "type": "explicit"
                 },
                 {
@@ -7179,6 +7929,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3148791135",
+                    "text": "當你進入潛行時，消耗所有暴擊球以獲得等量的死神之觸",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3154256486",
                     "text": "當你處於最大魔力的#%或更低時，視為貧血狀態",
                     "type": "explicit"
@@ -7206,6 +7961,11 @@
                 {
                     "id": "explicit.stat_3161573445",
                     "text": "若你在過去10秒內使用生命藥劑，每秒回復#%最大生命",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_316295639",
+                    "text": "範圍內小型天賦也會賦予 增加等同於你#%最大能量護盾的異常狀態門檻",
                     "type": "explicit"
                 },
                 {
@@ -7294,6 +8054,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3194290915",
+                    "text": "你所施加的凋零同時會增加承受的火焰擊中傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3196512240",
                     "text": "增加#%變動混沌詞綴的大小",
                     "type": "explicit"
@@ -7301,6 +8066,11 @@
                 {
                     "id": "explicit.stat_3196823591",
                     "text": "增加#%獲得的充能",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3197803470",
+                    "text": "每層獻祭之火會獲得等同於#%傷害的額外火焰傷害",
                     "type": "explicit"
                 },
                 {
@@ -7339,8 +8109,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3217704906",
+                    "text": "#%更多法術傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_321970274",
                     "text": "格擋時，承受的#%物理傷害轉換為閃電",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3220658658",
+                    "text": "若你近期使用過生命藥劑，\n需求榮耀的技能會每秒生成#榮耀",
                     "type": "explicit"
                 },
                 {
@@ -7369,6 +8149,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3231324164",
+                    "text": "範圍內小型天賦也會賦予 增加等同於你#%最大能量護盾的暈眩門檻",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3233599707",
                     "text": "增加#%武器切換速度",
                     "type": "explicit"
@@ -7376,6 +8161,11 @@
                 {
                     "id": "explicit.stat_323800555",
                     "text": "法術獲得等同於傷害#%的額外閃電傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3239849486",
+                    "text": "增加#%衝刺時的格擋機率",
                     "type": "explicit"
                 },
                 {
@@ -7419,6 +8209,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3248534916",
+                    "text": "被先祖強化的攻擊增加#%傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3248607513",
+                    "text": "增加等同於你#%最大能量護盾的異常狀態門檻",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3249412463",
                     "text": "召喚物的打擊擁有近戰擴散",
                     "type": "explicit"
@@ -7426,6 +8226,11 @@
                 {
                     "id": "explicit.stat_325171970",
                     "text": "當擁有失去的符文保護時增加#%攻擊速度",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3255641592",
+                    "text": "被你沉重暈眩的敵人會被永久壓碎",
                     "type": "explicit"
                 },
                 {
@@ -7446,6 +8251,16 @@
                 {
                     "id": "explicit.stat_326412910",
                     "text": "此物品僅能鑲嵌符文",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3265772980",
+                    "text": "偷取恢復量會基於你的火焰和物理傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3268291281",
+                    "text": "你所創造的鐘免疫元素異常狀態",
                     "type": "explicit"
                 },
                 {
@@ -7624,6 +8439,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3342433734",
+                    "text": "若你擁有至少200力量，任意生命藥劑效果結束時獲得#盛怒",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3342989455",
+                    "text": "承受的#%擊中物理傷害視為火焰傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3343033032",
                     "text": "被征服的小型天賦也會賦予召喚物增加#%造成的傷害",
                     "type": "explicit"
@@ -7651,6 +8476,11 @@
                 {
                     "id": "explicit.stat_3351912431",
                     "text": "轉換所有護甲值為閃避值",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3353271318",
+                    "text": "#%更多法術物理傷害",
                     "type": "explicit"
                 },
                 {
@@ -7699,6 +8529,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3375859421",
+                    "text": "承受#%的擊中閃電傷害視為火焰傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3376488707",
                     "text": "玩家#%最大抗性",
                     "type": "explicit"
@@ -7706,6 +8541,11 @@
                 {
                     "id": "explicit.stat_3377888098",
                     "text": "增加#%技能效果持續時間",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3379340589",
+                    "text": "#你可以在目標身上施加的最大穿刺數量",
                     "type": "explicit"
                 },
                 {
@@ -7849,6 +8689,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3417757416",
+                    "text": "增加#%投擲陷阱的 冷卻時間恢復率",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3418580811|21",
                     "text": "緬懷#個沃拉娜血脈值得歌頌的事蹟\n範圍內的天賦受卡爾葛征服",
                     "type": "explicit"
@@ -7914,6 +8759,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3427544844",
+                    "text": "當你擁有魔法護盾時，避免來自承受偏斜擊中的#%傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3428124128",
                     "text": "增加#%區域中擊殺的譫妄怪物提供的獎勵進度",
                     "type": "explicit"
@@ -7939,6 +8789,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3434405819",
+                    "text": "絕對暴擊",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_343703314",
                     "text": "擊殺受到符文之父的挑戰影響的目標時，獲得等同於其強度的符文之父的自誇",
                     "type": "explicit"
@@ -7951,6 +8806,11 @@
                 {
                     "id": "explicit.stat_3441651621",
                     "text": "#受到的攻擊擊中物理傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3445551832",
+                    "text": "當你使用一個魔力藥劑時獲得秘能波動",
                     "type": "explicit"
                 },
                 {
@@ -7971,6 +8831,16 @@
                 {
                     "id": "explicit.stat_3452816629",
                     "text": "每#力量擁有1%更多空手傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3459470913",
+                    "text": "危險有#%滿溢機率再次武裝",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_346029096",
+                    "text": "火之化身",
                     "type": "explicit"
                 },
                 {
@@ -8209,6 +9079,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3544019921",
+                    "text": "若你近期脫離了潛行狀態，你偏斜擊中的機率很幸運",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3544050945",
                     "text": "#%法術魔力消耗轉換為生命消耗",
                     "type": "explicit"
@@ -8249,8 +9124,33 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3559405923",
+                    "text": "來自藥劑#%的魔力恢復同時套用至生命",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3559798747",
+                    "text": "會躍至空中的技能會於落地時賦予你靈敏",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3560171665",
+                    "text": "混沌化身",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3561837752",
                     "text": "#%偷取為立即",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3563595647",
+                    "text": "不死召喚物每失去5%最大生命，即造成#%更多傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_356428267",
+                    "text": "根據承受的每一擊中適應最高的元素傷害種類",
                     "type": "explicit"
                 },
                 {
@@ -8264,8 +9164,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3571024603",
+                    "text": "暴擊時穿刺",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3574578302",
                     "text": "增加#%變動火焰詞綴的大小",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3578019404",
+                    "text": "感電中的敵人有#%機率產生感電地面",
                     "type": "explicit"
                 },
                 {
@@ -8296,6 +9206,11 @@
                 {
                     "id": "explicit.stat_3585532255",
                     "text": "增加#%護符充能獲取",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3586984690",
+                    "text": "增加#%匕首傷害",
                     "type": "explicit"
                 },
                 {
@@ -8341,6 +9256,11 @@
                 {
                     "id": "explicit.stat_3596695232",
                     "text": "如果你在過去8秒內以近戰擊中，增加#%則投射物傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3597004637",
+                    "text": "魔幻賦予的加成同時會套用至攻擊",
                     "type": "explicit"
                 },
                 {
@@ -8439,6 +9359,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3633615598",
+                    "text": "每移動1公尺，即獲得#英勇",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3635316831",
                     "text": "你可單手握持雙手斧、錘以及劍",
                     "type": "explicit"
@@ -8499,6 +9424,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3645995347",
+                    "text": "擊殺時有#%機率威嚇處於你存在範圍中的敵人",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3647242059",
                     "text": "左手戒指欄位：法術的投射物無法連鎖",
                     "type": "explicit"
@@ -8521,6 +9451,11 @@
                 {
                     "id": "explicit.stat_3658708511",
                     "text": "深淵耗損對目標所造成生命偷取的#%立即生效",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3659499601",
+                    "text": "增加#%施加的腐蝕",
                     "type": "explicit"
                 },
                 {
@@ -8579,8 +9514,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3679978192",
+                    "text": "被你詛咒的目標增加#%生命回復率",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3685424517",
                     "text": "使用時會被公鹿之魂附身，持續#秒",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3686924792",
+                    "text": "每5秒，於以下兩者切換：\n增加#%護甲\n增加#%閃避值",
                     "type": "explicit"
                 },
                 {
@@ -8614,6 +9559,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3708215182",
+                    "text": "當你的護甲被完全破壞時擁有神聖打擊",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3709513762",
                     "text": "#元素要害技能等級",
                     "type": "explicit"
@@ -8624,8 +9574,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3712175671",
+                    "text": "受到野豬之魂附身",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3714003708",
                     "text": "增加#%攻擊傷害的暴擊傷害加成",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3725547027",
+                    "text": "增加#%幽影最大生命",
                     "type": "explicit"
                 },
                 {
@@ -8821,6 +9781,11 @@
                 {
                     "id": "explicit.stat_3801067695",
                     "text": "減少#%你身上的感電效果",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3809218322",
+                    "text": "魔力偷取恢復同時會基於閃電和物理傷害",
                     "type": "explicit"
                 },
                 {
@@ -9104,6 +10069,21 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3845528966",
+                    "text": "造成擊中時破壞你自身的護甲，效果等同於#%物理傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3846708615",
+                    "text": "獲得等同於#%閃避值的額外異常狀態門檻",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3849554033",
+                    "text": "滅世之語",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3849649145",
                     "text": "使用時會製造奉獻地面",
                     "type": "explicit"
@@ -9159,8 +10139,23 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3867758038",
+                    "text": "你貧能量護盾狀態時擁有#%更多能量護盾充能率",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3867813601",
+                    "text": "會於擊中一名流血和冰凍的目標時觸發血月結晶",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3868118796",
                     "text": "攻擊會額外連鎖1次",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3868419741",
+                    "text": "你存在範圍內的友方獲得等同於\n你主手武器傷害#%的附加攻擊傷害",
                     "type": "explicit"
                 },
                 {
@@ -9274,6 +10269,21 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3895681968",
+                    "text": "當你使用攻擊時，承受等同於你最大生命 #% 的物理傷害\n以此方式承受的物理傷害會造成失血",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3896179999",
+                    "text": "#%更多作用於敵人的冰凍持續時間",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3897831687",
+                    "text": "#%的護甲值也會套用至火焰傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3906866585",
                     "text": "增加#%怪物的護甲、閃避、和能量護盾",
                     "type": "explicit"
@@ -9311,6 +10321,11 @@
                 {
                     "id": "explicit.stat_3918757604",
                     "text": "你承受的#%偏斜擊中傷害，會先由可受傷害的盟友生命扣除",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3919642001",
+                    "text": "投射物有#%額外機率連鎖",
                     "type": "explicit"
                 },
                 {
@@ -9449,6 +10464,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3973628518",
+                    "text": "殭屍復甦總是會被強化",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3973629633",
                     "text": "增加#%凋零幅度",
                     "type": "explicit"
@@ -9479,6 +10499,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3983164891",
+                    "text": "你無法被施加易燃",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_398335579",
                     "text": "幻化時無法使用",
                     "type": "explicit"
@@ -9491,6 +10516,16 @@
                 {
                     "id": "explicit.stat_3984865854",
                     "text": "增加#%精魂",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3985867204",
+                    "text": "增加#%釘身持續時間",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3986672321",
+                    "text": "當你沉重暈眩稀有和傳奇敵人時，觸發錨落技能",
                     "type": "explicit"
                 },
                 {
@@ -9516,6 +10551,11 @@
                 {
                     "id": "explicit.stat_3999959974",
                     "text": "閃電抗性不影響承受的閃電傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_400688688",
+                    "text": "你每擁有10%最大魔力，即#%格擋率",
                     "type": "explicit"
                 },
                 {
@@ -9549,6 +10589,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4014597130",
+                    "text": "你的圖騰會點燃範圍2公尺內的敵人，視同造成等同於其#%最大生命的基礎火焰傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4015291326",
+                    "text": "可爆發的法術有#%機率迴響",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_40154188",
                     "text": "將#%的元素傷害轉換為火焰傷害",
                     "type": "explicit"
@@ -9574,6 +10624,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4025171873",
+                    "text": "當你沒有裝備頭盔時，幽影無法受到敵人的傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4029077262",
+                    "text": "起手打擊目標時造成冰凍",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4031148736",
                     "text": "你只能在這件物品上鑲嵌紅寶石珠寶",
                     "type": "explicit"
@@ -9591,6 +10651,11 @@
                 {
                     "id": "explicit.stat_4033618138",
                     "text": "當你消耗至少10連擊時，恢復#%最大生命",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4042144317",
+                    "text": "範圍內小型天賦也會賦予 增加#%幽影持續時間",
                     "type": "explicit"
                 },
                 {
@@ -9664,6 +10729,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4085211790",
+                    "text": "#幽影上限",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4088220207",
+                    "text": "處於靜止狀態時，每#秒獲得1層猛碎壓迫，最多15層",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4089835882",
                     "text": "範圍內小型天賦也會賦予 增加#%護甲值破壞",
                     "type": "explicit"
@@ -9686,6 +10761,11 @@
                 {
                     "id": "explicit.stat_4097212302",
                     "text": "#最大元素灌注數量",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4097623660",
+                    "text": "投射物對最初3.5公尺內目標造成0%更多擊中傷害，隨飛行距離增加，在7公尺後為#%",
                     "type": "explicit"
                 },
                 {
@@ -9769,6 +10849,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4128314868",
+                    "text": "每#秒獲得1層利維坦鱗片",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4128965096",
                     "text": "每使用擲彈技能#次獲得1層炸裂節奏\n擁有10層時移除所有炸裂節奏並獲得炸裂狂熱，持續10秒",
                     "type": "explicit"
@@ -9829,6 +10914,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4149302743",
+                    "text": "鬥旗每秒獲得#榮耀",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4149923257",
                     "text": "受你施加的深淵耗損影響的目標無法施加元素異常狀態",
                     "type": "explicit"
@@ -9836,6 +10926,11 @@
                 {
                     "id": "explicit.stat_4151994709",
                     "text": "範圍內核心天賦也會賦予 #%最大火焰抗性",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4154621190",
+                    "text": "以此武器對冰凍目標造成的擊中會穿透#%冰冷抗性",
                     "type": "explicit"
                 },
                 {
@@ -9879,6 +10974,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4174155542",
+                    "text": "盟群領袖",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4176970656",
                     "text": "召喚物死亡時受到#物理傷害",
                     "type": "explicit"
@@ -9896,6 +10996,11 @@
                 {
                     "id": "explicit.stat_4181857719",
                     "text": "區域含有額外#群瓦爾怪物",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4185805262",
+                    "text": "花費200魔力後，你的下一個植物技能會過度生長",
                     "type": "explicit"
                 },
                 {
@@ -9919,6 +11024,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4193188499",
+                    "text": "消耗狂怒球使你的技能獲得的增益有#%機率加倍",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4195198267",
                     "text": "格擋傷害會使敵人中毒，視同造成#基礎混沌傷害",
                     "type": "explicit"
@@ -9926,6 +11036,11 @@
                 {
                     "id": "explicit.stat_4207433208",
                     "text": "冰冷抗性不受地區懲罰影響",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4212255859",
+                    "text": "不能被擊退",
                     "type": "explicit"
                 },
                 {
@@ -9984,6 +11099,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4227400694",
+                    "text": "引導期間無法被輕微暈眩",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4231559485",
+                    "text": "基礎能量護盾回復延遲-#秒",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_423304126",
                     "text": "當你處於最大魔力的#%或更高時，視為滿魔狀態",
                     "type": "explicit"
@@ -9991,6 +11116,11 @@
                 {
                     "id": "explicit.stat_4234573345",
                     "text": "增加#%範圍內核心天賦的效果",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4236459278",
+                    "text": "你所使用的重擊技能增加#%餘震範圍效果",
                     "type": "explicit"
                 },
                 {
@@ -10014,6 +11144,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4245807640",
+                    "text": "增加#%伏擊技能的傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4245905059",
                     "text": "每100最大生命，增加#%非引導法術的異常狀態幅度",
                     "type": "explicit"
@@ -10031,6 +11166,11 @@
                 {
                     "id": "explicit.stat_425242359",
                     "text": "承受的#%擊中物理傷害視為閃電傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4253949808",
+                    "text": "增加#%以此武器施加的點燃幅度",
                     "type": "explicit"
                 },
                 {
@@ -10159,6 +11299,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4290456298",
+                    "text": "技能上限+#",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_429143663",
                     "text": "鬥旗技能增加#%範圍效果",
                     "type": "explicit"
@@ -10171,6 +11316,11 @@
                 {
                     "id": "explicit.stat_429867172",
                     "text": "#召喚圖騰最大數量",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_433306972",
+                    "text": "擊退帶有護甲被完全破壞的敵人時\n會施加破碎護甲",
                     "type": "explicit"
                 },
                 {
@@ -10196,6 +11346,11 @@
                 {
                     "id": "explicit.stat_446027070",
                     "text": "當你暴擊時，有#%機率獲得秘能波動",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_446715255",
+                    "text": "你每擁有10失血，會消耗血浸的攻擊\n即造成#至#附加物理傷害",
                     "type": "explicit"
                 },
                 {
@@ -11434,8 +12589,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_453218056",
+                    "text": "你近期每以擊中移除10腐化之血，即每秒回復#生命",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_455816363",
                     "text": "範圍內小型天賦也會賦予 增加#%投射物傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_458230294",
+                    "text": "以法術暴擊時有#%機率施加流血",
                     "type": "explicit"
                 },
                 {
@@ -11509,6 +12674,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_485544159",
+                    "text": "被你釘身的敵人會被平靜",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_491450213",
                     "text": "增加#%召喚物的暴擊率",
                     "type": "explicit"
@@ -11519,8 +12689,23 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_493812998",
+                    "text": "#全部具有智慧需求的技能等級",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_49738426",
+                    "text": "裝備中每擁有一個魔偶，即增加#%保留效用",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_501873429",
                     "text": "當你使用護符時，有#%機率不消耗充能",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_502237650",
+                    "text": "當你承受一次偏斜的擊中時，失去#個耐力球",
                     "type": "explicit"
                 },
                 {
@@ -11549,6 +12734,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_513139186",
+                    "text": "當你施加受招架時獲得1魔法護盾",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_513747733",
                     "text": "增加#%自已裝備左手戒指獲得的加成",
                     "type": "explicit"
@@ -11566,6 +12756,11 @@
                 {
                     "id": "explicit.stat_518292764",
                     "text": "#%暴擊率",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_519646095",
+                    "text": "增加#%圖騰使用技能的魔力消耗效用",
                     "type": "explicit"
                 },
                 {
@@ -11626,6 +12821,16 @@
                 {
                     "id": "explicit.stat_541021467",
                     "text": "若你的天賦樹中鑲嵌了一顆綠寶石和藍寶石，擊中時虛弱敵人",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_543290148",
+                    "text": "當你生成痕跡時有#%機率會使其\n改為暴擊球痕跡",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_544018851",
+                    "text": "移動時每#秒消耗1層猛碎壓迫以觸發山巔甦醒",
                     "type": "explicit"
                 },
                 {
@@ -11739,6 +12944,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_586295982",
+                    "text": "#%更多法術傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_587431675",
                     "text": "增加#%暴擊率",
                     "type": "explicit"
@@ -11761,6 +12971,11 @@
                 {
                     "id": "explicit.stat_591105508",
                     "text": "#全部火焰法術技能等級",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_59125586",
+                    "text": "每消耗一顆耐力球，獲得#層利維坦鱗片",
                     "type": "explicit"
                 },
                 {
@@ -11839,8 +13054,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_62819277",
+                    "text": "被你完全破壞護甲的敵人視為滿血",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_62849030",
                     "text": "暴擊時使敵人中毒",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_631174205",
+                    "text": "幽影擁有無限的持續時間",
                     "type": "explicit"
                 },
                 {
@@ -11929,6 +13154,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_672677301",
+                    "text": "圖騰獲得等同於其#%最大生命的火焰荊棘傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_674553446",
                     "text": "攻擊附加#至#混沌傷害",
                     "type": "explicit"
@@ -11969,6 +13199,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_69016033",
+                    "text": "增加#%危險暴擊傷害加成",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_691932474",
                     "text": "#命中值 (部分)",
                     "type": "explicit"
@@ -11976,6 +13211,11 @@
                 {
                     "id": "explicit.stat_693180608",
                     "text": "當你的盟友位於你的存在範圍內時，增加#%傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_696675164",
+                    "text": "獻祭了一名召喚物的弓攻擊會獲得等同於#%傷害的額外物理傷害",
                     "type": "explicit"
                 },
                 {
@@ -12059,6 +13299,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_727004782",
+                    "text": "冰冷傷害同時會貢獻至流血幅度",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_73032170",
                     "text": "增加#%召喚物的號令技能速度",
                     "type": "explicit"
@@ -12109,6 +13354,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_755071031",
+                    "text": "攻擊獲得等同於#%其生命消耗的附加物理傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_758226825",
                     "text": "你的最大能量護盾等於你#%的力量",
                     "type": "explicit"
@@ -12131,6 +13381,11 @@
                 {
                     "id": "explicit.stat_770672621",
                     "text": "召喚物增加#%最大生命",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_77150784",
+                    "text": "使你冰凍目標身上的流血加劇",
                     "type": "explicit"
                 },
                 {
@@ -12161,6 +13416,11 @@
                 {
                     "id": "explicit.stat_782941180",
                     "text": "法術傷害的#%轉化為生命偷取",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_785351631",
+                    "text": "#%更少中毒持續時間",
                     "type": "explicit"
                 },
                 {
@@ -12259,6 +13519,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_821104260",
+                    "text": "你沒有閃電抗性",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_821241191",
                     "text": "增加#%藥劑的生命恢復",
                     "type": "explicit"
@@ -12309,8 +13574,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_83050999",
+                    "text": "增加#%劍的傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_833138896",
                     "text": "範圍內核心天賦也會賦予 獲得等同於傷害#%的額外冰冷傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_836472423",
+                    "text": "範圍內小型天賦也會賦予 增加#%陷阱傷害",
                     "type": "explicit"
                 },
                 {
@@ -12364,6 +13639,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_859094198",
+                    "text": "增加#%穿刺幅度",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_860443350",
                     "text": "範圍內小型天賦也會賦予 減少#%你身上的冰凍持續時間",
                     "type": "explicit"
@@ -12389,6 +13669,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_876831634",
+                    "text": "無法被冰凍",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_878697053",
                     "text": "增加#%最大神性",
                     "type": "explicit"
@@ -12396,6 +13681,11 @@
                 {
                     "id": "explicit.stat_8816597",
                     "text": "被征服的小型天賦也會賦予增加#%攻擊傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_881917501",
+                    "text": "你擊中擊殺流血的敵人會粉碎",
                     "type": "explicit"
                 },
                 {
@@ -12429,8 +13719,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_889764165",
+                    "text": "致命一擊時會偷取等同於#%敵人失血量的生命",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_890040946",
                     "text": "增加#%地圖內瓦爾烽塔周遭的怪物群大小",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_890105549",
+                    "text": "#閃電技能上限",
                     "type": "explicit"
                 },
                 {
@@ -12464,6 +13764,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_915546383",
+                    "text": "獲得等同於#%物理傷害的隨機元素額外傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_915769802",
                     "text": "暈眩門檻#",
                     "type": "explicit"
@@ -12494,6 +13799,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_931878318",
+                    "text": "每一不死召喚物#%格擋機率",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_93265040",
+                    "text": "範圍內核心天賦也會賦予 增加#%投擲陷阱的 冷卻時間恢復率",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_932866937",
                     "text": "生命和魔力藥劑可裝備於任一欄位",
                     "type": "explicit"
@@ -12509,6 +13824,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_934192761",
+                    "text": "獲得等同於#%已格擋傷害的守護，持續4秒",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_937291386",
                     "text": "在區域中祭祀神壇重骰恩惠時，增加#%不消耗貢禮的機率",
                     "type": "explicit"
@@ -12516,6 +13836,11 @@
                 {
                     "id": "explicit.stat_937291386",
                     "text": "地圖內的祭祀神壇有#%機率不消耗貢禮",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_939568070",
+                    "text": "你擊殺的受詛咒敵人有#%機率爆炸，造成等同於其最大生命四分之一的混沌傷害",
                     "type": "explicit"
                 },
                 {
@@ -12589,8 +13914,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_964605491",
+                    "text": "格擋時施加等同於你#%最大生命的腐化之血",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_965913123",
                     "text": "消耗屍體時有#%機率不摧毀該屍體",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_969736502",
+                    "text": "來自匕首技能的投射物可以從任意數量的流血目標連鎖",
                     "type": "explicit"
                 },
                 {
@@ -12609,6 +13944,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_973826230",
+                    "text": "擊中會使滿血的敵人目眩",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_980177976",
                     "text": "範圍內小型天賦也會賦予 增加#%藥劑的生命恢復",
                     "type": "explicit"
@@ -12621,6 +13961,11 @@
                 {
                     "id": "explicit.stat_983749596",
                     "text": "增加#%最大生命",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_985081054",
+                    "text": "當你消耗一顆狂怒球時，獲得#德瑞索之舞",
                     "type": "explicit"
                 },
                 {
@@ -12649,8 +13994,28 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_990861711",
+                    "text": "每一盛怒同時會賦予#每秒生命回復",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_992803088",
+                    "text": "你存在範圍內的敵人混沌抗性為0",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_997343726",
                     "text": "每擁有一個不死召喚物，獲得等同於傷害#%的混沌傷害",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_997712883",
+                    "text": "增加#%觸電累積",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_998711981",
+                    "text": "符文湧動",
                     "type": "explicit"
                 },
                 {
@@ -12675,6 +14040,21 @@
         {
             "entries": [
                 {
+                    "id": "implicit.stat_1000739259",
+                    "text": "不會被輕微暈眩",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1004011302",
+                    "text": "增加#%冷卻時間恢復率",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1010044143",
+                    "text": "#陷阱上限",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_1028592286",
                     "text": "投射物攻擊有#%機率會連鎖",
                     "type": "implicit"
@@ -12685,13 +14065,38 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_1058934731",
+                    "text": "暫時召喚物技能具有 # 召出召喚物上限",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_1078455967",
                     "text": "#全部冰冷技能等級",
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_1133045724",
+                    "text": "免疫流血",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1156833964",
+                    "text": "受招架減益會額外#秒持續時間",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_116621037",
+                    "text": "免疫詛咒",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_1181501418",
                     "text": "#層最大盛怒",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1197524343",
+                    "text": "埋藏之刃會受到先祖強化",
                     "type": "implicit"
                 },
                 {
@@ -12705,8 +14110,23 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_1311723478",
+                    "text": "無視穿著護甲所帶來的護甲移動懲罰",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1353356489",
+                    "text": "伏擊打擊會受到月影強化",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_1379411836",
                     "text": "#點全部能力值",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_138409382",
+                    "text": "陷阱有#%滿溢機率會於觸發後再次武裝",
                     "type": "implicit"
                 },
                 {
@@ -12720,8 +14140,18 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_1415421363",
+                    "text": "賦予處於你存在範圍中的友方此物品#%的護甲值",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_1416292992",
                     "text": "有#個護符欄位",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1416406066",
+                    "text": "增加#%精魂",
                     "type": "implicit"
                 },
                 {
@@ -12745,6 +14175,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_1453687670",
+                    "text": "+#印記技能上限",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_1458343515",
                     "text": "此物品會被視為頭盔，自插槽中的物品獲得加成",
                     "type": "implicit"
@@ -12760,6 +14195,16 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_1510714129",
+                    "text": "攻擊擊中時有#%機率造成癱瘓",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1531223780",
+                    "text": "範圍內的敵人每有5強度，戰吼即賦予#盛怒",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_1539368271",
                     "text": "#%增加包含的探險放置距離",
                     "type": "implicit"
@@ -12770,8 +14215,23 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_1540359657",
+                    "text": "擊中時額外抽取一層穿刺",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_1541903247",
                     "text": "透過暴擊擊殺敵人時使其爆炸，造成等同於其#%生命的物理傷害",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1544773869",
+                    "text": "增加#%擲彈技能冷卻時間恢復率",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1546604934",
+                    "text": "獲得等同於#%閃避值的額外護甲值",
                     "type": "implicit"
                 },
                 {
@@ -12825,8 +14285,18 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_1702986429",
+                    "text": "當你擊殺一名敵人時生成#榮耀",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_1714888636",
                     "text": "在地圖內加入一個卡爾葛墓地\n剩餘#次使用次數",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1725749947",
+                    "text": "擊中時獲得#層盛怒",
                     "type": "implicit"
                 },
                 {
@@ -12840,8 +14310,18 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_1755296234",
+                    "text": "目標可同時受到你的#個中毒影響",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_1782086450",
                     "text": "能量護盾開始充能速度加快#%",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1799735797",
+                    "text": "你所施加的冰凍可以於移除之前被消耗#次",
                     "type": "implicit"
                 },
                 {
@@ -12855,6 +14335,16 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_1811733220",
+                    "text": "以此武器造成的伏擊擊中有+#%機率會施加流血",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1823942939",
+                    "text": "#個砲塔圖騰上限",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_1836676211",
                     "text": "增加#%藥劑充能獲取",
                     "type": "implicit"
@@ -12865,8 +14355,18 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_1847989409",
+                    "text": "被一名敵人擊中時生成#榮耀",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_1856590738",
                     "text": "此物品會被視為手套，自插槽中的物品獲得加成",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1870821854",
+                    "text": "獲得等同於你的智慧的命中值",
                     "type": "implicit"
                 },
                 {
@@ -12885,6 +14385,21 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_1946176676",
+                    "text": "重擊技能有#%機率創造碎裂地面",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1953405407",
+                    "text": "#最大黑暗",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1964837119",
+                    "text": "以此武器造成的伏擊擊中會破壞#護甲",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_1967051901",
                     "text": "裝填額外1發弩箭",
                     "type": "implicit"
@@ -12892,6 +14407,11 @@
                 {
                     "id": "implicit.stat_1978899297",
                     "text": "#%最大全元素抗性",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_1978912280",
+                    "text": "以此武器施加的穿刺為觸電穿刺",
                     "type": "implicit"
                 },
                 {
@@ -12910,6 +14430,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2041668411",
+                    "text": "物理傷害造成釘身",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2055966527",
                     "text": "攻擊有#%機率造成流血",
                     "type": "implicit"
@@ -12920,8 +14445,23 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2115536152",
+                    "text": "增加#%卸防姿態幅度",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2153364323",
                     "text": "#點智慧需求",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_2163604775",
+                    "text": "威嚇擊中你的敵人",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_2177210146",
+                    "text": "撲殺傳奇敵人",
                     "type": "implicit"
                 },
                 {
@@ -12985,6 +14525,21 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2415342869",
+                    "text": "你的打擊每#秒會受到聖焰強化",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_2427429583",
+                    "text": "受招架持續額外#秒",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_2439995214",
+                    "text": "裂縫會額外分支一次",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2443492284",
                     "text": "加快#%你造成的點燃造成傷害的速度",
                     "type": "implicit"
@@ -12992,6 +14547,16 @@
                 {
                     "id": "implicit.stat_2463230181",
                     "text": "弓攻擊擁有#%滿溢機率發射一個額外投射物",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_2487305362",
+                    "text": "增加#%你所施加之中毒的幅度",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_2523260499",
+                    "text": "#% chance to double Projectiles of Merging Skills",
                     "type": "implicit"
                 },
                 {
@@ -13025,6 +14590,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2674287432",
+                    "text": "被敵人擊中時獲得#層清算",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2694482655",
                     "text": "#%的暴擊傷害加成",
                     "type": "implicit"
@@ -13032,6 +14602,11 @@
                 {
                     "id": "implicit.stat_2728425538",
                     "text": "技能每有50符文保護消耗，即獲得等同於#%傷害的額外閃電傷害",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_2729804981",
+                    "text": "鬥旗技能增加#%光環幅度",
                     "type": "implicit"
                 },
                 {
@@ -13060,8 +14635,23 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2794334449",
+                    "text": "賦能重擊有#%滿溢機率造成餘震",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2797971005",
                     "text": "攻擊每擊中一名敵人，獲得#生命",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_2880620593",
+                    "text": "最終打擊可以被連續施展兩次",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_289086688",
+                    "text": "擊中時破壞#護甲",
                     "type": "implicit"
                 },
                 {
@@ -13115,6 +14705,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2995685461",
+                    "text": "擊中時有#%機率破碎完全破壞的護甲",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_3003542304",
                     "text": "投射物分裂時有#%機率發射1個額外投射物",
                     "type": "implicit"
@@ -13125,6 +14720,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_3033371881",
+                    "text": "獲得等同#%閃避值的偏斜值",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_3035440454",
                     "text": "在地圖內加入瓦爾烽塔\n剩餘#次使用次數",
                     "type": "implicit"
@@ -13132,6 +14732,11 @@
                 {
                     "id": "implicit.stat_3051490307",
                     "text": "增加#%探險爆破物的數量",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_30642521",
+                    "text": "你可以施加#個額外的詛咒",
                     "type": "implicit"
                 },
                 {
@@ -13157,6 +14762,16 @@
                 {
                     "id": "implicit.stat_3182714256",
                     "text": "允許#條前綴",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_3182919012",
+                    "text": "可重複攻擊有#%機率額外重複一次",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_3191479793",
+                    "text": "增加#%奉獻效果",
                     "type": "implicit"
                 },
                 {
@@ -13195,6 +14810,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_3314057862",
+                    "text": "你施加的點燃會擴散至在 1.5 公尺\n內停留 0.5 秒的其他敵人",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_3325883026",
                     "text": "#每秒生命回復",
                     "type": "implicit"
@@ -13225,6 +14845,16 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_3394747091",
+                    "text": "陷阱再次武裝時間為#秒",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_3397399321",
+                    "text": "每1盛怒獲得#至#附加混沌傷害",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_3398402065",
                     "text": "增加#%投射物範圍",
                     "type": "implicit"
@@ -13235,13 +14865,33 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_3421276212",
+                    "text": "擊中有#% 機率刷新流血持續時間",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_3441501978",
                     "text": "#%火焰與閃電抗性",
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_3461972910",
+                    "text": "擊中時誘捕目標",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_3480095574",
+                    "text": "增加#%對你生效的護符效果",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_3489782002",
                     "text": "#最大能量護盾",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_349309988",
+                    "text": "雨技能會額外發射一個投射物",
                     "type": "implicit"
                 },
                 {
@@ -13260,8 +14910,23 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_3587689189",
+                    "text": "物理擊中傷害很幸運",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_3596849253",
+                    "text": "準備姿態擁有#%更多移動速度懲罰",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_3627052716",
                     "text": "將#%的閃電傷害轉換為冰冷傷害",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_3645995347",
+                    "text": "擊殺時有#%機率威嚇處於你存在範圍中的敵人",
                     "type": "implicit"
                 },
                 {
@@ -13285,8 +14950,23 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_3695891184",
+                    "text": "每個被擊殺的敵人，獲得#生命",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_3699444296",
                     "text": "當你被感電時使用",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_374638744",
+                    "text": "以此武器造成的穿刺擊中會#穿刺次數",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_3776010149",
+                    "text": "滿飾",
                     "type": "implicit"
                 },
                 {
@@ -13310,6 +14990,16 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_3863309166",
+                    "text": "當你進入潛行時獲得#層流順之風",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_3868391335",
+                    "text": "以此武器造成的伏擊擊中傷害很幸運",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_3879011313",
                     "text": "在地圖內加入一個譫妄之鏡\n剩餘#次使用次數",
                     "type": "implicit"
@@ -13325,6 +15015,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_3950762415",
+                    "text": "你的打擊每#秒會被吸血強化一次",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_3954735777",
                     "text": "攻擊有#%機率在擊中時造成中毒",
                     "type": "implicit"
@@ -13332,6 +15027,11 @@
                 {
                     "id": "implicit.stat_3981240776",
                     "text": "#精魂",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_4001105802",
+                    "text": "投擲陷阱的技能+#冷卻使用次數",
                     "type": "implicit"
                 },
                 {
@@ -13360,6 +15060,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_4097212302",
+                    "text": "#最大元素灌注數量",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_4126210832",
                     "text": "必定擊中",
                     "type": "implicit"
@@ -13372,6 +15077,11 @@
                 {
                     "id": "implicit.stat_4169430079",
                     "text": "每一個已裝備的已汙染物品，增加#%最大生命",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_4196525409",
+                    "text": "號召#%武器傷害",
                     "type": "implicit"
                 },
                 {
@@ -13390,6 +15100,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_4264461288",
+                    "text": "當你戰吼時技能會生成#榮耀",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_4273473110",
                     "text": "增加#%最大符文保護",
                     "type": "implicit"
@@ -13397,6 +15112,11 @@
                 {
                     "id": "implicit.stat_4277795662",
                     "text": "#%冰冷與閃電抗性",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_435806025",
+                    "text": "以此武器造成的伏擊擊中會視為腐化",
                     "type": "implicit"
                 },
                 {
@@ -13415,6 +15135,21 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_515817883",
+                    "text": "打擊會受到先祖強化，每 # 秒最多一次",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_518587835",
+                    "text": "在消耗#連擊後獲得1層流順之風",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_530097047",
+                    "text": "增加#%你在準備時所使用技能的範圍效果",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_535217483",
                     "text": "增加#%此武器的投射物速度",
                     "type": "implicit"
@@ -13422,6 +15157,11 @@
                 {
                     "id": "implicit.stat_548198834",
                     "text": "此武器增加#%近戰打擊範圍",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_55876295",
+                    "text": "以#%物理傷害偷取生命",
                     "type": "implicit"
                 },
                 {
@@ -13435,8 +15175,18 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_586872261",
+                    "text": "#%更多點燃持續時間",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_624954515",
                     "text": "增加#%命中值",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_625824234",
+                    "text": "弓雨技能發射的投射物數量增加#%",
                     "type": "implicit"
                 },
                 {
@@ -13452,6 +15202,11 @@
                 {
                     "id": "implicit.stat_681332047",
                     "text": "增加#%攻擊速度",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_712554801",
+                    "text": "增加#%你的印記技能效果",
                     "type": "implicit"
                 },
                 {
@@ -13495,13 +15250,33 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_815981827",
+                    "text": "瞄準射擊",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_821241191",
                     "text": "增加#%藥劑的生命恢復",
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_824444452",
+                    "text": "致命一擊時淨化",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_836936635",
                     "text": "每秒回復#%生命",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_850366087",
+                    "text": "弩箭會額外穿透#名目標",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_889764165",
+                    "text": "致命一擊時會偷取等同於#%敵人失血量的生命",
                     "type": "implicit"
                 },
                 {
@@ -13512,6 +15287,11 @@
                 {
                     "id": "implicit.stat_958696139",
                     "text": "賦予1個額外技能槽",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_962347445",
+                    "text": "#最大插槽",
                     "type": "implicit"
                 },
                 {
@@ -14346,6 +16126,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2375316951",
+                    "text": "增加#%暴擊率",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2392824305",
                     "text": "範圍內核心天賦也會賦予 使用錘時，增加#%暈眩累積",
                     "type": "fractured"
@@ -14353,6 +16138,11 @@
                 {
                     "id": "fractured.stat_239367161",
                     "text": "增加#%暈眩累積",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_239953100",
+                    "text": "全部陷阱技能寶石的等級#",
                     "type": "fractured"
                 },
                 {
@@ -14628,6 +16418,11 @@
                 {
                     "id": "fractured.stat_288364275",
                     "text": "範圍內小型天賦也會賦予 如果你在過去8秒內以近戰擊中，增加#%則投射物傷害",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2886964002",
+                    "text": "#%更多法術傷害",
                     "type": "fractured"
                 },
                 {
@@ -16222,6 +18017,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2375316951",
+                    "text": "增加#%暴擊率",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2392260628",
                     "text": "增加#%符文保護回復率",
                     "type": "crafted"
@@ -16334,6 +18134,11 @@
                 {
                     "id": "crafted.stat_2866361420",
                     "text": "增加#%護甲值",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2886964002",
+                    "text": "#%更多法術傷害",
                     "type": "crafted"
                 },
                 {
@@ -16732,6 +18537,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_3217704906",
+                    "text": "#%更多法術傷害",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_3222402650",
                     "text": "範圍內小型天賦也會賦予 增加#%元素傷害",
                     "type": "crafted"
@@ -17014,6 +18824,11 @@
                 {
                     "id": "crafted.stat_555706343",
                     "text": "法術獲得等同於傷害#%的額外混沌傷害",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_586295982",
+                    "text": "#%更多法術傷害",
                     "type": "crafted"
                 },
                 {
@@ -18490,6 +20305,11 @@
                 {
                     "id": "enchant.stat_2954116742|25753",
                     "text": "配置炽焰武臂",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|25823",
+                    "text": "配置隆格庫萊的優雅",
                     "type": "enchant"
                 },
                 {
@@ -22599,6 +24419,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_183811881",
+                    "text": "#暈眩和異常狀態門檻",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_1857162058",
                     "text": "命定: 增加#%點燃幅度",
                     "type": "augment"
@@ -23459,6 +25284,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_3177172878",
+                    "text": "鑲嵌在此物品中的其他魔偶會獲得其命定詞綴的加成",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_3198163869",
                     "text": "渡鴉所觸",
                     "type": "augment"
@@ -24056,6 +25886,11 @@
                 {
                     "id": "rune.stat_4169430079",
                     "text": "每一個已裝備的已汙染物品，增加#%最大生命",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_4185805262",
+                    "text": "花費200魔力後，你的下一個植物技能會過度生長",
                     "type": "augment"
                 },
                 {
@@ -24980,6 +26815,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1365966703",
+                    "text": "伏擊技能增加#%禁錮累積",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1368271171",
                     "text": "每個被擊殺的敵人，獲得#魔力",
                     "type": "desecrated"
@@ -25895,6 +27735,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2375316951",
+                    "text": "增加#%暴擊率",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2387539034",
                     "text": "以此武器造成的擊中會穿透#%閃電抗性",
                     "type": "desecrated"
@@ -25912,6 +27757,11 @@
                 {
                     "id": "desecrated.stat_239367161",
                     "text": "增加#%暈眩累積",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_239953100",
+                    "text": "全部陷阱技能寶石的等級#",
                     "type": "desecrated"
                 },
                 {
@@ -26355,6 +28205,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2830644599",
+                    "text": "增加#%撲殺門檻",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2839066308",
                     "text": "增加#%魔力偷取量",
                     "type": "desecrated"
@@ -26402,6 +28257,11 @@
                 {
                     "id": "desecrated.stat_288364275",
                     "text": "範圍內小型天賦也會賦予 如果你在過去8秒內以近戰擊中，增加#%則投射物傷害",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_2886964002",
+                    "text": "#%更多法術傷害",
                     "type": "desecrated"
                 },
                 {
@@ -26590,6 +28450,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3102607795",
+                    "text": "增加等同於你#%最大能量護盾的暈眩門檻",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_3106718406",
                     "text": "範圍內核心天賦也會賦予 召喚物增加#%攻擊和施法速度",
                     "type": "desecrated"
@@ -26657,6 +28522,11 @@
                 {
                     "id": "desecrated.stat_3161573445",
                     "text": "若你在過去10秒內使用生命藥劑，每秒回復#%最大生命",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_316295639",
+                    "text": "範圍內小型天賦也會賦予 增加等同於你#%最大能量護盾的異常狀態門檻",
                     "type": "desecrated"
                 },
                 {
@@ -26730,6 +28600,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3231324164",
+                    "text": "範圍內小型天賦也會賦予 增加等同於你#%最大能量護盾的暈眩門檻",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_323800555",
                     "text": "法術獲得等同於傷害#%的額外閃電傷害",
                     "type": "desecrated"
@@ -26737,6 +28612,11 @@
                 {
                     "id": "desecrated.stat_324210709",
                     "text": "若你近期消耗過一顆狂怒球，增加#%感電幅度",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3248607513",
+                    "text": "增加等同於你#%最大能量護盾的異常狀態門檻",
                     "type": "desecrated"
                 },
                 {
@@ -29092,6 +30972,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.anchor_drop",
+                    "text": "賦予技能: 等級 # 錨落",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.ancient_gifts",
                     "text": "賦予技能: 等級 # 荒林禮贈",
                     "type": "skill"
@@ -29099,6 +30984,21 @@
                 {
                     "id": "skill.archmage",
                     "text": "賦予技能: 等級 # 大法師",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.arctic_cyclone",
+                    "text": "賦予技能: 等級 # 極地冰旋",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.arctic_tomb",
+                    "text": "賦予技能: 等級 # 極寒墓守",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.arohongui_blood_moon",
+                    "text": "賦予技能: 等級 # 艾蘿紅薇的血月",
                     "type": "skill"
                 },
                 {
@@ -29127,6 +31027,21 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.bastion_of_light",
+                    "text": "賦予技能: 等級 # 光輝壁壘",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.bear_maul",
+                    "text": "賦予技能: 等級 # 爪擊",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.beetle_swarm",
+                    "text": "賦予技能: 等級 # 甲蟲潮群",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.berserk",
                     "text": "賦予技能: 等級 # 狂戰",
                     "type": "skill"
@@ -29134,6 +31049,16 @@
                 {
                     "id": "skill.black_powder_blitz_reservation",
                     "text": "賦予技能: 等級 # 火藥疾行",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.blazing_vortex",
+                    "text": "賦予技能: 等級 # 燃焰漩渦",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.blessing_of_lunaris",
+                    "text": "賦予技能: 等級 # 月影祝福",
                     "type": "skill"
                 },
                 {
@@ -29147,13 +31072,43 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.blood_sacrifice",
+                    "text": "賦予技能: 等級 # 鮮血獻祭",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.bone_blast",
                     "text": "賦予技能: 等級 # 骨之爆破",
                     "type": "skill"
                 },
                 {
+                    "id": "skill.bonespear_field",
+                    "text": "賦予技能: 等級 # 骨矛陣",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.briarpatch",
                     "text": "賦予技能: 等級 # 荊棘叢",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.bunkerbuster",
+                    "text": "賦予技能: 等級 # 掩體爆彈",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.byrnabas_tornado_cold",
+                    "text": "賦予技能: 等級 # 風暴施法",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.byrnabas_tornado_lightning",
+                    "text": "賦予技能: 等級 # 風暴施法",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.candlemakers_incinerate_player",
+                    "text": "賦予技能: 等級 # 製燭者的焚炎",
                     "type": "skill"
                 },
                 {
@@ -29207,6 +31162,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.chayulas_grasp",
+                    "text": "賦予技能: 等級 # 夏烏拉之握",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.coiling_bolts",
                     "text": "賦予技能: 等級 # 寂纏彈",
                     "type": "skill"
@@ -29242,8 +31202,23 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.crushing_earth",
+                    "text": "賦予技能: 等級 # 破碎大地",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.crushing_fear",
                     "text": "賦予技能: 等級 # 死懼碎擊",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.curtain_call",
+                    "text": "賦予技能: 等級 # 終章謝幕",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.dancing_mirages",
+                    "text": "賦予技能: 等級 # 舞砂影",
                     "type": "skill"
                 },
                 {
@@ -29272,6 +31247,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.empowered_medallion",
+                    "text": "賦予技能: 等級 # 強化聖徽",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.enervating_nova",
                     "text": "賦予技能: 等級 # 超能新星",
                     "type": "skill"
@@ -29282,8 +31262,18 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.eternal_screams",
+                    "text": "賦予技能: 等級 # 永恆尖嘯",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.exploding_poison_toad",
                     "text": "賦予技能: 等級 # 爆發沼地蟾蜍",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.fangs_of_agnar",
+                    "text": "賦予技能: 等級 # 艾格納之牙",
                     "type": "skill"
                 },
                 {
@@ -29307,13 +31297,33 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.flame_effigy",
+                    "text": "賦予技能: 等級 # 燃燒密偶",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.flamewalker",
+                    "text": "賦予技能: 等級 # 火焰行者",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.freezing_shards",
                     "text": "賦予技能: 等級 # 冰凍裂片",
                     "type": "skill"
                 },
                 {
+                    "id": "skill.frostflame_reservation",
+                    "text": "賦予技能: 等級 # 冰炎",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.fulmination",
                     "text": "賦予技能: 等級 # 劇烈爆發",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.fungal_terrain",
+                    "text": "賦予技能: 等級 # 真菌領域",
                     "type": "skill"
                 },
                 {
@@ -29332,6 +31342,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.geyser",
+                    "text": "賦予技能: 等級 # 寒澈噴泉",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.ghost_dance",
                     "text": "賦予技能: 等級 # 鬼魂之舞",
                     "type": "skill"
@@ -29339,6 +31354,11 @@
                 {
                     "id": "skill.grave_command",
                     "text": "賦予技能: 等級 # 他的死墓命令",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.guillotine_drop",
+                    "text": "賦予技能: 等級 # 斷頭台",
                     "type": "skill"
                 },
                 {
@@ -29397,8 +31417,18 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.idle_hands",
+                    "text": "賦予技能: 等級 # 兩手空空",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.impurity",
                     "text": "賦予技能: 等級 # 不淨",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.infernal_step",
+                    "text": "賦予技能: 等級 # 煉獄步伐",
                     "type": "skill"
                 },
                 {
@@ -29447,6 +31477,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.mana_tempest",
+                    "text": "賦予技能: 等級 # 魔力暴風",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.midnight_star",
                     "text": "賦予技能: 等級 # 午夜天頂",
                     "type": "skill"
@@ -29477,6 +31512,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.oaksworn_flame",
+                    "text": "賦予技能: 等級 # 橡木炎道",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.overwhelming_presence",
                     "text": "賦予技能: 等級 # 壓倒性的存在",
                     "type": "skill"
@@ -29502,6 +31542,16 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.poison_coating",
+                    "text": "賦予技能: 等級 # DNT Poison Coating",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.power_leylines",
+                    "text": "賦予技能: 等級 # 注能靈脈",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.power_siphon",
                     "text": "賦予技能: 等級 # 力量抽取",
                     "type": "skill"
@@ -29522,8 +31572,18 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.radiance",
+                    "text": "賦予技能: 等級 # 輝耀",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.raging_spirits",
                     "text": "賦予技能: 等級 # 憤怒狂靈",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.raise_husk",
+                    "text": "賦予技能: 等級 # 喚醒軀殼",
                     "type": "skill"
                 },
                 {
@@ -29539,6 +31599,11 @@
                 {
                     "id": "skill.reapers_invocation",
                     "text": "賦予技能: 等級 # 收割者的祈願",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.release_toxins",
+                    "text": "賦予技能: 等級 # 毒素釋放",
                     "type": "skill"
                 },
                 {
@@ -29562,6 +31627,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.sand_blink",
+                    "text": "賦予技能: 等級 # 沙影之瞬",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.sanguine_revelry",
                     "text": "賦予技能: 等級 # 腥紅狂歡",
                     "type": "skill"
@@ -29582,6 +31652,31 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.self_sacrifice",
+                    "text": "賦予技能: 等級 # 自我獻祭",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.serpent_bearer",
+                    "text": "賦予技能: 等級 # 懷蛇之難",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.shadow_illusion",
+                    "text": "賦予技能: 等級 # 暗影幻象",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.shadowstep",
+                    "text": "賦予技能: 等級 # 潛影步伐",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.shard_of_winter",
+                    "text": "賦予技能: 等級 # 凜冬裂片",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.shard_scavenger",
                     "text": "賦予技能: 等級 # 碎片清除者",
                     "type": "skill"
@@ -29594,6 +31689,11 @@
                 {
                     "id": "skill.shield_block",
                     "text": "賦予技能: 等級 # 舉盾",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.siege_of_sands",
+                    "text": "賦予技能: 等級 # 群沙狂襲",
                     "type": "skill"
                 },
                 {
@@ -29612,8 +31712,18 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.sirens_scales",
+                    "text": "賦予技能: 等級 # 海妖之鱗",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.solar_orb",
                     "text": "賦予技能: 等級 # 日耀球",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.soulrend",
+                    "text": "賦予技能: 等級 # 靈體撕裂",
                     "type": "skill"
                 },
                 {
@@ -29629,6 +31739,11 @@
                 {
                     "id": "skill.starborn_onslaught",
                     "text": "賦予技能: 等級 # 星裔猛襲",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.stone_ward",
+                    "text": "賦予技能: 等級 # 堅石守護",
                     "type": "skill"
                 },
                 {
@@ -29657,6 +31772,16 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.tasalios_charge",
+                    "text": "賦予技能: 等級 # 塔薩里奧的衝鋒",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.tear_through_reality",
+                    "text": "賦予技能: 等級 # 撕裂現實",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.the_stars_answer",
                     "text": "賦予技能: 等級 # 群星回應",
                     "type": "skill"
@@ -29672,8 +31797,28 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.transience",
+                    "text": "賦予技能: 等級 # 瞬息",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.trap_lightning_beam",
+                    "text": "賦予技能: 等級 # 導雷",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_blood_moon_crystal",
+                    "text": "賦予技能: 等級 # 血月結晶",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.triggered_molten_shower",
                     "text": "賦予技能: 等級 # 熔火噴濺",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_mountains_wake",
+                    "text": "賦予技能: 等級 # 山嶺復甦",
                     "type": "skill"
                 },
                 {
@@ -29719,6 +31864,16 @@
                 {
                     "id": "skill.war_banner_reservation",
                     "text": "賦予技能: 等級 # 戰爭之旗",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.warmth",
+                    "text": "賦予技能: 等級 # 溫暖",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.werewolf_pack",
+                    "text": "賦予技能: 等級 # 狼人群",
                     "type": "skill"
                 },
                 {

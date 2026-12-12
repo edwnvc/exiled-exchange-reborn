@@ -357,7 +357,12 @@ function findInDatabase(item: ParserState) {
     } else if (item.baseType) {
       const baseInfo = ITEM_BY_TRANSLATED("ITEM", item.baseType);
       if (baseInfo?.length) {
-        info = info.filter((info) => info.unique!.base === baseInfo[0].refName);
+        const base = baseInfo[0].refName;
+        const sameBase = info.filter((info) => info.unique!.base === base);
+        // a patch can move a unique to a new base before our data knows it
+        info = sameBase.length
+          ? sameBase
+          : [{ ...info[0], unique: { ...info[0].unique, base } }];
       }
     }
   }
