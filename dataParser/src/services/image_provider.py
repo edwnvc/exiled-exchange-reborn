@@ -1,3 +1,4 @@
+import base64
 import json
 import logging
 import os
@@ -52,6 +53,37 @@ def seed_cache_from_app_items(items_path: str) -> dict[str, str]:
                 # same key format as ItemImage.save_name()
                 cache.setdefault(f"{item['namespace']}={name}", icon)
     return cache
+
+
+def art_by_name(bases: pd.DataFrame, visuals: pd.DataFrame) -> dict[str, str]:
+    """{item name: key of the art file the game draws it with}"""
+    dds = bases["ItemVisualIdentity"].map(visuals["DDSFile"])
+    keys = (
+        dds.str.removeprefix("Art/").str.removesuffix(".dds").str.lower()
+        + "|" + bases["Width"].astype(str) + "x" + bases["Height"].astype(str)
+    )
+    named = pd.Series(keys.values, index=bases["Name"]).dropna()
+    return named[~named.index.duplicated()].to_dict()
+
+
+def art_of_icon(icon: str) -> str | None:
+    """Same key, read back from a trade icon url (the path segment is base64 json)."""
+    parts = icon.split("/")
+    if not icon.startswith("https://web.poecdn.com/gen/image/") or len(parts) < 6:
+        return None
+    art = json.loads(base64.urlsafe_b64decode(parts[5] + "=" * (-len(parts[5]) % 4)))[2]
+    return f"{art['f'].lower()}|{art.get('w', 1)}x{art.get('h', 1)}"
+
+
+def fill_shared_art(items: pd.DataFrame, arts: dict[str, str]) -> pd.DataFrame:
+    """Give items without an icon the one of any item drawn with the same art file."""
+    known = {art_of_icon(icon): icon for icon in items["icon"] if icon != NOT_FOUND}
+    missing = (items["icon"] == NOT_FOUND) & (items["namespace"] != "UNIQUE")
+    out = items.copy()
+    out.loc[missing, "icon"] = [
+        known.get(arts.get(name, ""), NOT_FOUND) for name in items.loc[missing, "refName"]
+    ]
+    return out
 
 
 class ImageProvider:

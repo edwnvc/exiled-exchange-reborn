@@ -13,6 +13,7 @@ from constants.filenames import (
     GOLD_MOD_PRICES,
     ITEM_CLASS_CATEGORIES,
     ITEM_CLASSES,
+    ITEM_VISUAL_IDENTITY,
     MODS,
     STATS,
     TABLET_STAT_DESCRIPTIONS,
@@ -26,7 +27,12 @@ from constants.known_stats import (
 )
 from constants.lang import ENGLISH, LANG
 from constants.mod_types import AUGMENT, EXPLICIT, MOD_TYPES, RUNE
-from services.image_provider import MODE, ImageProvider
+from services.image_provider import (
+    MODE,
+    ImageProvider,
+    art_by_name,
+    fill_shared_art,
+)
 from services.logbook_factions import LogbookFactions
 from services.specific_column_service import SpecificColumnService
 from services.value_converter_service import ValueConverterService
@@ -347,6 +353,13 @@ class NdBuilderService:
         )
         static_items_added.loc[static_items_added["icon_s"].notna(), "icon"] = (
             static_items_added["icon_s"]
+        )
+        static_items_added = fill_shared_art(
+            static_items_added,
+            art_by_name(
+                self.ref_game_store.get(BASE_ITEM_TYPES),
+                self.ref_game_store.get(ITEM_VISUAL_IDENTITY),
+            ),
         )
 
         logger.info("Sorting and returning items")
