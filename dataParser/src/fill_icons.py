@@ -19,8 +19,8 @@ from stores.game_store import GameStore
 
 logger = logging.getLogger("fill_icons")
 MAX_FAILURES_IN_A_ROW = 5
-# trade allows 600 searches per 6 h per IP; this uses at most 360 of them
-SECONDS_PER_ITEM = 60
+# trade allows 30 searches per 5 min per IP; this uses 25. leave_room covers the 600 per 6 h
+SECONDS_PER_ITEM = 12
 
 
 def missing_items(provider: ImageProvider) -> list[ItemImage]:
@@ -28,24 +28,28 @@ def missing_items(provider: ImageProvider) -> list[ItemImage]:
     store = GameStore(ENGLISH)
     arts = art_by_name(store.get(BASE_ITEM_TYPES), store.get(ITEM_VISUAL_IDENTITY))
     items: dict[str, ItemImage] = {}
+    found: set[str] = set()
     with open(APP_ITEMS_PATH, encoding="utf-8") as f:
         for row in map(json.loads, f):
             name = row.get("refName")
             if row["icon"] != NOT_FOUND or not name:
                 continue
             item = ItemImage(name, row["namespace"], row.get("unique"))
+            key = item.save_name() if row.get("unique") else arts.get(name, name)
             if provider.cache.get(item.save_name(), NOT_FOUND) == NOT_FOUND:
-                key = item.save_name() if row.get("unique") else arts.get(name, name)
                 items.setdefault(key, item)
+            else:
+                found.add(key)
     order = ["UNIQUE", "ITEM", "GEM"]
-    return sorted(items.values(), key=lambda i: order.index(i.namespace))
+    missing = [item for key, item in items.items() if key not in found]
+    return sorted(missing, key=lambda i: order.index(i.namespace))
 
 
 def main(league: str):
     provider = ImageProvider("missing", league)
 
     def leave_room(limit: RateLimit, state: RateLimit, _policy: str):
-        if state.max >= limit.max * 0.7:
+        if state.max >= limit.max * 0.9:
             logger.info(f"Leaving room for price checks: {state} of {limit}")
             provider.net.wait(limit.window / 4)
 
