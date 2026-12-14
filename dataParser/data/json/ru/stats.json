@@ -194,6 +194,31 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|10",
+                    "text": "Кузнечная метка (Самоцвет)",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|11",
+                    "text": "Кровавая метка Комаки",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|12",
+                    "text": "Кровавая метка Эльдры",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|13",
+                    "text": "Кровавая метка Ритвы",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|14",
+                    "text": "Кровавая метка Севиры (Бижутерия)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|16",
                     "text": "Улучшающая кузнечная метка",
                     "type": "explicit"
@@ -219,6 +244,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|3",
+                    "text": "Совершенная кузнечная метка (Оружие)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|4",
                     "text": "Кузнечная метка (Доспехи)",
                     "type": "explicit"
@@ -236,6 +266,11 @@
                 {
                     "id": "explicit.forgemarked|8",
                     "text": "Большая кузнечная метка (Бижутерия)",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|9",
+                    "text": "Совершенная кузнечная метка (Бижутерия)",
                     "type": "explicit"
                 },
                 {
@@ -459,6 +494,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1057926091",
+                    "text": "Не восстанавливает ману",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1058934731",
                     "text": "# к лимиту приспешников, призываемых умениями временных приспешников",
                     "type": "explicit"
@@ -581,6 +621,11 @@
                 {
                     "id": "explicit.stat_1092987622",
                     "text": "#% полученного физического урона в ближнем бою отражается атакующему",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1094683419",
+                    "text": "Умения, которые могут быть подпитаны стихийной землей,\nтакже могут быть подпитаны кровавой землей",
                     "type": "explicit"
                 },
                 {
@@ -771,6 +816,11 @@
                 {
                     "id": "explicit.stat_1160637284",
                     "text": "Малые пассивные умения в радиусе также дают: #% увеличение урона боевыми кличами",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1161309333",
+                    "text": "Умения мечей преобразуют #% физического урона в урон хаосом",
                     "type": "explicit"
                 },
                 {
@@ -1344,6 +1394,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1355293865",
+                    "text": "#% шанс для умения самострелов не тратить боеприпасы в течение 4 секунд после перезарядки вами пустой обоймы",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1356088065",
+                    "text": "#% шанс для восполнения здоровья или маны получить #% повышение скорости восполнения",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1356652854",
                     "text": "Создающие колокола умения ударов подпитываются предками",
                     "type": "explicit"
@@ -1414,6 +1474,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1374233449",
+                    "text": "Trigger Blood Nova when you use a Life Flask",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1374654984",
                     "text": "#% предотвращенного получаемого физического урона восполняется в виде здоровья",
                     "type": "explicit"
@@ -1471,6 +1536,11 @@
                 {
                     "id": "explicit.stat_1394184789",
                     "text": "Снимает кровотечение при использовании вами флакона здоровья",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1397301201",
+                    "text": "#% увеличение эффективности расхода ресурсов используемыми тотемами умениями",
                     "type": "explicit"
                 },
                 {
@@ -1699,6 +1769,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1471804875",
+                    "text": "#% more Spell Damage while wielding a Melee Weapon",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_147764878",
                     "text": "Малые пассивные умения в радиусе также дают: #% увеличение урона от ударов по редким и уникальным врагам",
                     "type": "explicit"
@@ -1711,6 +1786,11 @@
                 {
                     "id": "explicit.stat_1482170859",
                     "text": "#% увеличение урона при низком уровне маны",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1482706356",
+                    "text": "Неактивные умения с боеприпасами перезаряжают болт каждую секунду",
                     "type": "explicit"
                 },
                 {
@@ -1829,6 +1909,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1516616862",
+                    "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1517628125",
                     "text": "Снаряды чар наносят удар по цепи +# раз(-а)",
                     "type": "explicit"
@@ -1846,6 +1931,11 @@
                 {
                     "id": "explicit.stat_1520059289",
                     "text": "Боевой раж",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1523029617",
+                    "text": "Grants Skill: Purity of Fire",
                     "type": "explicit"
                 },
                 {
@@ -2029,6 +2119,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1571939898",
+                    "text": "Умения с #% шансом не потратят свои заряды во время использования при их наличии",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1572579203",
                     "text": "Дарует 1 заряд ярости каждую # секунду при максимуме жертвенного пламени",
                     "type": "explicit"
@@ -2051,6 +2146,11 @@
                 {
                     "id": "explicit.stat_1574714713",
                     "text": "Восстанавливает энергетический щит в размере #% от брони за 4 секунды, когда вы блокируете удар",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1574835914",
+                    "text": "Потеря здоровья заставляет вас получать такое же количество оскверненной крови",
                     "type": "explicit"
                 },
                 {
@@ -2144,6 +2244,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1610325947",
+                    "text": "Grants Skill: Spellslinger",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1613322341",
                     "text": "Обездвиженные вами враги получают на #% меньше урона",
                     "type": "explicit"
@@ -2181,6 +2286,11 @@
                 {
                     "id": "explicit.stat_1631928082",
                     "text": "Увеличения и уменьшения урона приспешников также распространяются и на вас",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1631992509",
+                    "text": "#% повышение скорости умений, пока вы находитесь в созданных вами умениях бури",
                     "type": "explicit"
                 },
                 {
@@ -2774,6 +2884,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1855381243",
+                    "text": "#% увеличение постепенного урона за каждые 100 максимума здоровья",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_185580205",
                     "text": "Обереги получают зарядов в секунду: #",
                     "type": "explicit"
@@ -2804,13 +2919,98 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1867001943|1",
+                    "text": "Дарует Lesser Molten Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|10",
+                    "text": "Дарует Lesser Elusion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|11",
+                    "text": "Дарует Lesser Aegis Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|12",
+                    "text": "Дарует Lesser Menace Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|13",
+                    "text": "Дарует Lesser Agility Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1867001943|14",
                     "text": "Дарует Lesser Influence Affinity",
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1867001943|15",
+                    "text": "Дарует Lesser Assault Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|16",
+                    "text": "Дарует Lesser Arcana Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|17",
+                    "text": "Дарует Lesser Defiance Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|18",
+                    "text": "Дарует Lesser Wasting Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|19",
+                    "text": "Дарует Lesser Bewitchment Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|2",
+                    "text": "Дарует Lesser Glacial Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|3",
+                    "text": "Дарует Lesser Fulmination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|4",
+                    "text": "Дарует Lesser Entropy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|5",
+                    "text": "Дарует Lesser Impact Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|6",
+                    "text": "Дарует Lesser Leadership Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1867001943|7",
                     "text": "Дарует Lesser Vitae Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|8",
+                    "text": "Дарует Lesser Anima Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|9",
+                    "text": "Дарует Lesser Resilience Affinity",
                     "type": "explicit"
                 },
                 {
@@ -2984,6 +3184,21 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1926991362",
+                    "text": "Боевые кличи накладывают ослепление",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1927418181",
+                    "text": "Grants Skill: Sigil of Power",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1929400924",
+                    "text": "Враги, из которых вы извлекли Прокол, не могут восстанавливать здоровье",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1936645603",
                     "text": "Дарует #% от физического урона в виде дополнительного урона от огня",
                     "type": "explicit"
@@ -3071,6 +3286,11 @@
                 {
                     "id": "explicit.stat_1967051901",
                     "text": "Заряжает дополнительный болт",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1969228249",
+                    "text": "#% увеличение силы наложеннного Разложения за каждые 100 максимума здоровья",
                     "type": "explicit"
                 },
                 {
@@ -3244,6 +3464,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2055963604",
+                    "text": "#% повышение скорости атаки во время похищения",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2056107438",
                     "text": "Значимые пассивные умения в радиусе также дают: #% повышение скорости перезарядки боевых кличей",
                     "type": "explicit"
@@ -3319,6 +3544,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2083919829",
+                    "text": "Trigger Elemental Discharge when you Consume Ignite",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2087242495",
                     "text": "Значимые пассивные умения в радиусе также дают: #% увеличение области действия песчаных дисков",
                     "type": "explicit"
@@ -3336,6 +3566,11 @@
                 {
                     "id": "explicit.stat_2091914619",
                     "text": "Застает врасплох врагов в вашем присутствии, когда вы выходите из состояния скрытности",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2092597503",
+                    "text": "Ваши песчаные диски становятся вампирскими",
                     "type": "explicit"
                 },
                 {
@@ -3501,6 +3736,11 @@
                 {
                     "id": "explicit.stat_2148576938",
                     "text": "Дает Перегруз на 4 секунды при совершении кувырка",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2148999925",
+                    "text": "# к уровню всех камней умений боевых кличей",
                     "type": "explicit"
                 },
                 {
@@ -3779,6 +4019,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2256799691",
+                    "text": "Враги, убитые этим оружием, взрываются, нанося врагам в радиусе 2 м #% от своего максимума здоровья в виде физического урона за каждые прокол на них",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2257118425",
                     "text": "Соглашение с ваал",
                     "type": "explicit"
@@ -3821,6 +4066,11 @@
                 {
                     "id": "explicit.stat_227374493",
                     "text": "#% увеличение штрафа к скорости передвижения с оружием наизготовку",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2274473678",
+                    "text": "Дарует комбо от всех ударов атаками",
                     "type": "explicit"
                 },
                 {
@@ -3941,6 +4191,11 @@
                 {
                     "id": "explicit.stat_2315177528",
                     "text": "Урон хаосом от ударов тоже участвует в накоплении шкалы электризации",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2316395378",
+                    "text": "Накладывает 1 заряд Энтропийного истощения каждые # секунд(-ы), если вы не использовали недавно умение в идеальный момент",
                     "type": "explicit"
                 },
                 {
@@ -4074,6 +4329,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2352969338",
+                    "text": "Открывающие удары похищают #% физического урона от атак в виде здоровья",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2353271269",
                     "text": "Вы получаете физический урон в размере #% от вашего максимума здоровья и максимума энергетического щита, когда вы поднимаете зомби",
                     "type": "explicit"
@@ -4199,6 +4459,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_239702896",
+                    "text": "Не требует зарядов для использования",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2397460217",
                     "text": "Ваш флакон здоровья также применяется к вашим приспешникам",
                     "type": "explicit"
@@ -4299,6 +4564,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2422708892|14793",
+                    "text": "Пассивные умения в радиусе Объятия ночи могут быть выбраны без связи с остальным деревом",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2422708892|16498",
                     "text": "Пассивные умения в радиусе Неукротимая воля могут быть выбраны без связи с остальным деревом",
                     "type": "explicit"
@@ -4334,6 +4604,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2422708892|33255",
+                    "text": "Пассивные умения в радиусе Экстренная помощь могут быть выбраны без связи с остальным деревом",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2422708892|33369",
                     "text": "Пассивные умения в радиусе Соглашение с ваал могут быть выбраны без связи с остальным деревом",
                     "type": "explicit"
@@ -4341,6 +4616,11 @@
                 {
                     "id": "explicit.stat_2422708892|33404",
                     "text": "Пассивные умения в радиусе Вечная молодость могут быть выбраны без связи с остальным деревом",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2422708892|33420",
+                    "text": "Пассивные умения в радиусе Тератская находчивость могут быть выбраны без связи с остальным деревом",
                     "type": "explicit"
                 },
                 {
@@ -4869,6 +5149,101 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2541588780|1",
+                    "text": "Дарует Greater Molten Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|10",
+                    "text": "Дарует Greater Elusion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|11",
+                    "text": "Дарует Greater Aegis Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|12",
+                    "text": "Дарует Greater Menace Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|13",
+                    "text": "Дарует Greater Agility Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|14",
+                    "text": "Дарует Greater Influence Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|15",
+                    "text": "Дарует Greater Assault Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|16",
+                    "text": "Дарует Greater Arcana Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|17",
+                    "text": "Дарует Greater Defiance Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|18",
+                    "text": "Дарует Greater Wasting Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|19",
+                    "text": "Дарует Greater Bewitchment Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|2",
+                    "text": "Дарует Greater Glacial Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|3",
+                    "text": "Дарует Greater Fulmination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|4",
+                    "text": "Дарует Greater Entropy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|5",
+                    "text": "Дарует Greater Impact Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|6",
+                    "text": "Дарует Greater Leadership Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|7",
+                    "text": "Дарует Greater Vitae Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|8",
+                    "text": "Дарует Greater Anima Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|9",
+                    "text": "Дарует Greater Resilience Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2543331226",
                     "text": "#% увеличение урона, если под вашим контролем находится тотем",
                     "type": "explicit"
@@ -5349,6 +5724,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2684397842",
+                    "text": "Получает # урона хаосом в секунду за каждый заряд Энтропийного истощения, пока у вас не малое количество здоровья",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2689440364",
                     "text": "Ваши приспешники получают Нечестивое могущество на # секунду при свойм возрождении",
                     "type": "explicit"
@@ -5431,6 +5811,11 @@
                 {
                     "id": "explicit.stat_2710292678",
                     "text": "При получении вами свирепости при нанесении удара, вы с #% шансом можете получить вплоть до максимума вашей свирепости",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2712223935",
+                    "text": "#% уменьшение получаемого разрушения брони",
                     "type": "explicit"
                 },
                 {
@@ -5566,6 +5951,11 @@
                 {
                     "id": "explicit.stat_275498888",
                     "text": "Максимальное качество равно #%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2759282717",
+                    "text": "Grants Skill: Purity of Ice",
                     "type": "explicit"
                 },
                 {
@@ -5866,6 +6256,16 @@
                 {
                     "id": "explicit.stat_2852112245",
                     "text": "Экспедиции на карте содержат реликвий ваал: 1",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2852392113",
+                    "text": "Impales # time on Hit with Slam Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2853293879",
+                    "text": "Теряет все заряды Энтропийного истощения, когда вы используете умение в идеальный момент",
                     "type": "explicit"
                 },
                 {
@@ -6246,6 +6646,11 @@
                 {
                     "id": "explicit.stat_2954116742|10169",
                     "text": "Активирует Необузданный",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|10201",
+                    "text": "Активирует Горячий норов",
                     "type": "explicit"
                 },
                 {
@@ -7126,6 +7531,11 @@
                 {
                     "id": "explicit.stat_2954116742|23630",
                     "text": "Активирует Самосожжение",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|23685",
+                    "text": "Активирует Запасная пробка",
                     "type": "explicit"
                 },
                 {
@@ -8684,6 +9094,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|44322",
+                    "text": "Активирует Подстановка",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|44330",
                     "text": "Активирует Смазанное оружие",
                     "type": "explicit"
@@ -10114,6 +10529,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|63086",
+                    "text": "Активирует Бей быстро",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|63255",
                     "text": "Активирует Свирепость",
                     "type": "explicit"
@@ -11059,6 +11479,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3108160764",
+                    "text": "Поглощает все заряд при использовании и дарует Колодец крови на # секунд(-ы)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3108672983",
                     "text": "Выбирает только минимальный или максимальный урон для каждого типа урона",
                     "type": "explicit"
@@ -11076,6 +11501,11 @@
                 {
                     "id": "explicit.stat_3113764475",
                     "text": "Значимые пассивные умения в радиусе также дают: #% увеличение длительности эффекта умения",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3114348029",
+                    "text": "Spend an Endurance Charge if able when you Slam to Trigger Crater",
                     "type": "explicit"
                 },
                 {
@@ -11401,6 +11831,16 @@
                 {
                     "id": "explicit.stat_3206904707",
                     "text": "#% повышение значений добавленных свойств холода",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3213228749",
+                    "text": "Дарует # заряда(-ов), когда вы используете умение за каждый 1% мгновенного расхода максимума здоровья",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3215540405",
+                    "text": "Grants Skill: Purity of Lightning",
                     "type": "explicit"
                 },
                 {
@@ -11914,6 +12354,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3386654651",
+                    "text": "Удары этим оружием накладывает Прокол",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3387008487",
                     "text": "Защищает с 200% брони",
                     "type": "explicit"
@@ -12089,6 +12534,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3419511257",
+                    "text": "Разрушает #% брони при наложении сильного оглушения на врага",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3422093970",
                     "text": "#% шанс при подборе вами сгустков засчитать подбор дополнительного сгустка",
                     "type": "explicit"
@@ -12231,6 +12681,11 @@
                 {
                     "id": "explicit.stat_3471443885",
                     "text": "#% получаемого от отклоненных ударов урона восполняется в виде здоровья",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3471964705",
+                    "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
                     "type": "explicit"
                 },
                 {
@@ -12524,6 +12979,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3566888924",
+                    "text": "Trigger Impaling Blade when you Heavy Stun an enemy",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_356835700",
                     "text": "Ваше здоровье считается за малое количество здоровья при уровне здоровья ниже #% от максимума или ниже",
                     "type": "explicit"
@@ -12621,6 +13081,11 @@
                 {
                     "id": "explicit.stat_359380213",
                     "text": "Накладывает восприимчивость к стихиям когда это оружие полностью разрушает броню",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3595175826",
+                    "text": "The final bolt of Crossbow Attacks inflicts Bleeding on Hit",
                     "type": "explicit"
                 },
                 {
@@ -13209,6 +13674,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3813829651",
+                    "text": "Повторяемые чары с #% шансом могут повториться",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_381470861",
                     "text": "Враги добиваются при блоке",
                     "type": "explicit"
@@ -13246,6 +13716,11 @@
                 {
                     "id": "explicit.stat_3826125995",
                     "text": "Снаряды от чар не могут пронзать",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3828375170",
+                    "text": "Наложенное вами кровотечение наносит урон на #% быстрее",
                     "type": "explicit"
                 },
                 {
@@ -13394,8 +13869,28 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3831171903|34",
+                    "text": "Неукротимая воля",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3831171903|35",
                     "text": "Колдовская стрельба",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3831171903|36",
+                    "text": "Объятия ночи",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3831171903|37",
+                    "text": "Тератновская техника бунта",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3831171903|38",
+                    "text": "Экстренная помощь",
                     "type": "explicit"
                 },
                 {
@@ -13431,6 +13926,11 @@
                 {
                     "id": "explicit.stat_3832076641",
                     "text": "Используется, когда вы используете умение в идеальный момент",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3834562438",
+                    "text": "Дарует # тьмы при нанесении удара умениями хаоса",
                     "type": "explicit"
                 },
                 {
@@ -13514,13 +14014,298 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3850797892|1",
+                    "text": "Дарует Moderate Molten Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|10",
+                    "text": "Дарует Moderate Entropy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|11",
+                    "text": "Дарует Moderate Viscera Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|12",
+                    "text": "Дарует Moderate Lancing Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|13",
+                    "text": "Дарует Moderate Subdual Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|14",
+                    "text": "Дарует Moderate Crushing Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|15",
+                    "text": "Дарует Moderate Osteomancy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|16",
+                    "text": "Дарует Moderate Root Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|17",
+                    "text": "Дарует Moderate Leadership Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|18",
+                    "text": "Дарует Moderate Horde Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|19",
+                    "text": "Дарует Moderate Bond Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|2",
+                    "text": "Дарует Moderate Scorching Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|20",
+                    "text": "Дарует Moderate Adjuration Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|21",
+                    "text": "Дарует Moderate Vitae Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|22",
+                    "text": "Дарует Moderate Thirst Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|23",
+                    "text": "Дарует Moderate Hunger Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|24",
+                    "text": "Дарует Moderate Sanguimancy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|25",
+                    "text": "Дарует Moderate Anima Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|26",
+                    "text": "Дарует Moderate Welling Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|27",
+                    "text": "Дарует Moderate Satiety Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|28",
+                    "text": "Дарует Moderate Resilience Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|29",
+                    "text": "Дарует Moderate Elusion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|3",
+                    "text": "Дарует Moderate Infernal Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|30",
+                    "text": "Дарует Moderate Aegis Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|31",
+                    "text": "Дарует Moderate Initiative Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|32",
+                    "text": "Дарует Moderate Marksman Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|33",
+                    "text": "Дарует Moderate Reaper Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|34",
+                    "text": "Дарует Moderate Skulking Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|35",
+                    "text": "Дарует Moderate Agility Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|36",
+                    "text": "Дарует Moderate Tumble Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|37",
+                    "text": "Дарует Moderate Alacrity Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|38",
+                    "text": "Дарует Moderate Influence Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|39",
+                    "text": "Дарует Moderate Vigour Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|4",
+                    "text": "Дарует Moderate Glacial Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|40",
+                    "text": "Дарует Moderate Morale Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|41",
+                    "text": "Дарует Moderate Enhancement Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|42",
+                    "text": "Дарует Moderate Bastion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|43",
+                    "text": "Дарует Moderate Berserk Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|44",
+                    "text": "Дарует Moderate Flow Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|45",
+                    "text": "Дарует Moderate Boast Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|46",
+                    "text": "Дарует Moderate Monument Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3850797892|47",
                     "text": "Дарует Moderate Siege Affinity",
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3850797892|48",
+                    "text": "Дарует Moderate Slinger Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|49",
+                    "text": "Дарует Moderate Idolatry Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|5",
+                    "text": "Дарует Moderate Arctic Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|50",
+                    "text": "Дарует Moderate Principle Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|51",
+                    "text": "Дарует Moderate Dispersion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|52",
+                    "text": "Дарует Moderate Insulation Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|53",
+                    "text": "Дарует Moderate Conduction Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3850797892|54",
                     "text": "Дарует Moderate Order Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|55",
+                    "text": "Дарует Moderate Virulence Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|56",
+                    "text": "Дарует Moderate Anemia Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|57",
+                    "text": "Дарует Moderate Bewitchment Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|58",
+                    "text": "Дарует Moderate Ruination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|59",
+                    "text": "Дарует Moderate Liturgy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|6",
+                    "text": "Дарует Moderate Gelid Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|7",
+                    "text": "Дарует Moderate Fulmination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|8",
+                    "text": "Дарует Moderate Static Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|9",
+                    "text": "Дарует Moderate Charged Affinity",
                     "type": "explicit"
                 },
                 {
@@ -14149,6 +14934,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4055634389",
+                    "text": "Приспешники наносят увеличенный на #% урон за каждые 100 от вашего максимума здоровья",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4056809290",
                     "text": "Не может накладывать стихийные состояния",
                     "type": "explicit"
@@ -14199,6 +14989,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4084872391",
+                    "text": "Вызывает срабатывание Лужи крови при истечении длительности ваших песчаных дисков",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4085211790",
                     "text": "# к лимиту теней",
                     "type": "explicit"
@@ -14234,6 +15029,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4097332380",
+                    "text": "Вызывает срабатывание Погружения во тьму при нанесении удара умениями хаоса",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4097623660",
                     "text": "Снаряды наносят на 0% больше урона от ударов по врагам на расстоянии первых 3.5 м своего движения, увеличивая этот бонус с пройденной дистанцией, вплоть до #% после 7 м",
                     "type": "explicit"
@@ -14246,6 +15046,11 @@
                 {
                     "id": "explicit.stat_4100842845",
                     "text": "Восстановление маны от флаконов может переполнять максимум маны во время действия эффекта",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4101210464",
+                    "text": "Trigger Skittering Stone on Slam",
                     "type": "explicit"
                 },
                 {
@@ -14286,6 +15091,11 @@
                 {
                     "id": "explicit.stat_4112450013",
                     "text": "Передвижение во время кровотечения не приводит к получению дополнительного урона",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4116806996",
+                    "text": "Извлечение Проколов заставляет вас восстанавливать #% от извлеченного урона в виде здоровья за 4 секунды",
                     "type": "explicit"
                 },
                 {
@@ -14469,6 +15279,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4172329735",
+                    "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4173554949",
                     "text": "Значимые пассивные умения в радиусе также дают: #% повышение скорости накопления шкалы оглушения",
                     "type": "explicit"
@@ -14599,6 +15414,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4224337800",
+                    "text": "Эффекты похищения здоровья не удаляются при заполнении неудержанного здоровья",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4224832423",
                     "text": "Умения чар с #% шансом могут выпустить 8 дополнительных снарядов кольцом",
                     "type": "explicit"
@@ -14656,6 +15476,11 @@
                 {
                     "id": "explicit.stat_4238331303",
                     "text": "Обездвиживает врагов при накоплении #% шкалы вместо 100%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4239475342",
+                    "text": "Приспешники имеют #% увеличение шанса критического удара за каждые 100 от вашего максимума здоровья",
                     "type": "explicit"
                 },
                 {
@@ -14776,6 +15601,11 @@
                 {
                     "id": "explicit.stat_4270096386",
                     "text": "#% увеличение шанса критического удара ударами по вам",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4272554393",
+                    "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
                     "type": "explicit"
                 },
                 {
@@ -16229,6 +17059,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_482932755",
+                    "text": "#% увеличение дополнительной кровопотери от оскверненной крови",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_484792219",
                     "text": "Малые пассивные умения в радиусе также дают: #% увеличение порога оглушения",
                     "type": "explicit"
@@ -16589,6 +17424,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_608798325",
+                    "text": "Spend a Power Charge if able when you Hit an enemy to Trigger Moonbeams",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_610095670",
                     "text": "Умения имеют #% увеличение шанса критического удара за каждый связанный синий камень поддержки",
                     "type": "explicit"
@@ -16616,6 +17456,11 @@
                 {
                     "id": "explicit.stat_619764700",
                     "text": "Когда вы сотворяете чары, запас зарядов во флаконе маны, если он превышает 50% от максимума, устанавливается на уровне 50%\nЭти чары наносят на #% больше постепенного урона хаосом за каждый удаленный таким образом заряд флакона",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_623135279",
+                    "text": "Когда количество оскверненной крови достигает половины от вашего максимума здоровья, удаляет ее и дарует Окаменелую кровь",
                     "type": "explicit"
                 },
                 {
@@ -16706,6 +17551,11 @@
                 {
                     "id": "explicit.stat_65135897",
                     "text": "Не может использовать умения щитов",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_653358410",
+                    "text": "# к уровню всех камней умений ветра",
                     "type": "explicit"
                 },
                 {
@@ -16976,6 +17826,11 @@
                 {
                     "id": "explicit.stat_758893621",
                     "text": "Дарует #% от физического урона в виде дополнительного урона от холода",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_763210054",
+                    "text": "# к броне и уклонению",
                     "type": "explicit"
                 },
                 {
@@ -18220,6 +19075,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2250681686",
+                    "text": "+# заряд использования умений гранат",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2251279027",
                     "text": "# к уровню всех оскверненных камней умений",
                     "type": "implicit"
@@ -18280,8 +19140,18 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2480498143",
+                    "text": "#% стоимости умений в мане берется из здоровья",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2487305362",
                     "text": "#% увеличение силы накладываемого вами отравления",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_2515915065",
+                    "text": "Клыки Агнара накладывают кровотечение",
                     "type": "implicit"
                 },
                 {
@@ -18705,6 +19575,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_3722723498",
+                    "text": "Умения боеприпасов загружают увеличенное на #% количество болтов",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_374638744",
                     "text": "Накладывающие Прокол удары этим оружием накладывают Прокол # раз",
                     "type": "implicit"
@@ -18970,6 +19845,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_727004782",
+                    "text": "Урон от холода также влияет на силу кровотечения",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_731781020",
                     "text": "Флаконы получают зарядов в секунду: #",
                     "type": "implicit"
@@ -19010,6 +19890,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_818877178",
+                    "text": "#% увеличение силы отрицательного эффекта Парирован",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_821241191",
                     "text": "#% увеличение восстановления здоровья от флаконов",
                     "type": "implicit"
@@ -19040,6 +19925,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_955611304",
+                    "text": "Сохраняет оружие наизготовку, когда вы парируете",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_958696139",
                     "text": "Дарует 1 дополнительную ячейку умений",
                     "type": "implicit"
@@ -19060,6 +19950,16 @@
         },
         {
             "entries": [
+                {
+                    "id": "fractured.forgemarked|11",
+                    "text": "Кровавая метка Комаки",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|2",
+                    "text": "Большая кузнечная метка (Оружие)",
+                    "type": "fractured"
+                },
                 {
                     "id": "fractured.stat_1002362373",
                     "text": "#% увеличение урона в ближнем бою",
@@ -19166,6 +20066,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1094683419",
+                    "text": "Умения, которые могут быть подпитаны стихийной землей,\nтакже могут быть подпитаны кровавой землей",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1104825894",
                     "text": "На #% быстрее активация проклятия",
                     "type": "fractured"
@@ -19253,6 +20158,11 @@
                 {
                     "id": "fractured.stat_1202301673",
                     "text": "# к уровню всех камней умений снарядов",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1202697865",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение урона умениями нападения из засады",
                     "type": "fractured"
                 },
                 {
@@ -19406,6 +20316,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1374233449",
+                    "text": "Trigger Blood Nova when you use a Life Flask",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1379411836",
                     "text": "# ко всем характеристикам",
                     "type": "fractured"
@@ -19451,6 +20366,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1417549986",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение урона мечами",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1423639565",
                     "text": "Приспешники имеют #% к сопротивлению всем стихиям",
                     "type": "fractured"
@@ -19478,6 +20398,11 @@
                 {
                     "id": "fractured.stat_1435748744",
                     "text": "Умения проклятий имеют #% увеличение длительности эффектов умений",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1441232665",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение урона кинжалами",
                     "type": "fractured"
                 },
                 {
@@ -19543,6 +20468,16 @@
                 {
                     "id": "fractured.stat_1514844108",
                     "text": "Значимые пассивные умения в радиусе также дают: #% увеличение длительности эффекта Парирован",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1516616862",
+                    "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1523029617",
+                    "text": "Grants Skill: Purity of Fire",
                     "type": "fractured"
                 },
                 {
@@ -19641,8 +20576,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1610325947",
+                    "text": "Grants Skill: Spellslinger",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1629357380",
                     "text": "Область проклята Путами времени",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1631992509",
+                    "text": "#% повышение скорости умений, пока вы находитесь в созданных вами умениях бури",
                     "type": "fractured"
                 },
                 {
@@ -19708,6 +20653,11 @@
                 {
                     "id": "fractured.stat_1742651309",
                     "text": "#% полученного урона от огня восполняется в виде здоровья",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1745542449",
+                    "text": "#% increased bonuses gained from Shapeshifting forms",
                     "type": "fractured"
                 },
                 {
@@ -19846,6 +20796,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1876670776",
+                    "text": "#% увеличение области действия песчаных дисков",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1879206848",
                     "text": "#% усиление эффекта полностью разрушенной брони",
                     "type": "fractured"
@@ -19888,6 +20843,16 @@
                 {
                     "id": "fractured.stat_1913583994",
                     "text": "#% повышение скорости атаки монстров",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1926991362",
+                    "text": "Боевые кличи накладывают ослепление",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1927418181",
+                    "text": "Grants Skill: Sigil of Power",
                     "type": "fractured"
                 },
                 {
@@ -19971,6 +20936,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_202130147",
+                    "text": "#% к превосходящему шансу создать дополнительную расселину",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2023107756",
                     "text": "Восстанавливает #% здоровья при убийстве",
                     "type": "fractured"
@@ -20013,6 +20983,21 @@
                 {
                     "id": "fractured.stat_2081918629",
                     "text": "#% усиление эффекта размещенных предметов",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2083919829",
+                    "text": "Trigger Elemental Discharge when you Consume Ignite",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2087242495",
+                    "text": "Значимые пассивные умения в радиусе также дают: #% увеличение области действия песчаных дисков",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2092597503",
+                    "text": "Ваши песчаные диски становятся вампирскими",
                     "type": "fractured"
                 },
                 {
@@ -20073,6 +21058,11 @@
                 {
                     "id": "fractured.stat_2144192055",
                     "text": "# к уклонению",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2148999925",
+                    "text": "# к уровню всех камней умений боевых кличей",
                     "type": "fractured"
                 },
                 {
@@ -20211,6 +21201,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2352969338",
+                    "text": "Открывающие удары похищают #% физического урона от атак в виде здоровья",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2353576063",
                     "text": "#% увеличение силы проклятий",
                     "type": "fractured"
@@ -20248,6 +21243,11 @@
                 {
                     "id": "fractured.stat_239953100",
                     "text": "# к уровню всех умений ловушек",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2401517567",
+                    "text": "#% увеличение длительности тени",
                     "type": "fractured"
                 },
                 {
@@ -20361,6 +21361,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2530234429",
+                    "text": "Удары из засады оскверняют",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2534359663",
                     "text": "Значимые пассивные умения в радиусе также дают: Приспешники имеют #% увеличение области действия",
                     "type": "fractured"
@@ -20373,6 +21378,11 @@
                 {
                     "id": "fractured.stat_2539290279",
                     "text": "Монстры бронированы",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2544540062",
+                    "text": "Создающие расселины умения с #% шансом могут создать дополнительную расселину",
                     "type": "fractured"
                 },
                 {
@@ -20416,6 +21426,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2587176568",
+                    "text": "#% увеличение эффективности удержания ресурсов умениями",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2590797182",
                     "text": "#% увеличение штрафа к скорости передвижения при использовании умений во время движения",
                     "type": "fractured"
@@ -20443,6 +21458,56 @@
                 {
                     "id": "fractured.stat_2639966148",
                     "text": "Приспешники воскрешаются на #% быстрее",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|1",
+                    "text": "Наследие - Аметист",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|10",
+                    "text": "Наследие - Сапфир",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|11",
+                    "text": "Наследие - Серебро",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|12",
+                    "text": "Наследие - Стибнит",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|13",
+                    "text": "Наследие - Сера",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|14",
+                    "text": "Наследие - Топаз",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|2",
+                    "text": "Наследие - Базальт",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|3",
+                    "text": "Наследие - Висмут",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|4",
+                    "text": "Наследие - Алмаз",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|6",
+                    "text": "Наследие - Гранит",
                     "type": "fractured"
                 },
                 {
@@ -20501,6 +21566,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2712223935",
+                    "text": "#% уменьшение получаемого разрушения брони",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2720982137",
                     "text": "#% увеличение длительности умений знамён",
                     "type": "fractured"
@@ -20516,6 +21586,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2745872050",
+                    "text": "#% увеличение дальности перемещения песчаного диска",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_274716455",
                     "text": "#% увеличение бонуса к критическому урону от чар",
                     "type": "fractured"
@@ -20528,6 +21603,11 @@
                 {
                     "id": "fractured.stat_2753083623",
                     "text": "Монстры имеют #% повышение шанса критического удара",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2759282717",
+                    "text": "Grants Skill: Purity of Ice",
                     "type": "fractured"
                 },
                 {
@@ -20588,6 +21668,11 @@
                 {
                     "id": "fractured.stat_2849546516",
                     "text": "Значимые пассивные умения в радиусе также дают: Мета-умения получают увеличенное на #% количество энергии",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2852392113",
+                    "text": "Impales # time on Hit with Slam Skills",
                     "type": "fractured"
                 },
                 {
@@ -20693,6 +21778,11 @@
                 {
                     "id": "fractured.stat_2951965588",
                     "text": "Накладывает восприимчивость к стихиям при нанесении удара, пока у вас размещены рубин и изумруд",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2952321065",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение максимума здоровья теней",
                     "type": "fractured"
                 },
                 {
@@ -24071,8 +25161,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3114348029",
+                    "text": "Spend an Endurance Charge if able when you Slam to Trigger Crater",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3119612865",
                     "text": "Приспешники имеют #% дополнительного уменьшения получаемого физического урона",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3121643068",
+                    "text": "Значимые пассивные умения в радиусе также дают: #% к превосходящему шансу извлечь дополнительный Прокол",
                     "type": "fractured"
                 },
                 {
@@ -24178,6 +25278,11 @@
                 {
                     "id": "fractured.stat_3206904707",
                     "text": "#% повышение значений добавленных свойств холода",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3215540405",
+                    "text": "Grants Skill: Purity of Lightning",
                     "type": "fractured"
                 },
                 {
@@ -24291,6 +25396,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3326644072",
+                    "text": "Значимые пассивные умения в радиусе также дают: Помехи с #%превосходящим шансом могут повторно зарядиться",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3336230913",
                     "text": "# к максимуму рунического барьера",
                     "type": "fractured"
@@ -24338,6 +25448,11 @@
                 {
                     "id": "fractured.stat_3377888098",
                     "text": "#% увеличение длительности эффекта умения",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3379340589",
+                    "text": "# максимуму накладываемых вами Проколов на врагов",
                     "type": "fractured"
                 },
                 {
@@ -24406,6 +25521,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3419511257",
+                    "text": "Разрушает #% брони при наложении сильного оглушения на врага",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3422093970",
                     "text": "#% шанс при подборе вами сгустков засчитать подбор дополнительного сгустка",
                     "type": "fractured"
@@ -24416,8 +25536,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3459470913",
+                    "text": "Помехи с #%превосходящим шансом могут повторно зарядиться",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3465022881",
                     "text": "#% к сопротивлениям молнии и хаосу",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3471964705",
+                    "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
                     "type": "fractured"
                 },
                 {
@@ -24486,6 +25616,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3537994888",
+                    "text": "#% шанс при получении вами заряда энергии получить дополнительный заряд энергии",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3544800472",
                     "text": "#% увеличение порога стихийных состояний",
                     "type": "fractured"
@@ -24493,6 +25628,11 @@
                 {
                     "id": "fractured.stat_3556824919",
                     "text": "#% увеличение бонуса к критическому урону",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3566888924",
+                    "text": "Trigger Impaling Blade when you Heavy Stun an enemy",
                     "type": "fractured"
                 },
                 {
@@ -24523,6 +25663,11 @@
                 {
                     "id": "fractured.stat_3590792340",
                     "text": "#% увеличение количества получаемых зарядов флакона маны",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3595175826",
+                    "text": "The final bolt of Crossbow Attacks inflicts Bleeding on Hit",
                     "type": "fractured"
                 },
                 {
@@ -24578,6 +25723,11 @@
                 {
                     "id": "fractured.stat_3669820740",
                     "text": "Значимые пассивные умения в радиусе также дают: #% полученного урона восполняется в виде здоровья",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3675300253",
+                    "text": "Удары наносят урон по площади",
                     "type": "fractured"
                 },
                 {
@@ -24706,6 +25856,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3834562438",
+                    "text": "Дарует # тьмы при нанесении удара умениями хаоса",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3837707023",
                     "text": "Приспешники имеют #% к сопротивлению хаосу",
                     "type": "fractured"
@@ -24768,6 +25923,11 @@
                 {
                     "id": "fractured.stat_3885405204",
                     "text": "Атаки луками выпускают дополнительных стрел: #",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3885501357",
+                    "text": "#% усиление бонусов, полученных от правого надетого кольца",
                     "type": "fractured"
                 },
                 {
@@ -24881,6 +26041,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4042144317",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение длительности тени",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4045894391",
                     "text": "#% увеличение урона боевыми посохами",
                     "type": "fractured"
@@ -24903,6 +26068,11 @@
                 {
                     "id": "fractured.stat_4081947835",
                     "text": "Снаряды с #% шансом могут ударить по цепи при столкновении с окружающей средой",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4084872391",
+                    "text": "Вызывает срабатывание Лужи крови при истечении длительности ваших песчаных дисков",
                     "type": "fractured"
                 },
                 {
@@ -24931,6 +26101,16 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4097332380",
+                    "text": "Вызывает срабатывание Погружения во тьму при нанесении удара умениями хаоса",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4101210464",
+                    "text": "Trigger Skittering Stone on Slam",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4101445926",
                     "text": "#% увеличение эффективности расхода маны",
                     "type": "fractured"
@@ -24938,6 +26118,11 @@
                 {
                     "id": "fractured.stat_4101943684",
                     "text": "Монстры имеют #% увеличение порога оглушения",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4122481434",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение силы прокола",
                     "type": "fractured"
                 },
                 {
@@ -24958,6 +26143,11 @@
                 {
                     "id": "fractured.stat_4142814612",
                     "text": "Малые пассивные умения в радиусе также дают: #% увеличение области действия умений знамён",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4145229342",
+                    "text": "Значимые пассивные умения в радиусе также дают: #% к превосходящему шансу создать дополнительную расселину",
                     "type": "fractured"
                 },
                 {
@@ -24983,6 +26173,11 @@
                 {
                     "id": "fractured.stat_4162678661",
                     "text": "Малые пассивные умения в радиусе также дают: Умения меток имеют #% увеличение длительности эффекта умения",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4172329735",
+                    "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
                     "type": "fractured"
                 },
                 {
@@ -25036,6 +26231,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4245807640",
+                    "text": "#% увеличение урона умениями нападения из засады",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4258000627",
                     "text": "Малые пассивные умения в радиусе также дают: Накладывает оцепенение при нанесении удара",
                     "type": "fractured"
@@ -25051,8 +26251,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4260011184",
+                    "text": "Значимые пассивные умения в радиусе также дают: #% увеличение дальности перемещения песчаного диска",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4264461288",
                     "text": "Умения накапливают # славы, когда вы используете боевой клич",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4272554393",
+                    "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
                     "type": "fractured"
                 },
                 {
@@ -25136,6 +26346,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_513747733",
+                    "text": "#% усиление бонусов, полученных от левого надетого кольца",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_517664839",
                     "text": "Малые пассивные умения в радиусе также дают: #% увеличение урона самострелами",
                     "type": "fractured"
@@ -25188,6 +26403,11 @@
                 {
                     "id": "fractured.stat_554690751",
                     "text": "Область проклята Уязвимостью к стихиям",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_554899692",
+                    "text": "# ячейка для оберегов (Общее)",
                     "type": "fractured"
                 },
                 {
@@ -25246,6 +26466,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_608798325",
+                    "text": "Spend a Power Charge if able when you Hit an enemy to Trigger Moonbeams",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_61644361",
                     "text": "Значимые пассивные умения в радиусе также дают: #% увеличение длительности охлаждения на врагах",
                     "type": "fractured"
@@ -25263,6 +26488,11 @@
                 {
                     "id": "fractured.stat_644456512",
                     "text": "#% уменьшение используемого количества зарядов флакона",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_653358410",
+                    "text": "# к уровню всех камней умений ветра",
                     "type": "fractured"
                 },
                 {
@@ -25371,6 +26601,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_787297801",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение урона умениями фрагментов",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_789117908",
                     "text": "#% повышение скорости регенерации маны",
                     "type": "fractured"
@@ -25436,6 +26671,16 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_83050999",
+                    "text": "#% увеличение урона мечами",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_836472423",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение урона от ловушек",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_844449513",
                     "text": "Значимые пассивные умения в радиусе также дают: #% повышение скорости передвижения",
                     "type": "fractured"
@@ -25443,6 +26688,11 @@
                 {
                     "id": "fractured.stat_849987426",
                     "text": "Союзники в вашем присутствии наносят от # до # дополнительного урона от огня атаками",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_859094198",
+                    "text": "#% увеличение силы прокола",
                     "type": "fractured"
                 },
                 {
@@ -25488,6 +26738,11 @@
                 {
                     "id": "fractured.stat_924253255",
                     "text": "#% усиление влияния замедления от отрицательных эффектов на вас",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_93265040",
+                    "text": "Значимые пассивные умения в радиусе также дают: #% повышение скорости перезарядки броска ловушек",
                     "type": "fractured"
                 },
                 {
@@ -25699,6 +26954,11 @@
                 {
                     "id": "crafted.stat_1321054058",
                     "text": "Наносит #% урона чарами в виде дополнительного урона от огня",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_1321104829",
+                    "text": "Значимые пассивные умения в радиусе также дают: #% увеличение силы накладываемых вами состояний",
                     "type": "crafted"
                 },
                 {
@@ -26104,6 +27364,11 @@
                 {
                     "id": "crafted.stat_2954116742|10169",
                     "text": "Активирует Необузданный",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|10201",
+                    "text": "Активирует Горячий норов",
                     "type": "crafted"
                 },
                 {
@@ -26984,6 +28249,11 @@
                 {
                     "id": "crafted.stat_2954116742|23630",
                     "text": "Активирует Самосожжение",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|23685",
+                    "text": "Активирует Запасная пробка",
                     "type": "crafted"
                 },
                 {
@@ -28522,6 +29792,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|44322",
+                    "text": "Активирует Подстановка",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|44330",
                     "text": "Активирует Смазанное оружие",
                     "type": "crafted"
@@ -28709,6 +29984,11 @@
                 {
                     "id": "crafted.stat_2954116742|46499",
                     "text": "Активирует Мужество",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|46565",
+                    "text": "Активирует Дух Дарессо",
                     "type": "crafted"
                 },
                 {
@@ -29932,6 +31212,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|63086",
+                    "text": "Активирует Бей быстро",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|63255",
                     "text": "Активирует Свирепость",
                     "type": "crafted"
@@ -30399,6 +31684,11 @@
                 {
                     "id": "crafted.stat_3035140377",
                     "text": "# к уровню всех умений атак",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_3113764475",
+                    "text": "Значимые пассивные умения в радиусе также дают: #% увеличение длительности эффекта умения",
                     "type": "crafted"
                 },
                 {
@@ -30960,6 +32250,11 @@
                 {
                     "id": "enchant.stat_124859000",
                     "text": "#% увеличение уклонения (На предмете)",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_1263439668",
+                    "text": "При похищении #, вместо этого вы получаете случайный эффект алтаря на 20 секунд",
                     "type": "enchant"
                 },
                 {
@@ -31543,6 +32838,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|143",
+                    "text": "Активирует Варево чёрного огня",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|14324",
                     "text": "Активирует Колдовской расцвет",
                     "type": "enchant"
@@ -31640,6 +32940,11 @@
                 {
                     "id": "enchant.stat_2954116742|15374",
                     "text": "Активирует Здоровое сердце",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|15435",
+                    "text": "Активирует Вечное движение",
                     "type": "enchant"
                 },
                 {
@@ -31875,6 +33180,11 @@
                 {
                     "id": "enchant.stat_2954116742|18308",
                     "text": "Активирует Кровопотеря",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|18357",
+                    "text": "Активирует Азарт истязателя",
                     "type": "enchant"
                 },
                 {
@@ -32133,6 +33443,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|21816",
+                    "text": "Активирует Blade Capacitor",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|21877",
                     "text": "Активирует Шёпот из темноты",
                     "type": "enchant"
@@ -32230,6 +33545,11 @@
                 {
                     "id": "enchant.stat_2954116742|23630",
                     "text": "Активирует Самосожжение",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|23685",
+                    "text": "Активирует Запасная пробка",
                     "type": "enchant"
                 },
                 {
@@ -32413,6 +33733,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|25823",
+                    "text": "Активирует Милость Ронгокураи",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|25971",
                     "text": "Активирует Многократные атаки",
                     "type": "enchant"
@@ -32440,6 +33765,11 @@
                 {
                     "id": "enchant.stat_2954116742|26214",
                     "text": "Активирует Господство",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|26278",
+                    "text": "Активирует Giants Bellow",
                     "type": "enchant"
                 },
                 {
@@ -32713,6 +34043,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|29726",
+                    "text": "Активирует Каталитический взрыватель",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|29762",
                     "text": "Активирует Гортанный рёв",
                     "type": "enchant"
@@ -32970,6 +34305,11 @@
                 {
                     "id": "enchant.stat_2954116742|32976",
                     "text": "Активирует Энтузиаст камней",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|32979",
+                    "text": "Активирует Мастер клинка",
                     "type": "enchant"
                 },
                 {
@@ -33623,6 +34963,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|40926",
+                    "text": "Активирует Разорение",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|40985",
                     "text": "Активирует Усиливающие сгустки",
                     "type": "enchant"
@@ -34203,6 +35548,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|47569",
+                    "text": "Активирует Долг перед тьмой",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|47635",
                     "text": "Активирует Перегрузка",
                     "type": "enchant"
@@ -34680,6 +36030,11 @@
                 {
                     "id": "enchant.stat_2954116742|53265",
                     "text": "Активирует Укус природы",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|53287",
+                    "text": "Активирует Инженерная энигма",
                     "type": "enchant"
                 },
                 {
@@ -35553,6 +36908,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|64326",
+                    "text": "Активирует Danger Close",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|64415",
                     "text": "Активирует Разбивающее оцепенение",
                     "type": "enchant"
@@ -35660,6 +37020,11 @@
                 {
                     "id": "enchant.stat_2954116742|6655",
                     "text": "Активирует Усугубление",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|6681",
+                    "text": "Активирует Блокада предков",
                     "type": "enchant"
                 },
                 {
@@ -35970,6 +37335,11 @@
                 {
                     "id": "enchant.stat_3138466258",
                     "text": "#% увеличение количества находимых в области плиток",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_3139889462",
+                    "text": "При похищении #, вместо этого вы получаете случайное свойство Бездны на 20 секунд",
                     "type": "enchant"
                 },
                 {
@@ -36566,6 +37936,11 @@
                 {
                     "id": "rune.stat_138373935",
                     "text": "#% к сопротивлению хаосу за каждый надетый оскверненный предмет",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_138409382",
+                    "text": "Ловушки имеют #% к превосходящему шансу повторной зарядки после их срабатывания",
                     "type": "augment"
                 },
                 {
@@ -37189,6 +38564,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2158964500",
+                    "text": "#% к превосходящему шансу извлечь дополнительный Прокол",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2174054121",
                     "text": "#% шанс наложить кровотечение при нанесении удара",
                     "type": "augment"
@@ -37244,6 +38624,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2244366478",
+                    "text": "При определении силы Прокола учитывает урон от холода как если бы он был физическим уроном",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2246411426",
                     "text": "Связаны: #% увеличение максимума здоровья",
                     "type": "augment"
@@ -37266,6 +38651,11 @@
                 {
                     "id": "rune.stat_226999623",
                     "text": "Компаньоны получают Боевой раж на # секунду при нанесении удара по помеченной вами цели",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_227374493",
+                    "text": "#% увеличение штрафа к скорости передвижения с оружием наизготовку",
                     "type": "augment"
                 },
                 {
@@ -38256,6 +39646,11 @@
                 {
                     "id": "rune.stat_3489782002",
                     "text": "# к максимуму энергетического щита",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3493515042",
+                    "text": "Связаны: Используемые с оружием наизготовку умения мечей с #% шансом могут отразиться эхом",
                     "type": "augment"
                 },
                 {
@@ -39254,6 +40649,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_970154089",
+                    "text": "Связаны: #% увеличение силы прокола",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_970213192",
                     "text": "#% повышение скорости умений",
                     "type": "augment"
@@ -39276,6 +40676,11 @@
                 {
                     "id": "rune.stat_98977150",
                     "text": "Вдохновение болью",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_990861711",
+                    "text": "Каждая единица свирепости также дарует регенерацию # здоровья в секунду",
                     "type": "augment"
                 },
                 {
@@ -39525,6 +40930,16 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1202697865",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение урона умениями нападения из засады",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_1228682002",
+                    "text": "#% шанс при получении вами заряда выносливости получить дополнительный заряд выносливости",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1238227257",
                     "text": "Отрицательные эффекты на вас заканчиваются на #% быстрее",
                     "type": "desecrated"
@@ -39765,6 +41180,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1417549986",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение урона мечами",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1423639565",
                     "text": "Приспешники имеют #% к сопротивлению всем стихиям",
                     "type": "desecrated"
@@ -39790,6 +41210,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1441232665",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение урона кинжалами",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1441405520",
                     "text": "#% шанс выпустить в два раза больше снарядов умениями кинжалов",
                     "type": "desecrated"
@@ -39802,6 +41227,11 @@
                 {
                     "id": "desecrated.stat_1459321413",
                     "text": "#% увеличение длительности кровотечения",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_1471804875",
+                    "text": "#% more Spell Damage while wielding a Melee Weapon",
                     "type": "desecrated"
                 },
                 {
@@ -40030,6 +41460,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1745542449",
+                    "text": "#% increased bonuses gained from Shapeshifting forms",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1746561819",
                     "text": "Скованные вами враги получают увеличенный на #% урон хаосом",
                     "type": "desecrated"
@@ -40215,6 +41650,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1876670776",
+                    "text": "#% увеличение области действия песчаных дисков",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1879206848",
                     "text": "#% усиление эффекта полностью разрушенной брони",
                     "type": "desecrated"
@@ -40350,6 +41790,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_202130147",
+                    "text": "#% к превосходящему шансу создать дополнительную расселину",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2023107756",
                     "text": "Восстанавливает #% здоровья при убийстве",
                     "type": "desecrated"
@@ -40392,6 +41837,11 @@
                 {
                     "id": "desecrated.stat_2083058281",
                     "text": "Помеченные вами враги получают увеличенный на #% урон",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_2087242495",
+                    "text": "Значимые пассивные умения в радиусе также дают: #% увеличение области действия песчаных дисков",
                     "type": "desecrated"
                 },
                 {
@@ -41110,6 +42560,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2745872050",
+                    "text": "#% увеличение дальности перемещения песчаного диска",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_274716455",
                     "text": "#% увеличение бонуса к критическому урону от чар",
                     "type": "desecrated"
@@ -41315,6 +42770,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2941585404",
+                    "text": "#% увеличение урона от ловушек",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2942439603",
                     "text": "Умения с #% шансом могут не удалить заряды, но при этом считаться поглотившими их",
                     "type": "desecrated"
@@ -41322,6 +42782,11 @@
                 {
                     "id": "desecrated.stat_2949706590",
                     "text": "В области можно встретить дополнительных групп железной стражи: #",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_2952321065",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение максимума здоровья теней",
                     "type": "desecrated"
                 },
                 {
@@ -41487,6 +42952,16 @@
                 {
                     "id": "desecrated.stat_3119612865",
                     "text": "Приспешники имеют #% дополнительного уменьшения получаемого физического урона",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3121643068",
+                    "text": "Значимые пассивные умения в радиусе также дают: #% к превосходящему шансу извлечь дополнительный Прокол",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3127297696",
+                    "text": "#% увеличение урона умениями фрагментов",
                     "type": "desecrated"
                 },
                 {
@@ -41725,6 +43200,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3326644072",
+                    "text": "Значимые пассивные умения в радиусе также дают: Помехи с #%превосходящим шансом могут повторно зарядиться",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_3336890334",
                     "text": "Добавляет от # до # урона от молнии",
                     "type": "desecrated"
@@ -41862,6 +43342,11 @@
                 {
                     "id": "desecrated.stat_3429148113",
                     "text": "Значимые пассивные умения в радиусе также дают: #% увеличение брони, уклонения и энергетического щита от щита в руках",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3459470913",
+                    "text": "Помехи с #%превосходящим шансом могут повторно зарядиться",
                     "type": "desecrated"
                 },
                 {
@@ -42007,6 +43492,11 @@
                 {
                     "id": "desecrated.stat_3585532255",
                     "text": "#% увеличение количества получаемых зарядов оберегов",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3586984690",
+                    "text": "#% увеличение урона кинжалами",
                     "type": "desecrated"
                 },
                 {
@@ -42435,6 +43925,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_4042144317",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение длительности тени",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_4043376133",
                     "text": "#% увеличение силы накладываемого вамиИстощения Бездны",
                     "type": "desecrated"
@@ -42502,6 +43997,11 @@
                 {
                     "id": "desecrated.stat_4121454694",
                     "text": "Восстанавливает #% маны при использовании оберега",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4122481434",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение силы прокола",
                     "type": "desecrated"
                 },
                 {
@@ -42657,6 +44157,11 @@
                 {
                     "id": "desecrated.stat_4259875040",
                     "text": "#% увеличение силы накладываемых чарами проколов",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4260011184",
+                    "text": "Значимые пассивные умения в радиусе также дают: #% увеличение дальности перемещения песчаного диска",
                     "type": "desecrated"
                 },
                 {
@@ -43045,6 +44550,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_787297801",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение урона умениями фрагментов",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_789117908",
                     "text": "#% повышение скорости регенерации маны",
                     "type": "desecrated"
@@ -43107,6 +44617,16 @@
                 {
                     "id": "desecrated.stat_830345042",
                     "text": "Малые пассивные умения в радиусе также дают: #% увеличение порога заморозки",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_83050999",
+                    "text": "#% увеличение урона мечами",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_836472423",
+                    "text": "Малые пассивные умения в радиусе также дают: #% увеличение урона от ловушек",
                     "type": "desecrated"
                 },
                 {
@@ -43182,6 +44702,11 @@
                 {
                     "id": "desecrated.stat_924253255",
                     "text": "#% усиление влияния замедления от отрицательных эффектов на вас",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_93265040",
+                    "text": "Значимые пассивные умения в радиусе также дают: #% повышение скорости перезарядки броска ловушек",
                     "type": "desecrated"
                 },
                 {
@@ -44142,6 +45667,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.arcane_parry",
+                    "text": "Дарует умение: Колдовское парирование # уровня",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.archmage",
                     "text": "Дарует умение: Архимаг # уровня",
                     "type": "skill"
@@ -44192,6 +45722,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.batwing_brume",
+                    "text": "Дарует умение: Летучий морок # уровня",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.bear_maul",
                     "text": "Дарует умение: Трёпка # уровня",
                     "type": "skill"
@@ -44234,6 +45769,11 @@
                 {
                     "id": "skill.blink_reservation",
                     "text": "Дарует умение: Скачок # уровня",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.blood_harvest_reservation",
+                    "text": "Дарует умение: Пирующий клинок # уровня",
                     "type": "skill"
                 },
                 {
@@ -44332,6 +45872,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.cloak_of_darkness",
+                    "text": "Дарует умение: Вуаль тьмы # уровня",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.coiling_bolts",
                     "text": "Дарует умение: Петляющие снаряды # уровня",
                     "type": "skill"
@@ -44424,6 +45969,11 @@
                 {
                     "id": "skill.enervating_nova",
                     "text": "Дарует умение: Изнуряющее кольцо # уровня",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.engulfed_in_darkness",
+                    "text": "Дарует умение: Объятия тьмы # уровня",
                     "type": "skill"
                 },
                 {
@@ -44527,6 +46077,16 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.graven_stakes_ammo",
+                    "text": "Дарует умение: Load Graven Stakes # уровня",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.grim_bargain",
+                    "text": "Дарует умение: Мрачная сделка # уровня",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.guillotine_drop",
                     "text": "Дарует умение: Гильотина # уровня",
                     "type": "skill"
@@ -44609,6 +46169,11 @@
                 {
                     "id": "skill.iron_ward",
                     "text": "Дарует умение: Железный барьер # уровня",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.jagged_edge",
+                    "text": "Дарует умение: Зазубренная кромка # уровня",
                     "type": "skill"
                 },
                 {
@@ -44704,6 +46269,16 @@
                 {
                     "id": "skill.parry",
                     "text": "Дарует умение: Парирование # уровня",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.parts_scavenger",
+                    "text": "Дарует умение: Собиратель обломков # уровня",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.perfect_draw",
+                    "text": "Дарует умение: Идеальный натяг # уровня",
                     "type": "skill"
                 },
                 {
@@ -44842,6 +46417,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.seething_metal",
+                    "text": "Дарует умение: Бурлящий металл # уровня",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.self_sacrifice",
                     "text": "Дарует умение: Самопожертвование # уровня",
                     "type": "skill"
@@ -44932,6 +46512,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.spirits_of_solerai",
+                    "text": "Дарует умение: Spirits of Solerai # уровня",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.starborn_onslaught",
                     "text": "Дарует умение: Звёздный прорыв # уровня",
                     "type": "skill"
@@ -45017,6 +46602,26 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.triggered_blood_nova_from_life_flask",
+                    "text": "Дарует умение: Кровавое кольцо # уровня",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_crater_from_endurance_charge",
+                    "text": "Дарует умение: Crater # уровня",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_elemental_discharge_on_consume_ignite",
+                    "text": "Дарует умение: Elemental Discharge # уровня",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_empowered_moonbeam_from_power_charge",
+                    "text": "Дарует умение: Лунный луч # уровня",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.triggered_explosive_growth_spell_on_drench",
                     "text": "Дарует умение: Accelerated Growth # уровня",
                     "type": "skill"
@@ -45027,6 +46632,21 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.triggered_hatching_elementals_on_slam",
+                    "text": "Дарует умение: Skittering Stone # уровня",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_ice_fragments_attack_on_hit",
+                    "text": "Дарует умение: Куски льда # уровня",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_impaling_blade_on_stun",
+                    "text": "Дарует умение: Прокалывающий клинок # уровня",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.triggered_molten_shower",
                     "text": "Дарует умение: Расплавленный ливень # уровня",
                     "type": "skill"
@@ -45034,6 +46654,11 @@
                 {
                     "id": "skill.triggered_mountains_wake",
                     "text": "Дарует умение: Пробуждение горы # уровня",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_sand_disk_blood_ground",
+                    "text": "Дарует умение: Лужа крови # уровня",
                     "type": "skill"
                 },
                 {

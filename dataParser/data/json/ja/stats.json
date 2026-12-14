@@ -194,6 +194,31 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|10",
+                    "text": "フォージマーク (ジュエル)",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|11",
+                    "text": "コマキのブラッドマーク",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|12",
+                    "text": "エルドラのブラッドマーク",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|13",
+                    "text": "リスヴァのブラッドマーク",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|14",
+                    "text": "セヴィラのブラッドマーク (宝飾品)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|16",
                     "text": "アップグレードフォージマーク",
                     "type": "explicit"
@@ -219,6 +244,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|3",
+                    "text": "パーフェクトフォージマーク (武器)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|4",
                     "text": "フォージマーク (防具)",
                     "type": "explicit"
@@ -236,6 +266,11 @@
                 {
                     "id": "explicit.forgemarked|8",
                     "text": "グレーターフォージマーク (宝飾品)",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|9",
+                    "text": "パーフェクトフォージマーク (宝飾品)",
                     "type": "explicit"
                 },
                 {
@@ -459,6 +494,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1057926091",
+                    "text": "マナが回復しなくなる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1058934731",
                     "text": "一時的ミニオンスキルは召喚できるミニオンの上限 #",
                     "type": "explicit"
@@ -581,6 +621,11 @@
                 {
                     "id": "explicit.stat_1092987622",
                     "text": "受けた近接物理ダメージの#%をアタックをしてきた敵に反射する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1094683419",
+                    "text": "元素領域によりブーストできるスキルは\n出血領域によりブーストできる",
                     "type": "explicit"
                 },
                 {
@@ -771,6 +816,11 @@
                 {
                     "id": "explicit.stat_1160637284",
                     "text": "範囲内のスモールパッシブスキルはウォークライのダメージが#%増加するも付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1161309333",
+                    "text": "剣スキルは物理ダメージの#%を混沌ダメージに変換する",
                     "type": "explicit"
                 },
                 {
@@ -1344,6 +1394,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1355293865",
+                    "text": "空のクリップをリロードした時に#%の確率でそのクロスボウスキルが4秒間弾薬を使用しない",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1356088065",
+                    "text": "ライフまたはマナの回収は#%の確率で回収スピードが#%増加する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1356652854",
                     "text": "鐘を生成するストライクスキルは先祖の加護を受ける",
                     "type": "explicit"
@@ -1414,6 +1474,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1374233449",
+                    "text": "ライフフラスコを使用した時にブラッドノヴァをトリガーする",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1374654984",
                     "text": "防いだ物理ダメージの#%をライフとして回収する",
                     "type": "explicit"
@@ -1471,6 +1536,11 @@
                 {
                     "id": "explicit.stat_1394184789",
                     "text": "ライフフラスコ使用した時に出血を取り除く",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1397301201",
+                    "text": "トーテムによって使用されるスキルのコスト効率が#%増加する",
                     "type": "explicit"
                 },
                 {
@@ -1699,6 +1769,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1471804875",
+                    "text": "近接武器装備中にスペルダメージが#%上昇する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_147764878",
                     "text": "範囲内のスモールパッシブスキルはレアまたはユニークの敵に対するヒットダメージが#%増加するも付与する",
                     "type": "explicit"
@@ -1711,6 +1786,11 @@
                 {
                     "id": "explicit.stat_1482170859",
                     "text": "低マナ時にダメージが#%増加する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1482706356",
+                    "text": "アクティブでない弾薬スキルは1秒ごとにボルトを1本過装填する",
                     "type": "explicit"
                 },
                 {
@@ -1829,6 +1909,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1516616862",
+                    "text": "ウェアウルフおよびワイバーン形態中にウォーキングカラミティはアクティブなままになる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1517628125",
                     "text": "スペルによる投射物は+#回連鎖する",
                     "type": "explicit"
@@ -1846,6 +1931,11 @@
                 {
                     "id": "explicit.stat_1520059289",
                     "text": "猛攻",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1523029617",
+                    "text": "スキルを付与: ピュリティオブファイヤー",
                     "type": "explicit"
                 },
                 {
@@ -2029,6 +2119,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1571939898",
+                    "text": "スキルは使用時に#%の確率でそのクールダウン使用回数を使用しない",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1572579203",
                     "text": "生贄の炎が最大数の間#秒ごとにフレンジーチャージを1獲得する",
                     "type": "explicit"
@@ -2051,6 +2146,11 @@
                 {
                     "id": "explicit.stat_1574714713",
                     "text": "ブロック時にアーマーの#%と同量のエナジーシールドを4秒かけて回復する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1574835914",
+                    "text": "ライフを失うとプレイヤーに同量の穢れた血を獲得させる",
                     "type": "explicit"
                 },
                 {
@@ -2144,6 +2244,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1610325947",
+                    "text": "スキルを付与: スペルスリンガー",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1613322341",
                     "text": "プレイヤーによって移動不可にされた敵が受けるダメージが#%低下する",
                     "type": "explicit"
@@ -2181,6 +2286,11 @@
                 {
                     "id": "explicit.stat_1631928082",
                     "text": "ミニオンダメージの増減のモッドはプレイヤーにも影響する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1631992509",
+                    "text": "プレイヤー自身が使用するストームスキルのスキルスピードが#%増加する",
                     "type": "explicit"
                 },
                 {
@@ -2615,7 +2725,7 @@
                 },
                 {
                     "id": "explicit.stat_1800303440",
-                    "text": "範囲内のノータブルパッシブスキルは#% Surpassing chance to Pierce a targetも付与する",
+                    "text": "範囲内のノータブルパッシブスキルは#%の超過可能確率で対象を貫通するも付与する",
                     "type": "explicit"
                 },
                 {
@@ -2774,6 +2884,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1855381243",
+                    "text": "最大ライフ100ごとに継続ダメージが#%増加する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_185580205",
                     "text": "チャームは毎秒#のチャージを獲得する",
                     "type": "explicit"
@@ -2804,13 +2919,98 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1867001943|1",
+                    "text": "Lesser Molten Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|10",
+                    "text": "Lesser Elusion Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|11",
+                    "text": "Lesser Aegis Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|12",
+                    "text": "Lesser Menace Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|13",
+                    "text": "Lesser Agility Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1867001943|14",
                     "text": "Lesser Influence Affinityを付与する",
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1867001943|15",
+                    "text": "Lesser Assault Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|16",
+                    "text": "Lesser Arcana Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|17",
+                    "text": "Lesser Defiance Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|18",
+                    "text": "Lesser Wasting Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|19",
+                    "text": "Lesser Bewitchment Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|2",
+                    "text": "Lesser Glacial Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|3",
+                    "text": "Lesser Fulmination Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|4",
+                    "text": "Lesser Entropy Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|5",
+                    "text": "Lesser Impact Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|6",
+                    "text": "Lesser Leadership Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1867001943|7",
                     "text": "Lesser Vitae Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|8",
+                    "text": "Lesser Anima Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|9",
+                    "text": "Lesser Resilience Affinityを付与する",
                     "type": "explicit"
                 },
                 {
@@ -2984,6 +3184,21 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1926991362",
+                    "text": "ウォークライは盲目を付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1927418181",
+                    "text": "スキルを付与: シギルオブパワー",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1929400924",
+                    "text": "串刺しを取り出した対象はライフを回復できなくなる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1936645603",
                     "text": "物理ダメージの#%を追加火ダメージとして獲得する",
                     "type": "explicit"
@@ -3071,6 +3286,11 @@
                 {
                     "id": "explicit.stat_1967051901",
                     "text": "ボルトを追加で1本装填する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1969228249",
+                    "text": "最大ライフ100ごとに付与する腐敗が#%増加する",
                     "type": "explicit"
                 },
                 {
@@ -3244,6 +3464,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2055963604",
+                    "text": "リーチ中はアタックスピードが#%増加する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2056107438",
                     "text": "範囲内のノータブルパッシブスキルはウォークライクールダウン解消レートが#%増加するも付与する",
                     "type": "explicit"
@@ -3319,6 +3544,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2083919829",
+                    "text": "発火を消費した時にエレメンタルディスチャージをトリガーする",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2087242495",
                     "text": "範囲内のノータブルパッシブスキルはサンドディスクの効果範囲が#%増加するも付与する",
                     "type": "explicit"
@@ -3336,6 +3566,11 @@
                 {
                     "id": "explicit.stat_2091914619",
                     "text": "ステルスを解除した時にプレイヤーの存在下の敵に不意打ちする",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2092597503",
+                    "text": "サンドディスクは吸血になる",
                     "type": "explicit"
                 },
                 {
@@ -3504,6 +3739,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2148999925",
+                    "text": "全てのウォークライスキルジェムのレベル #",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2149603090",
                     "text": "範囲内のノータブルパッシブスキルはクールダウン解消レートが#%増加するも付与する",
                     "type": "explicit"
@@ -3595,7 +3835,7 @@
                 },
                 {
                     "id": "explicit.stat_2174054121",
-                    "text": "ヒット時に#%の確率で出血を付与する",
+                    "text": "#%の確率で出血を付与する",
                     "type": "explicit"
                 },
                 {
@@ -3779,6 +4019,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2256799691",
+                    "text": "この武器で倒した敵は爆発し、その対象の串刺しのスタック数ごとにその最大ライフの#%を2m以内の対象に物理ダメージとして与える",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2257118425",
                     "text": "ヴァールパクト",
                     "type": "explicit"
@@ -3821,6 +4066,11 @@
                 {
                     "id": "explicit.stat_227374493",
                     "text": "移動中にレディスタンス状態で使用することによる移動スピードペナルティが#%増加する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2274473678",
+                    "text": "全てのアタックヒットでコンボを獲得できるようになる",
                     "type": "explicit"
                 },
                 {
@@ -3944,6 +4194,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2316395378",
+                    "text": "直近スキルを完璧なタイミングで使用していない場合#秒ごとにエントロピーの消耗を1失う",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_231689132",
                     "text": "明示元素ダメージモッドの強さが#%増加する",
                     "type": "explicit"
@@ -3975,7 +4230,7 @@
                 },
                 {
                     "id": "explicit.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#%の超過可能確率で対象を貫通する",
                     "type": "explicit"
                 },
                 {
@@ -4071,6 +4326,11 @@
                 {
                     "id": "explicit.stat_2350411833",
                     "text": "毎秒エナジーシールドの#%を失う",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2352969338",
+                    "text": "オープニングブローは物理アタックダメージの#%をライフとしてリーチする",
                     "type": "explicit"
                 },
                 {
@@ -4199,6 +4459,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_239702896",
+                    "text": "使用にチャージを必要としなくなる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2397460217",
                     "text": "ライフフラスコはミニオンにも適用される",
                     "type": "explicit"
@@ -4299,6 +4564,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2422708892|14793",
+                    "text": "エンブレイスナイトを中心とする範囲内のパッシブはツリーと繋げることなく割り当てることができる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2422708892|16498",
                     "text": "インドミタブルウィルを中心とする範囲内のパッシブはツリーと繋げることなく割り当てることができる",
                     "type": "explicit"
@@ -4334,6 +4604,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2422708892|33255",
+                    "text": "エマージェンシーエイドを中心とする範囲内のパッシブはツリーと繋げることなく割り当てることができる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2422708892|33369",
                     "text": "ヴァール・パクトを中心とする範囲内のパッシブはツリーと繋げることなく割り当てることができる",
                     "type": "explicit"
@@ -4341,6 +4616,11 @@
                 {
                     "id": "explicit.stat_2422708892|33404",
                     "text": "エターナルユースを中心とする範囲内のパッシブはツリーと繋げることなく割り当てることができる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2422708892|33420",
+                    "text": "トラーサン・インジェニュイティを中心とする範囲内のパッシブはツリーと繋げることなく割り当てることができる",
                     "type": "explicit"
                 },
                 {
@@ -4640,7 +4920,7 @@
                 },
                 {
                     "id": "explicit.stat_2473828449",
-                    "text": "#% more Spell Damage with Spells that cost Life",
+                    "text": "ライフをコストとするスペルのスペルダメージが#%上昇する",
                     "type": "explicit"
                 },
                 {
@@ -4790,7 +5070,7 @@
                 },
                 {
                     "id": "explicit.stat_2523260499",
-                    "text": "#% chance to double Projectiles of Merging Skills",
+                    "text": "マージスキルは#%の確率で投射物の数が二倍になる",
                     "type": "explicit"
                 },
                 {
@@ -4866,6 +5146,101 @@
                 {
                     "id": "explicit.stat_2541588185",
                     "text": "持続時間が#%増加する (チャーム)",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|1",
+                    "text": "Greater Molten Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|10",
+                    "text": "Greater Elusion Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|11",
+                    "text": "Greater Aegis Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|12",
+                    "text": "Greater Menace Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|13",
+                    "text": "Greater Agility Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|14",
+                    "text": "Greater Influence Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|15",
+                    "text": "Greater Assault Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|16",
+                    "text": "Greater Arcana Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|17",
+                    "text": "Greater Defiance Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|18",
+                    "text": "Greater Wasting Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|19",
+                    "text": "Greater Bewitchment Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|2",
+                    "text": "Greater Glacial Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|3",
+                    "text": "Greater Fulmination Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|4",
+                    "text": "Greater Entropy Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|5",
+                    "text": "Greater Impact Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|6",
+                    "text": "Greater Leadership Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|7",
+                    "text": "Greater Vitae Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|8",
+                    "text": "Greater Anima Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|9",
+                    "text": "Greater Resilience Affinityを付与する",
                     "type": "explicit"
                 },
                 {
@@ -5349,6 +5724,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2684397842",
+                    "text": "低ライフ状態でない間、エントロピーの消耗ごとに毎秒#の混沌ダメージを受ける",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2689440364",
                     "text": "ミニオンは復活した時にアンホーリーマイトを#秒間獲得する",
                     "type": "explicit"
@@ -5431,6 +5811,11 @@
                 {
                     "id": "explicit.stat_2710292678",
                     "text": "ヒット時にプレイヤーが憤怒を獲得するはずの場合に#%の確率で代わりに最大数の憤怒を獲得する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2712223935",
+                    "text": "受けるアーマー破壊が#%減少する",
                     "type": "explicit"
                 },
                 {
@@ -5566,6 +5951,11 @@
                 {
                     "id": "explicit.stat_275498888",
                     "text": "品質の最大値 #%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2759282717",
+                    "text": "スキルを付与: ピュリティオブアイス",
                     "type": "explicit"
                 },
                 {
@@ -5866,6 +6256,16 @@
                 {
                     "id": "explicit.stat_2852112245",
                     "text": "マップのエクスペディションにヴァールレリックが追加で1個出現する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2852392113",
+                    "text": "スラムスキルはヒット時に串刺しを#回付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2853293879",
+                    "text": "スキルを完璧なタイミングで使用した時にすべてのエントロピーの消耗を失う",
                     "type": "explicit"
                 },
                 {
@@ -6246,6 +6646,11 @@
                 {
                     "id": "explicit.stat_2954116742|10169",
                     "text": "束縛なき を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|10201",
+                    "text": "短気 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -7126,6 +7531,11 @@
                 {
                     "id": "explicit.stat_2954116742|23630",
                     "text": "焼身 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|23685",
+                    "text": "緊急用の栓 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -8684,6 +9094,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|44322",
+                    "text": "身代わり を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|44330",
                     "text": "塗布された武器 を割り当てる",
                     "type": "explicit"
@@ -10114,6 +10529,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|63086",
+                    "text": "迅速な一撃 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|63255",
                     "text": "残虐さ を割り当てる",
                     "type": "explicit"
@@ -10635,7 +11055,7 @@
                 },
                 {
                     "id": "explicit.stat_2976823491",
-                    "text": "Inflict Haunted for # second on Blinding an enemy",
+                    "text": "敵に盲目を付与した時に心霊憑きを#秒間付与する",
                     "type": "explicit"
                 },
                 {
@@ -11030,7 +11450,7 @@
                 },
                 {
                     "id": "explicit.stat_309313137",
-                    "text": "Grants Skill: Heart of Ice",
+                    "text": "スキルを付与: ハートオブアイス",
                     "type": "explicit"
                 },
                 {
@@ -11059,6 +11479,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3108160764",
+                    "text": "使用時に全てのチャージを消費し、#秒間ブラッドウェルを付与する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3108672983",
                     "text": "それぞれのダメージタイプに対して最小値または最大値のみをロールする",
                     "type": "explicit"
@@ -11076,6 +11501,11 @@
                 {
                     "id": "explicit.stat_3113764475",
                     "text": "範囲内のノータブルパッシブスキルはスキル効果持続時間が#%増加するも付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3114348029",
+                    "text": "スラムした時に可能ならばエンデュランスチャージを1個消費し、埋もれた刃をトリガーする",
                     "type": "explicit"
                 },
                 {
@@ -11390,7 +11820,7 @@
                 },
                 {
                     "id": "explicit.stat_3201613524",
-                    "text": "Grants Skill: Withering Presence",
+                    "text": "スキルを付与: ウィザリングプレゼンス",
                     "type": "explicit"
                 },
                 {
@@ -11401,6 +11831,16 @@
                 {
                     "id": "explicit.stat_3206904707",
                     "text": "明示冷気モッドの強さが#%増加する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3213228749",
+                    "text": "スキルを使用した時にそのスキルの発動時コストのライフが最大ライフの1%に相当するごとにチャージを#個獲得する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3215540405",
+                    "text": "スキルを付与: ピュリティオブライトニング",
                     "type": "explicit"
                 },
                 {
@@ -11914,6 +12354,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3386654651",
+                    "text": "この武器によるヒットは串刺しを付与する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3387008487",
                     "text": "200%のアーマーで防御する",
                     "type": "explicit"
@@ -12089,6 +12534,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3419511257",
+                    "text": "敵をヘビースタンさせた時にアーマーの#%を破壊する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3422093970",
                     "text": "プレイヤーがレムナントを拾うと#%の確率でレムナントを追加で1個拾ったように見なす",
                     "type": "explicit"
@@ -12231,6 +12681,11 @@
                 {
                     "id": "explicit.stat_3471443885",
                     "text": "受け流したヒットから受けるダメージの#%をライフとして回収する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3471964705",
+                    "text": "クマおよびワイバーン形態の間、ルナーブレッシングはアクティブなままになる",
                     "type": "explicit"
                 },
                 {
@@ -12524,6 +12979,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3566888924",
+                    "text": "敵をヘビースタンさせた時にインペイリングブレードをトリガーする",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_356835700",
                     "text": "最大ライフが#%以下の時に代わりにプレイヤーは低ライフ状態として見なされる",
                     "type": "explicit"
@@ -12621,6 +13081,11 @@
                 {
                     "id": "explicit.stat_359380213",
                     "text": "この武器で完全アーマー破壊した時に元素曝露を付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3595175826",
+                    "text": "クロスボウアタックの最終ボルトはヒット時に出血を付与する",
                     "type": "explicit"
                 },
                 {
@@ -12955,7 +13420,7 @@
                 },
                 {
                     "id": "explicit.stat_3710790978",
-                    "text": "Invocated Spells deal #% more Damage",
+                    "text": "インボークされたスペルのダメージが#%上昇する",
                     "type": "explicit"
                 },
                 {
@@ -13209,6 +13674,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3813829651",
+                    "text": "繰り返し可能スペルは#%の確率で繰り返すする",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_381470861",
                     "text": "ブロック時に敵はカリングストライクを受ける",
                     "type": "explicit"
@@ -13246,6 +13716,11 @@
                 {
                     "id": "explicit.stat_3826125995",
                     "text": "スペルによる投射物は貫通することができない",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3828375170",
+                    "text": "付与した出血がダメージを与える速度が#%速くなる",
                     "type": "explicit"
                 },
                 {
@@ -13394,8 +13869,28 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3831171903|34",
+                    "text": "インドミタブルウィル",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3831171903|35",
                     "text": "アーケインアーチェリー",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3831171903|36",
+                    "text": "エンブレイスザナイト",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3831171903|37",
+                    "text": "トラーサンリベリオンテクニック",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3831171903|38",
+                    "text": "エマージェンシーエイド",
                     "type": "explicit"
                 },
                 {
@@ -13431,6 +13926,11 @@
                 {
                     "id": "explicit.stat_3832076641",
                     "text": "完璧なタイミングでスキルを放った時に使用される",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3834562438",
+                    "text": "混沌スキルによるヒット時にダークネスを#獲得する",
                     "type": "explicit"
                 },
                 {
@@ -13514,13 +14014,298 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3850797892|1",
+                    "text": "Moderate Molten Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|10",
+                    "text": "Moderate Entropy Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|11",
+                    "text": "Moderate Viscera Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|12",
+                    "text": "Moderate Lancing Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|13",
+                    "text": "Moderate Subdual Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|14",
+                    "text": "Moderate Crushing Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|15",
+                    "text": "Moderate Osteomancy Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|16",
+                    "text": "Moderate Root Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|17",
+                    "text": "Moderate Leadership Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|18",
+                    "text": "Moderate Horde Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|19",
+                    "text": "Moderate Bond Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|2",
+                    "text": "Moderate Scorching Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|20",
+                    "text": "Moderate Adjuration Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|21",
+                    "text": "Moderate Vitae Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|22",
+                    "text": "Moderate Thirst Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|23",
+                    "text": "Moderate Hunger Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|24",
+                    "text": "Moderate Sanguimancy Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|25",
+                    "text": "Moderate Anima Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|26",
+                    "text": "Moderate Welling Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|27",
+                    "text": "Moderate Satiety Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|28",
+                    "text": "Moderate Resilience Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|29",
+                    "text": "Moderate Elusion Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|3",
+                    "text": "Moderate Infernal Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|30",
+                    "text": "Moderate Aegis Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|31",
+                    "text": "Moderate Initiative Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|32",
+                    "text": "Moderate Marksman Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|33",
+                    "text": "Moderate Reaper Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|34",
+                    "text": "Moderate Skulking Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|35",
+                    "text": "Moderate Agility Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|36",
+                    "text": "Moderate Tumble Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|37",
+                    "text": "Moderate Alacrity Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|38",
+                    "text": "Moderate Influence Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|39",
+                    "text": "Moderate Vigour Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|4",
+                    "text": "Moderate Glacial Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|40",
+                    "text": "Moderate Morale Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|41",
+                    "text": "Moderate Enhancement Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|42",
+                    "text": "Moderate Bastion Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|43",
+                    "text": "Moderate Berserk Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|44",
+                    "text": "Moderate Flow Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|45",
+                    "text": "Moderate Boast Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|46",
+                    "text": "Moderate Monument Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3850797892|47",
                     "text": "Moderate Siege Affinityを付与する",
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3850797892|48",
+                    "text": "Moderate Slinger Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|49",
+                    "text": "Moderate Idolatry Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|5",
+                    "text": "Moderate Arctic Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|50",
+                    "text": "Moderate Principle Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|51",
+                    "text": "Moderate Dispersion Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|52",
+                    "text": "Moderate Insulation Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|53",
+                    "text": "Moderate Conduction Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3850797892|54",
                     "text": "Moderate Order Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|55",
+                    "text": "Moderate Virulence Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|56",
+                    "text": "Moderate Anemia Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|57",
+                    "text": "Moderate Bewitchment Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|58",
+                    "text": "Moderate Ruination Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|59",
+                    "text": "Moderate Liturgy Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|6",
+                    "text": "Moderate Gelid Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|7",
+                    "text": "Moderate Fulmination Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|8",
+                    "text": "Moderate Static Affinityを付与する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|9",
+                    "text": "Moderate Charged Affinityを付与する",
                     "type": "explicit"
                 },
                 {
@@ -13825,7 +14610,7 @@
                 },
                 {
                     "id": "explicit.stat_3945050822",
-                    "text": "Grants Skill: Decompose",
+                    "text": "スキルを付与: デコンポーズ",
                     "type": "explicit"
                 },
                 {
@@ -14149,6 +14934,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4055634389",
+                    "text": "ミニオンはプレイヤーの最大ライフ100ごとにダメージが#%増加する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4056809290",
                     "text": "元素系状態異常を付与できなくなる",
                     "type": "explicit"
@@ -14199,6 +14989,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4084872391",
+                    "text": "サンドディスクの効果が切れた時にブラッドプールをトリガーする",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4085211790",
                     "text": "シェードの上限 #",
                     "type": "explicit"
@@ -14234,6 +15029,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4097332380",
+                    "text": "混沌スキルによるヒット時にエンガルフインダークネスをトリガーする",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4097623660",
                     "text": "投射物は飛行の始めに最初の3.5m以内の対象に対してヒットダメ―ジが0%上昇し、より遠くへ飛ぶほどスケールアっプし、7m以降は#%になる",
                     "type": "explicit"
@@ -14246,6 +15046,11 @@
                 {
                     "id": "explicit.stat_4100842845",
                     "text": "効果中はフラスコによるマナ回復は最大マナをオーバーフローできる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4101210464",
+                    "text": "スラム時に這い回る石をトリガーする",
                     "type": "explicit"
                 },
                 {
@@ -14286,6 +15091,11 @@
                 {
                     "id": "explicit.stat_4112450013",
                     "text": "プレイヤーは出血中に移動しても追加のダメージを受けない",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4116806996",
+                    "text": "串刺しを取り出すとプレイヤーが取り出したダメージの#%をライフとして4秒かけて回復する",
                     "type": "explicit"
                 },
                 {
@@ -14415,7 +15225,7 @@
                 },
                 {
                     "id": "explicit.stat_4154227677",
-                    "text": "Grants Skill: Unleash",
+                    "text": "スキルを付与: アンリーシュ",
                     "type": "explicit"
                 },
                 {
@@ -14466,6 +15276,11 @@
                 {
                     "id": "explicit.stat_4166288804",
                     "text": "ミニオンは死亡時に爆発しその最大ライフの#%を\n2m以内の敵に物理ダメージとして与える",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4172329735",
+                    "text": "凍結状態の敵にヒットした時にアイスフラグメントをトリガーする",
                     "type": "explicit"
                 },
                 {
@@ -14599,6 +15414,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4224337800",
+                    "text": "未リザーブライフが満タンになってもライフリーチ効果は取り除かれない",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4224832423",
                     "text": "#%の確率でスペルスキルは投射物を放射状に8個追加で放つ",
                     "type": "explicit"
@@ -14656,6 +15476,11 @@
                 {
                     "id": "explicit.stat_4238331303",
                     "text": "蓄積が100%の代わりに#%の時に敵を移動不可にする",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4239475342",
+                    "text": "ミニオンはプレイヤーの最大ライフ100ごとにクリティカルヒット率が#%増加する",
                     "type": "explicit"
                 },
                 {
@@ -14776,6 +15601,11 @@
                 {
                     "id": "explicit.stat_4270096386",
                     "text": "プレイヤーに対するヒットはクリティカルヒット率が#%増加する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4272554393",
+                    "text": "物理ヒットダメージの#%と同量の穢れた血を付与する",
                     "type": "explicit"
                 },
                 {
@@ -16229,6 +17059,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_482932755",
+                    "text": "穢れた血による追加のライフ喪失が#%増加する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_484792219",
                     "text": "範囲内のスモールパッシブスキルはスタン閾値が#%増加するも付与する",
                     "type": "explicit"
@@ -16584,6 +17419,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_608798325",
+                    "text": "敵をヒットした時に可能ならばパワーチャージを1個消費し、ムーンビームをトリガーする",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_610095670",
                     "text": "スキルは連結された青色サポートジェムごとにクリティカルヒット率が#%増加する",
                     "type": "explicit"
@@ -16611,6 +17451,11 @@
                 {
                     "id": "explicit.stat_619764700",
                     "text": "スペルをキャストした時にチャージが最大チャージの50%より多いマナフラスコのチャージを50%に設定する\nそのスペルはこの方法で取り除いたフラスコチャージごとに混沌継続ダメージが#%上昇する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_623135279",
+                    "text": "穢れた血がプレイヤーの最大ライフの半分に達した時にペトリファイドブラッドを獲得する",
                     "type": "explicit"
                 },
                 {
@@ -16701,6 +17546,11 @@
                 {
                     "id": "explicit.stat_65135897",
                     "text": "シールドスキルを使用できない",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_653358410",
+                    "text": "全てのウィンドスキルジェムのレベル #",
                     "type": "explicit"
                 },
                 {
@@ -16971,6 +17821,11 @@
                 {
                     "id": "explicit.stat_758893621",
                     "text": "物理ダメージの#%を追加冷気ダメージとして獲得する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_763210054",
+                    "text": "アーマーおよび回避力 #",
                     "type": "explicit"
                 },
                 {
@@ -17290,7 +18145,7 @@
                 },
                 {
                     "id": "explicit.stat_860496443",
-                    "text": "Physical Spell Hits inflict Bleeding",
+                    "text": "物理スペルヒットは出血を付与する",
                     "type": "explicit"
                 },
                 {
@@ -17540,7 +18395,7 @@
                 },
                 {
                     "id": "explicit.stat_944643028",
-                    "text": "範囲内のスモールパッシブスキルはヒット時に#%の確率で出血を付与するも付与する",
+                    "text": "範囲内のスモールパッシブスキルは#%の確率で出血を付与するも付与する",
                     "type": "explicit"
                 },
                 {
@@ -17605,7 +18460,7 @@
                 },
                 {
                     "id": "explicit.stat_969061981",
-                    "text": "Grants Skill: Impurity",
+                    "text": "スキルを付与: インピュリティ",
                     "type": "explicit"
                 },
                 {
@@ -18215,6 +19070,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2250681686",
+                    "text": "グレネードスキルのクールダウン使用回数 +#",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2251279027",
                     "text": "全てのコラプト状態のスキルジェムのレベル #",
                     "type": "implicit"
@@ -18226,7 +19086,7 @@
                 },
                 {
                     "id": "implicit.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#%の超過可能確率で対象を貫通する",
                     "type": "implicit"
                 },
                 {
@@ -18275,13 +19135,23 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2480498143",
+                    "text": "スキルのマナコストの#%がライフコストに変換される",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2487305362",
                     "text": "プレイヤーが付与した毒の強度が#%増加する",
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2515915065",
+                    "text": "ファングオブアグナ―は出血を付与する",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2523260499",
-                    "text": "#% chance to double Projectiles of Merging Skills",
+                    "text": "マージスキルは#%の確率で投射物の数が二倍になる",
                     "type": "implicit"
                 },
                 {
@@ -18700,6 +19570,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_3722723498",
+                    "text": "弾薬スキルが装填するボルトの数が#%増加する",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_374638744",
                     "text": "この武器による串刺しを与えるヒットは串刺しを#回付与する",
                     "type": "implicit"
@@ -18965,6 +19840,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_727004782",
+                    "text": "冷気ダメージは出血強度にも寄与する",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_731781020",
                     "text": "フラスコは毎秒#のチャージを獲得する",
                     "type": "implicit"
@@ -19005,6 +19885,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_818877178",
+                    "text": "パリィのデバフの強度が#%増加する",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_821241191",
                     "text": "フラスコによるライフ回復量が#%増加する",
                     "type": "implicit"
@@ -19035,6 +19920,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_955611304",
+                    "text": "パリィした時にレディスタンスを維持する",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_958696139",
                     "text": "スキルスロットを追加で1個付与する",
                     "type": "implicit"
@@ -19055,6 +19945,16 @@
         },
         {
             "entries": [
+                {
+                    "id": "fractured.forgemarked|11",
+                    "text": "コマキのブラッドマーク",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|2",
+                    "text": "グレーターフォージマーク (武器)",
+                    "type": "fractured"
+                },
                 {
                     "id": "fractured.stat_1002362373",
                     "text": "近接ダメージが#%増加する",
@@ -19161,6 +20061,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1094683419",
+                    "text": "元素領域によりブーストできるスキルは\n出血領域によりブーストできる",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1104825894",
                     "text": "呪いのアクティベーションが#%速くなる",
                     "type": "fractured"
@@ -19248,6 +20153,11 @@
                 {
                     "id": "fractured.stat_1202301673",
                     "text": "全ての投射物スキルのレベル #",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1202697865",
+                    "text": "範囲内のスモールパッシブスキルは奇襲スキルのダメージが#%増加するも付与する",
                     "type": "fractured"
                 },
                 {
@@ -19401,6 +20311,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1374233449",
+                    "text": "ライフフラスコを使用した時にブラッドノヴァをトリガーする",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1379411836",
                     "text": "全ての能力値 #",
                     "type": "fractured"
@@ -19446,6 +20361,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1417549986",
+                    "text": "範囲内のスモールパッシブスキルは剣によるダメージが#%増加するも付与する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1423639565",
                     "text": "ミニオンの全ての元素耐性 #%",
                     "type": "fractured"
@@ -19473,6 +20393,11 @@
                 {
                     "id": "fractured.stat_1435748744",
                     "text": "呪いスキルのスキル効果持続時間が#%増加する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1441232665",
+                    "text": "範囲内のスモールパッシブスキルは短剣によるダメージが#%増加するも付与する",
                     "type": "fractured"
                 },
                 {
@@ -19538,6 +20463,16 @@
                 {
                     "id": "fractured.stat_1514844108",
                     "text": "範囲内のノータブルパッシブスキルはパリィのデバフの持続時間が#%増加するも付与する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1516616862",
+                    "text": "ウェアウルフおよびワイバーン形態中にウォーキングカラミティはアクティブなままになる",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1523029617",
+                    "text": "スキルを付与: ピュリティオブファイヤー",
                     "type": "fractured"
                 },
                 {
@@ -19636,8 +20571,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1610325947",
+                    "text": "スキルを付与: スペルスリンガー",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1629357380",
                     "text": "エリアはテンポラルチェーンで定期的に呪われる",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1631992509",
+                    "text": "プレイヤー自身が使用するストームスキルのスキルスピードが#%増加する",
                     "type": "fractured"
                 },
                 {
@@ -19706,6 +20651,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1745542449",
+                    "text": "シェープシフト形態から獲得するボーナスが#%増加する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_174664100",
                     "text": "ミニオンの移動スピードが#%増加する",
                     "type": "fractured"
@@ -19767,7 +20717,7 @@
                 },
                 {
                     "id": "fractured.stat_1800303440",
-                    "text": "範囲内のノータブルパッシブスキルは#% Surpassing chance to Pierce a targetも付与する",
+                    "text": "範囲内のノータブルパッシブスキルは#%の超過可能確率で対象を貫通するも付与する",
                     "type": "fractured"
                 },
                 {
@@ -19841,6 +20791,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1876670776",
+                    "text": "サンドディスクの効果範囲が#%増加する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1879206848",
                     "text": "完全アーマー破壊の効果が#%増加する",
                     "type": "fractured"
@@ -19883,6 +20838,16 @@
                 {
                     "id": "fractured.stat_1913583994",
                     "text": "モンスターのアタックスピードが#%増加する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1926991362",
+                    "text": "ウォークライは盲目を付与する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1927418181",
+                    "text": "スキルを付与: シギルオブパワー",
                     "type": "fractured"
                 },
                 {
@@ -19966,6 +20931,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_202130147",
+                    "text": "#%の超過可能確率で亀裂を追加で1個引き起こす",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2023107756",
                     "text": "敵を倒した時にライフの#%を回復する",
                     "type": "fractured"
@@ -20008,6 +20978,21 @@
                 {
                     "id": "fractured.stat_2081918629",
                     "text": "ソケットされているオーグメントの効果が#%増加する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2083919829",
+                    "text": "発火を消費した時にエレメンタルディスチャージをトリガーする",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2087242495",
+                    "text": "範囲内のノータブルパッシブスキルはサンドディスクの効果範囲が#%増加するも付与する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2092597503",
+                    "text": "サンドディスクは吸血になる",
                     "type": "fractured"
                 },
                 {
@@ -20071,6 +21056,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2148999925",
+                    "text": "全てのウォークライスキルジェムのレベル #",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2149603090",
                     "text": "範囲内のノータブルパッシブスキルはクールダウン解消レートが#%増加するも付与する",
                     "type": "fractured"
@@ -20097,7 +21087,7 @@
                 },
                 {
                     "id": "fractured.stat_2174054121",
-                    "text": "ヒット時に#%の確率で出血を付与する",
+                    "text": "#%の確率で出血を付与する",
                     "type": "fractured"
                 },
                 {
@@ -20182,7 +21172,7 @@
                 },
                 {
                     "id": "fractured.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#%の超過可能確率で対象を貫通する",
                     "type": "fractured"
                 },
                 {
@@ -20203,6 +21193,11 @@
                 {
                     "id": "fractured.stat_2347036682",
                     "text": "プレイヤーの存在下にいる味方は#から#の追加アタック冷気ダメージを与える",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2352969338",
+                    "text": "オープニングブローは物理アタックダメージの#%をライフとしてリーチする",
                     "type": "fractured"
                 },
                 {
@@ -20243,6 +21238,11 @@
                 {
                     "id": "fractured.stat_239953100",
                     "text": "全てのトラップスキルのレベル #",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2401517567",
+                    "text": "シェードの持続時間が#%増加する",
                     "type": "fractured"
                 },
                 {
@@ -20342,7 +21342,7 @@
                 },
                 {
                     "id": "fractured.stat_2523260499",
-                    "text": "#% chance to double Projectiles of Merging Skills",
+                    "text": "マージスキルは#%の確率で投射物の数が二倍になる",
                     "type": "fractured"
                 },
                 {
@@ -20353,6 +21353,11 @@
                 {
                     "id": "fractured.stat_2527686725",
                     "text": "プレイヤーが付与した感電の強度が#%増加する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2530234429",
+                    "text": "奇襲ヒットは穢れを付与する",
                     "type": "fractured"
                 },
                 {
@@ -20368,6 +21373,11 @@
                 {
                     "id": "fractured.stat_2539290279",
                     "text": "モンスターはアーマーが高い",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2544540062",
+                    "text": "亀裂を生成するスキルは#%の確率で亀裂を追加で1個生成する",
                     "type": "fractured"
                 },
                 {
@@ -20411,6 +21421,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2587176568",
+                    "text": "スキルのリザーブ効率が#%増加する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2590797182",
                     "text": "移動中にスキルを使用することによる移動スピードペナルティが#%増加する",
                     "type": "fractured"
@@ -20438,6 +21453,56 @@
                 {
                     "id": "fractured.stat_2639966148",
                     "text": "ミニオンは#%速く復活する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|1",
+                    "text": "アメジストの遺産",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|10",
+                    "text": "サファイアの遺産",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|11",
+                    "text": "シルバーの遺産",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|12",
+                    "text": "スティブナイトの遺産",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|13",
+                    "text": "硫黄の遺産",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|14",
+                    "text": "トパーズの遺産",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|2",
+                    "text": "バサルトの遺産",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|3",
+                    "text": "ビスマスの遺産",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|4",
+                    "text": "ダイアモンドの遺産",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|6",
+                    "text": "グラナイトの遺産",
                     "type": "fractured"
                 },
                 {
@@ -20496,6 +21561,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2712223935",
+                    "text": "受けるアーマー破壊が#%減少する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2720982137",
                     "text": "バナースキルの持続時間が#%増加する",
                     "type": "fractured"
@@ -20511,6 +21581,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2745872050",
+                    "text": "サンドディスクの飛行距離が#%増加する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_274716455",
                     "text": "スペルクリティカルダメージボーナスが#%増加する",
                     "type": "fractured"
@@ -20523,6 +21598,11 @@
                 {
                     "id": "fractured.stat_2753083623",
                     "text": "モンスターのクリティカルヒット率が#%増加する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2759282717",
+                    "text": "スキルを付与: ピュリティオブアイス",
                     "type": "fractured"
                 },
                 {
@@ -20583,6 +21663,11 @@
                 {
                     "id": "fractured.stat_2849546516",
                     "text": "範囲内のノータブルパッシブスキルはメタスキルの獲得エネルギーが#%増加するも付与する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2852392113",
+                    "text": "スラムスキルはヒット時に串刺しを#回付与する",
                     "type": "fractured"
                 },
                 {
@@ -20688,6 +21773,11 @@
                 {
                     "id": "fractured.stat_2951965588",
                     "text": "ルビーおよびエメラルドをソケットしていればヒット時に敵に元素の曝露を付与する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2952321065",
+                    "text": "範囲内のスモールパッシブスキルはシェードの最大ライフが#%増加するも付与する",
                     "type": "fractured"
                 },
                 {
@@ -23967,7 +25057,7 @@
                 },
                 {
                     "id": "fractured.stat_2976823491",
-                    "text": "Inflict Haunted for # second on Blinding an enemy",
+                    "text": "敵に盲目を付与した時に心霊憑きを#秒間付与する",
                     "type": "fractured"
                 },
                 {
@@ -24042,7 +25132,7 @@
                 },
                 {
                     "id": "fractured.stat_309313137",
-                    "text": "Grants Skill: Heart of Ice",
+                    "text": "スキルを付与: ハートオブアイス",
                     "type": "fractured"
                 },
                 {
@@ -24066,8 +25156,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3114348029",
+                    "text": "スラムした時に可能ならばエンデュランスチャージを1個消費し、埋もれた刃をトリガーする",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3119612865",
                     "text": "ミニオンは#%の追加物理ダメージ軽減率を持つ",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3121643068",
+                    "text": "範囲内のノータブルパッシブスキルは#%の超過可能確率で串刺しを追加で1個取り出すも付与する",
                     "type": "fractured"
                 },
                 {
@@ -24167,12 +25267,17 @@
                 },
                 {
                     "id": "fractured.stat_3201613524",
-                    "text": "Grants Skill: Withering Presence",
+                    "text": "スキルを付与: ウィザリングプレゼンス",
                     "type": "fractured"
                 },
                 {
                     "id": "fractured.stat_3206904707",
                     "text": "明示冷気モッドの強さが#%増加する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3215540405",
+                    "text": "スキルを付与: ピュリティオブライトニング",
                     "type": "fractured"
                 },
                 {
@@ -24286,6 +25391,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3326644072",
+                    "text": "範囲内のノータブルパッシブスキルはハザードは#%の超過可能確率で再武装するも付与する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3336230913",
                     "text": "最大ルーンワード #",
                     "type": "fractured"
@@ -24333,6 +25443,11 @@
                 {
                     "id": "fractured.stat_3377888098",
                     "text": "スキル効果持続時間が#%増加する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3379340589",
+                    "text": "対象に付与できる串刺しの最大数 #",
                     "type": "fractured"
                 },
                 {
@@ -24401,6 +25516,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3419511257",
+                    "text": "敵をヘビースタンさせた時にアーマーの#%を破壊する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3422093970",
                     "text": "プレイヤーがレムナントを拾うと#%の確率でレムナントを追加で1個拾ったように見なす",
                     "type": "fractured"
@@ -24411,8 +25531,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3459470913",
+                    "text": "ハザードは#%の超過可能確率で再武装する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3465022881",
                     "text": "雷および混沌耐性 #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3471964705",
+                    "text": "クマおよびワイバーン形態の間、ルナーブレッシングはアクティブなままになる",
                     "type": "fractured"
                 },
                 {
@@ -24481,6 +25611,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3537994888",
+                    "text": "パワーチャージを獲得する時に#%の確率でパワーチャージを追加で1個獲得する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3544800472",
                     "text": "元素系状態異常閾値が#%増加する",
                     "type": "fractured"
@@ -24488,6 +25623,11 @@
                 {
                     "id": "fractured.stat_3556824919",
                     "text": "クリティカルダメージボーナスが#%増加する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3566888924",
+                    "text": "敵をヘビースタンさせた時にインペイリングブレードをトリガーする",
                     "type": "fractured"
                 },
                 {
@@ -24518,6 +25658,11 @@
                 {
                     "id": "fractured.stat_3590792340",
                     "text": "獲得マナフラスコチャージが#%増加する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3595175826",
+                    "text": "クロスボウアタックの最終ボルトはヒット時に出血を付与する",
                     "type": "fractured"
                 },
                 {
@@ -24573,6 +25718,11 @@
                 {
                     "id": "fractured.stat_3669820740",
                     "text": "範囲内のノータブルパッシブスキルは受けたダメージの#%をライフとして回収するも付与する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3675300253",
+                    "text": "ストライクはスプラッシュダメージを与える",
                     "type": "fractured"
                 },
                 {
@@ -24701,6 +25851,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3834562438",
+                    "text": "混沌スキルによるヒット時にダークネスを#獲得する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3837707023",
                     "text": "ミニオンの混沌耐性 #%",
                     "type": "fractured"
@@ -24766,6 +25921,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3885501357",
+                    "text": "右手に装備中の指輪から得られるボーナスが#%増加する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3891355829|1",
                     "text": "半径を中範囲にアップグレードする",
                     "type": "fractured"
@@ -24807,7 +25967,7 @@
                 },
                 {
                     "id": "fractured.stat_3945050822",
-                    "text": "Grants Skill: Decompose",
+                    "text": "スキルを付与: デコンポーズ",
                     "type": "fractured"
                 },
                 {
@@ -24876,6 +26036,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4042144317",
+                    "text": "範囲内のスモールパッシブスキルはシェードの持続時間が#%増加するも付与する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4045894391",
                     "text": "クォータースタッフによるダメージが#%増加する",
                     "type": "fractured"
@@ -24898,6 +26063,11 @@
                 {
                     "id": "fractured.stat_4081947835",
                     "text": "投射物は#%の確率で地形から追加で1回連鎖する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4084872391",
+                    "text": "サンドディスクの効果が切れた時にブラッドプールをトリガーする",
                     "type": "fractured"
                 },
                 {
@@ -24926,6 +26096,16 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4097332380",
+                    "text": "混沌スキルによるヒット時にエンガルフインダークネスをトリガーする",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4101210464",
+                    "text": "スラム時に這い回る石をトリガーする",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4101445926",
                     "text": "マナコスト効率が#%増加する",
                     "type": "fractured"
@@ -24933,6 +26113,11 @@
                 {
                     "id": "fractured.stat_4101943684",
                     "text": "モンスターのスタン閾値が#%増加する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4122481434",
+                    "text": "範囲内のスモールパッシブスキルは串刺しの強度が#%増加するも付与する",
                     "type": "fractured"
                 },
                 {
@@ -24956,6 +26141,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4145229342",
+                    "text": "範囲内のノータブルパッシブスキルは#%の超過可能確率で亀裂を追加で1個引き起こすも付与する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4147510958",
                     "text": "シールスキルのシールの最大値 #",
                     "type": "fractured"
@@ -24967,7 +26157,7 @@
                 },
                 {
                     "id": "fractured.stat_4154227677",
-                    "text": "Grants Skill: Unleash",
+                    "text": "スキルを付与: アンリーシュ",
                     "type": "fractured"
                 },
                 {
@@ -24978,6 +26168,11 @@
                 {
                     "id": "fractured.stat_4162678661",
                     "text": "範囲内のスモールパッシブスキルは呪印スキルのスキル効果持続時間が#%増加するも付与する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4172329735",
+                    "text": "凍結状態の敵にヒットした時にアイスフラグメントをトリガーする",
                     "type": "fractured"
                 },
                 {
@@ -25031,6 +26226,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4245807640",
+                    "text": "奇襲スキルのダメージが#%増加する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4258000627",
                     "text": "範囲内のスモールパッシブスキルはヒット時に眩暈を付与するも付与する",
                     "type": "fractured"
@@ -25046,8 +26246,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4260011184",
+                    "text": "範囲内のノータブルパッシブスキルはサンドディスクの飛行距離が#%増加するも付与する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4264461288",
                     "text": "ウォークライした時にスキルは#のグローリーを生成する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4272554393",
+                    "text": "物理ヒットダメージの#%と同量の穢れた血を付与する",
                     "type": "fractured"
                 },
                 {
@@ -25131,6 +26341,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_513747733",
+                    "text": "左手に装備中の指輪から得られるボーナスが#%増加する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_517664839",
                     "text": "範囲内のスモールパッシブスキルはクロスボウのダメージが#%増加するも付与する",
                     "type": "fractured"
@@ -25183,6 +26398,11 @@
                 {
                     "id": "fractured.stat_554690751",
                     "text": "エリアはエレメンタルウィークネスで定期的に呪われる",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_554899692",
+                    "text": "チャームスロット # (グローバル)",
                     "type": "fractured"
                 },
                 {
@@ -25241,6 +26461,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_608798325",
+                    "text": "敵をヒットした時に可能ならばパワーチャージを1個消費し、ムーンビームをトリガーする",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_61644361",
                     "text": "範囲内のノータブルパッシブスキルは敵に対する冷却の持続時間が#%増加するも付与する",
                     "type": "fractured"
@@ -25258,6 +26483,11 @@
                 {
                     "id": "fractured.stat_644456512",
                     "text": "消費フラスコチャージが#%減少する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_653358410",
+                    "text": "全てのウィンドスキルジェムのレベル #",
                     "type": "fractured"
                 },
                 {
@@ -25366,6 +26596,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_787297801",
+                    "text": "範囲内のスモールパッシブスキルはフラグメントスキルのダメージが#%増加するも付与する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_789117908",
                     "text": "マナ自動回復レートが#%増加する",
                     "type": "fractured"
@@ -25431,6 +26666,16 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_83050999",
+                    "text": "剣によるダメージが#%増加する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_836472423",
+                    "text": "範囲内のスモールパッシブスキルはトラップダメージが#%増加するも付与する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_844449513",
                     "text": "範囲内のノータブルパッシブスキルは移動スピードが#%増加するも付与する",
                     "type": "fractured"
@@ -25441,8 +26686,13 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_859094198",
+                    "text": "串刺しの強度が#%増加する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_860496443",
-                    "text": "Physical Spell Hits inflict Bleeding",
+                    "text": "物理スペルヒットは出血を付与する",
                     "type": "fractured"
                 },
                 {
@@ -25486,6 +26736,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_93265040",
+                    "text": "範囲内のノータブルパッシブスキルはトラップ投擲のクールダウン解消レートが#%増加するも付与する",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_933355817",
                     "text": "オファリングを生成した時に#%の確率で不死のアルコンを獲得する",
                     "type": "fractured"
@@ -25502,7 +26757,7 @@
                 },
                 {
                     "id": "fractured.stat_944643028",
-                    "text": "範囲内のスモールパッシブスキルはヒット時に#%の確率で出血を付与するも付与する",
+                    "text": "範囲内のスモールパッシブスキルは#%の確率で出血を付与するも付与する",
                     "type": "fractured"
                 },
                 {
@@ -25527,7 +26782,7 @@
                 },
                 {
                     "id": "fractured.stat_969061981",
-                    "text": "Grants Skill: Impurity",
+                    "text": "スキルを付与: インピュリティ",
                     "type": "fractured"
                 },
                 {
@@ -25694,6 +26949,11 @@
                 {
                     "id": "crafted.stat_1321054058",
                     "text": "スペルによるダメージの#%を追加火ダメージとして獲得する",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_1321104829",
+                    "text": "範囲内のノータブルパッシブスキルはプレイヤーが付与した状態異常の強度が#%増加するも付与する",
                     "type": "crafted"
                 },
                 {
@@ -26099,6 +27359,11 @@
                 {
                     "id": "crafted.stat_2954116742|10169",
                     "text": "束縛なき を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|10201",
+                    "text": "短気 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -26979,6 +28244,11 @@
                 {
                     "id": "crafted.stat_2954116742|23630",
                     "text": "焼身 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|23685",
+                    "text": "緊急用の栓 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -28517,6 +29787,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|44322",
+                    "text": "身代わり を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|44330",
                     "text": "塗布された武器 を割り当てる",
                     "type": "crafted"
@@ -28704,6 +29979,11 @@
                 {
                     "id": "crafted.stat_2954116742|46499",
                     "text": "胆力 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|46565",
+                    "text": "ダレッソの魂 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -29927,6 +31207,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|63086",
+                    "text": "迅速な一撃 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|63255",
                     "text": "残虐さ を割り当てる",
                     "type": "crafted"
@@ -30394,6 +31679,11 @@
                 {
                     "id": "crafted.stat_3035140377",
                     "text": "全てのアタックスキルのレベル #",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_3113764475",
+                    "text": "範囲内のノータブルパッシブスキルはスキル効果持続時間が#%増加するも付与する",
                     "type": "crafted"
                 },
                 {
@@ -30958,6 +32248,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_1263439668",
+                    "text": "#を盗む時に代わりにランダムなシュラインバフを20秒間獲得する",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_1315743832",
                     "text": "棘ダメージが#%増加する",
                     "type": "enchant"
@@ -31134,7 +32429,7 @@
                 },
                 {
                     "id": "enchant.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#%の超過可能確率で対象を貫通する",
                     "type": "enchant"
                 },
                 {
@@ -31538,6 +32833,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|143",
+                    "text": "黒炎の秘薬 を割り当てる",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|14324",
                     "text": "魔術の華 を割り当てる",
                     "type": "enchant"
@@ -31635,6 +32935,11 @@
                 {
                     "id": "enchant.stat_2954116742|15374",
                     "text": "健全な心 を割り当てる",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|15435",
+                    "text": "永久運動 を割り当てる",
                     "type": "enchant"
                 },
                 {
@@ -31870,6 +33175,11 @@
                 {
                     "id": "enchant.stat_2954116742|18308",
                     "text": "出血死 を割り当てる",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|18357",
+                    "text": "拷問者の愉悦 を割り当てる",
                     "type": "enchant"
                 },
                 {
@@ -32128,6 +33438,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|21816",
+                    "text": "ブレードキャパシター を割り当てる",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|21877",
                     "text": "闇からの囁き を割り当てる",
                     "type": "enchant"
@@ -32225,6 +33540,11 @@
                 {
                     "id": "enchant.stat_2954116742|23630",
                     "text": "焼身 を割り当てる",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|23685",
+                    "text": "緊急用の栓 を割り当てる",
                     "type": "enchant"
                 },
                 {
@@ -32408,6 +33728,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|25823",
+                    "text": "ロンゴクライの恩寵 を割り当てる",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|25971",
                     "text": "十倍の攻撃 を割り当てる",
                     "type": "enchant"
@@ -32435,6 +33760,11 @@
                 {
                     "id": "enchant.stat_2954116742|26214",
                     "text": "支配 を割り当てる",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|26278",
+                    "text": "巨人の咆哮 を割り当てる",
                     "type": "enchant"
                 },
                 {
@@ -32708,6 +34038,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|29726",
+                    "text": "触媒の引き金 を割り当てる",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|29762",
                     "text": "唸る咆哮 を割り当てる",
                     "type": "enchant"
@@ -32965,6 +34300,11 @@
                 {
                     "id": "enchant.stat_2954116742|32976",
                     "text": "ジェム収集家 を割り当てる",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|32979",
+                    "text": "剣聖 を割り当てる",
                     "type": "enchant"
                 },
                 {
@@ -33618,6 +34958,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|40926",
+                    "text": "略奪 を割り当てる",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|40985",
                     "text": "強化のレムナント を割り当てる",
                     "type": "enchant"
@@ -34198,6 +35543,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|47569",
+                    "text": "闇への負債 を割り当てる",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|47635",
                     "text": "過負荷 を割り当てる",
                     "type": "enchant"
@@ -34675,6 +36025,11 @@
                 {
                     "id": "enchant.stat_2954116742|53265",
                     "text": "自然の噛みつき を割り当てる",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|53287",
+                    "text": "工学の謎 を割り当てる",
                     "type": "enchant"
                 },
                 {
@@ -35548,6 +36903,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|64326",
+                    "text": "至近支援射撃 を割り当てる",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|64415",
                     "text": "粉砕する眩暈 を割り当てる",
                     "type": "enchant"
@@ -35655,6 +37015,11 @@
                 {
                     "id": "enchant.stat_2954116742|6655",
                     "text": "出血悪化 を割り当てる",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|6681",
+                    "text": "先祖の封鎖 を割り当てる",
                     "type": "enchant"
                 },
                 {
@@ -35965,6 +37330,11 @@
                 {
                     "id": "enchant.stat_3138466258",
                     "text": "エリアで見つかる石板が#%増加する",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_3139889462",
+                    "text": "#を盗む時に代わりにランダムなアビスモッドを20秒間獲得する",
                     "type": "enchant"
                 },
                 {
@@ -36561,6 +37931,11 @@
                 {
                     "id": "rune.stat_138373935",
                     "text": "装備中のコラプト状態のアイテムの数ごとに混沌耐性 #%",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_138409382",
+                    "text": "トラップは#%の超過可能確率で再武装する",
                     "type": "augment"
                 },
                 {
@@ -37184,8 +38559,13 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2158964500",
+                    "text": "#%の超過可能確率で串刺しを追加で1個取り出す",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2174054121",
-                    "text": "ヒット時に#%の確率で出血を付与する",
+                    "text": "#%の確率で出血を付与する",
                     "type": "augment"
                 },
                 {
@@ -37239,6 +38619,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2244366478",
+                    "text": "串刺しの強度を決定する時に冷気ダメージを物理ダメージと仮定して扱う",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2246411426",
                     "text": "絆 最大ライフが#%増加する",
                     "type": "augment"
@@ -37261,6 +38646,11 @@
                 {
                     "id": "rune.stat_226999623",
                     "text": "コンパニオンはプレイヤーが呪印を付与した対象にヒットを与えた時に猛攻を#秒間獲得する",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_227374493",
+                    "text": "移動中にレディスタンス状態で使用することによる移動スピードペナルティが#%増加する",
                     "type": "augment"
                 },
                 {
@@ -38251,6 +39641,11 @@
                 {
                     "id": "rune.stat_3489782002",
                     "text": "最大エナジーシールド #",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3493515042",
+                    "text": "絆 レディスタンス状態で使用した剣スキルはそのスキル使用時に#%の確率でエコーする",
                     "type": "augment"
                 },
                 {
@@ -39249,6 +40644,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_970154089",
+                    "text": "絆 串刺しの強度が#%増加する",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_970213192",
                     "text": "スキルスピードが#%増加する",
                     "type": "augment"
@@ -39271,6 +40671,11 @@
                 {
                     "id": "rune.stat_98977150",
                     "text": "ペインアチューンメント",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_990861711",
+                    "text": "憤怒のそれぞれのスタックは毎秒#のライフ自動回復を付与する",
                     "type": "augment"
                 },
                 {
@@ -39520,6 +40925,16 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1202697865",
+                    "text": "範囲内のスモールパッシブスキルは奇襲スキルのダメージが#%増加するも付与する",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_1228682002",
+                    "text": "エンデュランスチャージを獲得する時に#%の確率でエンデュランスチャージを追加で1個獲得する",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1238227257",
                     "text": "プレイヤーに対するデバフは#%速く消える",
                     "type": "desecrated"
@@ -39760,6 +41175,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1417549986",
+                    "text": "範囲内のスモールパッシブスキルは剣によるダメージが#%増加するも付与する",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1423639565",
                     "text": "ミニオンの全ての元素耐性 #%",
                     "type": "desecrated"
@@ -39785,6 +41205,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1441232665",
+                    "text": "範囲内のスモールパッシブスキルは短剣によるダメージが#%増加するも付与する",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1441405520",
                     "text": "#%の確率で短剣スキルで二倍の数の投射物を放つ",
                     "type": "desecrated"
@@ -39797,6 +41222,11 @@
                 {
                     "id": "desecrated.stat_1459321413",
                     "text": "出血持続時間が#%増加する",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_1471804875",
+                    "text": "近接武器装備中にスペルダメージが#%上昇する",
                     "type": "desecrated"
                 },
                 {
@@ -40025,6 +41455,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1745542449",
+                    "text": "シェープシフト形態から獲得するボーナスが#%増加する",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1746561819",
                     "text": "阻害を付与された敵が受ける混沌ダメージが#%増加する",
                     "type": "desecrated"
@@ -40111,7 +41546,7 @@
                 },
                 {
                     "id": "desecrated.stat_1800303440",
-                    "text": "範囲内のノータブルパッシブスキルは#% Surpassing chance to Pierce a targetも付与する",
+                    "text": "範囲内のノータブルパッシブスキルは#%の超過可能確率で対象を貫通するも付与する",
                     "type": "desecrated"
                 },
                 {
@@ -40207,6 +41642,11 @@
                 {
                     "id": "desecrated.stat_1874553720",
                     "text": "受ける冷却の持続時間が#%減少する",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_1876670776",
+                    "text": "サンドディスクの効果範囲が#%増加する",
                     "type": "desecrated"
                 },
                 {
@@ -40345,6 +41785,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_202130147",
+                    "text": "#%の超過可能確率で亀裂を追加で1個引き起こす",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2023107756",
                     "text": "敵を倒した時にライフの#%を回復する",
                     "type": "desecrated"
@@ -40387,6 +41832,11 @@
                 {
                     "id": "desecrated.stat_2083058281",
                     "text": "プレイヤーが呪印を付与した敵の受けるダメージが#%増加する",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_2087242495",
+                    "text": "範囲内のノータブルパッシブスキルはサンドディスクの効果範囲が#%増加するも付与する",
                     "type": "desecrated"
                 },
                 {
@@ -40496,7 +41946,7 @@
                 },
                 {
                     "id": "desecrated.stat_2174054121",
-                    "text": "ヒット時に#%の確率で出血を付与する",
+                    "text": "#%の確率で出血を付与する",
                     "type": "desecrated"
                 },
                 {
@@ -40611,7 +42061,7 @@
                 },
                 {
                     "id": "desecrated.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#%の超過可能確率で対象を貫通する",
                     "type": "desecrated"
                 },
                 {
@@ -40791,7 +42241,7 @@
                 },
                 {
                     "id": "desecrated.stat_2473828449",
-                    "text": "#% more Spell Damage with Spells that cost Life",
+                    "text": "ライフをコストとするスペルのスペルダメージが#%上昇する",
                     "type": "desecrated"
                 },
                 {
@@ -41105,6 +42555,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2745872050",
+                    "text": "サンドディスクの飛行距離が#%増加する",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_274716455",
                     "text": "スペルクリティカルダメージボーナスが#%増加する",
                     "type": "desecrated"
@@ -41310,6 +42765,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2941585404",
+                    "text": "トラップダメージが#%増加する",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2942439603",
                     "text": "スキルは#%の確率でチャージを取り除かないがそれを消費したと見なされる",
                     "type": "desecrated"
@@ -41317,6 +42777,11 @@
                 {
                     "id": "desecrated.stat_2949706590",
                     "text": "エリアには鉄の護衛が追加で#パック出現する",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_2952321065",
+                    "text": "範囲内のスモールパッシブスキルはシェードの最大ライフが#%増加するも付与する",
                     "type": "desecrated"
                 },
                 {
@@ -41482,6 +42947,16 @@
                 {
                     "id": "desecrated.stat_3119612865",
                     "text": "ミニオンは#%の追加物理ダメージ軽減率を持つ",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3121643068",
+                    "text": "範囲内のノータブルパッシブスキルは#%の超過可能確率で串刺しを追加で1個取り出すも付与する",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3127297696",
+                    "text": "フラグメントスキルのダメージが#%増加する",
                     "type": "desecrated"
                 },
                 {
@@ -41720,6 +43195,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3326644072",
+                    "text": "範囲内のノータブルパッシブスキルはハザードは#%の超過可能確率で再武装するも付与する",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_3336890334",
                     "text": "#から#の雷ダメージを追加する",
                     "type": "desecrated"
@@ -41857,6 +43337,11 @@
                 {
                     "id": "desecrated.stat_3429148113",
                     "text": "範囲内のノータブルパッシブスキルは装備中の盾から得られるアーマー、回避力およびエナジーシールドが#%増加するも付与する",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3459470913",
+                    "text": "ハザードは#%の超過可能確率で再武装する",
                     "type": "desecrated"
                 },
                 {
@@ -42005,6 +43490,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3586984690",
+                    "text": "短剣によるダメージが#%増加する",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_3590792340",
                     "text": "獲得マナフラスコチャージが#%増加する",
                     "type": "desecrated"
@@ -42116,7 +43606,7 @@
                 },
                 {
                     "id": "desecrated.stat_3710790978",
-                    "text": "Invocated Spells deal #% more Damage",
+                    "text": "インボークされたスペルのダメージが#%上昇する",
                     "type": "desecrated"
                 },
                 {
@@ -42430,6 +43920,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_4042144317",
+                    "text": "範囲内のスモールパッシブスキルはシェードの持続時間が#%増加するも付与する",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_4043376133",
                     "text": "プレイヤーが付与するアビスの消耗の強度が#%増加する",
                     "type": "desecrated"
@@ -42497,6 +43992,11 @@
                 {
                     "id": "desecrated.stat_4121454694",
                     "text": "チャームを使用した時に最大マナの#%を回復する",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4122481434",
+                    "text": "範囲内のスモールパッシブスキルは串刺しの強度が#%増加するも付与する",
                     "type": "desecrated"
                 },
                 {
@@ -42652,6 +44152,11 @@
                 {
                     "id": "desecrated.stat_4259875040",
                     "text": "スペルで付与した串刺しの強度が#%増加する",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4260011184",
+                    "text": "範囲内のノータブルパッシブスキルはサンドディスクの飛行距離が#%増加するも付与する",
                     "type": "desecrated"
                 },
                 {
@@ -43040,6 +44545,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_787297801",
+                    "text": "範囲内のスモールパッシブスキルはフラグメントスキルのダメージが#%増加するも付与する",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_789117908",
                     "text": "マナ自動回復レートが#%増加する",
                     "type": "desecrated"
@@ -43102,6 +44612,16 @@
                 {
                     "id": "desecrated.stat_830345042",
                     "text": "範囲内のスモールパッシブスキルは凍結閾値が#%増加するも付与する",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_83050999",
+                    "text": "剣によるダメージが#%増加する",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_836472423",
+                    "text": "範囲内のスモールパッシブスキルはトラップダメージが#%増加するも付与する",
                     "type": "desecrated"
                 },
                 {
@@ -43180,6 +44700,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_93265040",
+                    "text": "範囲内のノータブルパッシブスキルはトラップ投擲のクールダウン解消レートが#%増加するも付与する",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_933355817",
                     "text": "オファリングを生成した時に#%の確率で不死のアルコンを獲得する",
                     "type": "desecrated"
@@ -43211,7 +44736,7 @@
                 },
                 {
                     "id": "desecrated.stat_944643028",
-                    "text": "範囲内のスモールパッシブスキルはヒット時に#%の確率で出血を付与するも付与する",
+                    "text": "範囲内のスモールパッシブスキルは#%の確率で出血を付与するも付与する",
                     "type": "desecrated"
                 },
                 {
@@ -44137,6 +45662,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.arcane_parry",
+                    "text": "スキルを付与: レベル# アーケインパリィ",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.archmage",
                     "text": "スキルを付与: レベル# アークメイジ",
                     "type": "skill"
@@ -44187,6 +45717,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.batwing_brume",
+                    "text": "スキルを付与: レベル# バットウィングブルーム",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.bear_maul",
                     "text": "スキルを付与: レベル# モール",
                     "type": "skill"
@@ -44229,6 +45764,11 @@
                 {
                     "id": "skill.blink_reservation",
                     "text": "スキルを付与: レベル# ブリンク",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.blood_harvest_reservation",
+                    "text": "スキルを付与: レベル# フィースティングブレード",
                     "type": "skill"
                 },
                 {
@@ -44327,6 +45867,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.cloak_of_darkness",
+                    "text": "スキルを付与: レベル# クロークオブダークネス",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.coiling_bolts",
                     "text": "スキルを付与: レベル# コイリングボルト",
                     "type": "skill"
@@ -44419,6 +45964,11 @@
                 {
                     "id": "skill.enervating_nova",
                     "text": "スキルを付与: レベル# エナーベイティングノヴァ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.engulfed_in_darkness",
+                    "text": "スキルを付与: レベル# グラスプオブダークネス",
                     "type": "skill"
                 },
                 {
@@ -44522,6 +46072,16 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.graven_stakes_ammo",
+                    "text": "スキルを付与: レベル# グレイヴンの杭装填",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.grim_bargain",
+                    "text": "スキルを付与: レベル# グリムバーゲン",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.guillotine_drop",
                     "text": "スキルを付与: レベル# ギロチン",
                     "type": "skill"
@@ -44604,6 +46164,11 @@
                 {
                     "id": "skill.iron_ward",
                     "text": "スキルを付与: レベル# アイアンワード",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.jagged_edge",
+                    "text": "スキルを付与: レベル# ジャグドエッジ",
                     "type": "skill"
                 },
                 {
@@ -44699,6 +46264,16 @@
                 {
                     "id": "skill.parry",
                     "text": "スキルを付与: レベル# パリィ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.parts_scavenger",
+                    "text": "スキルを付与: レベル# スクラップコレクター",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.perfect_draw",
+                    "text": "スキルを付与: レベル# パーフェクトドロー",
                     "type": "skill"
                 },
                 {
@@ -44837,6 +46412,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.seething_metal",
+                    "text": "スキルを付与: レベル# シーシングメタル",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.self_sacrifice",
                     "text": "スキルを付与: レベル# セルフサクリファイス",
                     "type": "skill"
@@ -44927,6 +46507,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.spirits_of_solerai",
+                    "text": "スキルを付与: レベル# スプリットオブソレライ",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.starborn_onslaught",
                     "text": "スキルを付与: レベル# スターボーンオンスロート",
                     "type": "skill"
@@ -45012,6 +46597,26 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.triggered_blood_nova_from_life_flask",
+                    "text": "スキルを付与: レベル# ブラッドノヴァ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_crater_from_endurance_charge",
+                    "text": "スキルを付与: レベル# クレーター",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_elemental_discharge_on_consume_ignite",
+                    "text": "スキルを付与: レベル# エレメンタルディスチャージ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_empowered_moonbeam_from_power_charge",
+                    "text": "スキルを付与: レベル# ムーンビーム",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.triggered_explosive_growth_spell_on_drench",
                     "text": "スキルを付与: レベル# 成長の加速",
                     "type": "skill"
@@ -45022,6 +46627,21 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.triggered_hatching_elementals_on_slam",
+                    "text": "スキルを付与: レベル# スキッタリングストーン",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_ice_fragments_attack_on_hit",
+                    "text": "スキルを付与: レベル# アイスフラグメント",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_impaling_blade_on_stun",
+                    "text": "スキルを付与: レベル# 串刺しの刃",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.triggered_molten_shower",
                     "text": "スキルを付与: レベル# モルテンシャワー",
                     "type": "skill"
@@ -45029,6 +46649,11 @@
                 {
                     "id": "skill.triggered_mountains_wake",
                     "text": "スキルを付与: レベル# マウンテンズウェーク",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_sand_disk_blood_ground",
+                    "text": "スキルを付与: レベル# ブラッドプール",
                     "type": "skill"
                 },
                 {

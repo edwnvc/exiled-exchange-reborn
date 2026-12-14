@@ -74,6 +74,9 @@
                     "type": "Cadena verídica perfeccionada con runas"
                 },
                 {
+                    "type": "Pendiente escarlata"
+                },
+                {
                     "type": "Moneda de Prospero"
                 },
                 {
@@ -123,6 +126,9 @@
                 },
                 {
                     "type": "Cinturón bifurcado"
+                },
+                {
+                    "type": "Cinturón cargado"
                 },
                 {
                     "type": "Anillo de hierro"
@@ -222,6 +228,14 @@
                     "type": "Amuleto solar",
                     "text": "Faro de Azis Amuleto solar",
                     "name": "Faro de Azis",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Cinturón cargado",
+                    "text": "Bandolera de Belmund Cinturón cargado",
+                    "name": "Bandolera de Belmund",
                     "flags": {
                         "unique": true
                     }
@@ -523,6 +537,14 @@
                     }
                 },
                 {
+                    "type": "Amuleto estelar",
+                    "text": "Voluntad de Hinekora Amuleto estelar",
+                    "name": "Voluntad de Hinekora",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Anillo de hierro",
                     "text": "Órbita de colmillo de hielo Anillo de hierro",
                     "name": "Órbita de colmillo de hielo",
@@ -679,6 +701,14 @@
                     "type": "Anillo de hierro",
                     "text": "Dolor apreciado Anillo de hierro",
                     "name": "Dolor apreciado",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Pendiente escarlata",
+                    "text": "Riendas del Señor Pendiente escarlata",
+                    "name": "Riendas del Señor",
                     "flags": {
                         "unique": true
                     }
@@ -1038,6 +1068,9 @@
                     "type": "Coselete adornado"
                 },
                 {
+                    "type": "Coselete adornado forjado con runas"
+                },
+                {
                     "type": "Coselete adornado perfeccionado con runas"
                 },
                 {
@@ -1176,10 +1209,19 @@
                     "type": "Chaqueta de calculador forjada con runas"
                 },
                 {
+                    "type": "Chaqueta de tormento perfeccionada con runas"
+                },
+                {
                     "type": "Traje umbral"
                 },
                 {
+                    "type": "Traje umbral forjado con runas"
+                },
+                {
                     "type": "Traje de asesino"
+                },
+                {
+                    "type": "Traje de asesino forjado con runas"
                 },
                 {
                     "type": "Traje de asesino perfeccionado con runas"
@@ -1353,10 +1395,16 @@
                     "type": "Atuendo arcano"
                 },
                 {
+                    "type": "Atuendo arcano forjado con runas"
+                },
+                {
                     "type": "Atuendo arcano perfeccionado con runas"
                 },
                 {
                     "type": "Túnica iluminada"
+                },
+                {
+                    "type": "Túnica iluminada forjada con runas"
                 },
                 {
                     "type": "Túnica raída forjada con runas"
@@ -1524,6 +1572,9 @@
                     "type": "Coraza abisal"
                 },
                 {
+                    "type": "Coraza abisal forjada con runas"
+                },
+                {
                     "type": "Coraza oxidada forjada con runas"
                 },
                 {
@@ -1644,7 +1695,13 @@
                     "type": "Armadura de gladiador"
                 },
                 {
+                    "type": "Armadura de gladiador forjada con runas"
+                },
+                {
                     "type": "Armadura heroica"
+                },
+                {
+                    "type": "Armadura heroica forjada con runas"
                 },
                 {
                     "type": "Armadura heroica perfeccionada con runas"
@@ -1657,6 +1714,9 @@
                 },
                 {
                     "type": "Armadura voluminosa"
+                },
+                {
+                    "type": "Armadura voluminosa forjada con runas"
                 },
                 {
                     "type": "Cota de malla con anillos"
@@ -1821,6 +1881,9 @@
                     "type": "Manto venerado"
                 },
                 {
+                    "type": "Manto venerado forjado con runas"
+                },
+                {
                     "type": "Vestimenta reverenciada"
                 },
                 {
@@ -1831,6 +1894,9 @@
                 },
                 {
                     "type": "Manto de corvus"
+                },
+                {
+                    "type": "Manto de corvus forjado con runas"
                 },
                 {
                     "type": "Manto de corvus perfeccionado con runas"
@@ -2565,6 +2631,9 @@
                     "type": "Foco oracular"
                 },
                 {
+                    "type": "Foco de mago forjado con runas"
+                },
+                {
                     "type": "Foco de ramas forjado con runas"
                 },
                 {
@@ -3255,6 +3324,9 @@
                     "type": "Brazaletes sellados"
                 },
                 {
+                    "type": "Brazaletes sellados forjados con runas"
+                },
+                {
                     "type": "Vendas apresantes"
                 },
                 {
@@ -3520,6 +3592,9 @@
                 },
                 {
                     "type": "Tiara crepuscular"
+                },
+                {
+                    "type": "Tiara crepuscular forjada con runas"
                 },
                 {
                     "type": "Tiara de magus"
@@ -4029,6 +4104,9 @@
                     "type": "Broquel ornamentado"
                 },
                 {
+                    "type": "Broquel ornamentado forjado con runas"
+                },
+                {
                     "type": "Broquel ornamentado perfeccionado con runas"
                 },
                 {
@@ -4039,6 +4117,9 @@
                 },
                 {
                     "type": "Broquel de égida"
+                },
+                {
+                    "type": "Broquel de égida forjado con runas"
                 },
                 {
                     "type": "Broquel de cuero forjado con runas"
@@ -4063,9 +4144,6 @@
                 },
                 {
                     "type": "Broquel pintado"
-                },
-                {
-                    "type": "Broquel ornamentado forjado con runas"
                 },
                 {
                     "type": "Broquel reforzado forjado con runas"
@@ -4182,7 +4260,13 @@
                     "type": "Escudo torre desafiante"
                 },
                 {
+                    "type": "Escudo torre desafiante forjado con runas"
+                },
+                {
                     "type": "Escudo torre de acero negro"
+                },
+                {
+                    "type": "Escudo torre de acero negro forjado con runas"
                 },
                 {
                     "type": "Escudo torre de acero negro perfeccionado con runas"
@@ -4419,6 +4503,9 @@
                     "type": "Targe de mosaico"
                 },
                 {
+                    "type": "Targe de mosaico forjado con runas"
+                },
+                {
                     "type": "Defensor venerable"
                 },
                 {
@@ -4431,7 +4518,13 @@
                     "type": "Escudo heráldico empíreo"
                 },
                 {
+                    "type": "Escudo heráldico empíreo forjado con runas"
+                },
+                {
                     "type": "Escudo heráldico endiosado"
+                },
+                {
+                    "type": "Escudo heráldico endiosado forjado con runas"
                 },
                 {
                     "type": "Escudo heráldico pintado"
@@ -4549,6 +4642,9 @@
                 },
                 {
                     "type": "Escudo heráldico estoico"
+                },
+                {
+                    "type": "Escudo heráldico estoico forjado con runas"
                 },
                 {
                     "type": "Fortaleza glacial"
@@ -6949,16 +7045,16 @@
                     }
                 },
                 {
-                    "type": "Armadura de explorador perfeccionada con runas",
-                    "text": "Pragmatismo Armadura de explorador perfeccionada con runas",
+                    "type": "Peto de placas maji",
+                    "text": "Pragmatismo Peto de placas maji",
                     "name": "Pragmatismo",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Peto de placas maji",
-                    "text": "Pragmatismo Peto de placas maji",
+                    "type": "Armadura de explorador perfeccionada con runas",
+                    "text": "Pragmatismo Armadura de explorador perfeccionada con runas",
                     "name": "Pragmatismo",
                     "flags": {
                         "unique": true
@@ -8400,6 +8496,14 @@
                     }
                 },
                 {
+                    "type": "Chaqueta de tormento perfeccionada con runas",
+                    "text": "Sarape de Zerphi Chaqueta de tormento perfeccionada con runas",
+                    "name": "Sarape de Zerphi",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Chaqueta del desollador",
                     "text": "Sarape de Zerphi Chaqueta del desollador (Legado)",
                     "name": "Sarape de Zerphi",
@@ -8463,6 +8567,9 @@
                     "type": "Piel incurable"
                 },
                 {
+                    "type": "Piel imperecedera"
+                },
+                {
                     "type": "Piel escarlata"
                 },
                 {
@@ -8478,6 +8585,9 @@
                     "type": "Oro áurico"
                 },
                 {
+                    "type": "Oro eterno"
+                },
+                {
                     "type": "Oro bermellón"
                 },
                 {
@@ -8488,6 +8598,9 @@
                 },
                 {
                     "type": "Vial de sangre de Rithva"
+                },
+                {
+                    "type": "Vial de sangre de Sevira"
                 },
                 {
                     "type": "Hierro sanguino"
@@ -9720,6 +9833,9 @@
                     "type": "Legado de Ego de Adonia"
                 },
                 {
+                    "type": "Legado de Égida de la aurora"
+                },
+                {
                     "type": "Legado de Alkem Eira"
                 },
                 {
@@ -9730,6 +9846,9 @@
                 },
                 {
                     "type": "Legado de Trenza negra"
+                },
+                {
+                    "type": "Legado de Lengua azul"
                 },
                 {
                     "type": "Legado de Devanador de cerebros"
@@ -9792,6 +9911,9 @@
                     "type": "Legado de Yelmo de Erian"
                 },
                 {
+                    "type": "Legado de Vara de Ervig"
+                },
+                {
                     "type": "Legado de Ojos del padre de las runas"
                 },
                 {
@@ -9852,6 +9974,9 @@
                     "type": "Legado de Lluvia de plumas"
                 },
                 {
+                    "type": "Legado de Pico rojo"
+                },
+                {
                     "type": "Legado de Rondel de Ezo"
                 },
                 {
@@ -9859,6 +9984,9 @@
                 },
                 {
                     "type": "Legado de Determinación de Serle"
+                },
+                {
+                    "type": "Legado de Cuchara de Seske"
                 },
                 {
                     "type": "Legado de Aguja escalofriante"
@@ -9874,6 +10002,9 @@
                 },
                 {
                     "type": "Legado de La espina de sangre"
+                },
+                {
+                    "type": "Legado de La formación caída"
                 },
                 {
                     "type": "Legado de Pisadas del caballero"
@@ -9907,6 +10038,9 @@
                 },
                 {
                     "type": "Legado de Alas de Caelyn"
+                },
+                {
+                    "type": "Legado de Filo del invierno"
                 },
                 {
                     "type": "Legado de Azote de lobos"
@@ -10428,6 +10562,9 @@
                     "type": "Frasco de maná definitivo"
                 },
                 {
+                    "type": "Frasco anémico"
+                },
+                {
                     "type": "Vial de antídoto",
                     "text": "Regalo de Arakaali Vial de antídoto",
                     "name": "Regalo de Arakaali",
@@ -10455,6 +10592,14 @@
                     "type": "Vial de zafiro",
                     "text": "Aire de las montañas Vial de zafiro",
                     "name": "Aire de las montañas",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Frasco anémico",
+                    "text": "Cuna de sangre Frasco anémico",
+                    "name": "Cuna de sangre",
                     "flags": {
                         "unique": true
                     }
@@ -11130,6 +11275,9 @@
                     "type": "Báculo cargado"
                 },
                 {
+                    "type": "Manto de oscuridad"
+                },
+                {
                     "type": "Trampa de racimo"
                 },
                 {
@@ -11706,6 +11854,9 @@
                     "type": "Sangría de Atalui"
                 },
                 {
+                    "type": "Maná atmosférico"
+                },
+                {
                     "type": "Sombras cautivantes"
                 },
                 {
@@ -11958,6 +12109,9 @@
                     "type": "Desmembrar I"
                 },
                 {
+                    "type": "Desmembrar II"
+                },
+                {
                     "type": "Drenaje de estados alterados"
                 },
                 {
@@ -12013,6 +12167,9 @@
                 },
                 {
                     "type": "Arena erosionadora"
+                },
+                {
+                    "type": "Tótems intensificadores"
                 },
                 {
                     "type": "Extracción de esencia"
@@ -12079,6 +12236,9 @@
                 },
                 {
                     "type": "Muerte ardiente"
+                },
+                {
+                    "type": "Infierno ancestral"
                 },
                 {
                     "type": "Exposición al fuego"
@@ -12150,6 +12310,12 @@
                     "type": "Destrozar"
                 },
                 {
+                    "type": "Perdición del Gran Lobo"
+                },
+                {
+                    "type": "Tormenta expansiva"
+                },
+                {
                     "type": "Runas curativas"
                 },
                 {
@@ -12193,6 +12359,9 @@
                 },
                 {
                     "type": "Filo empalador I"
+                },
+                {
+                    "type": "Filo empalador III"
                 },
                 {
                     "type": "Filo empalador II"
@@ -12282,6 +12451,9 @@
                     "type": "Maestría de rayo"
                 },
                 {
+                    "type": "Guía de Viridi"
+                },
+                {
                     "type": "Confinamiento"
                 },
                 {
@@ -12354,6 +12526,9 @@
                     "type": "Sobrecarga neural"
                 },
                 {
+                    "type": "Fuego de Ngamahu"
+                },
+                {
                     "type": "Proyectiles de nova"
                 },
                 {
@@ -12370,6 +12545,9 @@
                 },
                 {
                     "type": "Herida abierta"
+                },
+                {
+                    "type": "Herida abierta II"
                 },
                 {
                     "type": "Sobreabundancia I"
@@ -12465,6 +12643,9 @@
                     "type": "Profusión de cargas II"
                 },
                 {
+                    "type": "Parálisis prolongada"
+                },
+                {
                     "type": "Titiritero I"
                 },
                 {
@@ -12492,6 +12673,9 @@
                     "type": "Sombras resilientes I"
                 },
                 {
+                    "type": "Sombras resilientes II"
+                },
+                {
                     "type": "Tempestad creciente"
                 },
                 {
@@ -12505,6 +12689,9 @@
                 },
                 {
                     "type": "Despiadado"
+                },
+                {
+                    "type": "Arena y muerte"
                 },
                 {
                     "type": "Tormenta de arena"
@@ -12537,6 +12724,12 @@
                     "type": "Segundo aliento II"
                 },
                 {
+                    "type": "Devoción de Sevira"
+                },
+                {
+                    "type": "Malicia de Sevira"
+                },
+                {
                     "type": "Filos lacerantes"
                 },
                 {
@@ -12544,6 +12737,9 @@
                 },
                 {
                     "type": "Robo electrocutante"
+                },
+                {
+                    "type": "Hambre de Silas"
                 },
                 {
                     "type": "Blanco fácil"
@@ -12555,10 +12751,19 @@
                     "type": "Embates tectónicos"
                 },
                 {
+                    "type": "Rencor de Soleral"
+                },
+                {
                     "type": "Drenaje de alma"
                 },
                 {
                     "type": "Absorción de maná"
+                },
+                {
+                    "type": "Disparo desestabilizador espectral"
+                },
+                {
+                    "type": "Disparo gemelo espectral"
                 },
                 {
                     "type": "Eco de hechizo"
@@ -12610,6 +12815,9 @@
                 },
                 {
                     "type": "Descarga"
+                },
+                {
+                    "type": "Suelo inestable"
                 },
                 {
                     "type": "Fundición de Uruk"
@@ -12843,6 +13051,9 @@
                     "type": "Choque"
                 },
                 {
+                    "type": "Inhibidor de hielo"
+                },
+                {
                     "type": "Ataque de Ratha"
                 },
                 {
@@ -12879,6 +13090,9 @@
                     "type": "Esbirros enloquecidos"
                 },
                 {
+                    "type": "Desde el umbral helado"
+                },
+                {
                     "type": "Esquirlas cristalinas"
                 },
                 {
@@ -12903,6 +13117,9 @@
                     "type": "Pasión de Daresso"
                 },
                 {
+                    "type": "Reproche de la Lengua negra"
+                },
+                {
                     "type": "Intrépido"
                 },
                 {
@@ -12913,6 +13130,9 @@
                 },
                 {
                     "type": "Resolución letal"
+                },
+                {
+                    "type": "Necrofagia"
                 },
                 {
                     "type": "Marcha mortal"
@@ -13024,6 +13244,9 @@
                 },
                 {
                     "type": "Remanentes altruistas"
+                },
+                {
+                    "type": "Inhibidor de fuego"
                 },
                 {
                     "type": "Primera sangre"
@@ -13173,6 +13396,9 @@
                     "type": "Ventaja"
                 },
                 {
+                    "type": "Inhibidor de rayo"
+                },
+                {
                     "type": "Rayo viviente I"
                 },
                 {
@@ -13188,6 +13414,9 @@
                     "type": "Lealtad"
                 },
                 {
+                    "type": "Vendaval de Lundara"
+                },
+                {
                     "type": "Remanentes magnéticos"
                 },
                 {
@@ -13195,6 +13424,9 @@
                 },
                 {
                     "type": "Caída de Medved"
+                },
+                {
+                    "type": "Orgullo de Meginord"
                 },
                 {
                     "type": "Inestabilidad de esbirros"
@@ -13790,6 +14022,15 @@
                     "type": "Saco de señor de la fisura"
                 },
                 {
+                    "type": "Primer sello de Sevira"
+                },
+                {
+                    "type": "Tercer sello de Sevira"
+                },
+                {
+                    "type": "Segundo sello de Sevira"
+                },
+                {
                     "type": "Reflejo del Cuervo"
                 },
                 {
@@ -14090,6 +14331,9 @@
                 },
                 {
                     "type": "Faca laminada"
+                },
+                {
+                    "type": "Daga alada"
                 },
                 {
                     "type": "Mangual astillado"
@@ -14704,6 +14948,9 @@
                     "type": "Ballesta infernal"
                 },
                 {
+                    "type": "Instrumento conscripto"
+                },
+                {
                     "type": "Ballesta improvisada forjada con runas"
                 },
                 {
@@ -15262,6 +15509,12 @@
                     "type": "Espada larga armada"
                 },
                 {
+                    "type": "Hoja codiciosa"
+                },
+                {
+                    "type": "Hoja maldita"
+                },
+                {
                     "type": "Espada bastarda forjada con runas"
                 },
                 {
@@ -15346,6 +15599,14 @@
                     "type": "Báculo reflector",
                     "text": "Dictamen de Atziri Báculo reflector",
                     "name": "Dictamen de Atziri",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Daga alada",
+                    "text": "Perdición de Belmund Daga alada",
+                    "name": "Perdición de Belmund",
                     "flags": {
                         "unique": true
                     }
@@ -15768,16 +16029,16 @@
                     }
                 },
                 {
-                    "type": "Gran martillo de roble forjado con runas",
-                    "text": "Himno de Hrimnor Gran martillo de roble forjado con runas",
+                    "type": "Gran martillo de roble perfeccionado con runas",
+                    "text": "Himno de Hrimnor Gran martillo de roble perfeccionado con runas",
                     "name": "Himno de Hrimnor",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Gran martillo de roble perfeccionado con runas",
-                    "text": "Himno de Hrimnor Gran martillo de roble perfeccionado con runas",
+                    "type": "Gran martillo de roble forjado con runas",
+                    "text": "Himno de Hrimnor Gran martillo de roble forjado con runas",
                     "name": "Himno de Hrimnor",
                     "flags": {
                         "unique": true
@@ -16082,6 +16343,14 @@
                     }
                 },
                 {
+                    "type": "Hoja maldita",
+                    "text": "Makoto Hoja maldita",
+                    "name": "Makoto",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Garrote totémico",
                     "text": "Marohi Erqi Garrote totémico",
                     "name": "Marohi Erqi",
@@ -16194,6 +16463,14 @@
                     }
                 },
                 {
+                    "type": "Instrumento conscripto",
+                    "text": "Penitencia Instrumento conscripto",
+                    "name": "Penitencia",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Arco de duramen",
                     "text": "Periferia Arco de duramen",
                     "name": "Periferia",
@@ -16266,16 +16543,16 @@
                     }
                 },
                 {
-                    "type": "Ballesta tensa perfeccionada con runas",
-                    "text": "Rompemurallas Ballesta tensa perfeccionada con runas",
+                    "type": "Ballesta tensa forjada con runas",
+                    "text": "Rompemurallas Ballesta tensa forjada con runas",
                     "name": "Rompemurallas",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Ballesta tensa forjada con runas",
-                    "text": "Rompemurallas Ballesta tensa forjada con runas",
+                    "type": "Ballesta tensa perfeccionada con runas",
+                    "text": "Rompemurallas Ballesta tensa perfeccionada con runas",
                     "name": "Rompemurallas",
                     "flags": {
                         "unique": true
@@ -16317,6 +16594,14 @@
                     "type": "Trinche rúnico",
                     "text": "Llamada del buscador de runas Trinche rúnico",
                     "name": "Llamada del buscador de runas",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Hoja codiciosa",
+                    "text": "Hoja de sable Hoja codiciosa",
+                    "name": "Hoja de sable",
                     "flags": {
                         "unique": true
                     }

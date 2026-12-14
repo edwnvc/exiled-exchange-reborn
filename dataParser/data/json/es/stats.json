@@ -194,6 +194,31 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|10",
+                    "text": "Marca de forja (joya)",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|11",
+                    "text": "Marcado por la sangre de Komaki",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|12",
+                    "text": "Marcado por la sangre de Eldra",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|13",
+                    "text": "Marcado por la sangre de Rithva",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|14",
+                    "text": "Marcado por la sangre de Sevira (joyería)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|16",
                     "text": "Marca de forja de mejora",
                     "type": "explicit"
@@ -219,6 +244,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|3",
+                    "text": "Marca de forja perfecta (armas)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|4",
                     "text": "Marca de forja (armadura)",
                     "type": "explicit"
@@ -236,6 +266,11 @@
                 {
                     "id": "explicit.forgemarked|8",
                     "text": "Marca de forja superior (joyería)",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|9",
+                    "text": "Marca de forja perfecta (joyería)",
                     "type": "explicit"
                 },
                 {
@@ -459,6 +494,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1057926091",
+                    "text": "No recuperas maná",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1058934731",
                     "text": "Las habilidades de esbirros temporales tienen # al límite de esbirros invocados",
                     "type": "explicit"
@@ -581,6 +621,11 @@
                 {
                     "id": "explicit.stat_1092987622",
                     "text": "El #% del daño físico cuerpo a cuerpo recibido se refleja al atacante",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1094683419",
+                    "text": "Las habilidades que se pueden fortalecer con suelo elemental también\nse pueden fortalecer con suelo sangriento",
                     "type": "explicit"
                 },
                 {
@@ -771,6 +816,11 @@
                 {
                     "id": "explicit.stat_1160637284",
                     "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con gritos de guerra aumentado un #%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1161309333",
+                    "text": "Las habilidades de espada convierten el #% del daño físico en daño de caos",
                     "type": "explicit"
                 },
                 {
@@ -1344,6 +1394,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1355293865",
+                    "text": "#% de probabilidad de que cuando recargues una reserva de saetas vacía de esa habilidad de ballesta no se gaste munición durante 4 segundos",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1356088065",
+                    "text": "#% de probabilidad de que la vida o el maná recobrados tengan la velocidad de recobro aumentada un #%",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1356652854",
                     "text": "Las habilidades de golpe que crean campanas están potenciadas ancestralmente",
                     "type": "explicit"
@@ -1414,6 +1474,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1374233449",
+                    "text": "Trigger Blood Nova when you use a Life Flask",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1374654984",
                     "text": "El #% del daño físico neutralizado se recobra como vida",
                     "type": "explicit"
@@ -1471,6 +1536,11 @@
                 {
                     "id": "explicit.stat_1394184789",
                     "text": "Eliminas el sangrado cuando usas un frasco de vida",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1397301201",
+                    "text": "Eficiencia del costo de las habilidades usadas por los tótems aumentada un #%",
                     "type": "explicit"
                 },
                 {
@@ -1699,6 +1769,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1471804875",
+                    "text": "#% more Spell Damage while wielding a Melee Weapon",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_147764878",
                     "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con impactos aumentado un #% contra los enemigos raros y únicos",
                     "type": "explicit"
@@ -1711,6 +1786,11 @@
                 {
                     "id": "explicit.stat_1482170859",
                     "text": "Daño aumentado un #% mientras tengas el maná bajo",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1482706356",
+                    "text": "Las habilidades de munición inactivas sobrecargan una saeta cada segundo",
                     "type": "explicit"
                 },
                 {
@@ -1829,6 +1909,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1516616862",
+                    "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1517628125",
                     "text": "Los proyectiles de los hechizos se encadenan +# veces",
                     "type": "explicit"
@@ -1846,6 +1931,11 @@
                 {
                     "id": "explicit.stat_1520059289",
                     "text": "Fervor",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1523029617",
+                    "text": "Grants Skill: Purity of Fire",
                     "type": "explicit"
                 },
                 {
@@ -2029,6 +2119,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1571939898",
+                    "text": "Las habilidades tienen un #% de probabilidad de no gastar sus enfriamientos cuando se usan",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1572579203",
                     "text": "Ganas 1 carga de frenesí cada # segundo mientras tengas el máximo de llamas sacrificiales",
                     "type": "explicit"
@@ -2051,6 +2146,11 @@
                 {
                     "id": "explicit.stat_1574714713",
                     "text": "Recuperas escudo de energía equivalente al #% de tu armadura a lo largo de 4 segundos cuando bloqueas",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1574835914",
+                    "text": "Perder vida te hace ganar esa misma cantidad de sangre corrupta",
                     "type": "explicit"
                 },
                 {
@@ -2144,6 +2244,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1610325947",
+                    "text": "Grants Skill: Spellslinger",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1613322341",
                     "text": "Los enemigos que tú inmovilizas reciben un #% menos de daño",
                     "type": "explicit"
@@ -2181,6 +2286,11 @@
                 {
                     "id": "explicit.stat_1631928082",
                     "text": "Los aumentos y las reducciones que afectan al daño de los esbirros también te afectan a ti",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1631992509",
+                    "text": "Velocidad de las habilidades aumentada un #% mientras estés en las habilidades de tormenta que usas tú mismo",
                     "type": "explicit"
                 },
                 {
@@ -2774,6 +2884,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1855381243",
+                    "text": "Daño degenerativo aumentado un #% por cada 100 de vida máxima",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_185580205",
                     "text": "Los viales ganan # cargas por segundo",
                     "type": "explicit"
@@ -2804,13 +2919,98 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1867001943|1",
+                    "text": "Otorga Lesser Molten Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|10",
+                    "text": "Otorga Lesser Elusion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|11",
+                    "text": "Otorga Lesser Aegis Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|12",
+                    "text": "Otorga Lesser Menace Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|13",
+                    "text": "Otorga Lesser Agility Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1867001943|14",
                     "text": "Otorga Lesser Influence Affinity",
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1867001943|15",
+                    "text": "Otorga Lesser Assault Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|16",
+                    "text": "Otorga Lesser Arcana Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|17",
+                    "text": "Otorga Lesser Defiance Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|18",
+                    "text": "Otorga Lesser Wasting Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|19",
+                    "text": "Otorga Lesser Bewitchment Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|2",
+                    "text": "Otorga Lesser Glacial Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|3",
+                    "text": "Otorga Lesser Fulmination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|4",
+                    "text": "Otorga Lesser Entropy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|5",
+                    "text": "Otorga Lesser Impact Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|6",
+                    "text": "Otorga Lesser Leadership Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1867001943|7",
                     "text": "Otorga Lesser Vitae Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|8",
+                    "text": "Otorga Lesser Anima Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|9",
+                    "text": "Otorga Lesser Resilience Affinity",
                     "type": "explicit"
                 },
                 {
@@ -2984,6 +3184,21 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1926991362",
+                    "text": "Los gritos de guerra aplican ceguera",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1927418181",
+                    "text": "Grants Skill: Sigil of Power",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1929400924",
+                    "text": "Los objetivos a los que les has extraído empalamientos no pueden recuperar vida",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1936645603",
                     "text": "Ganas el #% del daño físico como daño de fuego extra",
                     "type": "explicit"
@@ -3071,6 +3286,11 @@
                 {
                     "id": "explicit.stat_1967051901",
                     "text": "Carga una saeta adicional",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1969228249",
+                    "text": "Decaimiento aplicado aumentado un #% por cada 100 de vida máxima",
                     "type": "explicit"
                 },
                 {
@@ -3244,6 +3464,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2055963604",
+                    "text": "Velocidad de ataque aumentada un #% mientras absorbes",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2056107438",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Velocidad de recuperación del enfriamiento de los gritos de guerra aumentada un #%",
                     "type": "explicit"
@@ -3319,6 +3544,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2083919829",
+                    "text": "Trigger Elemental Discharge when you Consume Ignite",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2087242495",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Los discos de arena tienen el área de efecto aumentada un #%",
                     "type": "explicit"
@@ -3336,6 +3566,11 @@
                 {
                     "id": "explicit.stat_2091914619",
                     "text": "Sorprendes a los enemigos que están en tu presencia cuando pierdes el sigilo",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2092597503",
+                    "text": "Tus discos de arena son vampíricos",
                     "type": "explicit"
                 },
                 {
@@ -3501,6 +3736,11 @@
                 {
                     "id": "explicit.stat_2148576938",
                     "text": "Ganas sobrecarga durante 4 segundos cuando esquivas rodando",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2148999925",
+                    "text": "# al nivel de todas las gemas de habilidad de gritos de guerra",
                     "type": "explicit"
                 },
                 {
@@ -3779,6 +4019,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2256799691",
+                    "text": "Los enemigos que matas con esta arma explotan para infligir el #% de su vida máxima como daño físico a los objetivos que están a menos de 2 metros por cada empalamiento que tengan",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2257118425",
                     "text": "Pacto vaal",
                     "type": "explicit"
@@ -3821,6 +4066,11 @@
                 {
                     "id": "explicit.stat_227374493",
                     "text": "Penalización de la velocidad de movimiento aumentada un #% al usar la postura preparada mientras te mueves",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2274473678",
+                    "text": "Ganas combo de todos los impactos de los ataques",
                     "type": "explicit"
                 },
                 {
@@ -3941,6 +4191,11 @@
                 {
                     "id": "explicit.stat_2315177528",
                     "text": "El daño de caos de los impactos también contribuye a la acumulación de la parálisis",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2316395378",
+                    "text": "Ganas 1 de Desgaste entrópico cada # segundos si no has usado ninguna habilidad en su momento perfecto recientemente",
                     "type": "explicit"
                 },
                 {
@@ -4074,6 +4329,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2352969338",
+                    "text": "Los golpes iniciales absorben el #% del daño físico de los ataques como vida",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2353271269",
                     "text": "Recibes daño físico equivalente al #% de tu vida máxima más tu escudo de energía máximo cuando levantas un zombi",
                     "type": "explicit"
@@ -4199,6 +4459,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_239702896",
+                    "text": "No requiere ninguna carga para usarse",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2397460217",
                     "text": "Tu frasco de vida también se aplica a tus esbirros",
                     "type": "explicit"
@@ -4299,6 +4564,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2422708892|14793",
+                    "text": "Las pasivas en un radio de Entregarse a la noche se pueden asignar\nsin que estén conectadas a tu árbol",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2422708892|16498",
                     "text": "Las pasivas en un radio de Voluntad indómita  se pueden asignar\nsin que estén conectadas a tu árbol",
                     "type": "explicit"
@@ -4334,6 +4604,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2422708892|33255",
+                    "text": "Las pasivas en un radio de Ayuda de emergencia se pueden asignar\nsin que estén conectadas a tu árbol",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2422708892|33369",
                     "text": "Las pasivas en un radio de Pacto vaal se pueden asignar\nsin que estén conectadas a tu árbol",
                     "type": "explicit"
@@ -4341,6 +4616,11 @@
                 {
                     "id": "explicit.stat_2422708892|33404",
                     "text": "Las pasivas en un radio de Juventud eterna se pueden asignar\nsin que estén conectadas a tu árbol",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2422708892|33420",
+                    "text": "Las pasivas en un radio de Ingenio trarthano se pueden asignar\nsin que estén conectadas a tu árbol",
                     "type": "explicit"
                 },
                 {
@@ -4869,6 +5149,101 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2541588780|1",
+                    "text": "Otorga Greater Molten Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|10",
+                    "text": "Otorga Greater Elusion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|11",
+                    "text": "Otorga Greater Aegis Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|12",
+                    "text": "Otorga Greater Menace Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|13",
+                    "text": "Otorga Greater Agility Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|14",
+                    "text": "Otorga Greater Influence Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|15",
+                    "text": "Otorga Greater Assault Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|16",
+                    "text": "Otorga Greater Arcana Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|17",
+                    "text": "Otorga Greater Defiance Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|18",
+                    "text": "Otorga Greater Wasting Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|19",
+                    "text": "Otorga Greater Bewitchment Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|2",
+                    "text": "Otorga Greater Glacial Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|3",
+                    "text": "Otorga Greater Fulmination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|4",
+                    "text": "Otorga Greater Entropy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|5",
+                    "text": "Otorga Greater Impact Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|6",
+                    "text": "Otorga Greater Leadership Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|7",
+                    "text": "Otorga Greater Vitae Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|8",
+                    "text": "Otorga Greater Anima Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|9",
+                    "text": "Otorga Greater Resilience Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2543331226",
                     "text": "Daño aumentado un #% mientras tengas un tótem",
                     "type": "explicit"
@@ -5349,6 +5724,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2684397842",
+                    "text": "Recibes # de daño de caos por segundo por cada Desgaste entrópico mientras no tengas la vida baja",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2689440364",
                     "text": "Tus esbirros ganan Poder profano durante # segundo cuando reviven",
                     "type": "explicit"
@@ -5431,6 +5811,11 @@
                 {
                     "id": "explicit.stat_2710292678",
                     "text": "#% de probabilidad de que, si fueras a ganar furia al impactar, en lugar de eso ganes hasta tu cantidad máxima de furia",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2712223935",
+                    "text": "Rotura de armadura recibida reducida un #%",
                     "type": "explicit"
                 },
                 {
@@ -5566,6 +5951,11 @@
                 {
                     "id": "explicit.stat_275498888",
                     "text": "La calidad máxima es #%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2759282717",
+                    "text": "Grants Skill: Purity of Ice",
                     "type": "explicit"
                 },
                 {
@@ -5866,6 +6256,16 @@
                 {
                     "id": "explicit.stat_2852112245",
                     "text": "Las expediciones contienen 1 reliquia vaal en el mapa",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2852392113",
+                    "text": "Impales # time on Hit with Slam Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2853293879",
+                    "text": "Pierdes todo tu Desgaste entrópico cuando usas una habilidad en su momento perfecto",
                     "type": "explicit"
                 },
                 {
@@ -6246,6 +6646,11 @@
                 {
                     "id": "explicit.stat_2954116742|10169",
                     "text": "Asigna Sin restricciones",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|10201",
+                    "text": "Asigna Mal genio",
                     "type": "explicit"
                 },
                 {
@@ -7126,6 +7531,11 @@
                 {
                     "id": "explicit.stat_2954116742|23630",
                     "text": "Asigna Autoinmolación",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|23685",
+                    "text": "Asigna Corcho de emergencia",
                     "type": "explicit"
                 },
                 {
@@ -8684,6 +9094,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|44322",
+                    "text": "Asigna Sustitución",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|44330",
                     "text": "Asigna Armas recubiertas",
                     "type": "explicit"
@@ -10114,6 +10529,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|63086",
+                    "text": "Asigna Golpe rápido",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|63255",
                     "text": "Asigna Salvajismo",
                     "type": "explicit"
@@ -11059,6 +11479,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3108160764",
+                    "text": "Consume todas las cargas al usarse para otorgar Pozo de sangre durante # segundos",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3108672983",
                     "text": "Produce únicamente el valor de daño mínimo o máximo para cada tipo de daño",
                     "type": "explicit"
@@ -11076,6 +11501,11 @@
                 {
                     "id": "explicit.stat_3113764475",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Duración de los efectos de las habilidades aumentada un #%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3114348029",
+                    "text": "Spend an Endurance Charge if able when you Slam to Trigger Crater",
                     "type": "explicit"
                 },
                 {
@@ -11406,6 +11836,16 @@
                 {
                     "id": "explicit.stat_3206904707",
                     "text": "Magnitudes de los modificadores de hielo explícitos aumentadas un #%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3213228749",
+                    "text": "Gana # cargas cuando usas una habilidad por cada 1% de vida máxima del costo inicial de esa habilidad",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3215540405",
+                    "text": "Grants Skill: Purity of Lightning",
                     "type": "explicit"
                 },
                 {
@@ -11919,6 +12359,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3386654651",
+                    "text": "Los impactos de esta arma empalan",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3387008487",
                     "text": "Defiendes con el 200% de tu armadura",
                     "type": "explicit"
@@ -12094,6 +12539,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3419511257",
+                    "text": "Rompes el #% de la armadura al aturdir totalmente a un enemigo",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3422093970",
                     "text": "#% de probabilidad de que los remanentes que recojas cuenten como si hubieras tomado un remanente adicional",
                     "type": "explicit"
@@ -12236,6 +12686,11 @@
                 {
                     "id": "explicit.stat_3471443885",
                     "text": "El #% del daño recibido de los impactos desviados se recobra como vida",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3471964705",
+                    "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
                     "type": "explicit"
                 },
                 {
@@ -12529,6 +12984,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3566888924",
+                    "text": "Trigger Impaling Blade when you Heavy Stun an enemy",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_356835700",
                     "text": "Se considera que tienes la vida baja si tienes el #% de tu vida máxima o menos",
                     "type": "explicit"
@@ -12626,6 +13086,11 @@
                 {
                     "id": "explicit.stat_359380213",
                     "text": "Aplica exposición elemental cuando esta arma rompe completamente la armadura",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3595175826",
+                    "text": "The final bolt of Crossbow Attacks inflicts Bleeding on Hit",
                     "type": "explicit"
                 },
                 {
@@ -13214,6 +13679,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3813829651",
+                    "text": "Los hechizos repetibles tienen un #% de probabilidad de repetirse",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_381470861",
                     "text": "Los enemigos mueren por un golpe de gracia al bloquear",
                     "type": "explicit"
@@ -13251,6 +13721,11 @@
                 {
                     "id": "explicit.stat_3826125995",
                     "text": "Los proyectiles de los hechizos no pueden perforar",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3828375170",
+                    "text": "Los sangrados que aplicas infligen su daño un #% más rápido",
                     "type": "explicit"
                 },
                 {
@@ -13399,8 +13874,28 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3831171903|34",
+                    "text": "Voluntad indómita ",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3831171903|35",
                     "text": "Arquería arcana",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3831171903|36",
+                    "text": "Entregarse a la noche",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3831171903|37",
+                    "text": "Técnica de rebelión trarthana",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3831171903|38",
+                    "text": "Ayuda de emergencia",
                     "type": "explicit"
                 },
                 {
@@ -13436,6 +13931,11 @@
                 {
                     "id": "explicit.stat_3832076641",
                     "text": "Se usa cuando sueltas una habilidad en el momento perfecto",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3834562438",
+                    "text": "Ganas # de oscuridad al impactar con habilidades de caos",
                     "type": "explicit"
                 },
                 {
@@ -13519,13 +14019,298 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3850797892|1",
+                    "text": "Otorga Moderate Molten Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|10",
+                    "text": "Otorga Moderate Entropy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|11",
+                    "text": "Otorga Moderate Viscera Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|12",
+                    "text": "Otorga Moderate Lancing Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|13",
+                    "text": "Otorga Moderate Subdual Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|14",
+                    "text": "Otorga Moderate Crushing Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|15",
+                    "text": "Otorga Moderate Osteomancy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|16",
+                    "text": "Otorga Moderate Root Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|17",
+                    "text": "Otorga Moderate Leadership Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|18",
+                    "text": "Otorga Moderate Horde Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|19",
+                    "text": "Otorga Moderate Bond Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|2",
+                    "text": "Otorga Moderate Scorching Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|20",
+                    "text": "Otorga Moderate Adjuration Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|21",
+                    "text": "Otorga Moderate Vitae Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|22",
+                    "text": "Otorga Moderate Thirst Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|23",
+                    "text": "Otorga Moderate Hunger Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|24",
+                    "text": "Otorga Moderate Sanguimancy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|25",
+                    "text": "Otorga Moderate Anima Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|26",
+                    "text": "Otorga Moderate Welling Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|27",
+                    "text": "Otorga Moderate Satiety Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|28",
+                    "text": "Otorga Moderate Resilience Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|29",
+                    "text": "Otorga Moderate Elusion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|3",
+                    "text": "Otorga Moderate Infernal Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|30",
+                    "text": "Otorga Moderate Aegis Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|31",
+                    "text": "Otorga Moderate Initiative Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|32",
+                    "text": "Otorga Moderate Marksman Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|33",
+                    "text": "Otorga Moderate Reaper Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|34",
+                    "text": "Otorga Moderate Skulking Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|35",
+                    "text": "Otorga Moderate Agility Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|36",
+                    "text": "Otorga Moderate Tumble Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|37",
+                    "text": "Otorga Moderate Alacrity Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|38",
+                    "text": "Otorga Moderate Influence Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|39",
+                    "text": "Otorga Moderate Vigour Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|4",
+                    "text": "Otorga Moderate Glacial Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|40",
+                    "text": "Otorga Moderate Morale Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|41",
+                    "text": "Otorga Moderate Enhancement Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|42",
+                    "text": "Otorga Moderate Bastion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|43",
+                    "text": "Otorga Moderate Berserk Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|44",
+                    "text": "Otorga Moderate Flow Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|45",
+                    "text": "Otorga Moderate Boast Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|46",
+                    "text": "Otorga Moderate Monument Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3850797892|47",
                     "text": "Otorga Moderate Siege Affinity",
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3850797892|48",
+                    "text": "Otorga Moderate Slinger Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|49",
+                    "text": "Otorga Moderate Idolatry Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|5",
+                    "text": "Otorga Moderate Arctic Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|50",
+                    "text": "Otorga Moderate Principle Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|51",
+                    "text": "Otorga Moderate Dispersion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|52",
+                    "text": "Otorga Moderate Insulation Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|53",
+                    "text": "Otorga Moderate Conduction Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3850797892|54",
                     "text": "Otorga Moderate Order Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|55",
+                    "text": "Otorga Moderate Virulence Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|56",
+                    "text": "Otorga Moderate Anemia Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|57",
+                    "text": "Otorga Moderate Bewitchment Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|58",
+                    "text": "Otorga Moderate Ruination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|59",
+                    "text": "Otorga Moderate Liturgy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|6",
+                    "text": "Otorga Moderate Gelid Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|7",
+                    "text": "Otorga Moderate Fulmination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|8",
+                    "text": "Otorga Moderate Static Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|9",
+                    "text": "Otorga Moderate Charged Affinity",
                     "type": "explicit"
                 },
                 {
@@ -14159,6 +14944,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4055634389",
+                    "text": "Los esbirros infligen el daño aumentado un #% por cada 100 de tu vida máxima",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4056809290",
                     "text": "No puedes aplicar estados alterados elementales",
                     "type": "explicit"
@@ -14209,6 +14999,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4084872391",
+                    "text": "Activas Charco de sangre cuando expiran tus discos de arena",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4085211790",
                     "text": "# al límite de sombras",
                     "type": "explicit"
@@ -14244,6 +15039,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4097332380",
+                    "text": "Activa Envolver en la oscuridad al impactar con habilidades de caos",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4097623660",
                     "text": "Los proyectiles infligen un 0% más de daño con impactos a los objetivos que estén en los primeros 3.5 metros de su movimiento, y esto aumenta según la distancia recorrida hasta alcanzar un #% más de daño después de 7 metros",
                     "type": "explicit"
@@ -14256,6 +15056,11 @@
                 {
                     "id": "explicit.stat_4100842845",
                     "text": "La recuperación de maná de los frascos puede rebosar el maná máximo durante su efecto",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4101210464",
+                    "text": "Trigger Skittering Stone on Slam",
                     "type": "explicit"
                 },
                 {
@@ -14296,6 +15101,11 @@
                 {
                     "id": "explicit.stat_4112450013",
                     "text": "Moverte mientras tienes sangrado no hace que recibas daño extra",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4116806996",
+                    "text": "Extraer empalamientos te permite recuperar el #% del daño extraído como vida a lo largo de 4 segundos",
                     "type": "explicit"
                 },
                 {
@@ -14479,6 +15289,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4172329735",
+                    "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4173554949",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Acumulación de aturdimiento aumentada un #%",
                     "type": "explicit"
@@ -14609,6 +15424,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4224337800",
+                    "text": "Los efectos de absorción de vida no se eliminan cuando se llena la vida sin reservar",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4224832423",
                     "text": "#% de probabilidad de que las habilidades de hechizos disparen 8 proyectiles adicionales en forma de círculo",
                     "type": "explicit"
@@ -14666,6 +15486,11 @@
                 {
                     "id": "explicit.stat_4238331303",
                     "text": "Inmovilizas a los enemigos en el #% de acumulación en lugar de en el 100%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4239475342",
+                    "text": "Los esbirros tienen la probabilidad de impacto crítico aumentada un #% por cada 100 de tu vida máxima",
                     "type": "explicit"
                 },
                 {
@@ -14786,6 +15611,11 @@
                 {
                     "id": "explicit.stat_4270096386",
                     "text": "Los impactos tienen la probabilidad de impacto crítico aumentada un #% contra ti",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4272554393",
+                    "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
                     "type": "explicit"
                 },
                 {
@@ -16239,6 +17069,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_482932755",
+                    "text": "La pérdida de vida adicional de la sangre corrupta está aumentada un #%",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_484792219",
                     "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Umbral de aturdimiento aumentado un #%",
                     "type": "explicit"
@@ -16594,6 +17429,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_608798325",
+                    "text": "Spend a Power Charge if able when you Hit an enemy to Trigger Moonbeams",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_610095670",
                     "text": "Las habilidades tienen la probabilidad de impacto crítico aumentada un #% por cada gema de asistencia Azul conectada",
                     "type": "explicit"
@@ -16621,6 +17461,11 @@
                 {
                     "id": "explicit.stat_619764700",
                     "text": "Cuando lanzas un hechizo, un frasco de maná al que le queden más del 50% de sus cargas máximas se establece al 50%\nEse hechizo inflige un #% más de daño de caos degenerativo por cada carga de frasco que se haya eliminado de esta forma",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_623135279",
+                    "text": "Cuando la sangre corrupta llega a la mitad de tu vida máxima, se elimina para que ganes sangre petrificada",
                     "type": "explicit"
                 },
                 {
@@ -16711,6 +17556,11 @@
                 {
                     "id": "explicit.stat_65135897",
                     "text": "No puedes usar habilidades de escudo",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_653358410",
+                    "text": "# al nivel de todas las gemas de habilidad de viento",
                     "type": "explicit"
                 },
                 {
@@ -16981,6 +17831,11 @@
                 {
                     "id": "explicit.stat_758893621",
                     "text": "Ganas el #% del daño físico como daño de hielo extra",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_763210054",
+                    "text": "# a la armadura y a la evasión",
                     "type": "explicit"
                 },
                 {
@@ -18225,6 +19080,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2250681686",
+                    "text": "Las habilidades de granadas tienen +# uso del enfriamiento",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2251279027",
                     "text": "# al nivel de todas las gemas de habilidad corruptas",
                     "type": "implicit"
@@ -18285,8 +19145,18 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2480498143",
+                    "text": "El #% de los costos de maná de las habilidades se convierte en costos de vida",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2487305362",
                     "text": "Magnitud del veneno que aplicas aumentada un #%",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_2515915065",
+                    "text": "Colmillos de Agnar aplica sangrado",
                     "type": "implicit"
                 },
                 {
@@ -18710,6 +19580,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_3722723498",
+                    "text": "Las habilidades de munición cargan la cantidad de saetas aumentada un #%",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_374638744",
                     "text": "Los impactos que empalan con esta arma empalan # vez",
                     "type": "implicit"
@@ -18975,6 +19850,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_727004782",
+                    "text": "El daño de hielo también contribuye a la magnitud del sangrado",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_731781020",
                     "text": "Los frascos ganan # cargas por segundo",
                     "type": "implicit"
@@ -19015,6 +19895,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_818877178",
+                    "text": "Magnitud del efecto nocivo Parado aumentada un #%",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_821241191",
                     "text": "Recuperación de vida con frascos aumentada un #%",
                     "type": "implicit"
@@ -19045,6 +19930,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_955611304",
+                    "text": "Mantienes la postura preparada cuando paras",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_958696139",
                     "text": "Otorga 1 espacio de habilidad adicional",
                     "type": "implicit"
@@ -19065,6 +19955,16 @@
         },
         {
             "entries": [
+                {
+                    "id": "fractured.forgemarked|11",
+                    "text": "Marcado por la sangre de Komaki",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|2",
+                    "text": "Marca de forja superior (armas)",
+                    "type": "fractured"
+                },
                 {
                     "id": "fractured.stat_1002362373",
                     "text": "Daño cuerpo a cuerpo aumentado un #%",
@@ -19171,6 +20071,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1094683419",
+                    "text": "Las habilidades que se pueden fortalecer con suelo elemental también\nse pueden fortalecer con suelo sangriento",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1104825894",
                     "text": "La activación de las maldiciones es un #% más rápida",
                     "type": "fractured"
@@ -19258,6 +20163,11 @@
                 {
                     "id": "fractured.stat_1202301673",
                     "text": "# al nivel de todas las habilidades de proyectiles",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1202697865",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño aumentado un #% con habilidades de emboscada",
                     "type": "fractured"
                 },
                 {
@@ -19411,6 +20321,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1374233449",
+                    "text": "Trigger Blood Nova when you use a Life Flask",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1379411836",
                     "text": "# a todos los atributos",
                     "type": "fractured"
@@ -19456,6 +20371,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1417549986",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con espadas aumentado un #%",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1423639565",
                     "text": "Los esbirros tienen #% a todas las resistencias elementales",
                     "type": "fractured"
@@ -19483,6 +20403,11 @@
                 {
                     "id": "fractured.stat_1435748744",
                     "text": "Las habilidades de maldición tienen la duración del efecto de la habilidad aumentada un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1441232665",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con dagas aumentado un #%",
                     "type": "fractured"
                 },
                 {
@@ -19548,6 +20473,16 @@
                 {
                     "id": "fractured.stat_1514844108",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Duración del efecto nocivo Parado aumentada un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1516616862",
+                    "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1523029617",
+                    "text": "Grants Skill: Purity of Fire",
                     "type": "fractured"
                 },
                 {
@@ -19646,8 +20581,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1610325947",
+                    "text": "Grants Skill: Spellslinger",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1629357380",
                     "text": "El área tiene la maldición de Cadenas temporales",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1631992509",
+                    "text": "Velocidad de las habilidades aumentada un #% mientras estés en las habilidades de tormenta que usas tú mismo",
                     "type": "fractured"
                 },
                 {
@@ -19713,6 +20658,11 @@
                 {
                     "id": "fractured.stat_1742651309",
                     "text": "El #% del daño de fuego recibido se recobra como vida",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1745542449",
+                    "text": "#% increased bonuses gained from Shapeshifting forms",
                     "type": "fractured"
                 },
                 {
@@ -19851,6 +20801,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1876670776",
+                    "text": "Los discos de arena tienen el área de efecto aumentada un #%",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1879206848",
                     "text": "Efecto de la armadura completamente rota aumentado un #%",
                     "type": "fractured"
@@ -19893,6 +20848,16 @@
                 {
                     "id": "fractured.stat_1913583994",
                     "text": "Velocidad de ataque de los monstruos aumentada un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1926991362",
+                    "text": "Los gritos de guerra aplican ceguera",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1927418181",
+                    "text": "Grants Skill: Sigil of Power",
                     "type": "fractured"
                 },
                 {
@@ -19976,6 +20941,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_202130147",
+                    "text": "#% de probabilidad sobrepasante de crear una fisura adicional",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2023107756",
                     "text": "Recuperas el #% de tu vida máxima al matar",
                     "type": "fractured"
@@ -20018,6 +20988,21 @@
                 {
                     "id": "fractured.stat_2081918629",
                     "text": "Efecto de los objetos engarzados aumentado un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2083919829",
+                    "text": "Trigger Elemental Discharge when you Consume Ignite",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2087242495",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan Los discos de arena tienen el área de efecto aumentada un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2092597503",
+                    "text": "Tus discos de arena son vampíricos",
                     "type": "fractured"
                 },
                 {
@@ -20078,6 +21063,11 @@
                 {
                     "id": "fractured.stat_2144192055",
                     "text": "# a la evasión",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2148999925",
+                    "text": "# al nivel de todas las gemas de habilidad de gritos de guerra",
                     "type": "fractured"
                 },
                 {
@@ -20216,6 +21206,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2352969338",
+                    "text": "Los golpes iniciales absorben el #% del daño físico de los ataques como vida",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2353576063",
                     "text": "Magnitudes de las maldiciones aumentadas un #%",
                     "type": "fractured"
@@ -20253,6 +21248,11 @@
                 {
                     "id": "fractured.stat_239953100",
                     "text": "# al nivel de todas las habilidades de trampas",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2401517567",
+                    "text": "Duración de las sombras aumentada un #%",
                     "type": "fractured"
                 },
                 {
@@ -20366,6 +21366,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2530234429",
+                    "text": "Los impactos emboscadores corrompen",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2534359663",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Los esbirros tienen el área de efecto aumentada un #%",
                     "type": "fractured"
@@ -20378,6 +21383,11 @@
                 {
                     "id": "fractured.stat_2539290279",
                     "text": "Los monstruos están blindados",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2544540062",
+                    "text": "Las habilidades que crean fisuras tienen un #% de probabilidad de crear una fisura adicional",
                     "type": "fractured"
                 },
                 {
@@ -20421,6 +21431,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2587176568",
+                    "text": "Eficiencia de la reserva de las habilidades aumentada un #%",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2590797182",
                     "text": "Penalización de la velocidad de movimiento por usar habilidades mientras te mueves aumentada un #%",
                     "type": "fractured"
@@ -20448,6 +21463,56 @@
                 {
                     "id": "fractured.stat_2639966148",
                     "text": "Los esbirros reviven un #% más rápido",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|1",
+                    "text": "Legado de Amatista",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|10",
+                    "text": "Legado de Zafiro",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|11",
+                    "text": "Legado de Plata",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|12",
+                    "text": "Legado de Antimonio",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|13",
+                    "text": "Legado de Azufre",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|14",
+                    "text": "Legado de Topacio",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|2",
+                    "text": "Legado de Basalto",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|3",
+                    "text": "Legado de Bismuto",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|4",
+                    "text": "Legado de Diamante",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|6",
+                    "text": "Legado de Granito",
                     "type": "fractured"
                 },
                 {
@@ -20506,6 +21571,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2712223935",
+                    "text": "Rotura de armadura recibida reducida un #%",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2720982137",
                     "text": "Las habilidades de estandarte tienen la duración aumentada un #%",
                     "type": "fractured"
@@ -20521,6 +21591,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2745872050",
+                    "text": "Distancia de viaje de los discos de arena aumentada un #%",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_274716455",
                     "text": "Bonificación de daño crítico de los hechizos aumentada un #%",
                     "type": "fractured"
@@ -20533,6 +21608,11 @@
                 {
                     "id": "fractured.stat_2753083623",
                     "text": "Los monstruos tienen la probabilidad de impacto crítico aumentada un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2759282717",
+                    "text": "Grants Skill: Purity of Ice",
                     "type": "fractured"
                 },
                 {
@@ -20593,6 +21673,11 @@
                 {
                     "id": "fractured.stat_2849546516",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Las metahabilidades ganan energía aumentada un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2852392113",
+                    "text": "Impales # time on Hit with Slam Skills",
                     "type": "fractured"
                 },
                 {
@@ -20698,6 +21783,11 @@
                 {
                     "id": "fractured.stat_2951965588",
                     "text": "Aplicas exposición elemental al impactar mientras tengas un rubí y una esmeralda engarzados",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2952321065",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Las sombras tienen su vida máxima aumentada un #%",
                     "type": "fractured"
                 },
                 {
@@ -24076,8 +25166,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3114348029",
+                    "text": "Spend an Endurance Charge if able when you Slam to Trigger Crater",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3119612865",
                     "text": "Los esbirros tienen un #% de reducción de daño físico adicional",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3121643068",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% de probabilidad sobrepasante de extraer un empalamiento adicional",
                     "type": "fractured"
                 },
                 {
@@ -24183,6 +25283,11 @@
                 {
                     "id": "fractured.stat_3206904707",
                     "text": "Magnitudes de los modificadores de hielo explícitos aumentadas un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3215540405",
+                    "text": "Grants Skill: Purity of Lightning",
                     "type": "fractured"
                 },
                 {
@@ -24296,6 +25401,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3326644072",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan Los peligros tienen un #% de probabilidad sobrepasante de rearmarse",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3336230913",
                     "text": "# a la barrera rúnica máxima",
                     "type": "fractured"
@@ -24343,6 +25453,11 @@
                 {
                     "id": "fractured.stat_3377888098",
                     "text": "Duración de los efectos de las habilidades aumentada un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3379340589",
+                    "text": "Puedes aplicar # empalamientos máximos a los objetivos",
                     "type": "fractured"
                 },
                 {
@@ -24411,6 +25526,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3419511257",
+                    "text": "Rompes el #% de la armadura al aturdir totalmente a un enemigo",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3422093970",
                     "text": "#% de probabilidad de que los remanentes que recojas cuenten como si hubieras tomado un remanente adicional",
                     "type": "fractured"
@@ -24421,8 +25541,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3459470913",
+                    "text": "Los peligros tienen un #% de probabilidad sobrepasante de rearmarse",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3465022881",
                     "text": "#% a las resistencias al rayo y al caos",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3471964705",
+                    "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
                     "type": "fractured"
                 },
                 {
@@ -24491,6 +25621,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3537994888",
+                    "text": "#% de probabilidad cuando ganas una carga de poder de ganar una carga de poder adicional",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3544800472",
                     "text": "Umbral de los estados alterados elementales aumentado un #%",
                     "type": "fractured"
@@ -24498,6 +25633,11 @@
                 {
                     "id": "fractured.stat_3556824919",
                     "text": "Bonificación de daño crítico aumentada un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3566888924",
+                    "text": "Trigger Impaling Blade when you Heavy Stun an enemy",
                     "type": "fractured"
                 },
                 {
@@ -24528,6 +25668,11 @@
                 {
                     "id": "fractured.stat_3590792340",
                     "text": "Cargas de frascos de maná ganadas aumentadas un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3595175826",
+                    "text": "The final bolt of Crossbow Attacks inflicts Bleeding on Hit",
                     "type": "fractured"
                 },
                 {
@@ -24583,6 +25728,11 @@
                 {
                     "id": "fractured.stat_3669820740",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan El #% del daño recibido se recobra como vida",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3675300253",
+                    "text": "Los golpes infligen daño colateral",
                     "type": "fractured"
                 },
                 {
@@ -24711,6 +25861,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3834562438",
+                    "text": "Ganas # de oscuridad al impactar con habilidades de caos",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3837707023",
                     "text": "Los esbirros tienen #% a la resistencia al caos",
                     "type": "fractured"
@@ -24773,6 +25928,11 @@
                 {
                     "id": "fractured.stat_3885405204",
                     "text": "Los ataques con arco disparan # flechas adicionales",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3885501357",
+                    "text": "Bonificaciones ganadas del anillo derecho equipado aumentadas un #%",
                     "type": "fractured"
                 },
                 {
@@ -24886,6 +26046,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4042144317",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Duración de las sombras aumentada un #%",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4045894391",
                     "text": "Daño con bastones aumentado un #%",
                     "type": "fractured"
@@ -24908,6 +26073,11 @@
                 {
                     "id": "fractured.stat_4081947835",
                     "text": "Los proyectiles tienen un #% de probabilidad de encadenarse una vez adicional desde el terreno",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4084872391",
+                    "text": "Activas Charco de sangre cuando expiran tus discos de arena",
                     "type": "fractured"
                 },
                 {
@@ -24936,6 +26106,16 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4097332380",
+                    "text": "Activa Envolver en la oscuridad al impactar con habilidades de caos",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4101210464",
+                    "text": "Trigger Skittering Stone on Slam",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4101445926",
                     "text": "Eficiencia del costo de maná aumentada un #%",
                     "type": "fractured"
@@ -24943,6 +26123,11 @@
                 {
                     "id": "fractured.stat_4101943684",
                     "text": "Los monstruos tienen el umbral de aturdimiento aumentado un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4122481434",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Magnitud del empalamiento aumentada un #%",
                     "type": "fractured"
                 },
                 {
@@ -24963,6 +26148,11 @@
                 {
                     "id": "fractured.stat_4142814612",
                     "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Las habilidades de estandarte tienen el área de efecto aumentada un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4145229342",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% de probabilidad sobrepasante de crear una fisura adicional",
                     "type": "fractured"
                 },
                 {
@@ -24988,6 +26178,11 @@
                 {
                     "id": "fractured.stat_4162678661",
                     "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Las habilidades de señal tienen la duración del efecto de la habilidad aumentada un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4172329735",
+                    "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
                     "type": "fractured"
                 },
                 {
@@ -25041,6 +26236,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4245807640",
+                    "text": "Daño aumentado un #% con habilidades de emboscada",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4258000627",
                     "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Desorienta al impactar",
                     "type": "fractured"
@@ -25056,8 +26256,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4260011184",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan Distancia de viaje de los discos de arena aumentada un #%",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4264461288",
                     "text": "Las habilidades generan # de gloria cuando usas un grito de guerra",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4272554393",
+                    "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
                     "type": "fractured"
                 },
                 {
@@ -25141,6 +26351,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_513747733",
+                    "text": "Bonificaciones ganadas del anillo izquierdo equipado aumentadas un #%",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_517664839",
                     "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con ballestas aumentado un #%",
                     "type": "fractured"
@@ -25193,6 +26408,11 @@
                 {
                     "id": "fractured.stat_554690751",
                     "text": "El área tiene la maldición de Debilidad elemental",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_554899692",
+                    "text": "# espacio para viales (Global)",
                     "type": "fractured"
                 },
                 {
@@ -25251,6 +26471,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_608798325",
+                    "text": "Spend a Power Charge if able when you Hit an enemy to Trigger Moonbeams",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_61644361",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Duración del escarchamiento en los enemigos aumentada un #%",
                     "type": "fractured"
@@ -25268,6 +26493,11 @@
                 {
                     "id": "fractured.stat_644456512",
                     "text": "Cargas de frascos utilizadas reducidas un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_653358410",
+                    "text": "# al nivel de todas las gemas de habilidad de viento",
                     "type": "fractured"
                 },
                 {
@@ -25376,6 +26606,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_787297801",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño de las habilidades de fragmentos aumentado un #%",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_789117908",
                     "text": "Velocidad de regeneración de maná aumentada un #%",
                     "type": "fractured"
@@ -25441,6 +26676,16 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_83050999",
+                    "text": "Daño con espadas aumentado un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_836472423",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño de trampas aumentado un #%",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_844449513",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Velocidad de movimiento aumentada un #%",
                     "type": "fractured"
@@ -25448,6 +26693,11 @@
                 {
                     "id": "fractured.stat_849987426",
                     "text": "Los aliados que están en tu presencia infligen de # a # de daño de fuego agregado con los ataques",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_859094198",
+                    "text": "Magnitud del empalamiento aumentada un #%",
                     "type": "fractured"
                 },
                 {
@@ -25493,6 +26743,11 @@
                 {
                     "id": "fractured.stat_924253255",
                     "text": "La potencia ralentizadora de los efectos nocivos está aumentada un #% sobre ti",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_93265040",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan Velocidad de recuperación del enfriamiento para lanzar trampas aumentada un #%",
                     "type": "fractured"
                 },
                 {
@@ -25704,6 +26959,11 @@
                 {
                     "id": "crafted.stat_1321054058",
                     "text": "Ganas el #% del daño como daño de fuego extra con los hechizos",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_1321104829",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan Magnitud de los estados alterados que aplicas aumentada un #%",
                     "type": "crafted"
                 },
                 {
@@ -26109,6 +27369,11 @@
                 {
                     "id": "crafted.stat_2954116742|10169",
                     "text": "Asigna Sin restricciones",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|10201",
+                    "text": "Asigna Mal genio",
                     "type": "crafted"
                 },
                 {
@@ -26989,6 +28254,11 @@
                 {
                     "id": "crafted.stat_2954116742|23630",
                     "text": "Asigna Autoinmolación",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|23685",
+                    "text": "Asigna Corcho de emergencia",
                     "type": "crafted"
                 },
                 {
@@ -28527,6 +29797,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|44322",
+                    "text": "Asigna Sustitución",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|44330",
                     "text": "Asigna Armas recubiertas",
                     "type": "crafted"
@@ -28714,6 +29989,11 @@
                 {
                     "id": "crafted.stat_2954116742|46499",
                     "text": "Asigna Agallas",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|46565",
+                    "text": "Asigna Espíritu de Daresso",
                     "type": "crafted"
                 },
                 {
@@ -29937,6 +31217,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|63086",
+                    "text": "Asigna Golpe rápido",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|63255",
                     "text": "Asigna Salvajismo",
                     "type": "crafted"
@@ -30404,6 +31689,11 @@
                 {
                     "id": "crafted.stat_3035140377",
                     "text": "# al nivel de todas las habilidades de ataque",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_3113764475",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan Duración de los efectos de las habilidades aumentada un #%",
                     "type": "crafted"
                 },
                 {
@@ -30965,6 +32255,11 @@
                 {
                     "id": "enchant.stat_124859000",
                     "text": "Evasión aumentada un #% (Local)",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_1263439668",
+                    "text": "Cuando robas #, en su lugar ganas un efecto beneficioso de santuario aleatorio durante 20 segundos",
                     "type": "enchant"
                 },
                 {
@@ -31548,6 +32843,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|143",
+                    "text": "Asigna Brebaje de fuego negro",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|14324",
                     "text": "Asigna Eclosión arcana",
                     "type": "enchant"
@@ -31645,6 +32945,11 @@
                 {
                     "id": "enchant.stat_2954116742|15374",
                     "text": "Asigna Corazón vigoroso",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|15435",
+                    "text": "Asigna Movimiento perpetuo",
                     "type": "enchant"
                 },
                 {
@@ -31880,6 +33185,11 @@
                 {
                     "id": "enchant.stat_2954116742|18308",
                     "text": "Asigna Desangramiento",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|18357",
+                    "text": "Asigna Emoción del torturador",
                     "type": "enchant"
                 },
                 {
@@ -32138,6 +33448,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|21816",
+                    "text": "Asigna Condensador de filos",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|21877",
                     "text": "Asigna Susurros de la oscuridad",
                     "type": "enchant"
@@ -32235,6 +33550,11 @@
                 {
                     "id": "enchant.stat_2954116742|23630",
                     "text": "Asigna Autoinmolación",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|23685",
+                    "text": "Asigna Corcho de emergencia",
                     "type": "enchant"
                 },
                 {
@@ -32418,6 +33738,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|25823",
+                    "text": "Asigna Gracia de Rongokurai",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|25971",
                     "text": "Asigna Ataques decuplicados",
                     "type": "enchant"
@@ -32445,6 +33770,11 @@
                 {
                     "id": "enchant.stat_2954116742|26214",
                     "text": "Asigna Dominio",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|26278",
+                    "text": "Asigna Bramido de gigante",
                     "type": "enchant"
                 },
                 {
@@ -32718,6 +34048,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|29726",
+                    "text": "Asigna Activador catalítico",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|29762",
                     "text": "Asigna Rugido gutural",
                     "type": "enchant"
@@ -32975,6 +34310,11 @@
                 {
                     "id": "enchant.stat_2954116742|32976",
                     "text": "Asigna Entusiasta de las gemas",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|32979",
+                    "text": "Asigna Maestro de filos",
                     "type": "enchant"
                 },
                 {
@@ -33628,6 +34968,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|40926",
+                    "text": "Asigna Expolio",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|40985",
                     "text": "Asigna Remantentes potenciadores",
                     "type": "enchant"
@@ -34208,6 +35553,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|47569",
+                    "text": "Asigna Una deuda con la oscuridad",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|47635",
                     "text": "Asigna Sobrecarga",
                     "type": "enchant"
@@ -34685,6 +36035,11 @@
                 {
                     "id": "enchant.stat_2954116742|53265",
                     "text": "Asigna Mordisco de la naturaleza",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|53287",
+                    "text": "Asigna Enigma de ingeniería",
                     "type": "enchant"
                 },
                 {
@@ -35558,6 +36913,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|64326",
+                    "text": "Asigna Peligro cercano",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|64415",
                     "text": "Asigna Desorientación fragmentadora",
                     "type": "enchant"
@@ -35665,6 +37025,11 @@
                 {
                     "id": "enchant.stat_2954116742|6655",
                     "text": "Asigna Agravación",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|6681",
+                    "text": "Asigna Bloqueo ancestral",
                     "type": "enchant"
                 },
                 {
@@ -35975,6 +37340,11 @@
                 {
                     "id": "enchant.stat_3138466258",
                     "text": "La cantidad de tablillas que caen en el área está aumentada un #%",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_3139889462",
+                    "text": "Cuando robas #, en su lugar ganas un modificador abisal aleatorio durante 20 segundos",
                     "type": "enchant"
                 },
                 {
@@ -36571,6 +37941,11 @@
                 {
                     "id": "rune.stat_138373935",
                     "text": "#% a la resistencia al caos por cada objeto corrupto equipado",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_138409382",
+                    "text": "Las trampas tienen un #% de probabilidad sobrepasante de rearmarse",
                     "type": "augment"
                 },
                 {
@@ -37194,6 +38569,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2158964500",
+                    "text": "#% de probabilidad sobrepasante de extraer un empalamiento adicional",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2174054121",
                     "text": "#% de probabilidad de aplicar sangrado al impactar",
                     "type": "augment"
@@ -37249,6 +38629,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2244366478",
+                    "text": "El daño de hielo se trata como si fuera físico para determinar la magnitud de los empalamientos",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2246411426",
                     "text": "Chamánico: Vida máxima aumentada un #%",
                     "type": "augment"
@@ -37271,6 +38656,11 @@
                 {
                     "id": "rune.stat_226999623",
                     "text": "Los compañeros ganan Fervor durante # segundo al impactar a tus objetivos señalados",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_227374493",
+                    "text": "Penalización de la velocidad de movimiento aumentada un #% al usar la postura preparada mientras te mueves",
                     "type": "augment"
                 },
                 {
@@ -38261,6 +39651,11 @@
                 {
                     "id": "rune.stat_3489782002",
                     "text": "# al escudo de energía máximo",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3493515042",
+                    "text": "Chamánico: Las habilidades de espada que se usan desde la postura preparada tienen un #% de probabilidad de resonar",
                     "type": "augment"
                 },
                 {
@@ -39259,6 +40654,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_970154089",
+                    "text": "Chamánico: Magnitud del empalamiento aumentada un #%",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_970213192",
                     "text": "Velocidad de habilidades aumentada un #%",
                     "type": "augment"
@@ -39281,6 +40681,11 @@
                 {
                     "id": "rune.stat_98977150",
                     "text": "Ajuste al dolor",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_990861711",
+                    "text": "Cada acumulación de furia también otorga # de regeneración de vida por segundo",
                     "type": "augment"
                 },
                 {
@@ -39530,6 +40935,16 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1202697865",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño aumentado un #% con habilidades de emboscada",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_1228682002",
+                    "text": "#% de probabilidad cuando ganas una carga de aguante de ganar una carga de aguante adicional",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1238227257",
                     "text": "Los efectos nocivos expiran un #% más rápido sobre ti",
                     "type": "desecrated"
@@ -39770,6 +41185,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1417549986",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con espadas aumentado un #%",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1423639565",
                     "text": "Los esbirros tienen #% a todas las resistencias elementales",
                     "type": "desecrated"
@@ -39795,6 +41215,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1441232665",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño con dagas aumentado un #%",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1441405520",
                     "text": "Las habilidades de dagas tienen un #% de probabilidad de duplicar la cantidad de proyectiles disparados",
                     "type": "desecrated"
@@ -39807,6 +41232,11 @@
                 {
                     "id": "desecrated.stat_1459321413",
                     "text": "Duración del sangrado aumentada un #%",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_1471804875",
+                    "text": "#% more Spell Damage while wielding a Melee Weapon",
                     "type": "desecrated"
                 },
                 {
@@ -40035,6 +41465,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1745542449",
+                    "text": "#% increased bonuses gained from Shapeshifting forms",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1746561819",
                     "text": "Los enemigos que tú entumeces reciben el daño de caos aumentado un #%",
                     "type": "desecrated"
@@ -40220,6 +41655,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1876670776",
+                    "text": "Los discos de arena tienen el área de efecto aumentada un #%",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1879206848",
                     "text": "Efecto de la armadura completamente rota aumentado un #%",
                     "type": "desecrated"
@@ -40355,6 +41795,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_202130147",
+                    "text": "#% de probabilidad sobrepasante de crear una fisura adicional",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2023107756",
                     "text": "Recuperas el #% de tu vida máxima al matar",
                     "type": "desecrated"
@@ -40397,6 +41842,11 @@
                 {
                     "id": "desecrated.stat_2083058281",
                     "text": "Los enemigos que señalas reciben el daño aumentado un #%",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_2087242495",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan Los discos de arena tienen el área de efecto aumentada un #%",
                     "type": "desecrated"
                 },
                 {
@@ -41115,6 +42565,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2745872050",
+                    "text": "Distancia de viaje de los discos de arena aumentada un #%",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_274716455",
                     "text": "Bonificación de daño crítico de los hechizos aumentada un #%",
                     "type": "desecrated"
@@ -41320,6 +42775,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2941585404",
+                    "text": "Daño de trampas aumentado un #%",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2942439603",
                     "text": "Las habilidades tienen un #% de probabilidad de no eliminar cargas, pero que sigan contando como cargas consumidas",
                     "type": "desecrated"
@@ -41327,6 +42787,11 @@
                 {
                     "id": "desecrated.stat_2949706590",
                     "text": "El área contiene # grupos adicionales de guardias de hierro",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_2952321065",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Las sombras tienen su vida máxima aumentada un #%",
                     "type": "desecrated"
                 },
                 {
@@ -41492,6 +42957,16 @@
                 {
                     "id": "desecrated.stat_3119612865",
                     "text": "Los esbirros tienen un #% de reducción de daño físico adicional",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3121643068",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% de probabilidad sobrepasante de extraer un empalamiento adicional",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3127297696",
+                    "text": "Daño de las habilidades de fragmentos aumentado un #%",
                     "type": "desecrated"
                 },
                 {
@@ -41730,6 +43205,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3326644072",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan Los peligros tienen un #% de probabilidad sobrepasante de rearmarse",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_3336890334",
                     "text": "Agrega de # a # de daño de rayo",
                     "type": "desecrated"
@@ -41867,6 +43347,11 @@
                 {
                     "id": "desecrated.stat_3429148113",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Armadura, evasión y escudo de energía del escudo equipado aumentados un #%",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3459470913",
+                    "text": "Los peligros tienen un #% de probabilidad sobrepasante de rearmarse",
                     "type": "desecrated"
                 },
                 {
@@ -42012,6 +43497,11 @@
                 {
                     "id": "desecrated.stat_3585532255",
                     "text": "Cargas de viales ganadas aumentadas un #%",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3586984690",
+                    "text": "Daño con dagas aumentado un #%",
                     "type": "desecrated"
                 },
                 {
@@ -42440,6 +43930,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_4042144317",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Duración de las sombras aumentada un #%",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_4043376133",
                     "text": "Magnitud del desgaste abisal que aplicas aumentado un #%",
                     "type": "desecrated"
@@ -42507,6 +44002,11 @@
                 {
                     "id": "desecrated.stat_4121454694",
                     "text": "Recuperas el #% del maná máximo cuando usas un vial",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4122481434",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Magnitud del empalamiento aumentada un #%",
                     "type": "desecrated"
                 },
                 {
@@ -42662,6 +44162,11 @@
                 {
                     "id": "desecrated.stat_4259875040",
                     "text": "Magnitud de los empalamientos aplicados con hechizos aumentada un #%",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4260011184",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan Distancia de viaje de los discos de arena aumentada un #%",
                     "type": "desecrated"
                 },
                 {
@@ -43050,6 +44555,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_787297801",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño de las habilidades de fragmentos aumentado un #%",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_789117908",
                     "text": "Velocidad de regeneración de maná aumentada un #%",
                     "type": "desecrated"
@@ -43112,6 +44622,16 @@
                 {
                     "id": "desecrated.stat_830345042",
                     "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Umbral de congelamiento aumentado un #%",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_83050999",
+                    "text": "Daño con espadas aumentado un #%",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_836472423",
+                    "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Daño de trampas aumentado un #%",
                     "type": "desecrated"
                 },
                 {
@@ -43187,6 +44707,11 @@
                 {
                     "id": "desecrated.stat_924253255",
                     "text": "La potencia ralentizadora de los efectos nocivos está aumentada un #% sobre ti",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_93265040",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan Velocidad de recuperación del enfriamiento para lanzar trampas aumentada un #%",
                     "type": "desecrated"
                 },
                 {
@@ -44147,6 +45672,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.arcane_parry",
+                    "text": "Otorga la habilidad: Parada arcana de nivel # ",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.archmage",
                     "text": "Otorga la habilidad: Archimago de nivel # ",
                     "type": "skill"
@@ -44197,6 +45727,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.batwing_brume",
+                    "text": "Otorga la habilidad: Bruma de murciélagos de nivel # ",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.bear_maul",
                     "text": "Otorga la habilidad: Zarpazo de nivel # ",
                     "type": "skill"
@@ -44239,6 +45774,11 @@
                 {
                     "id": "skill.blink_reservation",
                     "text": "Otorga la habilidad: Parpadeo de nivel # ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.blood_harvest_reservation",
+                    "text": "Otorga la habilidad: Filo cosechador de nivel # ",
                     "type": "skill"
                 },
                 {
@@ -44337,6 +45877,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.cloak_of_darkness",
+                    "text": "Otorga la habilidad: Manto de oscuridad de nivel # ",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.coiling_bolts",
                     "text": "Otorga la habilidad: Saetas enroscadas de nivel # ",
                     "type": "skill"
@@ -44429,6 +45974,11 @@
                 {
                     "id": "skill.enervating_nova",
                     "text": "Otorga la habilidad: Nova enervadora de nivel # ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.engulfed_in_darkness",
+                    "text": "Otorga la habilidad: Agarre de la oscuridad de nivel # ",
                     "type": "skill"
                 },
                 {
@@ -44532,6 +46082,16 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.graven_stakes_ammo",
+                    "text": "Otorga la habilidad: Cargar estacas grabadas de nivel # ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.grim_bargain",
+                    "text": "Otorga la habilidad: Trato sombrío de nivel # ",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.guillotine_drop",
                     "text": "Otorga la habilidad: Guillotina de nivel # ",
                     "type": "skill"
@@ -44614,6 +46174,11 @@
                 {
                     "id": "skill.iron_ward",
                     "text": "Otorga la habilidad: Barrera de hierro de nivel # ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.jagged_edge",
+                    "text": "Otorga la habilidad: Hoja dentada de nivel # ",
                     "type": "skill"
                 },
                 {
@@ -44709,6 +46274,16 @@
                 {
                     "id": "skill.parry",
                     "text": "Otorga la habilidad: Parada de nivel # ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.parts_scavenger",
+                    "text": "Otorga la habilidad: Recolección de chatarra de nivel # ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.perfect_draw",
+                    "text": "Otorga la habilidad: Tensado perfecto de nivel # ",
                     "type": "skill"
                 },
                 {
@@ -44847,6 +46422,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.seething_metal",
+                    "text": "Otorga la habilidad: Metal hirviente de nivel # ",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.self_sacrifice",
                     "text": "Otorga la habilidad: Autosacrificio de nivel # ",
                     "type": "skill"
@@ -44937,6 +46517,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.spirits_of_solerai",
+                    "text": "Otorga la habilidad: Espíritus de Solerai de nivel # ",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.starborn_onslaught",
                     "text": "Otorga la habilidad: Fervor estelar de nivel # ",
                     "type": "skill"
@@ -45022,6 +46607,26 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.triggered_blood_nova_from_life_flask",
+                    "text": "Otorga la habilidad: Nova de sangre de nivel # ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_crater_from_endurance_charge",
+                    "text": "Otorga la habilidad: Cráter de nivel # ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_elemental_discharge_on_consume_ignite",
+                    "text": "Otorga la habilidad: Descarga elemental de nivel # ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_empowered_moonbeam_from_power_charge",
+                    "text": "Otorga la habilidad: Haz de luna de nivel # ",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.triggered_explosive_growth_spell_on_drench",
                     "text": "Otorga la habilidad: Crecimiento acelerado de nivel # ",
                     "type": "skill"
@@ -45032,6 +46637,21 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.triggered_hatching_elementals_on_slam",
+                    "text": "Otorga la habilidad: Roca escurridiza de nivel # ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_ice_fragments_attack_on_hit",
+                    "text": "Otorga la habilidad: Fragmentos de hielo de nivel # ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_impaling_blade_on_stun",
+                    "text": "Otorga la habilidad: Filo empalador de nivel # ",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.triggered_molten_shower",
                     "text": "Otorga la habilidad: Lluvia fundida de nivel # ",
                     "type": "skill"
@@ -45039,6 +46659,11 @@
                 {
                     "id": "skill.triggered_mountains_wake",
                     "text": "Otorga la habilidad: Rastro de la montaña de nivel # ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_sand_disk_blood_ground",
+                    "text": "Otorga la habilidad: Charco de sangre de nivel # ",
                     "type": "skill"
                 },
                 {

@@ -194,6 +194,31 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|10",
+                    "text": "Schmiedespur (Juwel)",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|11",
+                    "text": "Blutspur von Komaki",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|12",
+                    "text": "Blutspur von Eldra",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|13",
+                    "text": "Blutspur von Rithva",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|14",
+                    "text": "Blutspur von Sevira (Schmuck)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|16",
                     "text": "Aufwertende Schmiedespur",
                     "type": "explicit"
@@ -219,6 +244,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|3",
+                    "text": "Perfekte Schmiedespur (Waffen)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|4",
                     "text": "Schmiedespur (Rüstung)",
                     "type": "explicit"
@@ -236,6 +266,11 @@
                 {
                     "id": "explicit.forgemarked|8",
                     "text": "Größere Schmiedespur (Schmuck)",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|9",
+                    "text": "Perfekte Schmiedespur (Schmuck)",
                     "type": "explicit"
                 },
                 {
@@ -459,6 +494,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1057926091",
+                    "text": "Keine Manawiederherstellung",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1058934731",
                     "text": "Temporäre Kreaturen-Fertigkeiten haben # zum Maximum von beschworenen Kreaturen",
                     "type": "explicit"
@@ -581,6 +621,11 @@
                 {
                     "id": "explicit.stat_1092987622",
                     "text": "Reflektiert #% des erlittenen physischen Nahkampfschadens auf Angreifer",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1094683419",
+                    "text": "Fertigkeiten, die durch elementare Bodenflächen verstärkt werden können,\nkönnen auch durch blutigen Boden verstärkt werden",
                     "type": "explicit"
                 },
                 {
@@ -771,6 +816,11 @@
                 {
                     "id": "explicit.stat_1160637284",
                     "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhter Schaden mit Kriegsschreien",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1161309333",
+                    "text": "Schwert-Fertigkeiten wandeln #% des physischen Schadens in Chaosschaden um",
                     "type": "explicit"
                 },
                 {
@@ -1344,6 +1394,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1355293865",
+                    "text": "#% Chance, beim Nachladen eines leeren Magazins für diese Armbrust-Fertigkeit für 4 Sekunden keine Munition zu verbrauchen",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1356088065",
+                    "text": "#% Chance, dass wiedergewonnenes Leben oder Mana #% erhöhte Wiedergewinnungsgeschwindigkeit hat",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1356652854",
                     "text": "Schlag-Fertigkeiten, die Glocken erzeugen, werden durch Ahnen verstärkt",
                     "type": "explicit"
@@ -1414,6 +1474,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1374233449",
+                    "text": "Löst Blutnova aus, wenn Ihr ein Lebensfläschchen benutzt",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1374654984",
                     "text": "#% des verhinderten physischen Schadens werden als Leben wiedergewonnen",
                     "type": "explicit"
@@ -1471,6 +1536,11 @@
                 {
                     "id": "explicit.stat_1394184789",
                     "text": "Entfernt Bluten, wenn Ihr ein Lebensfläschchen benutzt",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1397301201",
+                    "text": "#% erhöhte Kosteneffizienz von Fertigkeiten, die von Totems benutzt werden",
                     "type": "explicit"
                 },
                 {
@@ -1699,6 +1769,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1471804875",
+                    "text": "#% mehr Zauberschaden während des Tragens einer Nahkampfwaffe",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_147764878",
                     "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhter Schaden mit Treffern gegen seltene und einzigartige Gegner",
                     "type": "explicit"
@@ -1711,6 +1786,11 @@
                 {
                     "id": "explicit.stat_1482170859",
                     "text": "#% erhöhter Schaden bei niedrigem Mana",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1482706356",
+                    "text": "Inaktive Munitions-Fertigkeiten überladen jede Sekunde einen Bolzen",
                     "type": "explicit"
                 },
                 {
@@ -1829,6 +1909,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1516616862",
+                    "text": "Wandelnde Katastrophe bleibt aktiv, während in der Werwolf- oder Lindwurmgestalt",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1517628125",
                     "text": "Projektile von Zaubern verketten sich +# Mal",
                     "type": "explicit"
@@ -1846,6 +1931,11 @@
                 {
                     "id": "explicit.stat_1520059289",
                     "text": "Ansturm",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1523029617",
+                    "text": "Gewährt die Fertigkeit: Reinheit des Feuers",
                     "type": "explicit"
                 },
                 {
@@ -2029,6 +2119,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1571939898",
+                    "text": "Fertigkeiten haben #% Chance, bei Benutzung ihre Abklingzeit nicht zu verbrauchen",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1572579203",
                     "text": "Erhaltet jede # Sekunde 1 Raserei-Ladung, während Ihr maximale Opferflammen habt",
                     "type": "explicit"
@@ -2051,6 +2146,11 @@
                 {
                     "id": "explicit.stat_1574714713",
                     "text": "Stellt über 4 Sekunden Energieschild entsprechend #% der Rüstung wieder her, wenn Ihr blockt",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1574835914",
+                    "text": "Lebensverlust lässt Euch dieselbe Menge von verderbtem Blut erhalten",
                     "type": "explicit"
                 },
                 {
@@ -2144,6 +2244,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1610325947",
+                    "text": "Gewährt die Fertigkeit: Zauberkünstler",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1613322341",
                     "text": "Von Euch immobilisierte Gegner erleiden #% weniger Schaden",
                     "type": "explicit"
@@ -2181,6 +2286,11 @@
                 {
                     "id": "explicit.stat_1631928082",
                     "text": "Erhöhungen und Verringerungen des Kreaturenschadens wirken auch auf Euch",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1631992509",
+                    "text": "#% erhöhte Fertigkeitengeschwindigkeit, während Ihr in Sturm-Fertigkeiten seid, die Ihr selbst benutzt",
                     "type": "explicit"
                 },
                 {
@@ -2615,7 +2725,7 @@
                 },
                 {
                     "id": "explicit.stat_1800303440",
-                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% Surpassing chance to Pierce a target",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% übertreffende Chance, ein Ziel zu durchbohren",
                     "type": "explicit"
                 },
                 {
@@ -2774,6 +2884,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1855381243",
+                    "text": "#% erhöhter Schaden über Zeit pro 100 maximalem Leben",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_185580205",
                     "text": "Phiolen erhalten # Füllung pro Sekunde",
                     "type": "explicit"
@@ -2804,13 +2919,98 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1867001943|1",
+                    "text": "Gewährt: Lesser Molten Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|10",
+                    "text": "Gewährt: Lesser Elusion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|11",
+                    "text": "Gewährt: Lesser Aegis Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|12",
+                    "text": "Gewährt: Lesser Menace Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|13",
+                    "text": "Gewährt: Lesser Agility Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1867001943|14",
                     "text": "Gewährt: Lesser Influence Affinity",
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1867001943|15",
+                    "text": "Gewährt: Lesser Assault Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|16",
+                    "text": "Gewährt: Lesser Arcana Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|17",
+                    "text": "Gewährt: Lesser Defiance Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|18",
+                    "text": "Gewährt: Lesser Wasting Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|19",
+                    "text": "Gewährt: Lesser Bewitchment Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|2",
+                    "text": "Gewährt: Lesser Glacial Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|3",
+                    "text": "Gewährt: Lesser Fulmination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|4",
+                    "text": "Gewährt: Lesser Entropy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|5",
+                    "text": "Gewährt: Lesser Impact Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|6",
+                    "text": "Gewährt: Lesser Leadership Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1867001943|7",
                     "text": "Gewährt: Lesser Vitae Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|8",
+                    "text": "Gewährt: Lesser Anima Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|9",
+                    "text": "Gewährt: Lesser Resilience Affinity",
                     "type": "explicit"
                 },
                 {
@@ -2984,6 +3184,21 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1926991362",
+                    "text": "Kriegsschreie verursachen Blenden",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1927418181",
+                    "text": "Gewährt die Fertigkeit: Rune der Macht",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1929400924",
+                    "text": "Ziele, von denen Ihr Aufspießen extrahiert habt, können kein Leben wiederherstellen",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1936645603",
                     "text": "Verursacht #% des physischen Schadens als extra Feuerschaden",
                     "type": "explicit"
@@ -3071,6 +3286,11 @@
                 {
                     "id": "explicit.stat_1967051901",
                     "text": "Lädt einen zusätzlichen Bolzen",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1969228249",
+                    "text": "#% erhöhter verursachter Verfall pro 100 maximalem Leben",
                     "type": "explicit"
                 },
                 {
@@ -3244,6 +3464,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2055963604",
+                    "text": "#% erhöhte Angriffsgeschwindigkeit während des Raubs",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2056107438",
                     "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% beschleunigte Abklingzeit-Rate von Kriegsschreien",
                     "type": "explicit"
@@ -3319,6 +3544,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2083919829",
+                    "text": "Löst Elementarentladung aus, wenn Ihr Entzünden verbraucht",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2087242495",
                     "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch Sandscheiben haben #% vergrößerten Wirkungsbereich",
                     "type": "explicit"
@@ -3336,6 +3566,11 @@
                 {
                     "id": "explicit.stat_2091914619",
                     "text": "Überrascht Gegner in Eurer Präsenz, wenn Ihr die Verstohlenheit unterbrecht",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2092597503",
+                    "text": "Eure Sandscheiben sind vampirisch",
                     "type": "explicit"
                 },
                 {
@@ -3504,6 +3739,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2148999925",
+                    "text": "# zur Stufe aller Kriegsschrei-Fertigkeitengemmen",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2149603090",
                     "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% beschleunigte Abklingzeit-Rate",
                     "type": "explicit"
@@ -3595,7 +3835,7 @@
                 },
                 {
                     "id": "explicit.stat_2174054121",
-                    "text": "#% Chance, bei Treffer Bluten zu verursachen",
+                    "text": "#% Chance, Bluten zu verursachen",
                     "type": "explicit"
                 },
                 {
@@ -3779,6 +4019,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2256799691",
+                    "text": "Gegner, die mit dieser Waffe getötet werden, explodieren und verursachen pro Aufspießung auf ihnen #% ihres maximalen Lebens als physischen Schaden bei Zielen innerhalb von 2 Metern",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2257118425",
                     "text": "Vaal-Pakt",
                     "type": "explicit"
@@ -3821,6 +4066,11 @@
                 {
                     "id": "explicit.stat_227374493",
                     "text": "#% erhöhter Malus auf die Bewegungsgeschwindigkeit, wenn Ihr die Bereitschaftshaltung benutzt, während Ihr in Bewegung seid",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2274473678",
+                    "text": "Erhaltet Kombo von allen Angriffstreffern",
                     "type": "explicit"
                 },
                 {
@@ -3944,6 +4194,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2316395378",
+                    "text": "Erhaltet alle # Sekunden 1 Entropische Auszehrung, wenn Ihr kürzlich eine Fertigkeit nicht zum idealen Zeitpunkt eingesetzt habt",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_231689132",
                     "text": "#% erhöhte Magnituden von expliziten Modifikatoren für Elementarschaden",
                     "type": "explicit"
@@ -3975,7 +4230,7 @@
                 },
                 {
                     "id": "explicit.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#% übertreffende Chance, ein Ziel zu durchbohren",
                     "type": "explicit"
                 },
                 {
@@ -4071,6 +4326,11 @@
                 {
                     "id": "explicit.stat_2350411833",
                     "text": "Ihr verliert #% Energieschild pro Sekunde",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2352969338",
+                    "text": "Erstschläge rauben #% des physischen Angriffsschadens als Leben",
                     "type": "explicit"
                 },
                 {
@@ -4199,6 +4459,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_239702896",
+                    "text": "Erfordert zur Nutzung keine Füllung",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2397460217",
                     "text": "Euer Lebensfläschchen wird auch auf Eure Kreaturen angewendet",
                     "type": "explicit"
@@ -4299,6 +4564,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2422708892|14793",
+                    "text": "Passive im Radius von Leben in der Dunkelheit können ohne Verbindung zum Baum zugewiesen werden",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2422708892|16498",
                     "text": "Passive im Radius von Unbeugsamer Wille können ohne Verbindung zum Baum zugewiesen werden",
                     "type": "explicit"
@@ -4334,6 +4604,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2422708892|33255",
+                    "text": "Passive im Radius von Soforthilfe können ohne Verbindung zum Baum zugewiesen werden",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2422708892|33369",
                     "text": "Passive im Radius von Vaal-Pakt können ohne Verbindung zum Baum zugewiesen werden",
                     "type": "explicit"
@@ -4341,6 +4616,11 @@
                 {
                     "id": "explicit.stat_2422708892|33404",
                     "text": "Passive im Radius von Ewige Jugend können ohne Verbindung zum Baum zugewiesen werden",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2422708892|33420",
+                    "text": "Passive im Radius von Trarthanischer Einfallsreichtum können ohne Verbindung zum Baum zugewiesen werden",
                     "type": "explicit"
                 },
                 {
@@ -4640,7 +4920,7 @@
                 },
                 {
                     "id": "explicit.stat_2473828449",
-                    "text": "#% more Spell Damage with Spells that cost Life",
+                    "text": "#% mehr Zauberschaden mit Zaubern, die Leben kosten",
                     "type": "explicit"
                 },
                 {
@@ -4790,7 +5070,7 @@
                 },
                 {
                     "id": "explicit.stat_2523260499",
-                    "text": "#% chance to double Projectiles of Merging Skills",
+                    "text": "#% Chance, die Projektile von zusammenfügenden Fertigkeiten zu verdoppeln",
                     "type": "explicit"
                 },
                 {
@@ -4866,6 +5146,101 @@
                 {
                     "id": "explicit.stat_2541588185",
                     "text": "#% verlängerte Dauer (Phiole)",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|1",
+                    "text": "Gewährt: Greater Molten Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|10",
+                    "text": "Gewährt: Greater Elusion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|11",
+                    "text": "Gewährt: Greater Aegis Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|12",
+                    "text": "Gewährt: Greater Menace Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|13",
+                    "text": "Gewährt: Greater Agility Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|14",
+                    "text": "Gewährt: Greater Influence Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|15",
+                    "text": "Gewährt: Greater Assault Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|16",
+                    "text": "Gewährt: Greater Arcana Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|17",
+                    "text": "Gewährt: Greater Defiance Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|18",
+                    "text": "Gewährt: Greater Wasting Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|19",
+                    "text": "Gewährt: Greater Bewitchment Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|2",
+                    "text": "Gewährt: Greater Glacial Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|3",
+                    "text": "Gewährt: Greater Fulmination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|4",
+                    "text": "Gewährt: Greater Entropy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|5",
+                    "text": "Gewährt: Greater Impact Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|6",
+                    "text": "Gewährt: Greater Leadership Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|7",
+                    "text": "Gewährt: Greater Vitae Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|8",
+                    "text": "Gewährt: Greater Anima Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|9",
+                    "text": "Gewährt: Greater Resilience Affinity",
                     "type": "explicit"
                 },
                 {
@@ -5349,6 +5724,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2684397842",
+                    "text": "Erleidet # Chaosschaden pro Sekunde pro Entropischer Auszehrung, während Ihr nicht bei niedrigem Leben seid",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2689440364",
                     "text": "Eure Kreaturen erhalten für # Sekunde Unheilige Macht, wenn sie wiederbelebt werden",
                     "type": "explicit"
@@ -5431,6 +5811,11 @@
                 {
                     "id": "explicit.stat_2710292678",
                     "text": "#% Chance, dass Ihr beim Erhalt von Rausch bei Treffer stattdessen bis zu maximalem Rausch erhaltet",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2712223935",
+                    "text": "#% verringerte erlittene zerbrochene Rüstung",
                     "type": "explicit"
                 },
                 {
@@ -5566,6 +5951,11 @@
                 {
                     "id": "explicit.stat_275498888",
                     "text": "Maximale Qualität beträgt #%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2759282717",
+                    "text": "Gewährt die Fertigkeit: Reinheit des Eises",
                     "type": "explicit"
                 },
                 {
@@ -5866,6 +6256,16 @@
                 {
                     "id": "explicit.stat_2852112245",
                     "text": "Expeditionen in der Karte enthalten 1 Vaal-Relikt",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2852392113",
+                    "text": "Impales # time on Hit with Slam Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2853293879",
+                    "text": "Verliert sämtliche Entropische Auszehrung, wenn Ihr eine Fertigkeit zum idealen Zeitpunkt einsetzt",
                     "type": "explicit"
                 },
                 {
@@ -6246,6 +6646,11 @@
                 {
                     "id": "explicit.stat_2954116742|10169",
                     "text": "Weist zu: Ungehemmt",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|10201",
+                    "text": "Weist zu: Jähzornig",
                     "type": "explicit"
                 },
                 {
@@ -7126,6 +7531,11 @@
                 {
                     "id": "explicit.stat_2954116742|23630",
                     "text": "Weist zu: Selbstverbrennung",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|23685",
+                    "text": "Weist zu: Notkorken",
                     "type": "explicit"
                 },
                 {
@@ -8684,6 +9094,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|44322",
+                    "text": "Weist zu: Substitution",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|44330",
                     "text": "Weist zu: Beschichtete Waffen",
                     "type": "explicit"
@@ -10114,6 +10529,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|63086",
+                    "text": "Weist zu: Schnell zuschlagen",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|63255",
                     "text": "Weist zu: Raserei",
                     "type": "explicit"
@@ -10635,7 +11055,7 @@
                 },
                 {
                     "id": "explicit.stat_2976823491",
-                    "text": "Inflict Haunted for # second on Blinding an enemy",
+                    "text": "Verursacht für # Sekunde geplagt, wenn Ihr einen Gegner blendet",
                     "type": "explicit"
                 },
                 {
@@ -11030,7 +11450,7 @@
                 },
                 {
                     "id": "explicit.stat_309313137",
-                    "text": "Grants Skill: Heart of Ice",
+                    "text": "Gewährt die Fertigkeit: Herz aus Eis",
                     "type": "explicit"
                 },
                 {
@@ -11059,6 +11479,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3108160764",
+                    "text": "Verbraucht bei Nutzung alle Füllungen, um für # Sekunden Blutquelle zu gewähren",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3108672983",
                     "text": "Würfelt nur den minimalen oder maximalen Schadenswert für jeden Schadenstypen",
                     "type": "explicit"
@@ -11076,6 +11501,11 @@
                 {
                     "id": "explicit.stat_3113764475",
                     "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% verlängerte Fertigkeitseffektdauer",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3114348029",
+                    "text": "Verbraucht bei Verwendung eines Hiebs wenn möglich eine Widerstands-Ladung, um Krater auszulösen",
                     "type": "explicit"
                 },
                 {
@@ -11390,7 +11820,7 @@
                 },
                 {
                     "id": "explicit.stat_3201613524",
-                    "text": "Grants Skill: Withering Presence",
+                    "text": "Gewährt die Fertigkeit: Verkümmernde Präsenz",
                     "type": "explicit"
                 },
                 {
@@ -11401,6 +11831,16 @@
                 {
                     "id": "explicit.stat_3206904707",
                     "text": "#% erhöhte Magnituden von expliziten Kälte-Modifikatoren",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3213228749",
+                    "text": "Erhält # Füllungen, wenn Ihr eine Fertigkeit benutzt, pro 1% des maximalen Lebens, die die Vorauskosten dieser Fertigkeit betragen",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3215540405",
+                    "text": "Gewährt die Fertigkeit: Reinheit des Blitzes",
                     "type": "explicit"
                 },
                 {
@@ -11914,6 +12354,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3386654651",
+                    "text": "Treffer mit dieser Waffe spießen auf",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3387008487",
                     "text": "Verteidigt mit 200% der Rüstung",
                     "type": "explicit"
@@ -12089,6 +12534,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3419511257",
+                    "text": "Zerbrecht #% der Rüstung, wenn Ihr einen Gegner schwer betäubt",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3422093970",
                     "text": "#% Chance, dass von Euch eingesammelte Überreste als zusätzlich eingesammelter Überrest zählen",
                     "type": "explicit"
@@ -12231,6 +12681,11 @@
                 {
                     "id": "explicit.stat_3471443885",
                     "text": "#% des erlittenen Schadens von abgewendeten Treffern werden als Leben wiedergewonnen",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3471964705",
+                    "text": "Mondsegen bleibt aktiv, während in der Bären- oder Lindwurmgestalt",
                     "type": "explicit"
                 },
                 {
@@ -12524,6 +12979,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3566888924",
+                    "text": "Löst Aufspießende Klinge aus, wenn Ihr einen Gegner schwer betäubt",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_356835700",
                     "text": "Ihr zählt stattdessen als bei niedrigem Leben, während Ihr bei #% des maximalen Lebens oder weniger seid",
                     "type": "explicit"
@@ -12621,6 +13081,11 @@
                 {
                     "id": "explicit.stat_359380213",
                     "text": "Verursacht Elementar-Anfälligkeit, wenn diese Waffe Rüstung vollständig zerbricht",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3595175826",
+                    "text": "Der finale Bolzen von Armbrust-Angriffen verursacht bei Treffer Bluten",
                     "type": "explicit"
                 },
                 {
@@ -12955,7 +13420,7 @@
                 },
                 {
                     "id": "explicit.stat_3710790978",
-                    "text": "Invocated Spells deal #% more Damage",
+                    "text": "Heraufbeschwörte Zauber verursachen #% mehr Schaden",
                     "type": "explicit"
                 },
                 {
@@ -13209,6 +13674,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3813829651",
+                    "text": "Wiederholbare Zauber haben #% Chance, sich zu wiederholen",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_381470861",
                     "text": "Gegner erleiden Todesstoß beim Blocken",
                     "type": "explicit"
@@ -13246,6 +13716,11 @@
                 {
                     "id": "explicit.stat_3826125995",
                     "text": "Projektile von Zaubern können nicht durchbohren",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3828375170",
+                    "text": "Von Euch verursachtes Bluten verursacht den Schaden #% schneller",
                     "type": "explicit"
                 },
                 {
@@ -13394,8 +13869,28 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3831171903|34",
+                    "text": "Unbeugsamer Wille",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3831171903|35",
                     "text": "Arcane Archery",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3831171903|36",
+                    "text": "Leben in der Dunkelheit",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3831171903|37",
+                    "text": "Trarthanische Rebellionstechnik",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3831171903|38",
+                    "text": "Soforthilfe",
                     "type": "explicit"
                 },
                 {
@@ -13431,6 +13926,11 @@
                 {
                     "id": "explicit.stat_3832076641",
                     "text": "Wird benutzt, wenn Ihr eine Fertigkeit zum idealen Zeitpunkt loslasst",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3834562438",
+                    "text": "Erhaltet # Dunkelheit bei Treffer mit Chaos-Fertigkeiten",
                     "type": "explicit"
                 },
                 {
@@ -13514,13 +14014,298 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3850797892|1",
+                    "text": "Gewährt: Moderate Molten Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|10",
+                    "text": "Gewährt: Moderate Entropy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|11",
+                    "text": "Gewährt: Moderate Viscera Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|12",
+                    "text": "Gewährt: Moderate Lancing Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|13",
+                    "text": "Gewährt: Moderate Subdual Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|14",
+                    "text": "Gewährt: Moderate Crushing Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|15",
+                    "text": "Gewährt: Moderate Osteomancy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|16",
+                    "text": "Gewährt: Moderate Root Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|17",
+                    "text": "Gewährt: Moderate Leadership Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|18",
+                    "text": "Gewährt: Moderate Horde Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|19",
+                    "text": "Gewährt: Moderate Bond Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|2",
+                    "text": "Gewährt: Moderate Scorching Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|20",
+                    "text": "Gewährt: Moderate Adjuration Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|21",
+                    "text": "Gewährt: Moderate Vitae Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|22",
+                    "text": "Gewährt: Moderate Thirst Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|23",
+                    "text": "Gewährt: Moderate Hunger Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|24",
+                    "text": "Gewährt: Moderate Sanguimancy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|25",
+                    "text": "Gewährt: Moderate Anima Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|26",
+                    "text": "Gewährt: Moderate Welling Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|27",
+                    "text": "Gewährt: Moderate Satiety Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|28",
+                    "text": "Gewährt: Moderate Resilience Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|29",
+                    "text": "Gewährt: Moderate Elusion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|3",
+                    "text": "Gewährt: Moderate Infernal Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|30",
+                    "text": "Gewährt: Moderate Aegis Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|31",
+                    "text": "Gewährt: Moderate Initiative Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|32",
+                    "text": "Gewährt: Moderate Marksman Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|33",
+                    "text": "Gewährt: Moderate Reaper Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|34",
+                    "text": "Gewährt: Moderate Skulking Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|35",
+                    "text": "Gewährt: Moderate Agility Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|36",
+                    "text": "Gewährt: Moderate Tumble Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|37",
+                    "text": "Gewährt: Moderate Alacrity Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|38",
+                    "text": "Gewährt: Moderate Influence Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|39",
+                    "text": "Gewährt: Moderate Vigour Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|4",
+                    "text": "Gewährt: Moderate Glacial Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|40",
+                    "text": "Gewährt: Moderate Morale Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|41",
+                    "text": "Gewährt: Moderate Enhancement Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|42",
+                    "text": "Gewährt: Moderate Bastion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|43",
+                    "text": "Gewährt: Moderate Berserk Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|44",
+                    "text": "Gewährt: Moderate Flow Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|45",
+                    "text": "Gewährt: Moderate Boast Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|46",
+                    "text": "Gewährt: Moderate Monument Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3850797892|47",
                     "text": "Gewährt: Moderate Siege Affinity",
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3850797892|48",
+                    "text": "Gewährt: Moderate Slinger Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|49",
+                    "text": "Gewährt: Moderate Idolatry Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|5",
+                    "text": "Gewährt: Moderate Arctic Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|50",
+                    "text": "Gewährt: Moderate Principle Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|51",
+                    "text": "Gewährt: Moderate Dispersion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|52",
+                    "text": "Gewährt: Moderate Insulation Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|53",
+                    "text": "Gewährt: Moderate Conduction Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3850797892|54",
                     "text": "Gewährt: Moderate Order Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|55",
+                    "text": "Gewährt: Moderate Virulence Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|56",
+                    "text": "Gewährt: Moderate Anemia Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|57",
+                    "text": "Gewährt: Moderate Bewitchment Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|58",
+                    "text": "Gewährt: Moderate Ruination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|59",
+                    "text": "Gewährt: Moderate Liturgy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|6",
+                    "text": "Gewährt: Moderate Gelid Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|7",
+                    "text": "Gewährt: Moderate Fulmination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|8",
+                    "text": "Gewährt: Moderate Static Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|9",
+                    "text": "Gewährt: Moderate Charged Affinity",
                     "type": "explicit"
                 },
                 {
@@ -13825,7 +14610,7 @@
                 },
                 {
                     "id": "explicit.stat_3945050822",
-                    "text": "Grants Skill: Decompose",
+                    "text": "Gewährt die Fertigkeit: Zersetzen",
                     "type": "explicit"
                 },
                 {
@@ -14149,6 +14934,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4055634389",
+                    "text": "Kreaturen verursachen #% erhöhten Schaden pro 100 Eures maximalen Lebens",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4056809290",
                     "text": "Kann keine elementaren Beeinträchtigungen verursachen",
                     "type": "explicit"
@@ -14199,6 +14989,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4084872391",
+                    "text": "Löst Blutlache aus, wenn Eure Sandscheiben ablaufen",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4085211790",
                     "text": "# zu maximalen Schatten",
                     "type": "explicit"
@@ -14234,6 +15029,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4097332380",
+                    "text": "Löst bei Treffer mit Chaos-Fertigkeiten 'Von Dunkelheit umhüllen' aus",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4097623660",
                     "text": "Projektile verursachen 0% mehr Trefferschaden bei Zielen in den ersten 3.5 Metern ihrer Bewegung und skalieren hoch bis zu #% nach einer zurückgelegten Distanz von 7 Metern",
                     "type": "explicit"
@@ -14246,6 +15046,11 @@
                 {
                     "id": "explicit.stat_4100842845",
                     "text": "Manawiederherstellung von Fläschchen kann maximales Mana während der Wirkung überfüllen",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4101210464",
+                    "text": "Löst bei Hieb Huschender Stein aus",
                     "type": "explicit"
                 },
                 {
@@ -14286,6 +15091,11 @@
                 {
                     "id": "explicit.stat_4112450013",
                     "text": "Ihr erleidet keinen extra Schaden bei Bewegung, während Ihr blutet",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4116806996",
+                    "text": "Durch das Extrahieren von Aufspießungen stellt Ihr über 4 Sekunden #% des extrahierten Schadens als Leben wieder her",
                     "type": "explicit"
                 },
                 {
@@ -14415,7 +15225,7 @@
                 },
                 {
                     "id": "explicit.stat_4154227677",
-                    "text": "Grants Skill: Unleash",
+                    "text": "Gewährt die Fertigkeit: Entfesseln",
                     "type": "explicit"
                 },
                 {
@@ -14466,6 +15276,11 @@
                 {
                     "id": "explicit.stat_4166288804",
                     "text": "Kreaturen explodieren bei Tod und verursachen bei Gegnern innerhalb von 2 Metern\n#% ihres maximalen Lebens als physischen Schaden",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4172329735",
+                    "text": "Löst Eisfragmente aus, wenn Ihr einen eingefrorenen Gegner trefft",
                     "type": "explicit"
                 },
                 {
@@ -14599,6 +15414,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4224337800",
+                    "text": "Lebensraub-Effekte dauern an, wenn das unreservierte Leben gefüllt ist",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4224832423",
                     "text": "#% Chance, dass Zauberfertigkeiten 8 zusätzliche Projektile in einem Kreis feuern",
                     "type": "explicit"
@@ -14656,6 +15476,11 @@
                 {
                     "id": "explicit.stat_4238331303",
                     "text": "Immobilisiert Gegner bei #% Aufbau anstatt 100%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4239475342",
+                    "text": "Kreaturen haben #% erhöhte kritische Trefferchance pro 100 Eures maximalen Lebens",
                     "type": "explicit"
                 },
                 {
@@ -14776,6 +15601,11 @@
                 {
                     "id": "explicit.stat_4270096386",
                     "text": "Treffer haben #% erhöhte kritische Trefferchance gegen Euch",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4272554393",
+                    "text": "Verursacht verderbtes Blut in Höhe von #% des verursachten physischen Trefferschadens",
                     "type": "explicit"
                 },
                 {
@@ -16229,6 +17059,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_482932755",
+                    "text": "#% erhöhter zusätzlicher Lebensverlust von verderbtem Blut",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_484792219",
                     "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhte Betäubungsschwelle",
                     "type": "explicit"
@@ -16584,6 +17419,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_608798325",
+                    "text": "Verbraucht beim Treffen wenn möglich eine Energie-Ladung, um Mondstrahlen auszulösen",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_610095670",
                     "text": "Fertigkeiten erhalten #% erhöhte kritische Trefferchance pro verbundener Blauer Unterstützungsgemme",
                     "type": "explicit"
@@ -16611,6 +17451,11 @@
                 {
                     "id": "explicit.stat_619764700",
                     "text": "Wenn Ihr einen Zauber wirkt, setzt Ihr ein Manafläschchen, das mehr als 50% der maximalen Füllungen übrig hat, auf 50%\nDieser Zauber verursacht #% mehr Chaosschaden über Zeit pro Fläschchenfüllung, die auf diese Weise entfernt wurde",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_623135279",
+                    "text": "Wenn verderbtes Blut die Hälfte Eures maximalen Lebens erreicht, wird es entfernt, um erstarrtes Blut zu erhalten",
                     "type": "explicit"
                 },
                 {
@@ -16701,6 +17546,11 @@
                 {
                     "id": "explicit.stat_65135897",
                     "text": "Kann keine Schild-Fertigkeiten benutzen",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_653358410",
+                    "text": "# zur Stufe aller Wind-Fertigkeitengemmen",
                     "type": "explicit"
                 },
                 {
@@ -16971,6 +17821,11 @@
                 {
                     "id": "explicit.stat_758893621",
                     "text": "Verursacht #% des physischen Schadens als extra Kälteschaden",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_763210054",
+                    "text": "# zu Rüstung und Ausweichwert",
                     "type": "explicit"
                 },
                 {
@@ -17290,7 +18145,7 @@
                 },
                 {
                     "id": "explicit.stat_860496443",
-                    "text": "Physical Spell Hits inflict Bleeding",
+                    "text": "Physische Zaubertreffer verursachen Bluten",
                     "type": "explicit"
                 },
                 {
@@ -17540,7 +18395,7 @@
                 },
                 {
                     "id": "explicit.stat_944643028",
-                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% Chance, bei Treffer Bluten zu verursachen",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% Chance, Bluten zu verursachen",
                     "type": "explicit"
                 },
                 {
@@ -17605,7 +18460,7 @@
                 },
                 {
                     "id": "explicit.stat_969061981",
-                    "text": "Grants Skill: Impurity",
+                    "text": "Gewährt die Fertigkeit: Unreinheit",
                     "type": "explicit"
                 },
                 {
@@ -18215,6 +19070,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2250681686",
+                    "text": "Granaten-Fertigkeiten haben +# Abklingzeit-Nutzung",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2251279027",
                     "text": "# zur Stufe aller verderbten Fertigkeitengemmen",
                     "type": "implicit"
@@ -18226,7 +19086,7 @@
                 },
                 {
                     "id": "implicit.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#% übertreffende Chance, ein Ziel zu durchbohren",
                     "type": "implicit"
                 },
                 {
@@ -18275,13 +19135,23 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2480498143",
+                    "text": "#% der Manakosten von Fertigkeiten werden in Lebenskosten umgewandelt",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2487305362",
                     "text": "#% erhöhte Magnitude von Gift, das Ihr anwendet",
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2515915065",
+                    "text": "Fangzähne von Agnar verursachen Bluten",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2523260499",
-                    "text": "#% chance to double Projectiles of Merging Skills",
+                    "text": "#% Chance, die Projektile von zusammenfügenden Fertigkeiten zu verdoppeln",
                     "type": "implicit"
                 },
                 {
@@ -18700,6 +19570,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_3722723498",
+                    "text": "Munitions-Fertigkeiten laden eine um #% erhöhte Anzahl von Bolzen nach",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_374638744",
                     "text": "Aufspießende Treffer mit dieser Waffe spießen # Mal auf",
                     "type": "implicit"
@@ -18965,6 +19840,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_727004782",
+                    "text": "Kälteschaden wird auch auf die Magnitude von Bluten angerechnet",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_731781020",
                     "text": "Fläschchen erhalten # Füllungen pro Sekunde",
                     "type": "implicit"
@@ -19005,6 +19885,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_818877178",
+                    "text": "#% erhöhte Magnitude der Pariert-Schwächung",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_821241191",
                     "text": "#% erhöhte Lebenswiederherstellung von Fläschchen",
                     "type": "implicit"
@@ -19035,6 +19920,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_955611304",
+                    "text": "Ihr verbleibt in der Bereitschaftshaltung, wenn Ihr pariert",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_958696139",
                     "text": "Gewährt 1 zusätzlichen Fertigkeitenplatz",
                     "type": "implicit"
@@ -19055,6 +19945,16 @@
         },
         {
             "entries": [
+                {
+                    "id": "fractured.forgemarked|11",
+                    "text": "Blutspur von Komaki",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|2",
+                    "text": "Größere Schmiedespur (Waffen)",
+                    "type": "fractured"
+                },
                 {
                     "id": "fractured.stat_1002362373",
                     "text": "#% erhöhter Nahkampfschaden",
@@ -19161,6 +20061,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1094683419",
+                    "text": "Fertigkeiten, die durch elementare Bodenflächen verstärkt werden können,\nkönnen auch durch blutigen Boden verstärkt werden",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1104825894",
                     "text": "#% schnellere Aktivierung von Flüchen",
                     "type": "fractured"
@@ -19248,6 +20153,11 @@
                 {
                     "id": "fractured.stat_1202301673",
                     "text": "# zur Stufe aller Projektil-Fertigkeiten",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1202697865",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhter Schaden mit Hinterhalt-Fertigkeiten",
                     "type": "fractured"
                 },
                 {
@@ -19401,6 +20311,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1374233449",
+                    "text": "Löst Blutnova aus, wenn Ihr ein Lebensfläschchen benutzt",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1379411836",
                     "text": "# zu allen Attributen",
                     "type": "fractured"
@@ -19446,6 +20361,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1417549986",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhter Schaden mit Schwertern",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1423639565",
                     "text": "Kreaturen haben #% zu allen Elementarwiderständen",
                     "type": "fractured"
@@ -19473,6 +20393,11 @@
                 {
                     "id": "fractured.stat_1435748744",
                     "text": "Fluch-Fertigkeiten haben #% verlängerte Fertigkeitseffektdauer",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1441232665",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhter Schaden mit Dolchen",
                     "type": "fractured"
                 },
                 {
@@ -19538,6 +20463,16 @@
                 {
                     "id": "fractured.stat_1514844108",
                     "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% verlängerte Pariert-Schwächungsdauer",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1516616862",
+                    "text": "Wandelnde Katastrophe bleibt aktiv, während in der Werwolf- oder Lindwurmgestalt",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1523029617",
+                    "text": "Gewährt die Fertigkeit: Reinheit des Feuers",
                     "type": "fractured"
                 },
                 {
@@ -19636,8 +20571,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1610325947",
+                    "text": "Gewährt die Fertigkeit: Zauberkünstler",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1629357380",
                     "text": "Spieler werden periodisch verflucht mit Fesseln der Zeit",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1631992509",
+                    "text": "#% erhöhte Fertigkeitengeschwindigkeit, während Ihr in Sturm-Fertigkeiten seid, die Ihr selbst benutzt",
                     "type": "fractured"
                 },
                 {
@@ -19706,6 +20651,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1745542449",
+                    "text": "#% erhöhte erhaltene Boni von Gestaltwandelformen",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_174664100",
                     "text": "Kreaturen haben #% erhöhte Bewegungsgeschwindigkeit",
                     "type": "fractured"
@@ -19767,7 +20717,7 @@
                 },
                 {
                     "id": "fractured.stat_1800303440",
-                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% Surpassing chance to Pierce a target",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% übertreffende Chance, ein Ziel zu durchbohren",
                     "type": "fractured"
                 },
                 {
@@ -19841,6 +20791,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1876670776",
+                    "text": "Sandscheiben haben #% vergrößerten Wirkungsbereich",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1879206848",
                     "text": "#% erhöhte Wirkung von vollständig zerbrochener Rüstung",
                     "type": "fractured"
@@ -19883,6 +20838,16 @@
                 {
                     "id": "fractured.stat_1913583994",
                     "text": "#% erhöhte Monster-Angriffsgeschwindigkeit",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1926991362",
+                    "text": "Kriegsschreie verursachen Blenden",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1927418181",
+                    "text": "Gewährt die Fertigkeit: Rune der Macht",
                     "type": "fractured"
                 },
                 {
@@ -19966,6 +20931,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_202130147",
+                    "text": "#% übertreffende Chance, eine zusätzliche Spalte zu erzeugen",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2023107756",
                     "text": "Stellt bei Tötung #% des maximalen Lebens wieder her",
                     "type": "fractured"
@@ -20008,6 +20978,21 @@
                 {
                     "id": "fractured.stat_2081918629",
                     "text": "#% erhöhte Wirkung von eingefassten Augmentationsgegenständen",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2083919829",
+                    "text": "Löst Elementarentladung aus, wenn Ihr Entzünden verbraucht",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2087242495",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch Sandscheiben haben #% vergrößerten Wirkungsbereich",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2092597503",
+                    "text": "Eure Sandscheiben sind vampirisch",
                     "type": "fractured"
                 },
                 {
@@ -20071,6 +21056,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2148999925",
+                    "text": "# zur Stufe aller Kriegsschrei-Fertigkeitengemmen",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2149603090",
                     "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% beschleunigte Abklingzeit-Rate",
                     "type": "fractured"
@@ -20097,7 +21087,7 @@
                 },
                 {
                     "id": "fractured.stat_2174054121",
-                    "text": "#% Chance, bei Treffer Bluten zu verursachen",
+                    "text": "#% Chance, Bluten zu verursachen",
                     "type": "fractured"
                 },
                 {
@@ -20182,7 +21172,7 @@
                 },
                 {
                     "id": "fractured.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#% übertreffende Chance, ein Ziel zu durchbohren",
                     "type": "fractured"
                 },
                 {
@@ -20203,6 +21193,11 @@
                 {
                     "id": "fractured.stat_2347036682",
                     "text": "Verbündete in Eurer Präsenz verursachen # bis # zusätzlichen Kälte-Angriffsschaden",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2352969338",
+                    "text": "Erstschläge rauben #% des physischen Angriffsschadens als Leben",
                     "type": "fractured"
                 },
                 {
@@ -20243,6 +21238,11 @@
                 {
                     "id": "fractured.stat_239953100",
                     "text": "# zur Stufe aller Fallen-Fertigkeiten",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2401517567",
+                    "text": "#% verlängerte Schattendauer",
                     "type": "fractured"
                 },
                 {
@@ -20342,7 +21342,7 @@
                 },
                 {
                     "id": "fractured.stat_2523260499",
-                    "text": "#% chance to double Projectiles of Merging Skills",
+                    "text": "#% Chance, die Projektile von zusammenfügenden Fertigkeiten zu verdoppeln",
                     "type": "fractured"
                 },
                 {
@@ -20353,6 +21353,11 @@
                 {
                     "id": "fractured.stat_2527686725",
                     "text": "#% erhöhte Magnitude von Schock, den Ihr verursacht",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2530234429",
+                    "text": "Hinterhältige Treffer sind verderbend",
                     "type": "fractured"
                 },
                 {
@@ -20368,6 +21373,11 @@
                 {
                     "id": "fractured.stat_2539290279",
                     "text": "Monster haben Rüstung",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2544540062",
+                    "text": "Fertigkeiten, die Spalten erzeugen, haben #% Chance, eine zusätzliche Spalte zu erzeugen",
                     "type": "fractured"
                 },
                 {
@@ -20411,6 +21421,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2587176568",
+                    "text": "#% erhöhte Reservierungseffizienz von Fertigkeiten",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2590797182",
                     "text": "#% erhöhter Malus auf die Bewegungsgeschwindigkeit vom Benutzen von Fertigkeiten, während Ihr in Bewegung seid",
                     "type": "fractured"
@@ -20438,6 +21453,56 @@
                 {
                     "id": "fractured.stat_2639966148",
                     "text": "Kreaturen werden #% schneller wiederbelebt",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|1",
+                    "text": "Vermächtnis von Amethyst",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|10",
+                    "text": "Vermächtnis von Saphir",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|11",
+                    "text": "Vermächtnis von Silber",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|12",
+                    "text": "Vermächtnis von Stibnit",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|13",
+                    "text": "Vermächtnis von Schwefel",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|14",
+                    "text": "Vermächtnis von Topas",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|2",
+                    "text": "Vermächtnis von Basalt",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|3",
+                    "text": "Vermächtnis von Bismut",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|4",
+                    "text": "Vermächtnis von Diamant",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|6",
+                    "text": "Vermächtnis von Granit",
                     "type": "fractured"
                 },
                 {
@@ -20496,6 +21561,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2712223935",
+                    "text": "#% verringerte erlittene zerbrochene Rüstung",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2720982137",
                     "text": "Banner-Fertigkeiten haben #% verlängerte Dauer",
                     "type": "fractured"
@@ -20511,6 +21581,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2745872050",
+                    "text": "#% erhöhte Fortbewegungsdistanz von Sandscheiben",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_274716455",
                     "text": "#% erhöhter Bonus für kritische Zaubertreffer",
                     "type": "fractured"
@@ -20523,6 +21598,11 @@
                 {
                     "id": "fractured.stat_2753083623",
                     "text": "Monster haben #% erhöhte kritische Trefferchance",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2759282717",
+                    "text": "Gewährt die Fertigkeit: Reinheit des Eises",
                     "type": "fractured"
                 },
                 {
@@ -20583,6 +21663,11 @@
                 {
                     "id": "fractured.stat_2849546516",
                     "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch Meta-Fertigkeiten erhalten #% erhöhte Energie",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2852392113",
+                    "text": "Impales # time on Hit with Slam Skills",
                     "type": "fractured"
                 },
                 {
@@ -20688,6 +21773,11 @@
                 {
                     "id": "fractured.stat_2951965588",
                     "text": "Verursacht bei Treffer Elementar-Anfälligkeit, während Ihr einen Rubin und einen Smaragd eingefasst habt",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2952321065",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch Schatten haben #% erhöhtes maximales Leben",
                     "type": "fractured"
                 },
                 {
@@ -23967,7 +25057,7 @@
                 },
                 {
                     "id": "fractured.stat_2976823491",
-                    "text": "Inflict Haunted for # second on Blinding an enemy",
+                    "text": "Verursacht für # Sekunde geplagt, wenn Ihr einen Gegner blendet",
                     "type": "fractured"
                 },
                 {
@@ -24042,7 +25132,7 @@
                 },
                 {
                     "id": "fractured.stat_309313137",
-                    "text": "Grants Skill: Heart of Ice",
+                    "text": "Gewährt die Fertigkeit: Herz aus Eis",
                     "type": "fractured"
                 },
                 {
@@ -24066,8 +25156,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3114348029",
+                    "text": "Verbraucht bei Verwendung eines Hiebs wenn möglich eine Widerstands-Ladung, um Krater auszulösen",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3119612865",
                     "text": "Kreaturen haben #% zusätzliche physische Schadensminderung",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3121643068",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% übertreffende Chance, eine zusätzliche Aufspießung zu extrahieren",
                     "type": "fractured"
                 },
                 {
@@ -24167,12 +25267,17 @@
                 },
                 {
                     "id": "fractured.stat_3201613524",
-                    "text": "Grants Skill: Withering Presence",
+                    "text": "Gewährt die Fertigkeit: Verkümmernde Präsenz",
                     "type": "fractured"
                 },
                 {
                     "id": "fractured.stat_3206904707",
                     "text": "#% erhöhte Magnituden von expliziten Kälte-Modifikatoren",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3215540405",
+                    "text": "Gewährt die Fertigkeit: Reinheit des Blitzes",
                     "type": "fractured"
                 },
                 {
@@ -24286,6 +25391,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3326644072",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch Gefahren haben #% übertreffende Chance, wieder scharfgestellt zu werden",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3336230913",
                     "text": "# zu maximalem Runenschutz",
                     "type": "fractured"
@@ -24333,6 +25443,11 @@
                 {
                     "id": "fractured.stat_3377888098",
                     "text": "#% verlängerte Fertigkeitseffektdauer",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3379340589",
+                    "text": "Ihr könnt bei Zielen maximal # Aufspießungen verursachen",
                     "type": "fractured"
                 },
                 {
@@ -24401,6 +25516,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3419511257",
+                    "text": "Zerbrecht #% der Rüstung, wenn Ihr einen Gegner schwer betäubt",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3422093970",
                     "text": "#% Chance, dass von Euch eingesammelte Überreste als zusätzlich eingesammelter Überrest zählen",
                     "type": "fractured"
@@ -24411,8 +25531,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3459470913",
+                    "text": "Gefahren haben #% übertreffende Chance, wieder scharfgestellt zu werden",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3465022881",
                     "text": "#% zu Blitz- und Chaoswiderständen",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3471964705",
+                    "text": "Mondsegen bleibt aktiv, während in der Bären- oder Lindwurmgestalt",
                     "type": "fractured"
                 },
                 {
@@ -24481,6 +25611,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3537994888",
+                    "text": "#% Chance, eine zusätzliche Energie-Ladung zu erhalten, wenn Ihr eine Energie-Ladung erhaltet",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3544800472",
                     "text": "#% erhöhte Schwelle für elementare Beeinträchtigungen",
                     "type": "fractured"
@@ -24488,6 +25623,11 @@
                 {
                     "id": "fractured.stat_3556824919",
                     "text": "#% erhöhter Bonus für kritische Treffer",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3566888924",
+                    "text": "Löst Aufspießende Klinge aus, wenn Ihr einen Gegner schwer betäubt",
                     "type": "fractured"
                 },
                 {
@@ -24518,6 +25658,11 @@
                 {
                     "id": "fractured.stat_3590792340",
                     "text": "#% erhöhte erhaltene Manafläschchenfüllungen",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3595175826",
+                    "text": "Der finale Bolzen von Armbrust-Angriffen verursacht bei Treffer Bluten",
                     "type": "fractured"
                 },
                 {
@@ -24573,6 +25718,11 @@
                 {
                     "id": "fractured.stat_3669820740",
                     "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% des erlittenen Schadens werden als Leben wiedergewonnen",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3675300253",
+                    "text": "Schläge verursachen Streuschaden",
                     "type": "fractured"
                 },
                 {
@@ -24701,6 +25851,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3834562438",
+                    "text": "Erhaltet # Dunkelheit bei Treffer mit Chaos-Fertigkeiten",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3837707023",
                     "text": "Kreaturen haben #% zu Chaoswiderstand",
                     "type": "fractured"
@@ -24766,6 +25921,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3885501357",
+                    "text": "#% erhöhte erhaltene Boni vom ausgerüsteten rechten Ring",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3891355829|1",
                     "text": "Wertet Radius zu mittel auf",
                     "type": "fractured"
@@ -24807,7 +25967,7 @@
                 },
                 {
                     "id": "fractured.stat_3945050822",
-                    "text": "Grants Skill: Decompose",
+                    "text": "Gewährt die Fertigkeit: Zersetzen",
                     "type": "fractured"
                 },
                 {
@@ -24876,6 +26036,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4042144317",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% verlängerte Schattendauer",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4045894391",
                     "text": "#% erhöhter Schaden mit Kampfstäben",
                     "type": "fractured"
@@ -24898,6 +26063,11 @@
                 {
                     "id": "fractured.stat_4081947835",
                     "text": "Projektile haben #% Chance, sich vom Gelände aus ein zusätzliches Mal zu verketten",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4084872391",
+                    "text": "Löst Blutlache aus, wenn Eure Sandscheiben ablaufen",
                     "type": "fractured"
                 },
                 {
@@ -24926,6 +26096,16 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4097332380",
+                    "text": "Löst bei Treffer mit Chaos-Fertigkeiten 'Von Dunkelheit umhüllen' aus",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4101210464",
+                    "text": "Löst bei Hieb Huschender Stein aus",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4101445926",
                     "text": "#% erhöhte Manakosteneffizienz",
                     "type": "fractured"
@@ -24933,6 +26113,11 @@
                 {
                     "id": "fractured.stat_4101943684",
                     "text": "Monster haben #% erhöhte Betäubungsschwelle",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4122481434",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhte Magnitude von Aufspießen",
                     "type": "fractured"
                 },
                 {
@@ -24956,6 +26141,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4145229342",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% übertreffende Chance, eine zusätzliche Spalte zu erzeugen",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4147510958",
                     "text": "Siegel-Fertigkeiten haben # zu maximalen Siegeln",
                     "type": "fractured"
@@ -24967,7 +26157,7 @@
                 },
                 {
                     "id": "fractured.stat_4154227677",
-                    "text": "Grants Skill: Unleash",
+                    "text": "Gewährt die Fertigkeit: Entfesseln",
                     "type": "fractured"
                 },
                 {
@@ -24978,6 +26168,11 @@
                 {
                     "id": "fractured.stat_4162678661",
                     "text": "Kleine Passive Fertigkeiten im Radius gewähren auch Mal-Fertigkeiten haben #% verlängerte Fertigkeitseffektdauer",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4172329735",
+                    "text": "Löst Eisfragmente aus, wenn Ihr einen eingefrorenen Gegner trefft",
                     "type": "fractured"
                 },
                 {
@@ -25031,6 +26226,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4245807640",
+                    "text": "#% erhöhter Schaden mit Hinterhalt-Fertigkeiten",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4258000627",
                     "text": "Kleine Passive Fertigkeiten im Radius gewähren auch Macht bei Treffer benommen",
                     "type": "fractured"
@@ -25046,8 +26246,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4260011184",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% erhöhte Fortbewegungsdistanz von Sandscheiben",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4264461288",
                     "text": "Fertigkeiten generieren # Ruhm, wenn Ihr einen Kriegsschrei benutzt",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4272554393",
+                    "text": "Verursacht verderbtes Blut in Höhe von #% des verursachten physischen Trefferschadens",
                     "type": "fractured"
                 },
                 {
@@ -25131,6 +26341,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_513747733",
+                    "text": "#% erhöhte erhaltene Boni vom ausgerüsteten linken Ring",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_517664839",
                     "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhter Schaden mit Armbrüsten",
                     "type": "fractured"
@@ -25183,6 +26398,11 @@
                 {
                     "id": "fractured.stat_554690751",
                     "text": "Spieler werden periodisch verflucht mit Elementarempfindlichkeit",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_554899692",
+                    "text": "# Phiolen-Platz (Global)",
                     "type": "fractured"
                 },
                 {
@@ -25241,6 +26461,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_608798325",
+                    "text": "Verbraucht beim Treffen wenn möglich eine Energie-Ladung, um Mondstrahlen auszulösen",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_61644361",
                     "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% verlängerte Unterkühlungsdauer bei Gegnern",
                     "type": "fractured"
@@ -25258,6 +26483,11 @@
                 {
                     "id": "fractured.stat_644456512",
                     "text": "#% verringerte verbrauchte Fläschchenfüllungen",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_653358410",
+                    "text": "# zur Stufe aller Wind-Fertigkeitengemmen",
                     "type": "fractured"
                 },
                 {
@@ -25366,6 +26596,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_787297801",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhter Schaden von Fragment-Fertigkeiten",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_789117908",
                     "text": "#% erhöhte Manaregenerations-Rate",
                     "type": "fractured"
@@ -25431,6 +26666,16 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_83050999",
+                    "text": "#% erhöhter Schaden mit Schwertern",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_836472423",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhter Fallenschaden",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_844449513",
                     "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% erhöhte Bewegungsgeschwindigkeit",
                     "type": "fractured"
@@ -25441,8 +26686,13 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_859094198",
+                    "text": "#% erhöhte Magnitude von Aufspießen",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_860496443",
-                    "text": "Physical Spell Hits inflict Bleeding",
+                    "text": "Physische Zaubertreffer verursachen Bluten",
                     "type": "fractured"
                 },
                 {
@@ -25486,6 +26736,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_93265040",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% beschleunigte Abklingzeit-Rate für Fallenwurf",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_933355817",
                     "text": "#% Chance, Untoter Archon zu erhalten, wenn Ihr ein Opfer erstellt",
                     "type": "fractured"
@@ -25502,7 +26757,7 @@
                 },
                 {
                     "id": "fractured.stat_944643028",
-                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% Chance, bei Treffer Bluten zu verursachen",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% Chance, Bluten zu verursachen",
                     "type": "fractured"
                 },
                 {
@@ -25527,7 +26782,7 @@
                 },
                 {
                     "id": "fractured.stat_969061981",
-                    "text": "Grants Skill: Impurity",
+                    "text": "Gewährt die Fertigkeit: Unreinheit",
                     "type": "fractured"
                 },
                 {
@@ -25694,6 +26949,11 @@
                 {
                     "id": "crafted.stat_1321054058",
                     "text": "Verursacht #% des Schadens als extra Feuerschaden mit Zaubern",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_1321104829",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% erhöhte Magnitude von Beeinträchtigungen, die Ihr verursacht",
                     "type": "crafted"
                 },
                 {
@@ -26099,6 +27359,11 @@
                 {
                     "id": "crafted.stat_2954116742|10169",
                     "text": "Weist zu: Ungehemmt",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|10201",
+                    "text": "Weist zu: Jähzornig",
                     "type": "crafted"
                 },
                 {
@@ -26979,6 +28244,11 @@
                 {
                     "id": "crafted.stat_2954116742|23630",
                     "text": "Weist zu: Selbstverbrennung",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|23685",
+                    "text": "Weist zu: Notkorken",
                     "type": "crafted"
                 },
                 {
@@ -28517,6 +29787,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|44322",
+                    "text": "Weist zu: Substitution",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|44330",
                     "text": "Weist zu: Beschichtete Waffen",
                     "type": "crafted"
@@ -28704,6 +29979,11 @@
                 {
                     "id": "crafted.stat_2954116742|46499",
                     "text": "Weist zu: Mumm",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|46565",
+                    "text": "Weist zu: Geist von Daresso",
                     "type": "crafted"
                 },
                 {
@@ -29927,6 +31207,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|63086",
+                    "text": "Weist zu: Schnell zuschlagen",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|63255",
                     "text": "Weist zu: Raserei",
                     "type": "crafted"
@@ -30394,6 +31679,11 @@
                 {
                     "id": "crafted.stat_3035140377",
                     "text": "# zur Stufe aller Angriffsfertigkeiten",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_3113764475",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% verlängerte Fertigkeitseffektdauer",
                     "type": "crafted"
                 },
                 {
@@ -30958,6 +32248,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_1263439668",
+                    "text": "Wenn Ihr # stehlt, erhaltet Ihr stattdessen für 20 Sekunden eine zufällige Schreinstärkung",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_1315743832",
                     "text": "#% erhöhter Dornenschaden",
                     "type": "enchant"
@@ -31134,7 +32429,7 @@
                 },
                 {
                     "id": "enchant.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#% übertreffende Chance, ein Ziel zu durchbohren",
                     "type": "enchant"
                 },
                 {
@@ -31538,6 +32833,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|143",
+                    "text": "Weist zu: Schwarzfeuer-Gebräu",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|14324",
                     "text": "Weist zu: Arkane Blüte",
                     "type": "enchant"
@@ -31635,6 +32935,11 @@
                 {
                     "id": "enchant.stat_2954116742|15374",
                     "text": "Weist zu: Gesundes Herz",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|15435",
+                    "text": "Weist zu: Dauerhafte Bewegung",
                     "type": "enchant"
                 },
                 {
@@ -31870,6 +33175,11 @@
                 {
                     "id": "enchant.stat_2954116742|18308",
                     "text": "Weist zu: Ausbluten",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|18357",
+                    "text": "Weist zu: Erregung des Folterers",
                     "type": "enchant"
                 },
                 {
@@ -32128,6 +33438,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|21816",
+                    "text": "Weist zu: Klingen-Kondensator",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|21877",
                     "text": "Weist zu: Flüstern aus der Dunkelheit",
                     "type": "enchant"
@@ -32225,6 +33540,11 @@
                 {
                     "id": "enchant.stat_2954116742|23630",
                     "text": "Weist zu: Selbstverbrennung",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|23685",
+                    "text": "Weist zu: Notkorken",
                     "type": "enchant"
                 },
                 {
@@ -32408,6 +33728,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|25823",
+                    "text": "Weist zu: Rongokurais Gnade",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|25971",
                     "text": "Weist zu: Zehnfache Angriffe",
                     "type": "enchant"
@@ -32435,6 +33760,11 @@
                 {
                     "id": "enchant.stat_2954116742|26214",
                     "text": "Weist zu: Herrschaft",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|26278",
+                    "text": "Weist zu: Brüllen der Riesen",
                     "type": "enchant"
                 },
                 {
@@ -32708,6 +34038,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|29726",
+                    "text": "Weist zu: Katalytischer Auslöser",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|29762",
                     "text": "Weist zu: Tiefes Brüllen",
                     "type": "enchant"
@@ -32965,6 +34300,11 @@
                 {
                     "id": "enchant.stat_2954116742|32976",
                     "text": "Weist zu: Gemmenenthusiast",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|32979",
+                    "text": "Weist zu: Klingenmeister",
                     "type": "enchant"
                 },
                 {
@@ -33618,6 +34958,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|40926",
+                    "text": "Weist zu: Plünderung",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|40985",
                     "text": "Weist zu: Ermächtigende Überreste",
                     "type": "enchant"
@@ -34198,6 +35543,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|47569",
+                    "text": "Weist zu: Schuld gegenüber der Dunkelheit",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|47635",
                     "text": "Weist zu: Überladen",
                     "type": "enchant"
@@ -34675,6 +36025,11 @@
                 {
                     "id": "enchant.stat_2954116742|53265",
                     "text": "Weist zu: Biss der Natur",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|53287",
+                    "text": "Weist zu: Geheime Ingenieurkunst",
                     "type": "enchant"
                 },
                 {
@@ -35548,6 +36903,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|64326",
+                    "text": "Weist zu: Gefahr in unmittelbarer Nähe",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|64415",
                     "text": "Weist zu: Zerschmetternde Benommenheit",
                     "type": "enchant"
@@ -35655,6 +37015,11 @@
                 {
                     "id": "enchant.stat_2954116742|6655",
                     "text": "Weist zu: Verschlimmerung",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|6681",
+                    "text": "Weist zu: Blockade der Ahnen",
                     "type": "enchant"
                 },
                 {
@@ -35965,6 +37330,11 @@
                 {
                     "id": "enchant.stat_3138466258",
                     "text": "#% erhöhte gefundene Tafeln im Gebiet",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_3139889462",
+                    "text": "Wenn Ihr # stehlt, erhaltet Ihr stattdessen für 20 Sekunden einen zufälligen abgründigen Modifikator",
                     "type": "enchant"
                 },
                 {
@@ -36561,6 +37931,11 @@
                 {
                     "id": "rune.stat_138373935",
                     "text": "#% zu Chaoswiderstand für jeden ausgerüsteten verderbten Gegenstand",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_138409382",
+                    "text": "Fallen haben #% übertreffende Chance, wieder scharfgestellt zu werden",
                     "type": "augment"
                 },
                 {
@@ -37184,8 +38559,13 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2158964500",
+                    "text": "#% übertreffende Chance, eine zusätzliche Aufspießung zu extrahieren",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2174054121",
-                    "text": "#% Chance, bei Treffer Bluten zu verursachen",
+                    "text": "#% Chance, Bluten zu verursachen",
                     "type": "augment"
                 },
                 {
@@ -37239,6 +38619,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2244366478",
+                    "text": "Für die Bestimmung der Magnitude für Aufspießen wird Kälteschaden so behandelt, als ob er physischer Schaden wäre",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2246411426",
                     "text": "Verbunden: #% erhöhtes maximales Leben",
                     "type": "augment"
@@ -37261,6 +38646,11 @@
                 {
                     "id": "rune.stat_226999623",
                     "text": "Gefährten erhalten für # Sekunde Ansturm, wenn sie Eure Maltragenden Ziele treffen",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_227374493",
+                    "text": "#% erhöhter Malus auf die Bewegungsgeschwindigkeit, wenn Ihr die Bereitschaftshaltung benutzt, während Ihr in Bewegung seid",
                     "type": "augment"
                 },
                 {
@@ -38251,6 +39641,11 @@
                 {
                     "id": "rune.stat_3489782002",
                     "text": "# zu maximalem Energieschild",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3493515042",
+                    "text": "Verbunden: Schwert-Fertigkeiten, die in der Bereitschaftshaltung benutzt werden, haben #% Chance, geechot zu werden",
                     "type": "augment"
                 },
                 {
@@ -39249,6 +40644,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_970154089",
+                    "text": "Verbunden: #% erhöhte Magnitude von Aufspießen",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_970213192",
                     "text": "#% erhöhte Fertigkeitengeschwindigkeit",
                     "type": "augment"
@@ -39271,6 +40671,11 @@
                 {
                     "id": "rune.stat_98977150",
                     "text": "Schmerzvolle Einstimmung",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_990861711",
+                    "text": "Jeder Rausch gewährt auch # Lebensregeneration pro Sekunde",
                     "type": "augment"
                 },
                 {
@@ -39520,6 +40925,16 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1202697865",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhter Schaden mit Hinterhalt-Fertigkeiten",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_1228682002",
+                    "text": "#% Chance, eine zusätzliche Widerstands-Ladung zu erhalten, wenn Ihr eine Widerstands-Ladung erhaltet",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1238227257",
                     "text": "Schwächungen auf Euch klingen #% schneller ab",
                     "type": "desecrated"
@@ -39760,6 +41175,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1417549986",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhter Schaden mit Schwertern",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1423639565",
                     "text": "Kreaturen haben #% zu allen Elementarwiderständen",
                     "type": "desecrated"
@@ -39785,6 +41205,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1441232665",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhter Schaden mit Dolchen",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1441405520",
                     "text": "Dolch-Fertigkeiten haben #% Chance, doppelt so viele Projektile abzufeuern",
                     "type": "desecrated"
@@ -39797,6 +41222,11 @@
                 {
                     "id": "desecrated.stat_1459321413",
                     "text": "#% verlängerte Blutungsdauer",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_1471804875",
+                    "text": "#% mehr Zauberschaden während des Tragens einer Nahkampfwaffe",
                     "type": "desecrated"
                 },
                 {
@@ -40025,6 +41455,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1745542449",
+                    "text": "#% erhöhte erhaltene Boni von Gestaltwandelformen",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1746561819",
                     "text": "Von Euch gelähmte Gegner erleiden #% erhöhten Chaosschaden",
                     "type": "desecrated"
@@ -40111,7 +41546,7 @@
                 },
                 {
                     "id": "desecrated.stat_1800303440",
-                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% Surpassing chance to Pierce a target",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% übertreffende Chance, ein Ziel zu durchbohren",
                     "type": "desecrated"
                 },
                 {
@@ -40207,6 +41642,11 @@
                 {
                     "id": "desecrated.stat_1874553720",
                     "text": "#% verkürzte Unterkühlungsdauer bei Euch",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_1876670776",
+                    "text": "Sandscheiben haben #% vergrößerten Wirkungsbereich",
                     "type": "desecrated"
                 },
                 {
@@ -40345,6 +41785,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_202130147",
+                    "text": "#% übertreffende Chance, eine zusätzliche Spalte zu erzeugen",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2023107756",
                     "text": "Stellt bei Tötung #% des maximalen Lebens wieder her",
                     "type": "desecrated"
@@ -40387,6 +41832,11 @@
                 {
                     "id": "desecrated.stat_2083058281",
                     "text": "Gegner, die ein Mal von Euch tragen, erleiden #% erhöhten Schaden",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_2087242495",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch Sandscheiben haben #% vergrößerten Wirkungsbereich",
                     "type": "desecrated"
                 },
                 {
@@ -40496,7 +41946,7 @@
                 },
                 {
                     "id": "desecrated.stat_2174054121",
-                    "text": "#% Chance, bei Treffer Bluten zu verursachen",
+                    "text": "#% Chance, Bluten zu verursachen",
                     "type": "desecrated"
                 },
                 {
@@ -40611,7 +42061,7 @@
                 },
                 {
                     "id": "desecrated.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#% übertreffende Chance, ein Ziel zu durchbohren",
                     "type": "desecrated"
                 },
                 {
@@ -40791,7 +42241,7 @@
                 },
                 {
                     "id": "desecrated.stat_2473828449",
-                    "text": "#% more Spell Damage with Spells that cost Life",
+                    "text": "#% mehr Zauberschaden mit Zaubern, die Leben kosten",
                     "type": "desecrated"
                 },
                 {
@@ -41105,6 +42555,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2745872050",
+                    "text": "#% erhöhte Fortbewegungsdistanz von Sandscheiben",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_274716455",
                     "text": "#% erhöhter Bonus für kritische Zaubertreffer",
                     "type": "desecrated"
@@ -41310,6 +42765,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2941585404",
+                    "text": "#% erhöhter Fallenschaden",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2942439603",
                     "text": "Fertigkeiten haben #% Chance, Ladungen nicht zu entfernen, aber sie trotzdem als verbraucht zu zählen",
                     "type": "desecrated"
@@ -41317,6 +42777,11 @@
                 {
                     "id": "desecrated.stat_2949706590",
                     "text": "Gebiet enthält # zusätzliche Gruppen von Eisernen Wachen",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_2952321065",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch Schatten haben #% erhöhtes maximales Leben",
                     "type": "desecrated"
                 },
                 {
@@ -41482,6 +42947,16 @@
                 {
                     "id": "desecrated.stat_3119612865",
                     "text": "Kreaturen haben #% zusätzliche physische Schadensminderung",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3121643068",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% übertreffende Chance, eine zusätzliche Aufspießung zu extrahieren",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3127297696",
+                    "text": "#% erhöhter Schaden von Fragment-Fertigkeiten",
                     "type": "desecrated"
                 },
                 {
@@ -41720,6 +43195,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3326644072",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch Gefahren haben #% übertreffende Chance, wieder scharfgestellt zu werden",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_3336890334",
                     "text": "Fügt # bis # Blitzschaden hinzu",
                     "type": "desecrated"
@@ -41857,6 +43337,11 @@
                 {
                     "id": "desecrated.stat_3429148113",
                     "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% erhöhte Rüstung, Ausweichwert und Energieschild vom ausgerüsteten Schild",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3459470913",
+                    "text": "Gefahren haben #% übertreffende Chance, wieder scharfgestellt zu werden",
                     "type": "desecrated"
                 },
                 {
@@ -42005,6 +43490,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3586984690",
+                    "text": "#% erhöhter Schaden mit Dolchen",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_3590792340",
                     "text": "#% erhöhte erhaltene Manafläschchenfüllungen",
                     "type": "desecrated"
@@ -42116,7 +43606,7 @@
                 },
                 {
                     "id": "desecrated.stat_3710790978",
-                    "text": "Invocated Spells deal #% more Damage",
+                    "text": "Heraufbeschwörte Zauber verursachen #% mehr Schaden",
                     "type": "desecrated"
                 },
                 {
@@ -42430,6 +43920,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_4042144317",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% verlängerte Schattendauer",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_4043376133",
                     "text": "#% erhöhte Magnitude von Abgründiger Verwüstung, die Ihr verursacht",
                     "type": "desecrated"
@@ -42497,6 +43992,11 @@
                 {
                     "id": "desecrated.stat_4121454694",
                     "text": "Stellt #% des Manas bei Nutzung einer Phiole wieder her",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4122481434",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhte Magnitude von Aufspießen",
                     "type": "desecrated"
                 },
                 {
@@ -42652,6 +44152,11 @@
                 {
                     "id": "desecrated.stat_4259875040",
                     "text": "#% erhöhte Magnitude von Aufspießungen, die mit Zaubern verursacht werden",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4260011184",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% erhöhte Fortbewegungsdistanz von Sandscheiben",
                     "type": "desecrated"
                 },
                 {
@@ -43040,6 +44545,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_787297801",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhter Schaden von Fragment-Fertigkeiten",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_789117908",
                     "text": "#% erhöhte Manaregenerations-Rate",
                     "type": "desecrated"
@@ -43102,6 +44612,16 @@
                 {
                     "id": "desecrated.stat_830345042",
                     "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhte Einfrierungsschwelle",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_83050999",
+                    "text": "#% erhöhter Schaden mit Schwertern",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_836472423",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% erhöhter Fallenschaden",
                     "type": "desecrated"
                 },
                 {
@@ -43180,6 +44700,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_93265040",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% beschleunigte Abklingzeit-Rate für Fallenwurf",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_933355817",
                     "text": "#% Chance, Untoter Archon zu erhalten, wenn Ihr ein Opfer erstellt",
                     "type": "desecrated"
@@ -43211,7 +44736,7 @@
                 },
                 {
                     "id": "desecrated.stat_944643028",
-                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% Chance, bei Treffer Bluten zu verursachen",
+                    "text": "Kleine Passive Fertigkeiten im Radius gewähren auch #% Chance, Bluten zu verursachen",
                     "type": "desecrated"
                 },
                 {
@@ -44137,6 +45662,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.arcane_parry",
+                    "text": "Gewährt Fertigkeit: Stufe # Arkanes Parieren",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.archmage",
                     "text": "Gewährt Fertigkeit: Stufe # Erzmagier",
                     "type": "skill"
@@ -44187,6 +45717,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.batwing_brume",
+                    "text": "Gewährt Fertigkeit: Stufe # Fledermausnebel",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.bear_maul",
                     "text": "Gewährt Fertigkeit: Stufe # Prankenschlag",
                     "type": "skill"
@@ -44229,6 +45764,11 @@
                 {
                     "id": "skill.blink_reservation",
                     "text": "Gewährt Fertigkeit: Stufe # Blinzeln",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.blood_harvest_reservation",
+                    "text": "Gewährt Fertigkeit: Stufe # Hungrige Klinge",
                     "type": "skill"
                 },
                 {
@@ -44327,6 +45867,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.cloak_of_darkness",
+                    "text": "Gewährt Fertigkeit: Stufe # Mantel der Dunkelheit",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.coiling_bolts",
                     "text": "Gewährt Fertigkeit: Stufe # Unwindende Bolzen",
                     "type": "skill"
@@ -44419,6 +45964,11 @@
                 {
                     "id": "skill.enervating_nova",
                     "text": "Gewährt Fertigkeit: Stufe # Enervierende Nova",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.engulfed_in_darkness",
+                    "text": "Gewährt Fertigkeit: Stufe # Griff der Dunkelheit",
                     "type": "skill"
                 },
                 {
@@ -44522,6 +46072,16 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.graven_stakes_ammo",
+                    "text": "Gewährt Fertigkeit: Stufe # Geschnitzte Pflöcke laden",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.grim_bargain",
+                    "text": "Gewährt Fertigkeit: Stufe # Düstere Übereinkunft",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.guillotine_drop",
                     "text": "Gewährt Fertigkeit: Stufe # Guillotine",
                     "type": "skill"
@@ -44604,6 +46164,11 @@
                 {
                     "id": "skill.iron_ward",
                     "text": "Gewährt Fertigkeit: Stufe # Eiserner Schutz",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.jagged_edge",
+                    "text": "Gewährt Fertigkeit: Stufe # Geriffelte Klinge",
                     "type": "skill"
                 },
                 {
@@ -44699,6 +46264,16 @@
                 {
                     "id": "skill.parry",
                     "text": "Gewährt Fertigkeit: Stufe # Parieren",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.parts_scavenger",
+                    "text": "Gewährt Fertigkeit: Stufe # Schrottsammler",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.perfect_draw",
+                    "text": "Gewährt Fertigkeit: Stufe # Perfektes Ziehen",
                     "type": "skill"
                 },
                 {
@@ -44837,6 +46412,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.seething_metal",
+                    "text": "Gewährt Fertigkeit: Stufe # Schmelzendes Metall",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.self_sacrifice",
                     "text": "Gewährt Fertigkeit: Stufe # Selbstopferung",
                     "type": "skill"
@@ -44927,6 +46507,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.spirits_of_solerai",
+                    "text": "Gewährt Fertigkeit: Stufe # Geister von Solerai",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.starborn_onslaught",
                     "text": "Gewährt Fertigkeit: Stufe # Ansturm der Sternengeborenen",
                     "type": "skill"
@@ -45012,6 +46597,26 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.triggered_blood_nova_from_life_flask",
+                    "text": "Gewährt Fertigkeit: Stufe # Blutnova",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_crater_from_endurance_charge",
+                    "text": "Gewährt Fertigkeit: Stufe # Krater",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_elemental_discharge_on_consume_ignite",
+                    "text": "Gewährt Fertigkeit: Stufe # Elementarentladung",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_empowered_moonbeam_from_power_charge",
+                    "text": "Gewährt Fertigkeit: Stufe # Mondstrahl",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.triggered_explosive_growth_spell_on_drench",
                     "text": "Gewährt Fertigkeit: Stufe # Beschleunigtes Wachstum",
                     "type": "skill"
@@ -45022,6 +46627,21 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.triggered_hatching_elementals_on_slam",
+                    "text": "Gewährt Fertigkeit: Stufe # Huschender Stein",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_ice_fragments_attack_on_hit",
+                    "text": "Gewährt Fertigkeit: Stufe # Eisfragmente",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_impaling_blade_on_stun",
+                    "text": "Gewährt Fertigkeit: Stufe # Aufspießende Klinge",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.triggered_molten_shower",
                     "text": "Gewährt Fertigkeit: Stufe # Lavaregen",
                     "type": "skill"
@@ -45029,6 +46649,11 @@
                 {
                     "id": "skill.triggered_mountains_wake",
                     "text": "Gewährt Fertigkeit: Stufe # Spur des Berges",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_sand_disk_blood_ground",
+                    "text": "Gewährt Fertigkeit: Stufe # Blutlache",
                     "type": "skill"
                 },
                 {

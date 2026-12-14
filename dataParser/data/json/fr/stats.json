@@ -194,6 +194,31 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|10",
+                    "text": "Forgemarque (Joyau)",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|11",
+                    "text": "Marquée de sang par Komaki",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|12",
+                    "text": "Marquée de sang par Eldra",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|13",
+                    "text": "Marquée de sang par Rithva",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|14",
+                    "text": "Marquée de sang par Sévira (Accessoire)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|16",
                     "text": "Forgemarque améliorante",
                     "type": "explicit"
@@ -219,6 +244,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|3",
+                    "text": "Forgemarque parfaite (Armes)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|4",
                     "text": "Forgemarque (Pièce d'armure)",
                     "type": "explicit"
@@ -236,6 +266,11 @@
                 {
                     "id": "explicit.forgemarked|8",
                     "text": "Forgemarque majeure (Accessoire)",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.forgemarked|9",
+                    "text": "Forgemarque parfaite (Accessoire)",
                     "type": "explicit"
                 },
                 {
@@ -459,6 +494,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1057926091",
+                    "text": "No Mana Recovery",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1058934731",
                     "text": "Les Aptitudes de Créatures temporaires ont # à leur Limite de Créatures invoquées",
                     "type": "explicit"
@@ -581,6 +621,11 @@
                 {
                     "id": "explicit.stat_1092987622",
                     "text": "#% des Dégâts physiques de Mêlée subis sont Renvoyés à l'attaquant",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1094683419",
+                    "text": "Les Aptitudes qui peuvent être renforcées par du Sol élémentaire peuvent\négalement être Renforcées par du Sol ensanglanté",
                     "type": "explicit"
                 },
                 {
@@ -771,6 +816,11 @@
                 {
                     "id": "explicit.stat_1160637284",
                     "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation de Dégâts avec les Cris de guerre",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1161309333",
+                    "text": "Sword Skills Convert #% of Physical Damage to Chaos Damage",
                     "type": "explicit"
                 },
                 {
@@ -1344,6 +1394,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1355293865",
+                    "text": "Lorsque vous Rechargez un chargeur vide pour une Aptitude d'Arbalète, vous avez #% de chances de ne pas dépenser de Munitions pendant 4 secondes avec cette Aptitude",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1356088065",
+                    "text": "#% chance for Recouped Life or Mana to have #% increased Recoup Speed",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1356652854",
                     "text": "Les Aptitudes de Frappe qui créent des Cloches sont Renforcées par les ancêtres",
                     "type": "explicit"
@@ -1414,6 +1474,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1374233449",
+                    "text": "Trigger Blood Nova when you use a Life Flask",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1374654984",
                     "text": "#% des Dégâts physiques prévenus sont Recouvrés sous forme de Vie",
                     "type": "explicit"
@@ -1471,6 +1536,11 @@
                 {
                     "id": "explicit.stat_1394184789",
                     "text": "Utiliser un Flacon de Vie retire les Saignements vous affectant",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1397301201",
+                    "text": "#% increased Cost Efficiency of Skills used by Totems",
                     "type": "explicit"
                 },
                 {
@@ -1699,6 +1769,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1471804875",
+                    "text": "#% more Spell Damage while wielding a Melee Weapon",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_147764878",
                     "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation des Dégâts au Toucher contre les Ennemis Rares et Uniques",
                     "type": "explicit"
@@ -1711,6 +1786,11 @@
                 {
                     "id": "explicit.stat_1482170859",
                     "text": "#% d'Augmentation de Dégâts tant que votre Mana est Bas",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1482706356",
+                    "text": "Inactive Ammunition Skills Overload a bolt every second",
                     "type": "explicit"
                 },
                 {
@@ -1829,6 +1909,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1516616862",
+                    "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1517628125",
                     "text": "Les Projectiles issus des Sorts Ricochent +# fois",
                     "type": "explicit"
@@ -1846,6 +1931,11 @@
                 {
                     "id": "explicit.stat_1520059289",
                     "text": "Assaut",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1523029617",
+                    "text": "Grants Skill: Purity of Fire",
                     "type": "explicit"
                 },
                 {
@@ -2029,6 +2119,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1571939898",
+                    "text": "Les Aptitudes ont #% de chances de ne pas utiliser de Charge d'utilisation lorsqu'elles sont utilisées",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1572579203",
                     "text": "Vous gagnez 1 Charge de frénésie toutes les # seconde tant que vous avez le maximum de cumuls de Flamme sacrificielle",
                     "type": "explicit"
@@ -2051,6 +2146,11 @@
                 {
                     "id": "explicit.stat_1574714713",
                     "text": "Recover Energy Shield equal to #% of Armour over 4 seconds when you Block",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1574835914",
+                    "text": "Losing Life causes you to gain that much Corrupted Blood",
                     "type": "explicit"
                 },
                 {
@@ -2144,6 +2244,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1610325947",
+                    "text": "Grants Skill: Spellslinger",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1613322341",
                     "text": "Les Ennemis que vous Immobilisez ont #% de Perte de Dégâts subis",
                     "type": "explicit"
@@ -2181,6 +2286,11 @@
                 {
                     "id": "explicit.stat_1631928082",
                     "text": "Les Augmentations et les Réductions des Dégâts des Créatures vous affectent également",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1631992509",
+                    "text": "#% d'Augmentation de Vitesse des Aptitudes tant que vous vous trouvez dans des Aptitudes de Tempête que vous utilisez vous-même",
                     "type": "explicit"
                 },
                 {
@@ -2774,6 +2884,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1855381243",
+                    "text": "#% increased Damage over Time per 100 maximum Life",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_185580205",
                     "text": "Les Charmes gagnent # Charges par seconde",
                     "type": "explicit"
@@ -2804,13 +2919,98 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1867001943|1",
+                    "text": "Octroie Lesser Molten Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|10",
+                    "text": "Octroie Lesser Elusion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|11",
+                    "text": "Octroie Lesser Aegis Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|12",
+                    "text": "Octroie Lesser Menace Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|13",
+                    "text": "Octroie Lesser Agility Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1867001943|14",
                     "text": "Octroie Lesser Influence Affinity",
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1867001943|15",
+                    "text": "Octroie Lesser Assault Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|16",
+                    "text": "Octroie Lesser Arcana Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|17",
+                    "text": "Octroie Lesser Defiance Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|18",
+                    "text": "Octroie Lesser Wasting Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|19",
+                    "text": "Octroie Lesser Bewitchment Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|2",
+                    "text": "Octroie Lesser Glacial Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|3",
+                    "text": "Octroie Lesser Fulmination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|4",
+                    "text": "Octroie Lesser Entropy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|5",
+                    "text": "Octroie Lesser Impact Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|6",
+                    "text": "Octroie Lesser Leadership Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1867001943|7",
                     "text": "Octroie Lesser Vitae Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|8",
+                    "text": "Octroie Lesser Anima Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1867001943|9",
+                    "text": "Octroie Lesser Resilience Affinity",
                     "type": "explicit"
                 },
                 {
@@ -2984,6 +3184,21 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1926991362",
+                    "text": "Les Cris de guerre infligent l'Aveuglement",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1927418181",
+                    "text": "Grants Skill: Sigil of Power",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1929400924",
+                    "text": "Les cibles sur lesquelles vous avez Extrait un Empalement ne peuvent jamais récupérer de Vie",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1936645603",
                     "text": "Rajoutez #% des Dégâts Physiques sous forme de Dégâts de Feu",
                     "type": "explicit"
@@ -3071,6 +3286,11 @@
                 {
                     "id": "explicit.stat_1967051901",
                     "text": "Charge un Carreau supplémentaire",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1969228249",
+                    "text": "#% increased Decay inflicted per 100 maximum Life",
                     "type": "explicit"
                 },
                 {
@@ -3244,6 +3464,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2055963604",
+                    "text": "#% d'Augmentation de la Vitesse d'Attaque pendant que vous Drainez",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2056107438",
                     "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation de la Vitesse de recharge des Cris de guerre",
                     "type": "explicit"
@@ -3319,6 +3544,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2083919829",
+                    "text": "Trigger Elemental Discharge when you Consume Ignite",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2087242495",
                     "text": "Les Talents éminents dans le Rayon octroient également Les Disques de sable ont #% d'Augmentation de Zone d'effet",
                     "type": "explicit"
@@ -3336,6 +3566,11 @@
                 {
                     "id": "explicit.stat_2091914619",
                     "text": "Surprise enemies in your Presence when you break Stealth",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2092597503",
+                    "text": "Your Sand Disks are Vampiric",
                     "type": "explicit"
                 },
                 {
@@ -3501,6 +3736,11 @@
                 {
                     "id": "explicit.stat_2148576938",
                     "text": "Vous obtenez Surchargé pendant 4 secondes lorsque vous effectuez une Roulade",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2148999925",
+                    "text": "# au Niveau de toutes les Gemmes d'Aptitude de Cri de guerre",
                     "type": "explicit"
                 },
                 {
@@ -3779,6 +4019,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2256799691",
+                    "text": "Enemies killed with this Weapon explode, dealing #% of their maximum Life as Physical Damage per Impale on them to targets within 2 metres",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2257118425",
                     "text": "Pacte vaal",
                     "type": "explicit"
@@ -3821,6 +4066,11 @@
                 {
                     "id": "explicit.stat_227374493",
                     "text": "#% d'Augmentation de la Pénalité de Vitesse de déplacement liée l'utilisation de la Posture de préparation pendant le déplacement",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2274473678",
+                    "text": "Toutes les Touches d'Attaque peuvent faire gagner des cumuls d'Enchaînement",
                     "type": "explicit"
                 },
                 {
@@ -3941,6 +4191,11 @@
                 {
                     "id": "explicit.stat_2315177528",
                     "text": "Les Dégâts de Chaos au Toucher Contribuent aussi à l'Accumuation du Foudroiement",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2316395378",
+                    "text": "Gain 1 Entropic Wasting every # seconds if you haven't Perfectly Timed a Skill Recently",
                     "type": "explicit"
                 },
                 {
@@ -4074,6 +4329,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2352969338",
+                    "text": "Les Coups d'ouverture Drainent #% des Dégâts d'Attaque Physiques sous forme de Vie",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2353271269",
                     "text": "Vous subissez un montant de Dégâts Physiques équivalent à #% de la somme de votre Vie maximale et de votre Bouclier d'énergie maximal lorsque vous Réanimez un Zombie",
                     "type": "explicit"
@@ -4199,6 +4459,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_239702896",
+                    "text": "Requires no charge to use",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2397460217",
                     "text": "Votre Flacon de vie s'applique également à vos créatures.",
                     "type": "explicit"
@@ -4299,6 +4564,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2422708892|14793",
+                    "text": "Les Talents situés dans le Rayon de Étreinte de la Nuit peuvent être Attribués sans être connectés à votre Arbre des Talents",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2422708892|16498",
                     "text": "Les Talents situés dans le Rayon de Volonté indomptable peuvent être Attribués sans être connectés à votre Arbre des Talents",
                     "type": "explicit"
@@ -4334,6 +4604,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2422708892|33255",
+                    "text": "Les Talents situés dans le Rayon de Secours d'urgence peuvent être Attribués sans être connectés à votre Arbre des Talents",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2422708892|33369",
                     "text": "Les Talents situés dans le Rayon de Pacte vaal peuvent être Attribués sans être connectés à votre Arbre des Talents",
                     "type": "explicit"
@@ -4341,6 +4616,11 @@
                 {
                     "id": "explicit.stat_2422708892|33404",
                     "text": "Les Talents situés dans le Rayon de Jeunesse éternelle peuvent être Attribués sans être connectés à votre Arbre des Talents",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2422708892|33420",
+                    "text": "Les Talents situés dans le Rayon de Ingéniosité trarthienne peuvent être Attribués sans être connectés à votre Arbre des Talents",
                     "type": "explicit"
                 },
                 {
@@ -4869,6 +5149,101 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2541588780|1",
+                    "text": "Octroie Greater Molten Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|10",
+                    "text": "Octroie Greater Elusion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|11",
+                    "text": "Octroie Greater Aegis Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|12",
+                    "text": "Octroie Greater Menace Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|13",
+                    "text": "Octroie Greater Agility Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|14",
+                    "text": "Octroie Greater Influence Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|15",
+                    "text": "Octroie Greater Assault Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|16",
+                    "text": "Octroie Greater Arcana Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|17",
+                    "text": "Octroie Greater Defiance Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|18",
+                    "text": "Octroie Greater Wasting Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|19",
+                    "text": "Octroie Greater Bewitchment Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|2",
+                    "text": "Octroie Greater Glacial Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|3",
+                    "text": "Octroie Greater Fulmination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|4",
+                    "text": "Octroie Greater Entropy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|5",
+                    "text": "Octroie Greater Impact Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|6",
+                    "text": "Octroie Greater Leadership Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|7",
+                    "text": "Octroie Greater Vitae Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|8",
+                    "text": "Octroie Greater Anima Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2541588780|9",
+                    "text": "Octroie Greater Resilience Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2543331226",
                     "text": "#% d'Augmentation de Dégâts pendant que vous avez un Totem",
                     "type": "explicit"
@@ -5349,6 +5724,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2684397842",
+                    "text": "Take # Chaos Damage per second per Entropic Wasting while not on Low Life",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2689440364",
                     "text": "Your Minions Gain Unholy Might for # second when they Revive",
                     "type": "explicit"
@@ -5431,6 +5811,11 @@
                 {
                     "id": "explicit.stat_2710292678",
                     "text": "Lorsque vous gagnez de la Rage au Toucher, vous avez #% de chances de gagner à la place votre maximum de Rage",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2712223935",
+                    "text": "#% de Réduction du Bris d'armure subis",
                     "type": "explicit"
                 },
                 {
@@ -5566,6 +5951,11 @@
                 {
                     "id": "explicit.stat_275498888",
                     "text": "La Qualité maximale est #%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2759282717",
+                    "text": "Grants Skill: Purity of Ice",
                     "type": "explicit"
                 },
                 {
@@ -5866,6 +6256,16 @@
                 {
                     "id": "explicit.stat_2852112245",
                     "text": "Dans la Carte, les Expéditions contiennent 1 Relique vaal",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2852392113",
+                    "text": "Impales # time on Hit with Slam Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2853293879",
+                    "text": "Lose all Entropic Wasting when you Perfectly Time a Skill",
                     "type": "explicit"
                 },
                 {
@@ -6246,6 +6646,11 @@
                 {
                     "id": "explicit.stat_2954116742|10169",
                     "text": "Attribue Sans entraves",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|10201",
+                    "text": "Attribue Dégâts physiques",
                     "type": "explicit"
                 },
                 {
@@ -7126,6 +7531,11 @@
                 {
                     "id": "explicit.stat_2954116742|23630",
                     "text": "Attribue Auto-immolation",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|23685",
+                    "text": "Attribue Bouchon d'urgence",
                     "type": "explicit"
                 },
                 {
@@ -8684,6 +9094,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|44322",
+                    "text": "Attribue Substitution",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|44330",
                     "text": "Attribue Armes enduites",
                     "type": "explicit"
@@ -10114,6 +10529,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|63086",
+                    "text": "Attribue Frapper vite",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|63255",
                     "text": "Attribue Sauvagerie",
                     "type": "explicit"
@@ -11059,6 +11479,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3108160764",
+                    "text": "Consumes all charges when used to grant Bloodwell for # seconds",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3108672983",
                     "text": "Chaque Type de Dégâts ne peut Tirer que la valeur minimale ou maximale de Dégâts",
                     "type": "explicit"
@@ -11076,6 +11501,11 @@
                 {
                     "id": "explicit.stat_3113764475",
                     "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation de la Durée des Effets des Aptitudes",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3114348029",
+                    "text": "Spend an Endurance Charge if able when you Slam to Trigger Crater",
                     "type": "explicit"
                 },
                 {
@@ -11406,6 +11836,16 @@
                 {
                     "id": "explicit.stat_3206904707",
                     "text": "#% d'Augmentation de l'amplitude des Modificateurs Explicites de Froid",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3213228749",
+                    "text": "Gains # Charges when you use a skill per 1% of maximum Life in that Skill's Upfront Cost",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3215540405",
+                    "text": "Grants Skill: Purity of Lightning",
                     "type": "explicit"
                 },
                 {
@@ -11919,6 +12359,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3386654651",
+                    "text": "Les Touches infligées avec cette Arme Empalent",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3387008487",
                     "text": "Vous vous Défendez avec 200% de votre Armure",
                     "type": "explicit"
@@ -12094,6 +12539,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3419511257",
+                    "text": "Brise #% de l'Armure en infligeant un Étourdissement massif à un Ennemi",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3422093970",
                     "text": "Les Reliquats que vous ramassez ont #% de chances de compter comme si vous aviez ramassé un Reliquat supplémentaire",
                     "type": "explicit"
@@ -12236,6 +12686,11 @@
                 {
                     "id": "explicit.stat_3471443885",
                     "text": "Vous Recouvrez #% des Dégâts subis par les Touches Déviées sous forme de Vie",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3471964705",
+                    "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
                     "type": "explicit"
                 },
                 {
@@ -12529,6 +12984,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3566888924",
+                    "text": "Trigger Impaling Blade when you Heavy Stun an enemy",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_356835700",
                     "text": "Votre Vie est désormais considérée comme Basse tant que vous avez #% de votre Vie maximale ou moins",
                     "type": "explicit"
@@ -12626,6 +13086,11 @@
                 {
                     "id": "explicit.stat_359380213",
                     "text": "Inflige Exposition Élémentaire lorsque cette Arme Brise complètement l'Armure",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3595175826",
+                    "text": "The final bolt of Crossbow Attacks inflicts Bleeding on Hit",
                     "type": "explicit"
                 },
                 {
@@ -13214,6 +13679,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3813829651",
+                    "text": "Les Sorts Répétable ont #% de chances de se Répéter",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_381470861",
                     "text": "Les Ennemis subissent un Coup de grâce lorsque vous Bloquez",
                     "type": "explicit"
@@ -13251,6 +13721,11 @@
                 {
                     "id": "explicit.stat_3826125995",
                     "text": "Les Projectiles des Sorts ne peuvent pas Transpercer",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3828375170",
+                    "text": "Les Dégâts de vos Saignements sont infligés #% plus rapidement",
                     "type": "explicit"
                 },
                 {
@@ -13399,8 +13874,28 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3831171903|34",
+                    "text": "Volonté indomptable",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3831171903|35",
                     "text": "Archerie arcanique",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3831171903|36",
+                    "text": "Étreinte de la Nuit",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3831171903|37",
+                    "text": "Technique de rébellion trarthienne",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3831171903|38",
+                    "text": "Secours d'urgence",
                     "type": "explicit"
                 },
                 {
@@ -13436,6 +13931,11 @@
                 {
                     "id": "explicit.stat_3832076641",
                     "text": "Est utilisé lorsque vous relâchez une aptitude avec un Timing parfait",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3834562438",
+                    "text": "Gain # Darkness on Hit with Chaos Skills",
                     "type": "explicit"
                 },
                 {
@@ -13519,13 +14019,298 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3850797892|1",
+                    "text": "Octroie Moderate Molten Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|10",
+                    "text": "Octroie Moderate Entropy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|11",
+                    "text": "Octroie Moderate Viscera Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|12",
+                    "text": "Octroie Moderate Lancing Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|13",
+                    "text": "Octroie Moderate Subdual Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|14",
+                    "text": "Octroie Moderate Crushing Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|15",
+                    "text": "Octroie Moderate Osteomancy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|16",
+                    "text": "Octroie Moderate Root Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|17",
+                    "text": "Octroie Moderate Leadership Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|18",
+                    "text": "Octroie Moderate Horde Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|19",
+                    "text": "Octroie Moderate Bond Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|2",
+                    "text": "Octroie Moderate Scorching Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|20",
+                    "text": "Octroie Moderate Adjuration Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|21",
+                    "text": "Octroie Moderate Vitae Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|22",
+                    "text": "Octroie Moderate Thirst Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|23",
+                    "text": "Octroie Moderate Hunger Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|24",
+                    "text": "Octroie Moderate Sanguimancy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|25",
+                    "text": "Octroie Moderate Anima Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|26",
+                    "text": "Octroie Moderate Welling Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|27",
+                    "text": "Octroie Moderate Satiety Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|28",
+                    "text": "Octroie Moderate Resilience Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|29",
+                    "text": "Octroie Moderate Elusion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|3",
+                    "text": "Octroie Moderate Infernal Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|30",
+                    "text": "Octroie Moderate Aegis Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|31",
+                    "text": "Octroie Moderate Initiative Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|32",
+                    "text": "Octroie Moderate Marksman Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|33",
+                    "text": "Octroie Moderate Reaper Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|34",
+                    "text": "Octroie Moderate Skulking Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|35",
+                    "text": "Octroie Moderate Agility Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|36",
+                    "text": "Octroie Moderate Tumble Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|37",
+                    "text": "Octroie Moderate Alacrity Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|38",
+                    "text": "Octroie Moderate Influence Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|39",
+                    "text": "Octroie Moderate Vigour Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|4",
+                    "text": "Octroie Moderate Glacial Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|40",
+                    "text": "Octroie Moderate Morale Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|41",
+                    "text": "Octroie Moderate Enhancement Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|42",
+                    "text": "Octroie Moderate Bastion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|43",
+                    "text": "Octroie Moderate Berserk Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|44",
+                    "text": "Octroie Moderate Flow Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|45",
+                    "text": "Octroie Moderate Boast Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|46",
+                    "text": "Octroie Moderate Monument Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3850797892|47",
                     "text": "Octroie Moderate Siege Affinity",
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3850797892|48",
+                    "text": "Octroie Moderate Slinger Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|49",
+                    "text": "Octroie Moderate Idolatry Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|5",
+                    "text": "Octroie Moderate Arctic Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|50",
+                    "text": "Octroie Moderate Principle Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|51",
+                    "text": "Octroie Moderate Dispersion Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|52",
+                    "text": "Octroie Moderate Insulation Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|53",
+                    "text": "Octroie Moderate Conduction Affinity",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3850797892|54",
                     "text": "Octroie Moderate Order Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|55",
+                    "text": "Octroie Moderate Virulence Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|56",
+                    "text": "Octroie Moderate Anemia Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|57",
+                    "text": "Octroie Moderate Bewitchment Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|58",
+                    "text": "Octroie Moderate Ruination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|59",
+                    "text": "Octroie Moderate Liturgy Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|6",
+                    "text": "Octroie Moderate Gelid Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|7",
+                    "text": "Octroie Moderate Fulmination Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|8",
+                    "text": "Octroie Moderate Static Affinity",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3850797892|9",
+                    "text": "Octroie Moderate Charged Affinity",
                     "type": "explicit"
                 },
                 {
@@ -14154,6 +14939,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4055634389",
+                    "text": "Minions deal #% increased Damage per 100 of your maximum Life",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4056809290",
                     "text": "Vous ne pouvez pas infliger d'Altérations élémentaires",
                     "type": "explicit"
@@ -14204,6 +14994,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4084872391",
+                    "text": "Vous Déclenchez Mare de sang lorsque vos Disques de sable expirent",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4085211790",
                     "text": "# à la Limite d'Ombres",
                     "type": "explicit"
@@ -14239,6 +15034,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4097332380",
+                    "text": "Vous Déclenchez Submersion des Ténèbres au Toucher avec les Aptitudes de Chaos",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4097623660",
                     "text": "Vos Projectiles gagnent des Dégâts à mesure qu'ils se déplacent, infligeant jusqu'à #% Davantage de Dégâts au Toucher",
                     "type": "explicit"
@@ -14251,6 +15051,11 @@
                 {
                     "id": "explicit.stat_4100842845",
                     "text": "La Récupération de Mana issue des Flacons peuvent faire Déborder votre Mana maximal pendant leur Effet",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4101210464",
+                    "text": "Trigger Skittering Stone on Slam",
                     "type": "explicit"
                 },
                 {
@@ -14291,6 +15096,11 @@
                 {
                     "id": "explicit.stat_4112450013",
                     "text": "Vous ne subissez pas de Dégâts supplémentaires en vous déplaçant sous l'effet du Saignement",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4116806996",
+                    "text": "Extraire des Empalements vous fait récupérer #% des Dégâts Extraits sous forme de Vie sur une période de 4 secondes",
                     "type": "explicit"
                 },
                 {
@@ -14474,6 +15284,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4172329735",
+                    "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4173554949",
                     "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation d'Accumulation d'Étourdissement",
                     "type": "explicit"
@@ -14604,6 +15419,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4224337800",
+                    "text": "Les Effets du Drain de Vie ne s'arrêtent pas lorsque la Vie Non Réservée est remplie",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4224832423",
                     "text": "Les Aptitudes de Sort ont #% de chances de tirer 8 Projectiles supplémentaires en cercle",
                     "type": "explicit"
@@ -14661,6 +15481,11 @@
                 {
                     "id": "explicit.stat_4238331303",
                     "text": "Immobilise les Ennemis à #% de l'Accumulation au lieu de 100%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4239475342",
+                    "text": "Minions have #% increased Critical Hit Chance per 100 of your maximum Life",
                     "type": "explicit"
                 },
                 {
@@ -14781,6 +15606,11 @@
                 {
                     "id": "explicit.stat_4270096386",
                     "text": "#% d'Augmentation des chances de Touche critique contre vous",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4272554393",
+                    "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
                     "type": "explicit"
                 },
                 {
@@ -16234,6 +17064,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_482932755",
+                    "text": "#% increased additional Life Loss from Corrupted Blood",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_484792219",
                     "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation du Seuil d'Étourdissement",
                     "type": "explicit"
@@ -16589,6 +17424,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_608798325",
+                    "text": "Spend a Power Charge if able when you Hit an enemy to Trigger Moonbeams",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_610095670",
                     "text": "Les Aptitudes ont #% d'Augmentation de chances de Touche critique par Gemme de soutien Bleue Reliées",
                     "type": "explicit"
@@ -16616,6 +17456,11 @@
                 {
                     "id": "explicit.stat_619764700",
                     "text": "When you cast a Spell, set a Mana Flask with greater than 50% of maximum Charges remaining to 50%\nThat Spell deals #% more Chaos Damage over Time per Flask Charge removed this way",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_623135279",
+                    "text": "When Corrupted Blood reaches half your maximum Life, remove it to gain Petrified Blood",
                     "type": "explicit"
                 },
                 {
@@ -16706,6 +17551,11 @@
                 {
                     "id": "explicit.stat_65135897",
                     "text": "Vous ne pouvez pas utiliser d'Aptitudes de Bouclier",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_653358410",
+                    "text": "# au Niveau de toutes les Gemmes d'Aptitude de Vent",
                     "type": "explicit"
                 },
                 {
@@ -16976,6 +17826,11 @@
                 {
                     "id": "explicit.stat_758893621",
                     "text": "Rajoutez #% des Dégâts Physiques sous forme de Dégâts de Froid",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_763210054",
+                    "text": "# à l'Armure et au Score d'Évasion",
                     "type": "explicit"
                 },
                 {
@@ -18220,6 +19075,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2250681686",
+                    "text": "Les Aptitudes de Grenade ont +# Charge d'utilisation",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2251279027",
                     "text": "# au Niveau de toutes les Gemmes d'aptitude Corrompues",
                     "type": "implicit"
@@ -18280,8 +19140,18 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_2480498143",
+                    "text": "#% du Coût en Mana des Aptitudes est Converti en Coût de Vie",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_2487305362",
                     "text": "Le Poison que vous infligez a #% d'Augmentation d'Amplitude",
+                    "type": "implicit"
+                },
+                {
+                    "id": "implicit.stat_2515915065",
+                    "text": "Fangs of Agnar inflicts Bleeding",
                     "type": "implicit"
                 },
                 {
@@ -18705,6 +19575,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_3722723498",
+                    "text": "Ammunition Skills load #% increased number of Bolts",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_374638744",
                     "text": "Les Touches qui Empalement avec cette Arme Empalent # fois",
                     "type": "implicit"
@@ -18970,6 +19845,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_727004782",
+                    "text": "Les Dégâts de Froid Contribuent également à l'Amplitude du Saignement",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_731781020",
                     "text": "Les Flacons gagnent # Charges par seconde",
                     "type": "implicit"
@@ -19010,6 +19890,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_818877178",
+                    "text": "L'Effet néfaste Paré a #% d'Augmentation d'Amplitude",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_821241191",
                     "text": "#% d'Augmentation de la Récupération de Vie des Flacons",
                     "type": "implicit"
@@ -19040,6 +19925,11 @@
                     "type": "implicit"
                 },
                 {
+                    "id": "implicit.stat_955611304",
+                    "text": "Vous maintenez la Posture de préparation lorsque vous Parez",
+                    "type": "implicit"
+                },
+                {
                     "id": "implicit.stat_958696139",
                     "text": "Octroie 1 Emplacement d'Aptitude supplémentaire",
                     "type": "implicit"
@@ -19060,6 +19950,16 @@
         },
         {
             "entries": [
+                {
+                    "id": "fractured.forgemarked|11",
+                    "text": "Marquée de sang par Komaki",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|2",
+                    "text": "Forgemarque majeure (Armes)",
+                    "type": "fractured"
+                },
                 {
                     "id": "fractured.stat_1002362373",
                     "text": "#% d'Augmentation des Dégâts de Mêlée",
@@ -19166,6 +20066,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1094683419",
+                    "text": "Les Aptitudes qui peuvent être renforcées par du Sol élémentaire peuvent\négalement être Renforcées par du Sol ensanglanté",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1104825894",
                     "text": "L'Activation des Malédictions est #% plus rapide",
                     "type": "fractured"
@@ -19253,6 +20158,11 @@
                 {
                     "id": "fractured.stat_1202301673",
                     "text": "# au Niveau de toutes les Aptitudes à Projectiles",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1202697865",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation de Dégâts avec les Aptitudes d'Embuscade",
                     "type": "fractured"
                 },
                 {
@@ -19406,6 +20316,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1374233449",
+                    "text": "Trigger Blood Nova when you use a Life Flask",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1379411836",
                     "text": "# à tous les Attributs",
                     "type": "fractured"
@@ -19451,6 +20366,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1417549986",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation de Dégâts avec les épées",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1423639565",
                     "text": "Les Créatures ont #% à toutes les Résistances élémentaires",
                     "type": "fractured"
@@ -19478,6 +20398,11 @@
                 {
                     "id": "fractured.stat_1435748744",
                     "text": "Les Aptitudes de Malédiction ont #% d'Augmentation de Durée",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1441232665",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation de Dégâts avec les Dagues",
                     "type": "fractured"
                 },
                 {
@@ -19543,6 +20468,16 @@
                 {
                     "id": "fractured.stat_1514844108",
                     "text": "Les Talents éminents dans le Rayon octroient également L'Effet néfaste Paré a #% d'Augmentation de Durée",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1516616862",
+                    "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1523029617",
+                    "text": "Grants Skill: Purity of Fire",
                     "type": "fractured"
                 },
                 {
@@ -19641,8 +20576,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1610325947",
+                    "text": "Grants Skill: Spellslinger",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1629357380",
                     "text": "Les Joueurs sont périodiquement Maudits avec Chaînes temporelles",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1631992509",
+                    "text": "#% d'Augmentation de Vitesse des Aptitudes tant que vous vous trouvez dans des Aptitudes de Tempête que vous utilisez vous-même",
                     "type": "fractured"
                 },
                 {
@@ -19708,6 +20653,11 @@
                 {
                     "id": "fractured.stat_1742651309",
                     "text": "#% des Dégâts de Feu subis sont Recouvrés sous forme de Vie",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1745542449",
+                    "text": "#% increased bonuses gained from Shapeshifting forms",
                     "type": "fractured"
                 },
                 {
@@ -19846,6 +20796,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_1876670776",
+                    "text": "Les Disques de sable ont #% d'Augmentation de Zone d'effet",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_1879206848",
                     "text": "Briser entièrement l'Armure a #% d'Augmentation d'Effet",
                     "type": "fractured"
@@ -19888,6 +20843,16 @@
                 {
                     "id": "fractured.stat_1913583994",
                     "text": "#% d'Augmentation de la Vitesse d'Attaque des Monstres",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1926991362",
+                    "text": "Les Cris de guerre infligent l'Aveuglement",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1927418181",
+                    "text": "Grants Skill: Sigil of Power",
                     "type": "fractured"
                 },
                 {
@@ -19971,6 +20936,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_202130147",
+                    "text": "#% de Chances cumulatives de créer une Fissure supplémentaire",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2023107756",
                     "text": "Vous Récupérez #% de Vie en Tuant",
                     "type": "fractured"
@@ -20013,6 +20983,21 @@
                 {
                     "id": "fractured.stat_2081918629",
                     "text": "Les Objets Enchâssés ont #% d'Augmentation d'Effet",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2083919829",
+                    "text": "Trigger Elemental Discharge when you Consume Ignite",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2087242495",
+                    "text": "Les Talents éminents dans le Rayon octroient également Les Disques de sable ont #% d'Augmentation de Zone d'effet",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2092597503",
+                    "text": "Your Sand Disks are Vampiric",
                     "type": "fractured"
                 },
                 {
@@ -20073,6 +21058,11 @@
                 {
                     "id": "fractured.stat_2144192055",
                     "text": "# au Score d'Évasion",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2148999925",
+                    "text": "# au Niveau de toutes les Gemmes d'Aptitude de Cri de guerre",
                     "type": "fractured"
                 },
                 {
@@ -20211,6 +21201,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2352969338",
+                    "text": "Les Coups d'ouverture Drainent #% des Dégâts d'Attaque Physiques sous forme de Vie",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2353576063",
                     "text": "Les Malédictions ont #% d'Augmentation d'Amplitude",
                     "type": "fractured"
@@ -20248,6 +21243,11 @@
                 {
                     "id": "fractured.stat_239953100",
                     "text": "# au Niveau de toutes les Gemmes d'Aptitude de Piège",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2401517567",
+                    "text": "#% d'Augmentation de la durée des Ombres",
                     "type": "fractured"
                 },
                 {
@@ -20361,6 +21361,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2530234429",
+                    "text": "Ambushing Hits are Corrupting",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2534359663",
                     "text": "Les Talents éminents dans le Rayon octroient également Les Créatures ont #% d'Augmentation de Zone d'effet",
                     "type": "fractured"
@@ -20373,6 +21378,11 @@
                 {
                     "id": "fractured.stat_2539290279",
                     "text": "Les Monstres ont de l'Armure",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2544540062",
+                    "text": "Les Aptitudes qui créent des Fissures ont #% de chances de créer une Fissure supplémentaire",
                     "type": "fractured"
                 },
                 {
@@ -20416,6 +21426,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2587176568",
+                    "text": "#% d'Augmentation de l'Efficacité de la Réservation des Aptitudes",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2590797182",
                     "text": "#% d'Augmentation de Pénalité de Vitesse de déplacement lorsque vous utilisez des Aptitudes pendant le déplacement",
                     "type": "fractured"
@@ -20443,6 +21458,56 @@
                 {
                     "id": "fractured.stat_2639966148",
                     "text": "Les Créatures Réapparaissent #% plus rapidement",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|1",
+                    "text": "Héritage de Améthyste",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|10",
+                    "text": "Héritage de Saphir",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|11",
+                    "text": "Héritage de Argent",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|12",
+                    "text": "Héritage de Stibnite",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|13",
+                    "text": "Héritage de Soufre",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|14",
+                    "text": "Héritage de Topaze",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|2",
+                    "text": "Héritage de Basalte",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|3",
+                    "text": "Héritage de Bismuth",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|4",
+                    "text": "Héritage de Diamant",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|6",
+                    "text": "Héritage de Granite",
                     "type": "fractured"
                 },
                 {
@@ -20501,6 +21566,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2712223935",
+                    "text": "#% de Réduction du Bris d'armure subis",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2720982137",
                     "text": "Les Aptitudes d'Étendard ont #% d'Augmentation de Durée",
                     "type": "fractured"
@@ -20516,6 +21586,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2745872050",
+                    "text": "#% d'Augmentation de la distance parcourue par les Disques de sable",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_274716455",
                     "text": "#% d'Augmentation du Bonus de Dégâts Critiques des Sorts",
                     "type": "fractured"
@@ -20528,6 +21603,11 @@
                 {
                     "id": "fractured.stat_2753083623",
                     "text": "Les Monstres ont #% d'Augmentation des Chances de Touche critique",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2759282717",
+                    "text": "Grants Skill: Purity of Ice",
                     "type": "fractured"
                 },
                 {
@@ -20588,6 +21668,11 @@
                 {
                     "id": "fractured.stat_2849546516",
                     "text": "Les Talents éminents dans le Rayon octroient également Les Aptitudes Méta ont #% d'Augmentation de l'Énergie gagnée",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2852392113",
+                    "text": "Impales # time on Hit with Slam Skills",
                     "type": "fractured"
                 },
                 {
@@ -20693,6 +21778,11 @@
                 {
                     "id": "fractured.stat_2951965588",
                     "text": "Vous infligez Exposition Élémentaire au Toucher tant que vous avez un Rubis et une Émeraude enchâssés",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2952321065",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également Les Ombres ont #% d'Augmentation de Vie maximale",
                     "type": "fractured"
                 },
                 {
@@ -24071,8 +25161,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3114348029",
+                    "text": "Spend an Endurance Charge if able when you Slam to Trigger Crater",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3119612865",
                     "text": "Vos Créatures ont une Réduction supplémentaire des Dégâts Physiques de #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3121643068",
+                    "text": "Les Talents éminents dans le Rayon octroient également #% de chances Cumulatives d'extraire un Empalement supplémentaire",
                     "type": "fractured"
                 },
                 {
@@ -24178,6 +25278,11 @@
                 {
                     "id": "fractured.stat_3206904707",
                     "text": "#% d'Augmentation de l'amplitude des Modificateurs Explicites de Froid",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3215540405",
+                    "text": "Grants Skill: Purity of Lightning",
                     "type": "fractured"
                 },
                 {
@@ -24291,6 +25396,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3326644072",
+                    "text": "Les Talents éminents dans le Rayon octroient également Les Périls ont #% de Chances cumulatives de se Réarmer",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3336230913",
                     "text": "# à la Sauvegarde runique maximale",
                     "type": "fractured"
@@ -24338,6 +25448,11 @@
                 {
                     "id": "fractured.stat_3377888098",
                     "text": "#% d'Augmentation de la Durée des Effets des Aptitudes",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3379340589",
+                    "text": "Vous pouvez appliquer # Empalements au maximum sur les cibles",
                     "type": "fractured"
                 },
                 {
@@ -24406,6 +25521,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3419511257",
+                    "text": "Brise #% de l'Armure en infligeant un Étourdissement massif à un Ennemi",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3422093970",
                     "text": "Les Reliquats que vous ramassez ont #% de chances de compter comme si vous aviez ramassé un Reliquat supplémentaire",
                     "type": "fractured"
@@ -24416,8 +25536,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3459470913",
+                    "text": "Les Périls ont #% de Chances cumulatives de se Réarmer",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3465022881",
                     "text": "#% aux Résistances à la foudre et au chaos",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3471964705",
+                    "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
                     "type": "fractured"
                 },
                 {
@@ -24486,6 +25616,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3537994888",
+                    "text": "Lorsque vous gagnez une Charge de pouvoir, vous avez #% de chances de gagner une Charge de pouvoir supplémentaire",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3544800472",
                     "text": "#% d'Augmentation du Seuil d'Altération élémentaire",
                     "type": "fractured"
@@ -24493,6 +25628,11 @@
                 {
                     "id": "fractured.stat_3556824919",
                     "text": "#% d'Augmentation du Bonus de Dégâts Critiques",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3566888924",
+                    "text": "Trigger Impaling Blade when you Heavy Stun an enemy",
                     "type": "fractured"
                 },
                 {
@@ -24523,6 +25663,11 @@
                 {
                     "id": "fractured.stat_3590792340",
                     "text": "#% d'Augmentation des Charges de Flacon de Mana gagnées",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3595175826",
+                    "text": "The final bolt of Crossbow Attacks inflicts Bleeding on Hit",
                     "type": "fractured"
                 },
                 {
@@ -24578,6 +25723,11 @@
                 {
                     "id": "fractured.stat_3669820740",
                     "text": "Les Talents éminents dans le Rayon octroient également #% des Dégâts subis sont Recouvrés sous forme de Vie",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3675300253",
+                    "text": "Les Frappes infligent des Dégâts collatéraux",
                     "type": "fractured"
                 },
                 {
@@ -24706,6 +25856,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3834562438",
+                    "text": "Gain # Darkness on Hit with Chaos Skills",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3837707023",
                     "text": "Les Créatures ont #% à la Résistance au Chaos",
                     "type": "fractured"
@@ -24768,6 +25923,11 @@
                 {
                     "id": "fractured.stat_3885405204",
                     "text": "Les Attaques à l'arc tirent # Flèches supplémentaires",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3885501357",
+                    "text": "#% d'Augmentation des bonus octroyés par la Bague Équipée de droite",
                     "type": "fractured"
                 },
                 {
@@ -24881,6 +26041,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4042144317",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation de la durée des Ombres",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4045894391",
                     "text": "#% d'Augmentation de Dégâts avec les Bâtons de combat",
                     "type": "fractured"
@@ -24903,6 +26068,11 @@
                 {
                     "id": "fractured.stat_4081947835",
                     "text": "Les Projectiles ont #% de chances de Ricocher une fois de plus lorsqu'ils heurtent l'environnement",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4084872391",
+                    "text": "Vous Déclenchez Mare de sang lorsque vos Disques de sable expirent",
                     "type": "fractured"
                 },
                 {
@@ -24931,6 +26101,16 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4097332380",
+                    "text": "Vous Déclenchez Submersion des Ténèbres au Toucher avec les Aptitudes de Chaos",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4101210464",
+                    "text": "Trigger Skittering Stone on Slam",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4101445926",
                     "text": "#% d'Augmentation de l'Efficacité des Coûts en Mana",
                     "type": "fractured"
@@ -24938,6 +26118,11 @@
                 {
                     "id": "fractured.stat_4101943684",
                     "text": "Les Monstres ont #% d'Augmentation de Seuil d'Étourdissement",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4122481434",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également L'Empalement a #% d'Augmentation d'Amplitude",
                     "type": "fractured"
                 },
                 {
@@ -24958,6 +26143,11 @@
                 {
                     "id": "fractured.stat_4142814612",
                     "text": "Les Talents Mineurs dans le Rayon octroient également Les Aptitudes d'Étendard ont #% d'Augmentation de Zone d'effet",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4145229342",
+                    "text": "Les Talents éminents dans le Rayon octroient également #% de Chances cumulatives de créer une Fissure supplémentaire",
                     "type": "fractured"
                 },
                 {
@@ -24983,6 +26173,11 @@
                 {
                     "id": "fractured.stat_4162678661",
                     "text": "Les Talents Mineurs dans le Rayon octroient également Les Effets des Aptitudes de Marque ont #% d'Augmentation de Durée",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4172329735",
+                    "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
                     "type": "fractured"
                 },
                 {
@@ -25036,6 +26231,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4245807640",
+                    "text": "#% d'Augmentation de Dégâts avec les Aptitudes d'Embuscade",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4258000627",
                     "text": "Les Talents Mineurs dans le Rayon octroient également Hébète au Toucher",
                     "type": "fractured"
@@ -25051,8 +26251,18 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4260011184",
+                    "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation de la distance parcourue par les Disques de sable",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4264461288",
                     "text": "Skills generate # Glory when you Warcry",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_4272554393",
+                    "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
                     "type": "fractured"
                 },
                 {
@@ -25136,6 +26346,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_513747733",
+                    "text": "#% d'Augmentation des bonus octroyés par la Bague Équipée de gauche",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_517664839",
                     "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation de Dégâts avec les Arbalètes",
                     "type": "fractured"
@@ -25188,6 +26403,11 @@
                 {
                     "id": "fractured.stat_554690751",
                     "text": "Les Joueurs sont périodiquement Maudits par Sensibilité aux éléments",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_554899692",
+                    "text": "# Emplacement de Charme (Global)",
                     "type": "fractured"
                 },
                 {
@@ -25246,6 +26466,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_608798325",
+                    "text": "Spend a Power Charge if able when you Hit an enemy to Trigger Moonbeams",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_61644361",
                     "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation de la Durée de la Frigorification sur les Ennemis",
                     "type": "fractured"
@@ -25263,6 +26488,11 @@
                 {
                     "id": "fractured.stat_644456512",
                     "text": "#% de Réduction du nombre de Charges de Flacon utilisées",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_653358410",
+                    "text": "# au Niveau de toutes les Gemmes d'Aptitude de Vent",
                     "type": "fractured"
                 },
                 {
@@ -25371,6 +26601,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_787297801",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation de Dégâts avec les Aptitudes de Fragment",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_789117908",
                     "text": "#% d'Augmentation de Taux de Régénération de Mana",
                     "type": "fractured"
@@ -25436,6 +26671,16 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_83050999",
+                    "text": "#% d'Augmentation de Dégâts avec les épées",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_836472423",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation des Dégâts des Pièges",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_844449513",
                     "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation de la Vitesse de déplacement",
                     "type": "fractured"
@@ -25443,6 +26688,11 @@
                 {
                     "id": "fractured.stat_849987426",
                     "text": "Les Attaques des Alliés en votre Présence infligent # à # Dégâts de Feu supplémentaires",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_859094198",
+                    "text": "L'Empalement a #% d'Augmentation d'Amplitude",
                     "type": "fractured"
                 },
                 {
@@ -25488,6 +26738,11 @@
                 {
                     "id": "fractured.stat_924253255",
                     "text": "Le Ralentissement découlant des Effets néfastes vous affectant a #% d'Augmentation d'Efficacité",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_93265040",
+                    "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation de la Vitesse de recharge des Pièges",
                     "type": "fractured"
                 },
                 {
@@ -25699,6 +26954,11 @@
                 {
                     "id": "crafted.stat_1321054058",
                     "text": "Rajoute #% des Dégâts sous forme de Dégâts de Feu avec les Sorts",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_1321104829",
+                    "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation de l'Amplitude des Altérations que vous infligez",
                     "type": "crafted"
                 },
                 {
@@ -26104,6 +27364,11 @@
                 {
                     "id": "crafted.stat_2954116742|10169",
                     "text": "Attribue Sans entraves",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|10201",
+                    "text": "Attribue Dégâts physiques",
                     "type": "crafted"
                 },
                 {
@@ -26984,6 +28249,11 @@
                 {
                     "id": "crafted.stat_2954116742|23630",
                     "text": "Attribue Auto-immolation",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|23685",
+                    "text": "Attribue Bouchon d'urgence",
                     "type": "crafted"
                 },
                 {
@@ -28522,6 +29792,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|44322",
+                    "text": "Attribue Substitution",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|44330",
                     "text": "Attribue Armes enduites",
                     "type": "crafted"
@@ -28709,6 +29984,11 @@
                 {
                     "id": "crafted.stat_2954116742|46499",
                     "text": "Attribue Hardiesse",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|46565",
+                    "text": "Attribue Esprit de Daresso",
                     "type": "crafted"
                 },
                 {
@@ -29932,6 +31212,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|63086",
+                    "text": "Attribue Frapper vite",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|63255",
                     "text": "Attribue Sauvagerie",
                     "type": "crafted"
@@ -30399,6 +31684,11 @@
                 {
                     "id": "crafted.stat_3035140377",
                     "text": "# au Niveau de toutes les Aptitudes d'Attaque",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_3113764475",
+                    "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation de la Durée des Effets des Aptitudes",
                     "type": "crafted"
                 },
                 {
@@ -30960,6 +32250,11 @@
                 {
                     "id": "enchant.stat_124859000",
                     "text": "#% d'Augmentation du Score d'Évasion (Local)",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_1263439668",
+                    "text": "Lorsque vous volez #, vous gagnez à la place un effet bénéfique d'Autel aléatoire pendant 20 secondes",
                     "type": "enchant"
                 },
                 {
@@ -31543,6 +32838,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|143",
+                    "text": "Attribue Breuvage de sombrefeu",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|14324",
                     "text": "Attribue Floraison arcanique",
                     "type": "enchant"
@@ -31640,6 +32940,11 @@
                 {
                     "id": "enchant.stat_2954116742|15374",
                     "text": "Attribue Cœur sain",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|15435",
+                    "text": "Attribue Perpetual Motion",
                     "type": "enchant"
                 },
                 {
@@ -31875,6 +33180,11 @@
                 {
                     "id": "enchant.stat_2954116742|18308",
                     "text": "Attribue Hémorragie",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|18357",
+                    "text": "Attribue Torturer's Thrill",
                     "type": "enchant"
                 },
                 {
@@ -32133,6 +33443,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|21816",
+                    "text": "Attribue Blade Capacitor",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|21877",
                     "text": "Attribue Whispers from the Dark",
                     "type": "enchant"
@@ -32230,6 +33545,11 @@
                 {
                     "id": "enchant.stat_2954116742|23630",
                     "text": "Attribue Auto-immolation",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|23685",
+                    "text": "Attribue Bouchon d'urgence",
                     "type": "enchant"
                 },
                 {
@@ -32413,6 +33733,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|25823",
+                    "text": "Attribue Rongokurai's Grace",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|25971",
                     "text": "Attribue Attaques décuplées",
                     "type": "enchant"
@@ -32440,6 +33765,11 @@
                 {
                     "id": "enchant.stat_2954116742|26214",
                     "text": "Attribue Domination",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|26278",
+                    "text": "Attribue Giants Bellow",
                     "type": "enchant"
                 },
                 {
@@ -32713,6 +34043,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|29726",
+                    "text": "Attribue Catalytic Trigger",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|29762",
                     "text": "Attribue Rugissement guttural",
                     "type": "enchant"
@@ -32970,6 +34305,11 @@
                 {
                     "id": "enchant.stat_2954116742|32976",
                     "text": "Attribue Amateur de Gemmes",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|32979",
+                    "text": "Attribue Blademaster",
                     "type": "enchant"
                 },
                 {
@@ -33623,6 +34963,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|40926",
+                    "text": "Attribue Despoliation",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|40985",
                     "text": "Attribue Reliquats améliorants",
                     "type": "enchant"
@@ -34203,6 +35548,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|47569",
+                    "text": "Attribue A Debt to Darkness",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|47635",
                     "text": "Attribue Surcharge",
                     "type": "enchant"
@@ -34680,6 +36030,11 @@
                 {
                     "id": "enchant.stat_2954116742|53265",
                     "text": "Attribue Morsure de la nature",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|53287",
+                    "text": "Attribue Engineering Enigma",
                     "type": "enchant"
                 },
                 {
@@ -35553,6 +36908,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|64326",
+                    "text": "Attribue Danger Close",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|64415",
                     "text": "Attribue Hébétement fracassant",
                     "type": "enchant"
@@ -35660,6 +37020,11 @@
                 {
                     "id": "enchant.stat_2954116742|6655",
                     "text": "Attribue Aggravation",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_2954116742|6681",
+                    "text": "Attribue Ancestral Blockade",
                     "type": "enchant"
                 },
                 {
@@ -35970,6 +37335,11 @@
                 {
                     "id": "enchant.stat_3138466258",
                     "text": "#% d'Augmentation du nombre de Tablettes trouvées dans la Zone",
+                    "type": "enchant"
+                },
+                {
+                    "id": "enchant.stat_3139889462",
+                    "text": "Lorsque vous volez #, vous gagnez à la place un Modificateur d'Abysse aléatoire pendant 20 secondes",
                     "type": "enchant"
                 },
                 {
@@ -36566,6 +37936,11 @@
                 {
                     "id": "rune.stat_138373935",
                     "text": "#% à la Résistance au Chaos pour chaque objet Corrompu Équipé",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_138409382",
+                    "text": "Les Pièges ont #% de Chances cumulatives de se Réarmer",
                     "type": "augment"
                 },
                 {
@@ -37189,6 +38564,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2158964500",
+                    "text": "#% de chances Cumulatives d'extraire un Empalement supplémentaire",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2174054121",
                     "text": "#% de chances d'infliger le Saignement au Toucher",
                     "type": "augment"
@@ -37244,6 +38624,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2244366478",
+                    "text": "Vous traitez les Dégâts de Froid comme s'ils étaient Physiques pour déterminer l'Amplitude de l'Empalement",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2246411426",
                     "text": "Lié : #% d'Augmentation de la Vie maximale",
                     "type": "augment"
@@ -37266,6 +38651,11 @@
                 {
                     "id": "rune.stat_226999623",
                     "text": "Les Compagnons gagnent Assaut pendant # seconde lorsqu'ils Touchent les cibles que vous avez Marquées",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_227374493",
+                    "text": "#% d'Augmentation de la Pénalité de Vitesse de déplacement liée l'utilisation de la Posture de préparation pendant le déplacement",
                     "type": "augment"
                 },
                 {
@@ -38256,6 +39646,11 @@
                 {
                     "id": "rune.stat_3489782002",
                     "text": "# de Bouclier d'énergie maximal",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3493515042",
+                    "text": "Lié : Les Aptitudes à l'Épée utilisées en étant en Posture de préparation ont #% de chances d'être Reproduites",
                     "type": "augment"
                 },
                 {
@@ -39254,6 +40649,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_970154089",
+                    "text": "Lié : L'Empalement a #% d'Augmentation d'Amplitude",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_970213192",
                     "text": "#% d'Augmentation de Vitesse des Aptitudes",
                     "type": "augment"
@@ -39276,6 +40676,11 @@
                 {
                     "id": "rune.stat_98977150",
                     "text": "En Harmonie avec la douleur",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_990861711",
+                    "text": "Chaque cumul de Rage octroie également # de Régénération de Vie par seconde",
                     "type": "augment"
                 },
                 {
@@ -39525,6 +40930,16 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1202697865",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation de Dégâts avec les Aptitudes d'Embuscade",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_1228682002",
+                    "text": "Lorsque vous gagnez une Charge d'endurance, vous avez #% de chances de gagner une Charge d'endurance supplémentaire",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1238227257",
                     "text": "Les Effets néfastes vous affectant expirent #% plus rapidement",
                     "type": "desecrated"
@@ -39765,6 +41180,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1417549986",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation de Dégâts avec les épées",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1423639565",
                     "text": "Les Créatures ont #% à toutes les Résistances élémentaires",
                     "type": "desecrated"
@@ -39790,6 +41210,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1441232665",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation de Dégâts avec les Dagues",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1441405520",
                     "text": "Dagger Skills have #% chance to double number of Projectiles fired",
                     "type": "desecrated"
@@ -39802,6 +41227,11 @@
                 {
                     "id": "desecrated.stat_1459321413",
                     "text": "#% d'Augmentation de la Durée du Saignement",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_1471804875",
+                    "text": "#% more Spell Damage while wielding a Melee Weapon",
                     "type": "desecrated"
                 },
                 {
@@ -40030,6 +41460,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1745542449",
+                    "text": "#% increased bonuses gained from Shapeshifting forms",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1746561819",
                     "text": "Les Ennemis que vous Entravez ont #% d'Augmentation des Dégâts de chaos subis",
                     "type": "desecrated"
@@ -40215,6 +41650,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_1876670776",
+                    "text": "Les Disques de sable ont #% d'Augmentation de Zone d'effet",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_1879206848",
                     "text": "Briser entièrement l'Armure a #% d'Augmentation d'Effet",
                     "type": "desecrated"
@@ -40350,6 +41790,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_202130147",
+                    "text": "#% de Chances cumulatives de créer une Fissure supplémentaire",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2023107756",
                     "text": "Vous Récupérez #% de Vie en Tuant",
                     "type": "desecrated"
@@ -40392,6 +41837,11 @@
                 {
                     "id": "desecrated.stat_2083058281",
                     "text": "Les Ennemis que vous Marquez ont #% d'Augmentation des Dégâts subis",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_2087242495",
+                    "text": "Les Talents éminents dans le Rayon octroient également Les Disques de sable ont #% d'Augmentation de Zone d'effet",
                     "type": "desecrated"
                 },
                 {
@@ -41110,6 +42560,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2745872050",
+                    "text": "#% d'Augmentation de la distance parcourue par les Disques de sable",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_274716455",
                     "text": "#% d'Augmentation du Bonus de Dégâts Critiques des Sorts",
                     "type": "desecrated"
@@ -41315,6 +42770,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_2941585404",
+                    "text": "#% d'Augmentation des Dégâts des Pièges",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_2942439603",
                     "text": "Les Aptitudes ont #% de chances de ne pas consommer de Charges tout en bénéficiant de l'effet de la consommation",
                     "type": "desecrated"
@@ -41322,6 +42782,11 @@
                 {
                     "id": "desecrated.stat_2949706590",
                     "text": "La Zone contient # Groupes de Gardes de fer supplémentaires",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_2952321065",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également Les Ombres ont #% d'Augmentation de Vie maximale",
                     "type": "desecrated"
                 },
                 {
@@ -41487,6 +42952,16 @@
                 {
                     "id": "desecrated.stat_3119612865",
                     "text": "Vos Créatures ont une Réduction supplémentaire des Dégâts Physiques de #%",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3121643068",
+                    "text": "Les Talents éminents dans le Rayon octroient également #% de chances Cumulatives d'extraire un Empalement supplémentaire",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3127297696",
+                    "text": "#% d'Augmentation de Dégâts avec les Aptitudes de Fragment",
                     "type": "desecrated"
                 },
                 {
@@ -41725,6 +43200,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3326644072",
+                    "text": "Les Talents éminents dans le Rayon octroient également Les Périls ont #% de Chances cumulatives de se Réarmer",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_3336890334",
                     "text": "Ajoute # à # Dégâts de Foudre",
                     "type": "desecrated"
@@ -41862,6 +43342,11 @@
                 {
                     "id": "desecrated.stat_3429148113",
                     "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation de l'Armure, de l'Évasion et du Bouclier d'énergie du Bouclier Équipé",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3459470913",
+                    "text": "Les Périls ont #% de Chances cumulatives de se Réarmer",
                     "type": "desecrated"
                 },
                 {
@@ -42007,6 +43492,11 @@
                 {
                     "id": "desecrated.stat_3585532255",
                     "text": "#% d'Augmentation des Charges de Charme gagnées",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3586984690",
+                    "text": "#% d'Augmentation de Dégâts avec les Dagues",
                     "type": "desecrated"
                 },
                 {
@@ -42435,6 +43925,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_4042144317",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation de la durée des Ombres",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_4043376133",
                     "text": "Le Dépérissement abyssal que vous infligez a #% d'Augmentation d'Amplitude",
                     "type": "desecrated"
@@ -42502,6 +43997,11 @@
                 {
                     "id": "desecrated.stat_4121454694",
                     "text": "Vous récupérez # % de votre maximum de mana quand un charme est utilisé.",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4122481434",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également L'Empalement a #% d'Augmentation d'Amplitude",
                     "type": "desecrated"
                 },
                 {
@@ -42657,6 +44157,11 @@
                 {
                     "id": "desecrated.stat_4259875040",
                     "text": "Les Empalements infligés par des Sorts ont #% d'Augmentation d'Amplitude",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4260011184",
+                    "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation de la distance parcourue par les Disques de sable",
                     "type": "desecrated"
                 },
                 {
@@ -43045,6 +44550,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_787297801",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation de Dégâts avec les Aptitudes de Fragment",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_789117908",
                     "text": "#% d'Augmentation de Taux de Régénération de Mana",
                     "type": "desecrated"
@@ -43107,6 +44617,16 @@
                 {
                     "id": "desecrated.stat_830345042",
                     "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation du Seuil de Gel",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_83050999",
+                    "text": "#% d'Augmentation de Dégâts avec les épées",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_836472423",
+                    "text": "Les Talents Mineurs dans le Rayon octroient également #% d'Augmentation des Dégâts des Pièges",
                     "type": "desecrated"
                 },
                 {
@@ -43182,6 +44702,11 @@
                 {
                     "id": "desecrated.stat_924253255",
                     "text": "Le Ralentissement découlant des Effets néfastes vous affectant a #% d'Augmentation d'Efficacité",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_93265040",
+                    "text": "Les Talents éminents dans le Rayon octroient également #% d'Augmentation de la Vitesse de recharge des Pièges",
                     "type": "desecrated"
                 },
                 {
@@ -44142,6 +45667,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.arcane_parry",
+                    "text": "Octroie l'Aptitude: Niveau # Parade arcanique",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.archmage",
                     "text": "Octroie l'Aptitude: Niveau # Archimage",
                     "type": "skill"
@@ -44192,6 +45722,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.batwing_brume",
+                    "text": "Octroie l'Aptitude: Niveau # Brume des chauves-souris",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.bear_maul",
                     "text": "Octroie l'Aptitude: Niveau # Déchiquetage",
                     "type": "skill"
@@ -44234,6 +45769,11 @@
                 {
                     "id": "skill.blink_reservation",
                     "text": "Octroie l'Aptitude: Niveau # Transfert",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.blood_harvest_reservation",
+                    "text": "Octroie l'Aptitude: Niveau # Lame vorace",
                     "type": "skill"
                 },
                 {
@@ -44332,6 +45872,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.cloak_of_darkness",
+                    "text": "Octroie l'Aptitude: Niveau # Voile des ténèbres",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.coiling_bolts",
                     "text": "Octroie l'Aptitude: Niveau # Traits serpentants",
                     "type": "skill"
@@ -44424,6 +45969,11 @@
                 {
                     "id": "skill.enervating_nova",
                     "text": "Octroie l'Aptitude: Niveau # Nova foudroyante",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.engulfed_in_darkness",
+                    "text": "Octroie l'Aptitude: Niveau # Étreinte des Ténèbres",
                     "type": "skill"
                 },
                 {
@@ -44527,6 +46077,16 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.graven_stakes_ammo",
+                    "text": "Octroie l'Aptitude: Niveau # Load Graven Stakes",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.grim_bargain",
+                    "text": "Octroie l'Aptitude: Niveau # Marché sinistre",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.guillotine_drop",
                     "text": "Octroie l'Aptitude: Niveau # Guillotine",
                     "type": "skill"
@@ -44609,6 +46169,11 @@
                 {
                     "id": "skill.iron_ward",
                     "text": "Octroie l'Aptitude: Niveau # Protection de fer",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.jagged_edge",
+                    "text": "Octroie l'Aptitude: Niveau # Tranchant dentelé",
                     "type": "skill"
                 },
                 {
@@ -44704,6 +46269,16 @@
                 {
                     "id": "skill.parry",
                     "text": "Octroie l'Aptitude: Niveau # Parade",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.parts_scavenger",
+                    "text": "Octroie l'Aptitude: Niveau # Collecteur de débris",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.perfect_draw",
+                    "text": "Octroie l'Aptitude: Niveau # Préparation parfaite",
                     "type": "skill"
                 },
                 {
@@ -44842,6 +46417,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.seething_metal",
+                    "text": "Octroie l'Aptitude: Niveau # Métal bouillonnant",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.self_sacrifice",
                     "text": "Octroie l'Aptitude: Niveau # Sacrifice de soi",
                     "type": "skill"
@@ -44932,6 +46512,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.spirits_of_solerai",
+                    "text": "Octroie l'Aptitude: Niveau # Spirits of Solerai",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.starborn_onslaught",
                     "text": "Octroie l'Aptitude: Niveau # Assaut stellaire",
                     "type": "skill"
@@ -45017,6 +46602,26 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.triggered_blood_nova_from_life_flask",
+                    "text": "Octroie l'Aptitude: Niveau # Nova de sang",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_crater_from_endurance_charge",
+                    "text": "Octroie l'Aptitude: Niveau # Cratère",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_elemental_discharge_on_consume_ignite",
+                    "text": "Octroie l'Aptitude: Niveau # Elemental Discharge",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_empowered_moonbeam_from_power_charge",
+                    "text": "Octroie l'Aptitude: Niveau # Rayon lunaire",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.triggered_explosive_growth_spell_on_drench",
                     "text": "Octroie l'Aptitude: Niveau # Croissance accélérée",
                     "type": "skill"
@@ -45027,6 +46632,21 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.triggered_hatching_elementals_on_slam",
+                    "text": "Octroie l'Aptitude: Niveau # Pierre grouillante",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_ice_fragments_attack_on_hit",
+                    "text": "Octroie l'Aptitude: Niveau # Fragments de glace",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_impaling_blade_on_stun",
+                    "text": "Octroie l'Aptitude: Niveau # Lame empaleuse",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.triggered_molten_shower",
                     "text": "Octroie l'Aptitude: Niveau # Projection magmatique",
                     "type": "skill"
@@ -45034,6 +46654,11 @@
                 {
                     "id": "skill.triggered_mountains_wake",
                     "text": "Octroie l'Aptitude: Niveau # Éveil de la montagne",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.triggered_sand_disk_blood_ground",
+                    "text": "Octroie l'Aptitude: Niveau # Mare de sang",
                     "type": "skill"
                 },
                 {
