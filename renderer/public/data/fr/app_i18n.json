@@ -341,6 +341,7 @@
     "results_warn_title": "Prix probablement trop élevé",
     "results_warn_message": "Le site de commerce cache les résultats entre {0} et {1} ex",
     "fix_complex_query": "Désactivez « Utiliser les mods pseudo » dans les paramètres ou connectez‑vous via le navigateur intégré",
+    "no_average_price": "Pas encore de prix moyen pour cet objet : les annonces bon marché peuvent être fausses. Vérifiez le Currency Exchange en jeu avant de l'utiliser ou de le vendre.",
     "likely_price_fixed": "Principalement une devise non standard : ",
     "filter_exalt_divine": "Filtrer par Exaltée/Divine",
     "highest_volume": "Plus grand volume :"

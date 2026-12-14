@@ -343,6 +343,7 @@
     "results_warn_title": "Price likely too high",
     "results_warn_message": "Trade site hiding results between {0} and {1} ex",
     "fix_complex_query": "Disable \"Use pseudo mods\" in settings or log in with builtin browser",
+    "no_average_price": "No average price for this item yet: cheap listings may be fake. Check the in-game Currency Exchange before using or selling it.",
     "likely_price_fixed": "Mostly non-standard currency: ",
     "filter_exalt_divine": "Filter by Exalt/Divine",
     "highest_volume": "Highest volume:",

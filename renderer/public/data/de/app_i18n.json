@@ -336,6 +336,7 @@
     "results_warn_message": "Handelsseite blendet Ergebnisse zwischen {0} und {1} Ex aus",
     "fix_complex_query": "Deaktiviere \"Pseudo-Mods verwenden\" in den Einstellungen oder melde dich mit dem integrierten Browser an",
     "travel": "Reise",
+    "no_average_price": "Für diesen Gegenstand gibt es noch keinen Durchschnittspreis: günstige Angebote können falsch sein. Prüfe die Währungsbörse im Spiel, bevor du ihn benutzt oder verkaufst.",
     "likely_price_fixed": "Überwiegend nicht standardmäßige Währung ",
     "filter_exalt_divine": "Filtern nach Erhabener/Göttlicher Kugel",
     "highest_volume": "Höchstes Volumen:"

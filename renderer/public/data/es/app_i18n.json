@@ -333,6 +333,7 @@
     "stock": "Existencias",
     "item_level": "Nivel del objeto",
     "fix_complex_query": "Desactive la opción \"Usar pseudo mods\" en la configuración o inicie sesión con el navegador integrado",
+    "no_average_price": "Este objeto aún no tiene precio medio: los anuncios baratos pueden ser falsos. Consulta el Currency Exchange del juego antes de usarlo o venderlo.",
     "likely_price_fixed": "En su mayoría, moneda no estándar: ",
     "filter_exalt_divine": "Filtrar por Exaltado/Divino",
     "highest_volume": "Volumen máximo:"

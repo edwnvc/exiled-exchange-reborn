@@ -339,6 +339,7 @@
     "results_warn_title": "ราคาอาจสูงเกินจริง",
     "results_warn_message": "เว็บเทรดซ่อนผลลัพธ์ที่อยู่ระหว่าง {0} ถึง {1} ex",
     "fix_complex_query": "ปิด \"Use pseudo mods\" ในหน้าตั้งค่า หรือ ล็อกอินด้วยเบราว์เซอร์ในตัว",
+    "no_average_price": "ไอเทมนี้ยังไม่มีราคาเฉลี่ย ประกาศราคาถูกอาจเป็นของปลอม ตรวจสอบ Currency Exchange ในเกมก่อนใช้หรือขาย",
     "likely_price_fixed": "ส่วนใหญ่เป็นสกุลเงินแบบไม่มาตรฐาน: ",
     "filter_exalt_divine": "กรองตาม Exalt/Divine",
     "highest_volume": "ปริมาณสูงสุด"

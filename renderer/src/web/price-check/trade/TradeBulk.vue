@@ -49,6 +49,13 @@
       </div>
       <trade-links v-if="result" :get-link="makeTradeLink" />
     </div>
+    <div
+      v-if="result && !hasAveragePrice"
+      class="my-2 flex items-baseline gap-x-2 rounded border border-orange-500 p-2 leading-tight text-orange-500"
+    >
+      <i class="fas fa-exclamation-triangle"></i>
+      <span>{{ t(":no_average_price") }}</span>
+    </div>
     <div class="layout-column overflow-y-auto overflow-x-hidden">
       <table class="table-stripped w-full">
         <thead>
@@ -180,6 +187,8 @@ import OnlineFilter from "./OnlineFilter.vue";
 import TradeLinks from "./TradeLinks.vue";
 import { Host } from "@/web/background/IPC";
 import { useBulkApi } from "./bulk-api";
+import { usePoeninja } from "@/web/background/Prices";
+import { getDetailsId } from "../trends/getDetailsId";
 
 const slowdown = artificialSlowdown(900);
 
@@ -198,6 +207,15 @@ export default defineComponent({
   setup(props) {
     const widget = computed(() => AppConfig<PriceCheckWidget>("price-check")!);
     const { error, result, search } = useBulkApi();
+    const { findPriceByQuery, xchgRate } = usePoeninja();
+
+    // without an average to compare to, fake 1 exalted listings look like the real price
+    const hasAveragePrice = computed(() => {
+      // the price list is not reactive, the rate changes when it is loaded
+      if (!xchgRate.value) return false;
+      const id = getDetailsId(props.item);
+      return Boolean(id && findPriceByQuery(id));
+    });
 
     const showBrowser = inject<(url: string) => void>("builtin-browser")!;
 
@@ -267,6 +285,7 @@ export default defineComponent({
       t,
       error,
       result,
+      hasAveragePrice,
       selectedResults,
       selectedCurr,
       execSearch: () => {
