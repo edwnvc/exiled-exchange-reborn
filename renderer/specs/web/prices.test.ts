@@ -44,4 +44,52 @@ describe("useTradeApi", () => {
     const result = __testExports.splitJsonBlob(blob, blobSchema);
     expect(result).toHaveLength(1);
   });
+
+  it("ninjaExchangeToDb: Forgemarks from poe.ninja can be found by name", () => {
+    // trimmed copy of poe.ninja /poe2/api/economy/exchange/current/overview?type=Forgemarks
+    const data = {
+      lines: [
+        {
+          id: "bloodvial-of-eldra",
+          primaryValue: 0.2484,
+          volumePrimaryValue: 149.2,
+          maxVolumeCurrency: "chaos",
+          maxVolumeRate: 0.1543,
+          sparkline: { totalChange: 159.2, data: [null, 0, 91.33, 159.2] },
+        },
+        {
+          id: "vermilion-gold",
+          primaryValue: 0.0421,
+          volumePrimaryValue: 45,
+          maxVolumeCurrency: "chaos",
+          maxVolumeRate: 0.9,
+          sparkline: { totalChange: 598, data: [0, 598] },
+        },
+      ],
+      items: [
+        {
+          id: "bloodvial-of-eldra",
+          name: "Bloodvial of Eldra",
+          detailsId: "bloodvial-of-eldra",
+        },
+        {
+          id: "vermilion-gold",
+          name: "Vermilion Gold",
+          detailsId: "vermilion-gold",
+        },
+      ],
+    };
+    const db = __testExports.ninjaExchangeToDb(data, {
+      url: "forgemarks-and-bloodmarks",
+    });
+    expect(db.ns).toBe("ITEM");
+
+    // same lookup as findPriceByQuery
+    const start = db.lines.indexOf('{"name":"Vermilion Gold","primaryValue":');
+    expect(start).toBeGreaterThanOrEqual(0);
+    const end = db.lines.indexOf("}}", start) + 2;
+    const info = JSON.parse(db.lines.slice(start, end));
+    expect(info.primaryValue).toBe(0.0421);
+    expect(info.detailsId).toBe("vermilion-gold");
+  });
 });

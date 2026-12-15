@@ -208,6 +208,22 @@ export const usePoeninja = createGlobalState(() => {
 
       PRICES_DB = splitJsonBlob(jsonBlob, ninjaSchema);
 
+      // shortcut: the proxy has no Forgemarks yet (Conquerors castle materials), so read it from poe.ninja; dropped once the proxy lists it
+      for (const extra of DIRECT_NINJA_TYPES) {
+        if (ninjaSchema.map.some((entry) => entry.type === extra.type))
+          continue;
+        try {
+          const res = await Host.proxy(
+            `poe.ninja/poe2/api/economy/exchange/current/overview?league=${encodeURIComponent(leagues.selectedId.value!)}&type=${extra.type}`,
+            { signal: downloadController.signal },
+          );
+          if (res.ok)
+            PRICES_DB.push(ninjaExchangeToDb(await res.json(), extra));
+        } catch (e) {
+          console.warn(e);
+        }
+      }
+
       // TODO: update to search for requested currency instead of divine
       const divineRates = ninjaXchg.rates;
       const preferred = selectedCoreCurrency.value;
@@ -468,6 +484,40 @@ export const usePoeninja = createGlobalState(() => {
   };
 });
 
+const DIRECT_NINJA_TYPES = [
+  { type: "Forgemarks", url: "forgemarks-and-bloodmarks" },
+];
+
+interface NinjaExchangeOverview {
+  lines: Array<Omit<NinjaDenseExchangeInfo, "name" | "detailsId">>;
+  items: Array<{ id: string; name: string; detailsId: string }>;
+}
+
+/** Turns a poe.ninja exchange overview into the dense lines findPriceByQuery reads. */
+function ninjaExchangeToDb(
+  data: NinjaExchangeOverview,
+  extra: { url: string },
+): PriceDatabase[number] {
+  const items = new Map(data.items.map((item) => [item.id, item]));
+  const lines = data.lines
+    .filter((line) => items.has(line.id))
+    .map((line) => {
+      const item = items.get(line.id)!;
+      // key order matters: findPriceByQuery looks for {"name":..,"primaryValue": and ends at "}}" of sparkline
+      return JSON.stringify({
+        name: item.name,
+        primaryValue: line.primaryValue,
+        detailsId: item.detailsId,
+        id: line.id,
+        volumePrimaryValue: line.volumePrimaryValue,
+        maxVolumeCurrency: line.maxVolumeCurrency,
+        maxVolumeRate: line.maxVolumeRate,
+        sparkline: line.sparkline ?? { totalChange: 0, data: [] },
+      });
+    });
+  return { ns: "ITEM", cx: true, url: extra.url, lines: lines.join(",") };
+}
+
 function parseXchg(jsonBlob: string): NinjaXchgRates {
   const RATES = '{"rates":';
   const END_RATES = '"}';
@@ -571,4 +621,5 @@ export function displayRounding(
 export const __testExports = {
   parseXchg,
   splitJsonBlob,
+  ninjaExchangeToDb,
 };
