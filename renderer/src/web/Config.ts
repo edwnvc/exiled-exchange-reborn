@@ -754,6 +754,8 @@ function getConfigForHost(): HostConfig {
     actions.push({
       shortcut: priceCheck.hotkeyLocked,
       action: { type: "copy-item", target: "price-check", focusOverlay: true },
+      // same path as the hold hotkey: re-pressing Alt broke copying chat-linked items
+      keepModKeys: true,
     });
   }
   actions.push({
