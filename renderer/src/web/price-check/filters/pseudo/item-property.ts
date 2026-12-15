@@ -10,7 +10,7 @@ import {
 } from "@/parser/calc-q20";
 import { stat, StatBetter } from "@/assets/data";
 import { ARMOUR, WEAPON, ItemCategory } from "@/parser/meta";
-import { ParsedItem } from "@/parser";
+import { ItemRarity, ParsedItem } from "@/parser";
 import { ModifierType, StatRoll, StatSource } from "@/parser/modifiers";
 import {
   FilterTag,
@@ -188,6 +188,7 @@ export const WEAPON_STATS = new Set<string>([
 
 function weaponProps(ctx: FiltersCreationContext) {
   const { item } = ctx;
+  const firstFilter = ctx.filters.length;
 
   const attackSpeed = calcPropBounds(
     item.weaponAS ?? 0,
@@ -269,6 +270,22 @@ function weaponProps(ctx: FiltersCreationContext) {
     max: lightningDmg.roll.max * attackSpeed.roll.max,
   };
 
+  if (item.weaponELEMENTAL || item.weaponPHYSICAL) {
+    ctx.filters.push(
+      propToFilter(
+        {
+          ref: "Total DPS: #",
+          tradeId: "item.total_dps",
+          roll: dps,
+          sources: [eleDmg.sources, physQ20.sources].flat(),
+          // pure physical weapons already search by Physical DPS
+          disabled: !item.weaponELEMENTAL,
+        },
+        ctx,
+      ),
+    );
+  }
+
   if (item.weaponELEMENTAL) {
     const elementalInfo: Record<string, StatFilterRoll> = {};
     if (fireDps.value !== 0)
@@ -289,18 +306,6 @@ function weaponProps(ctx: FiltersCreationContext) {
         ctx.searchInRange,
         item,
       );
-    ctx.filters.push(
-      propToFilter(
-        {
-          ref: "Total DPS: #",
-          tradeId: "item.total_dps",
-          roll: dps,
-          sources: [eleDmg.sources, physQ20.sources].flat(),
-          disabled: false,
-        },
-        ctx,
-      ),
-    );
 
     const elementalFilter = propToFilter(
       {
@@ -443,6 +448,16 @@ function weaponProps(ctx: FiltersCreationContext) {
     item.weaponSPIRIT
   ) {
     removeUsedStats(ctx, WEAPON_STATS);
+  }
+
+  // uniques: show DPS & co. for information, unticked so the search stays as before
+  if (item.rarity === ItemRarity.Unique) {
+    for (const filter of ctx.filters.slice(firstFilter)) {
+      filter.disabled = true;
+      if (filter.hidden !== "filters.hide_const_roll") continue;
+      filter.hidden = undefined;
+      filter.roll!.min = filter.roll!.value;
+    }
   }
 }
 

@@ -1116,19 +1116,6 @@ function parseWeapon(section: string[], item: ParsedItem) {
     parseQualityNested(section, item);
   }
 
-  if (item.rarity === "Unique") {
-    // undo everything
-    item.weaponELEMENTAL = undefined;
-    item.weaponAS = undefined;
-    item.weaponPHYSICAL = undefined;
-    item.weaponCOLD = undefined;
-    item.weaponLIGHTNING = undefined;
-    item.weaponFIRE = undefined;
-    item.weaponCRIT = undefined;
-    item.weaponRELOAD = undefined;
-    item.weaponSPIRIT = undefined;
-  }
-
   return isParsed;
 }
 
