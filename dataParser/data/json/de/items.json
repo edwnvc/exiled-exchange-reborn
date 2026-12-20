@@ -2100,6 +2100,9 @@
                     "type": "Runengeschmiedete Kavalleriestiefel"
                 },
                 {
+                    "type": "Runenveredelte Nietenstiefel"
+                },
+                {
                     "type": "Eidechsenschuppen-Stiefel"
                 },
                 {
@@ -2932,6 +2935,9 @@
                 },
                 {
                     "type": "Runengeschmiedete Schnallenwickel"
+                },
+                {
+                    "type": "Runenveredelte Schnallenwickel"
                 },
                 {
                     "type": "Verstohlene Wickel"
@@ -4137,6 +4143,9 @@
                     "type": "Geschmückter Faustschild"
                 },
                 {
+                    "type": "Runengeschmiedeter Geschmückter Faustschild"
+                },
+                {
                     "type": "Runenveredelter Geschmückter Faustschild"
                 },
                 {
@@ -4426,6 +4435,9 @@
                 },
                 {
                     "type": "Große Tartsche"
+                },
+                {
+                    "type": "Runengeschmiedete Große Tartsche"
                 },
                 {
                     "type": "Eisenholz-Tartsche"
@@ -5273,8 +5285,8 @@
                 },
                 {
                     "type": "Titanen-Stulpenhandschuhe",
-                    "text": "Caged Mammoth Titanen-Stulpenhandschuhe",
-                    "name": "Caged Mammoth",
+                    "text": "Gefangenes Mammut Titanen-Stulpenhandschuhe",
+                    "name": "Gefangenes Mammut",
                     "flags": {
                         "unique": true
                     }
@@ -6565,6 +6577,14 @@
                 {
                     "type": "Schnallenwickel",
                     "text": "Mordlust Schnallenwickel",
+                    "name": "Mordlust",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runenveredelte Schnallenwickel",
+                    "text": "Mordlust Runenveredelte Schnallenwickel",
                     "name": "Mordlust",
                     "flags": {
                         "unique": true
@@ -8185,6 +8205,14 @@
                 {
                     "type": "Nietenstiefel",
                     "text": "Donnerschritt Nietenstiefel",
+                    "name": "Donnerschritt",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runenveredelte Nietenstiefel",
+                    "text": "Donnerschritt Runenveredelte Nietenstiefel",
                     "name": "Donnerschritt",
                     "flags": {
                         "unique": true
@@ -9967,6 +9995,9 @@
                 },
                 {
                     "type": "Vermächtnis: Pfortenbrecher"
+                },
+                {
+                    "type": "Vermächtnis: Grüner Stoßzahn"
                 },
                 {
                     "type": "Vermächtnis: Vergrauung"
@@ -12383,6 +12414,9 @@
                     "type": "Sanduhr"
                 },
                 {
+                    "type": "Hyrris Schuss"
+                },
+                {
                     "type": "Erfrierung I"
                 },
                 {
@@ -13628,7 +13662,7 @@
                     "type": "Romiras Vergeltung"
                 },
                 {
-                    "type": "Aufreißen"
+                    "type": "Offene Fraktur"
                 },
                 {
                     "type": "Verrostete Stacheln"
@@ -13743,6 +13777,9 @@
                 },
                 {
                     "type": "Tasalios Rhythmus"
+                },
+                {
+                    "type": "Aufreißen"
                 },
                 {
                     "type": "Tecrods Rache"
@@ -16054,16 +16091,16 @@
                     }
                 },
                 {
-                    "type": "Runengeschmiedete Gefällte Großkeule",
-                    "text": "Treibjagd Runengeschmiedete Gefällte Großkeule",
+                    "type": "Runenveredelte Gefällte Großkeule",
+                    "text": "Treibjagd Runenveredelte Gefällte Großkeule",
                     "name": "Treibjagd",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runenveredelte Gefällte Großkeule",
-                    "text": "Treibjagd Runenveredelte Gefällte Großkeule",
+                    "type": "Runengeschmiedete Gefällte Großkeule",
+                    "text": "Treibjagd Runengeschmiedete Gefällte Großkeule",
                     "name": "Treibjagd",
                     "flags": {
                         "unique": true
@@ -16198,6 +16235,14 @@
                     }
                 },
                 {
+                    "type": "Bartaxt",
+                    "text": "INCOMPLETE Bartaxt",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Breitschwert",
                     "text": "INCOMPLETE Breitschwert",
                     "name": "INCOMPLETE",
@@ -16214,24 +16259,16 @@
                     }
                 },
                 {
-                    "type": "Splitterflegel",
-                    "text": "INCOMPLETE Splitterflegel",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Bartaxt",
-                    "text": "INCOMPLETE Bartaxt",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
                     "type": "Gewölbte Großaxt",
                     "text": "INCOMPLETE Gewölbte Großaxt",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Splitterflegel",
+                    "text": "INCOMPLETE Splitterflegel",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -16536,16 +16573,16 @@
                     }
                 },
                 {
-                    "type": "Runengeschmiedeter Langer Kampfstab",
-                    "text": "Pfeiler des gefangenen Gottes Runengeschmiedeter Langer Kampfstab",
+                    "type": "Runenveredelter Langer Kampfstab",
+                    "text": "Pfeiler des gefangenen Gottes Runenveredelter Langer Kampfstab",
                     "name": "Pfeiler des gefangenen Gottes",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runenveredelter Langer Kampfstab",
-                    "text": "Pfeiler des gefangenen Gottes Runenveredelter Langer Kampfstab",
+                    "type": "Runengeschmiedeter Langer Kampfstab",
+                    "text": "Pfeiler des gefangenen Gottes Runengeschmiedeter Langer Kampfstab",
                     "name": "Pfeiler des gefangenen Gottes",
                     "flags": {
                         "unique": true
@@ -16592,16 +16629,16 @@
                     }
                 },
                 {
-                    "type": "Runengeschmiedete Gespannte Armbrust",
-                    "text": "Zinnenfalke Runengeschmiedete Gespannte Armbrust",
+                    "type": "Runenveredelte Gespannte Armbrust",
+                    "text": "Zinnenfalke Runenveredelte Gespannte Armbrust",
                     "name": "Zinnenfalke",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runenveredelte Gespannte Armbrust",
-                    "text": "Zinnenfalke Runenveredelte Gespannte Armbrust",
+                    "type": "Runengeschmiedete Gespannte Armbrust",
+                    "text": "Zinnenfalke Runengeschmiedete Gespannte Armbrust",
                     "name": "Zinnenfalke",
                     "flags": {
                         "unique": true
@@ -16632,16 +16669,16 @@
                     }
                 },
                 {
-                    "type": "Runenveredelte Runengabel",
-                    "text": "Ruf des Runensuchers Runenveredelte Runengabel",
+                    "type": "Runengabel",
+                    "text": "Ruf des Runensuchers Runengabel",
                     "name": "Ruf des Runensuchers",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runengabel",
-                    "text": "Ruf des Runensuchers Runengabel",
+                    "type": "Runenveredelte Runengabel",
+                    "text": "Ruf des Runensuchers Runenveredelte Runengabel",
                     "name": "Ruf des Runensuchers",
                     "flags": {
                         "unique": true

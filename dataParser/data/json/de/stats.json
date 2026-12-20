@@ -259,6 +259,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|6",
+                    "text": "Perfekte Schmiedespur (Rüstung)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|7",
                     "text": "Schmiedespur (Schmuck)",
                     "type": "explicit"
@@ -2599,11 +2604,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_175767143",
-                    "text": "Stellt alle 4 Sekunden 4 Leben her für jede # Lebenswiederherstellung pro Sekunde durch Regeneration",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1769611692",
                     "text": "Delirium-Nebel im Gebiet wendet auf Spieler #% erhöhte Deliriösität an",
                     "type": "explicit"
@@ -3354,6 +3354,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1994321115",
+                    "text": "Gegnerische kritische Trefferchance gegen Euch ist ungünstig",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1994551050",
                     "text": "Monster haben #% erhöhte Schwelle für Beeinträchtigungen",
                     "type": "explicit"
@@ -4041,6 +4046,11 @@
                 {
                     "id": "explicit.stat_2261942307",
                     "text": "#% erhöhte Seltenheit gefundener Gegenstände\nEure anderen Modifikatoren der Seltenheit gefundener Gegenstände werden nicht angewendet",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2262081212",
+                    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
                     "type": "explicit"
                 },
                 {
@@ -5144,6 +5154,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2540310085",
+                    "text": "Ambushing Hits inflict Poison",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2541588185",
                     "text": "#% verlängerte Dauer (Phiole)",
                     "type": "explicit"
@@ -6019,6 +6034,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2776884566",
+                    "text": "#% des Elememtarschadens werden zuerst vom Mana statt vom Leben abgezogen",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2777224821",
                     "text": "#% erhöhte Menge gefundener Wegsteine in der Karte",
                     "type": "explicit"
@@ -6774,6 +6794,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|11645",
+                    "text": "Weist zu: Vergletschert",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|1169",
                     "text": "Weist zu: Dringender Aufruf",
                     "type": "explicit"
@@ -6959,8 +6984,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|14559",
+                    "text": "Weist zu: Prosperos Anteil",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|14602",
                     "text": "Weist zu: Spezialisierte Schüsse",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|1466",
+                    "text": "Weist zu: Klauenhammer",
                     "type": "explicit"
                 },
                 {
@@ -6971,6 +7006,11 @@
                 {
                     "id": "explicit.stat_2954116742|14777",
                     "text": "Weist zu: Prahlerei",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|14865",
+                    "text": "Weist zu: Selbstdarstellung",
                     "type": "explicit"
                 },
                 {
@@ -7006,6 +7046,11 @@
                 {
                     "id": "explicit.stat_2954116742|15114",
                     "text": "Weist zu: Grenzenloses Wachstum",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|15287",
+                    "text": "Weist zu: Macht des Ossuariums",
                     "type": "explicit"
                 },
                 {
@@ -7049,6 +7094,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|1594",
+                    "text": "Weist zu: Frühlingswald",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|15986",
                     "text": "Weist zu: Anhäufendes Gift",
                     "type": "explicit"
@@ -7076,6 +7126,11 @@
                 {
                     "id": "explicit.stat_2954116742|16256",
                     "text": "Weist zu: Ätherfluss",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|16330",
+                    "text": "Weist zu: Durst nach mehr",
                     "type": "explicit"
                 },
                 {
@@ -7384,6 +7439,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|20827",
+                    "text": "Weist zu: Am Anschlag",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|20916",
                     "text": "Weist zu: Blendender Schlag",
                     "type": "explicit"
@@ -7451,6 +7511,11 @@
                 {
                     "id": "explicit.stat_2954116742|21784",
                     "text": "Weist zu: Meutenermutigung",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|21877",
+                    "text": "Weist zu: Flüstern aus der Dunkelheit",
                     "type": "explicit"
                 },
                 {
@@ -7529,6 +7594,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|23557",
+                    "text": "Weist zu: Tawhoas Überwuchs",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|23630",
                     "text": "Weist zu: Selbstverbrennung",
                     "type": "explicit"
@@ -7556,6 +7626,11 @@
                 {
                     "id": "explicit.stat_2954116742|23907",
                     "text": "Weist zu: Eissturm",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|23935",
+                    "text": "Weist zu: Hinekoras Zorn",
                     "type": "explicit"
                 },
                 {
@@ -7596,6 +7671,11 @@
                 {
                     "id": "explicit.stat_2954116742|24240",
                     "text": "Weist zu: Zeitmanipulation",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|24344",
+                    "text": "Weist zu: Viridis Wille",
                     "type": "explicit"
                 },
                 {
@@ -7731,6 +7811,11 @@
                 {
                     "id": "explicit.stat_2954116742|26214",
                     "text": "Weist zu: Herrschaft",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|26278",
+                    "text": "Weist zu: Brüllen der Riesen",
                     "type": "explicit"
                 },
                 {
@@ -7884,8 +7969,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|28195",
+                    "text": "Weist zu: Starker Port",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|28267",
                     "text": "Weist zu: Desensibilierung",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|28272",
+                    "text": "Weist zu: Herbstwald",
                     "type": "explicit"
                 },
                 {
@@ -7966,6 +8061,16 @@
                 {
                     "id": "explicit.stat_2954116742|29527",
                     "text": "Weist zu: Erste Annäherung",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|29530",
+                    "text": "Weist zu: Solaris' Zorn",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|2967",
+                    "text": "Weist zu: Ewige Qualen",
                     "type": "explicit"
                 },
                 {
@@ -8069,6 +8174,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|31356",
+                    "text": "Weist zu: Lawine",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|31364",
                     "text": "Weist zu: Primärer Schutz",
                     "type": "explicit"
@@ -8091,6 +8201,11 @@
                 {
                     "id": "explicit.stat_2954116742|31745",
                     "text": "Weist zu: Festhalten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|31755",
+                    "text": "Weist zu: Vivisektion",
                     "type": "explicit"
                 },
                 {
@@ -8384,6 +8499,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|35356",
+                    "text": "Weist zu: Katalysator des Zauberers",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|35369",
                     "text": "Weist zu: Energie investieren",
                     "type": "explicit"
@@ -8511,6 +8631,11 @@
                 {
                     "id": "explicit.stat_2954116742|36630",
                     "text": "Weist zu: Nicht tödlich",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|36776",
+                    "text": "Weist zu: Schleier jenseits des Todes",
                     "type": "explicit"
                 },
                 {
@@ -8824,6 +8949,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|40904",
+                    "text": "Weist zu: Vastiri-Sturm",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|4091",
                     "text": "Weist zu: Linke Herzkammer",
                     "type": "explicit"
@@ -9024,6 +9154,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|43370",
+                    "text": "Weist zu: Champion von Sarn",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|43396",
                     "text": "Weist zu: Tasalios Flut",
                     "type": "explicit"
@@ -9136,6 +9271,11 @@
                 {
                     "id": "explicit.stat_2954116742|44765",
                     "text": "Weist zu: Momentum",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|44914",
+                    "text": "Weist zu: Gespür für Ärger",
                     "type": "explicit"
                 },
                 {
@@ -9384,6 +9524,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|47569",
+                    "text": "Weist zu: Schuld gegenüber der Dunkelheit",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|47635",
                     "text": "Weist zu: Überladen",
                     "type": "explicit"
@@ -9391,6 +9536,11 @@
                 {
                     "id": "explicit.stat_2954116742|47853",
                     "text": "Weist zu: Verbindung zur Mamba",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|47994",
+                    "text": "Weist zu: Sorgfältige Planung",
                     "type": "explicit"
                 },
                 {
@@ -9489,6 +9639,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|4914",
+                    "text": "Weist zu: Tiefer Kelch",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|49214",
                     "text": "Weist zu: Blut des Wolfs",
                     "type": "explicit"
@@ -9501,6 +9656,11 @@
                 {
                     "id": "explicit.stat_2954116742|49356",
                     "text": "Weist zu: Das erste Prinzip der Leere",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|49467",
+                    "text": "Weist zu: Vampirische Umarmung",
                     "type": "explicit"
                 },
                 {
@@ -9556,6 +9716,11 @@
                 {
                     "id": "explicit.stat_2954116742|50253",
                     "text": "Weist zu: Nachbeben",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|50362",
+                    "text": "Weist zu: Quellbrunnen",
                     "type": "explicit"
                 },
                 {
@@ -9694,6 +9859,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|5207",
+                    "text": "Weist zu: Verheimlichung",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|52180",
                     "text": "Weist zu: Trainierte Abwendung",
                     "type": "explicit"
@@ -9814,6 +9984,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|53287",
+                    "text": "Weist zu: Geheime Ingenieurkunst",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|53294",
                     "text": "Weist zu: Abbrennen",
                     "type": "explicit"
@@ -9841,6 +10016,11 @@
                 {
                     "id": "explicit.stat_2954116742|53566",
                     "text": "Weist zu: Schnellschuss",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|53600",
+                    "text": "Weist zu: Thron der Klingen",
                     "type": "explicit"
                 },
                 {
@@ -9934,6 +10114,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|55114",
+                    "text": "Weist zu: Sappeur-Meister",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|55131",
                     "text": "Weist zu: Leichtfüßig",
                     "type": "explicit"
@@ -10004,6 +10189,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|55982",
+                    "text": "Weist zu: Nekrosektomie",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|56016",
                     "text": "Weist zu: Durchschuss-Patronen",
                     "type": "explicit"
@@ -10016,6 +10206,11 @@
                 {
                     "id": "explicit.stat_2954116742|56112",
                     "text": "Weist zu: Auslöschendes Ausatmen",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|56156",
+                    "text": "Weist zu: Gehärteter Kelch",
                     "type": "explicit"
                 },
                 {
@@ -10164,6 +10359,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|57538",
+                    "text": "Weist zu: Verhängnisvolle Spitzen",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|57617",
                     "text": "Weist zu: Schaden während des Gestaltwandelns",
                     "type": "explicit"
@@ -10171,6 +10371,11 @@
                 {
                     "id": "explicit.stat_2954116742|57785",
                     "text": "Weist zu: Ausgebildete Geschütztürme",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|5780",
+                    "text": "Weist zu: Furier",
                     "type": "explicit"
                 },
                 {
@@ -10691,6 +10896,11 @@
                 {
                     "id": "explicit.stat_2954116742|65468",
                     "text": "Weist zu: Wiederholte Sprengungen",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|665",
+                    "text": "Weist zu: Flüsse aus Blut",
                     "type": "explicit"
                 },
                 {
@@ -12821,6 +13031,11 @@
                 {
                     "id": "explicit.stat_3507701584",
                     "text": "# zur Stufe der Fertigkeit 'Verwundbarkeit'",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3509044263",
+                    "text": "Unbeeinflusst von Bluten",
                     "type": "explicit"
                 },
                 {
@@ -14969,6 +15184,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4075649078",
+                    "text": "#% erhöhte Wirkung von Arkaner Woge auf Euch pro zehn Prozent fehlendem Mana",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4077035099",
                     "text": "Passive im Radius können ohne Verbindung zum Baum zugewiesen werden",
                     "type": "explicit"
@@ -16539,8 +16759,83 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|245",
+                    "text": "+# zur Stufe aller Seelenentzug Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|246",
+                    "text": "+# zur Stufe aller Vipernschlag Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|247",
+                    "text": "+# zur Stufe aller Erdklingen Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|248",
+                    "text": "+# zur Stufe aller Klingenstich Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|249",
+                    "text": "+# zur Stufe aller Arkanes Parieren Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|25",
                     "text": "+# zur Stufe aller Plasma-Bolzen Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|250",
+                    "text": "+# zur Stufe aller Blutige Klinge Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|251",
+                    "text": "+# zur Stufe aller Sandabrieb Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|252",
+                    "text": "+# zur Stufe aller Wirbelsturm Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|253",
+                    "text": "+# zur Stufe aller Eingreifen Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|254",
+                    "text": "+# zur Stufe aller Reißender Spurt Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|255",
+                    "text": "+# zur Stufe aller Perforieren Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|256",
+                    "text": "+# zur Stufe aller Geladener Schlag Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|257",
+                    "text": "+# zur Stufe aller Verbluten Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|258",
+                    "text": "+# zur Stufe aller Widerhallende Schläge Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|259",
+                    "text": "+# zur Stufe aller Weltenschnitzer Fertigkeiten",
                     "type": "explicit"
                 },
                 {
@@ -16549,8 +16844,108 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|260",
+                    "text": "+# zur Stufe aller Schneidende Winde Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|261",
+                    "text": "+# zur Stufe aller Ausweiden Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|262",
+                    "text": "+# zur Stufe aller Regen aus Stahl Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|263",
+                    "text": "+# zur Stufe aller Einschüchtern Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|264",
+                    "text": "+# zur Stufe aller Schmelzendes Metall Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|265",
+                    "text": "+# zur Stufe aller Klingenleitung Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|266",
+                    "text": "+# zur Stufe aller Schleier Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|267",
+                    "text": "+# zur Stufe aller Giftfalle Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|268",
+                    "text": "+# zur Stufe aller Feuerfalle Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|269",
+                    "text": "+# zur Stufe aller Erschütternde Falle Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|27",
                     "text": "+# zur Stufe aller Magnetische Salve Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|270",
+                    "text": "+# zur Stufe aller Eisfalle Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|271",
+                    "text": "+# zur Stufe aller Elektrisierungsfalle Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|272",
+                    "text": "+# zur Stufe aller Blutrausch Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|273",
+                    "text": "+# zur Stufe aller Detonieren Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|274",
+                    "text": "+# zur Stufe aller Ätherische Klingen Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|275",
+                    "text": "+# zur Stufe aller Giftsalve Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|276",
+                    "text": "+# zur Stufe aller Klinge der Nacht Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|277",
+                    "text": "+# zur Stufe aller Schattenangriff Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|278",
+                    "text": "+# zur Stufe aller Schattenextraktion Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|279",
+                    "text": "+# zur Stufe aller Wirbelnde Klingen Fertigkeiten",
                     "type": "explicit"
                 },
                 {
@@ -16559,8 +16954,108 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|280",
+                    "text": "+# zur Stufe aller Leerenfalle Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|281",
+                    "text": "+# zur Stufe aller Sprengfalle Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|282",
+                    "text": "+# zur Stufe aller Flüstern der Verdammten Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|283",
+                    "text": "+# zur Stufe aller Notfallplan Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|284",
+                    "text": "+# zur Stufe aller Klingenwirbel Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|285",
+                    "text": "+# zur Stufe aller Vipernbiss Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|286",
+                    "text": "+# zur Stufe aller Kobraschlag Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|287",
+                    "text": "+# zur Stufe aller Schrottsammler Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|288",
+                    "text": "+# zur Stufe aller Düstere Übereinkunft Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|289",
+                    "text": "+# zur Stufe aller Mantel der Dunkelheit Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|29",
                     "text": "+# zur Stufe aller Feuerregen Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|290",
+                    "text": "+# zur Stufe aller Eklipse Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|291",
+                    "text": "+# zur Stufe aller Geriffelte Klinge Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|292",
+                    "text": "+# zur Stufe aller Albtraum Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|293",
+                    "text": "+# zur Stufe aller Duplizität Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|294",
+                    "text": "+# zur Stufe aller Kampfkunst des Gladiators Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|295",
+                    "text": "+# zur Stufe aller Zerfleischen Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|296",
+                    "text": "+# zur Stufe aller Schock und Furcht Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|297",
+                    "text": "+# zur Stufe aller Sandexplosion Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|298",
+                    "text": "+# zur Stufe aller Geister von Solerai Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|299",
+                    "text": "+# zur Stufe aller Rhoa-Reittier Fertigkeiten",
                     "type": "explicit"
                 },
                 {
@@ -16571,6 +17066,16 @@
                 {
                     "id": "explicit.stat_448592698|30",
                     "text": "+# zur Stufe aller Kugelblitz Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|300",
+                    "text": "+# zur Stufe aller Glühender Amboss Fertigkeiten",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|301",
+                    "text": "+# zur Stufe aller Weberfalle Fertigkeiten",
                     "type": "explicit"
                 },
                 {
@@ -17341,6 +17846,11 @@
                 {
                     "id": "explicit.stat_57896763",
                     "text": "# Meter zur Ausweichrollen-Distanz, wenn Ihr kürzlich die Ausweichrolle benutzt habt",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_582172718",
+                    "text": "Zauber, die nicht bereits Energie-Ladungen verbrauchen, verbrauchen wenn möglich eine Energie-Ladung, um #% mehr Schaden zu verursachen",
                     "type": "explicit"
                 },
                 {
@@ -19946,13 +20456,78 @@
         {
             "entries": [
                 {
+                    "id": "fractured.forgemarked|1",
+                    "text": "Schmiedespur (Waffen)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|10",
+                    "text": "Schmiedespur (Juwel)",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.forgemarked|11",
                     "text": "Blutspur von Komaki",
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.forgemarked|12",
+                    "text": "Blutspur von Eldra",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|13",
+                    "text": "Blutspur von Rithva",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|14",
+                    "text": "Blutspur von Sevira (Schmuck)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|18",
+                    "text": "Aufwertende Schmiedespur (Rüstung)",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.forgemarked|2",
                     "text": "Größere Schmiedespur (Waffen)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|3",
+                    "text": "Perfekte Schmiedespur (Waffen)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|4",
+                    "text": "Schmiedespur (Rüstung)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|5",
+                    "text": "Größere Schmiedespur (Rüstung)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|6",
+                    "text": "Perfekte Schmiedespur (Rüstung)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|7",
+                    "text": "Schmiedespur (Schmuck)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|8",
+                    "text": "Größere Schmiedespur (Schmuck)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|9",
+                    "text": "Perfekte Schmiedespur (Schmuck)",
                     "type": "fractured"
                 },
                 {
@@ -21501,8 +22076,28 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_264262054|5",
+                    "text": "Vermächtnis von Gold",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_264262054|6",
                     "text": "Vermächtnis von Granit",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|7",
+                    "text": "Vermächtnis von Jade",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|8",
+                    "text": "Vermächtnis von Quecksilber",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|9",
+                    "text": "Vermächtnis von Rubin",
                     "type": "fractured"
                 },
                 {
@@ -25161,6 +25756,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_311641062",
+                    "text": "#% Chance, dass von Euch benutzte Fläschchen keine Füllungen verbrauchen",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3119612865",
                     "text": "Kreaturen haben #% zusätzliche physische Schadensminderung",
                     "type": "fractured"
@@ -25408,6 +26008,11 @@
                 {
                     "id": "fractured.stat_3348123876",
                     "text": "#% des erlittenen Elementarschadens werden als Leben wiedergewonnen",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3350279336",
+                    "text": "#% erhöhte Kosteneffizienz von Angriffen",
                     "type": "fractured"
                 },
                 {
@@ -27487,6 +28092,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|11645",
+                    "text": "Weist zu: Vergletschert",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|1169",
                     "text": "Weist zu: Dringender Aufruf",
                     "type": "crafted"
@@ -27672,8 +28282,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|14559",
+                    "text": "Weist zu: Prosperos Anteil",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|14602",
                     "text": "Weist zu: Spezialisierte Schüsse",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|1466",
+                    "text": "Weist zu: Klauenhammer",
                     "type": "crafted"
                 },
                 {
@@ -27684,6 +28304,11 @@
                 {
                     "id": "crafted.stat_2954116742|14777",
                     "text": "Weist zu: Prahlerei",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|14865",
+                    "text": "Weist zu: Selbstdarstellung",
                     "type": "crafted"
                 },
                 {
@@ -27719,6 +28344,11 @@
                 {
                     "id": "crafted.stat_2954116742|15114",
                     "text": "Weist zu: Grenzenloses Wachstum",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|15287",
+                    "text": "Weist zu: Macht des Ossuariums",
                     "type": "crafted"
                 },
                 {
@@ -27762,6 +28392,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|1594",
+                    "text": "Weist zu: Frühlingswald",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|15986",
                     "text": "Weist zu: Anhäufendes Gift",
                     "type": "crafted"
@@ -27789,6 +28424,11 @@
                 {
                     "id": "crafted.stat_2954116742|16256",
                     "text": "Weist zu: Ätherfluss",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|16330",
+                    "text": "Weist zu: Durst nach mehr",
                     "type": "crafted"
                 },
                 {
@@ -28097,6 +28737,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|20827",
+                    "text": "Weist zu: Am Anschlag",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|20916",
                     "text": "Weist zu: Blendender Schlag",
                     "type": "crafted"
@@ -28164,6 +28809,11 @@
                 {
                     "id": "crafted.stat_2954116742|21784",
                     "text": "Weist zu: Meutenermutigung",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|21877",
+                    "text": "Weist zu: Flüstern aus der Dunkelheit",
                     "type": "crafted"
                 },
                 {
@@ -28242,6 +28892,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|23557",
+                    "text": "Weist zu: Tawhoas Überwuchs",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|23630",
                     "text": "Weist zu: Selbstverbrennung",
                     "type": "crafted"
@@ -28269,6 +28924,11 @@
                 {
                     "id": "crafted.stat_2954116742|23907",
                     "text": "Weist zu: Eissturm",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|23935",
+                    "text": "Weist zu: Hinekoras Zorn",
                     "type": "crafted"
                 },
                 {
@@ -28309,6 +28969,11 @@
                 {
                     "id": "crafted.stat_2954116742|24240",
                     "text": "Weist zu: Zeitmanipulation",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|24344",
+                    "text": "Weist zu: Viridis Wille",
                     "type": "crafted"
                 },
                 {
@@ -28447,6 +29112,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|26278",
+                    "text": "Weist zu: Brüllen der Riesen",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|26291",
                     "text": "Weist zu: Elektrisierende Natur",
                     "type": "crafted"
@@ -28509,6 +29179,11 @@
                 {
                     "id": "crafted.stat_2954116742|27176",
                     "text": "Weist zu: Innere Stärke",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|27290",
+                    "text": "Weist zu: Schwere Klinge",
                     "type": "crafted"
                 },
                 {
@@ -28587,8 +29262,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|28195",
+                    "text": "Weist zu: Starker Port",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|28267",
                     "text": "Weist zu: Desensibilierung",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|28272",
+                    "text": "Weist zu: Herbstwald",
                     "type": "crafted"
                 },
                 {
@@ -28669,6 +29354,16 @@
                 {
                     "id": "crafted.stat_2954116742|29527",
                     "text": "Weist zu: Erste Annäherung",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|29530",
+                    "text": "Weist zu: Solaris' Zorn",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|2967",
+                    "text": "Weist zu: Ewige Qualen",
                     "type": "crafted"
                 },
                 {
@@ -28772,6 +29467,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|31356",
+                    "text": "Weist zu: Lawine",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|31364",
                     "text": "Weist zu: Primärer Schutz",
                     "type": "crafted"
@@ -28794,6 +29494,11 @@
                 {
                     "id": "crafted.stat_2954116742|31745",
                     "text": "Weist zu: Festhalten",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|31755",
+                    "text": "Weist zu: Vivisektion",
                     "type": "crafted"
                 },
                 {
@@ -29087,6 +29792,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|35356",
+                    "text": "Weist zu: Katalysator des Zauberers",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|35369",
                     "text": "Weist zu: Energie investieren",
                     "type": "crafted"
@@ -29214,6 +29924,11 @@
                 {
                     "id": "crafted.stat_2954116742|36630",
                     "text": "Weist zu: Nicht tödlich",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|36776",
+                    "text": "Weist zu: Schleier jenseits des Todes",
                     "type": "crafted"
                 },
                 {
@@ -29522,6 +30237,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|40904",
+                    "text": "Weist zu: Vastiri-Sturm",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|4091",
                     "text": "Weist zu: Linke Herzkammer",
                     "type": "crafted"
@@ -29722,6 +30442,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|43370",
+                    "text": "Weist zu: Champion von Sarn",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|43396",
                     "text": "Weist zu: Tasalios Flut",
                     "type": "crafted"
@@ -29777,6 +30502,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|4423",
+                    "text": "Weist zu: Befallene Klinge",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|44293",
                     "text": "Weist zu: Beschleunigende Barriere",
                     "type": "crafted"
@@ -29829,6 +30559,11 @@
                 {
                     "id": "crafted.stat_2954116742|44765",
                     "text": "Weist zu: Momentum",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|44914",
+                    "text": "Weist zu: Gespür für Ärger",
                     "type": "crafted"
                 },
                 {
@@ -30077,6 +30812,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|47569",
+                    "text": "Weist zu: Schuld gegenüber der Dunkelheit",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|47635",
                     "text": "Weist zu: Überladen",
                     "type": "crafted"
@@ -30084,6 +30824,11 @@
                 {
                     "id": "crafted.stat_2954116742|47853",
                     "text": "Weist zu: Verbindung zur Mamba",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|47994",
+                    "text": "Weist zu: Sorgfältige Planung",
                     "type": "crafted"
                 },
                 {
@@ -30182,6 +30927,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|4914",
+                    "text": "Weist zu: Tiefer Kelch",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|49214",
                     "text": "Weist zu: Blut des Wolfs",
                     "type": "crafted"
@@ -30194,6 +30944,11 @@
                 {
                     "id": "crafted.stat_2954116742|49356",
                     "text": "Weist zu: Das erste Prinzip der Leere",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|49467",
+                    "text": "Weist zu: Vampirische Umarmung",
                     "type": "crafted"
                 },
                 {
@@ -30249,6 +31004,11 @@
                 {
                     "id": "crafted.stat_2954116742|50253",
                     "text": "Weist zu: Nachbeben",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|50362",
+                    "text": "Weist zu: Quellbrunnen",
                     "type": "crafted"
                 },
                 {
@@ -30387,6 +31147,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|5207",
+                    "text": "Weist zu: Verheimlichung",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|52180",
                     "text": "Weist zu: Trainierte Abwendung",
                     "type": "crafted"
@@ -30507,6 +31272,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|53287",
+                    "text": "Weist zu: Geheime Ingenieurkunst",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|53294",
                     "text": "Weist zu: Abbrennen",
                     "type": "crafted"
@@ -30534,6 +31304,11 @@
                 {
                     "id": "crafted.stat_2954116742|53566",
                     "text": "Weist zu: Schnellschuss",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|53600",
+                    "text": "Weist zu: Thron der Klingen",
                     "type": "crafted"
                 },
                 {
@@ -30627,6 +31402,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|55114",
+                    "text": "Weist zu: Sappeur-Meister",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|55131",
                     "text": "Weist zu: Leichtfüßig",
                     "type": "crafted"
@@ -30697,6 +31477,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|55982",
+                    "text": "Weist zu: Nekrosektomie",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|56016",
                     "text": "Weist zu: Durchschuss-Patronen",
                     "type": "crafted"
@@ -30709,6 +31494,11 @@
                 {
                     "id": "crafted.stat_2954116742|56112",
                     "text": "Weist zu: Auslöschendes Ausatmen",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|56156",
+                    "text": "Weist zu: Gehärteter Kelch",
                     "type": "crafted"
                 },
                 {
@@ -30852,6 +31642,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|57538",
+                    "text": "Weist zu: Verhängnisvolle Spitzen",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|57617",
                     "text": "Weist zu: Schaden während des Gestaltwandelns",
                     "type": "crafted"
@@ -30859,6 +31654,11 @@
                 {
                     "id": "crafted.stat_2954116742|57785",
                     "text": "Weist zu: Ausgebildete Geschütztürme",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|5780",
+                    "text": "Weist zu: Furier",
                     "type": "crafted"
                 },
                 {
@@ -31242,6 +32042,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|63659",
+                    "text": "Weist zu: Clevere Konstruktion",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|63739",
                     "text": "Weist zu: Kräftige Überreste",
                     "type": "crafted"
@@ -31364,6 +32169,11 @@
                 {
                     "id": "crafted.stat_2954116742|65468",
                     "text": "Weist zu: Wiederholte Sprengungen",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|665",
+                    "text": "Weist zu: Flüsse aus Blut",
                     "type": "crafted"
                 },
                 {
@@ -37799,6 +38609,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_1207517985",
+                    "text": "Benutzt eine zufällige Phiole, wenn Ihr einenTreffer abwendet",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_1228682002",
                     "text": "#% Chance, eine zusätzliche Widerstands-Ladung zu erhalten, wenn Ihr eine Widerstands-Ladung erhaltet",
                     "type": "augment"
@@ -38026,6 +38841,11 @@
                 {
                     "id": "rune.stat_1512261731",
                     "text": "Verbunden: Stößt Gegner bei Treffer zurück",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1513447578",
+                    "text": "#% erhöhter Schaden bei niedrigem Leben",
                     "type": "augment"
                 },
                 {
@@ -38546,6 +39366,11 @@
                 {
                     "id": "rune.stat_2139847597",
                     "text": "Das Verderben führt immer zu einer Veränderung",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_2140782379",
+                    "text": "Verbunden: #% erhöhter Parier-Schaden",
                     "type": "augment"
                 },
                 {
@@ -39114,6 +39939,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2863421619",
+                    "text": "Verbunden: #% erhöhte Energieschild-Wiederaufladungsrate",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2875218423",
                     "text": "Geblockter Schaden wird als Mana wiedergewonnen",
                     "type": "augment"
@@ -39421,6 +40251,11 @@
                 {
                     "id": "rune.stat_3257561708",
                     "text": "Wenn Ihr eine Widerstands-Ladung generiert, generieren diese Ladung stattdessen Verbündete in Eurer Präsenz",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3257673347",
+                    "text": "Verbunden: #% zu kritischer Trefferchance von Dornen",
                     "type": "augment"
                 },
                 {
@@ -39769,6 +40604,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_3703496511",
+                    "text": "Schüchtert Gegner beim Blocken für # Sekunde ein",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_3724971246",
                     "text": "Verbunden: #% vergrößerter Wirkungsbereich von Angriffen",
                     "type": "augment"
@@ -39861,6 +40701,11 @@
                 {
                     "id": "rune.stat_3842722415",
                     "text": "Verbunden: #% erhöhte Bewegungsgeschwindigkeit während des Sprintens",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3848047105",
+                    "text": "Physischer Schaden von Treffern wird auch auf die Chance auf Schocken angerechnet",
                     "type": "augment"
                 },
                 {
@@ -40084,6 +40929,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_4153164936",
+                    "text": "Verbunden: Verursacht #% des Schadens als extra Kälteschaden",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_4168500604",
                     "text": "Verbunden: #% erhöhte Lebens- und Manawiederherstellung von Fläschchen",
                     "type": "augment"
@@ -40101,6 +40951,11 @@
                 {
                     "id": "rune.stat_4200448078",
                     "text": "Gefährten in Eurer Präsenz verursachen #% des Schadens als extra Schaden eines zufälligen Elements",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_420762674",
+                    "text": "Verbündete in Eurer Präsenz regenerieren Mana in Höhe von #% Eures maximalen Manas pro Sekunde",
                     "type": "augment"
                 },
                 {
@@ -40131,6 +40986,11 @@
                 {
                     "id": "rune.stat_4236566306",
                     "text": "Meta-Fertigkeiten erhalten #% erhöhte Energie",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_4253454700",
+                    "text": "#% Blockchance",
                     "type": "augment"
                 },
                 {
@@ -40424,6 +41284,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_759088670",
+                    "text": "Verbunden: #% erhöhte kritische Trefferchance mit Hinterhalt-Fertigkeiten",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_762761075",
                     "text": "#% weniger Manaregenerations-Rate",
                     "type": "augment"
@@ -40446,6 +41311,11 @@
                 {
                     "id": "rune.stat_769693350",
                     "text": "Verbunden: # zu maximalem Leben pro Stufe",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_770512872",
+                    "text": "Verbunden: Lädt einen zusätzlichen Bolzen",
                     "type": "augment"
                 },
                 {
@@ -40534,6 +41404,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_839061788",
+                    "text": "Verbündete in Eurer Präsenz regenerieren Leben in Höhe von #% Eures maximalen Lebens pro Sekunde",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_839375491",
                     "text": "Verbunden: Kreaturen werden #% schneller wiederbelebt",
                     "type": "augment"
@@ -40561,6 +41436,11 @@
                 {
                     "id": "rune.stat_864484981",
                     "text": "Verbunden: Temporäre Kreaturen-Fertigkeiten haben # zum Maximum von beschworenen Kreaturen",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_876831634",
+                    "text": "Kann nicht eingefroren werden",
                     "type": "augment"
                 },
                 {
@@ -40654,6 +41534,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_973826230",
+                    "text": "Treffer machen Gegner mit vollem Leben benommen",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_975988108",
                     "text": "Verbunden: Archon-Wiederherstellungszeit läuft #% schneller ab",
                     "type": "augment"
@@ -40681,6 +41566,11 @@
                 {
                     "id": "rune.stat_995044379",
                     "text": "# zu maximalem Mana pro 3 Gegenstand-Rüstung auf dem ausgerüsteten Helm",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_998711981",
+                    "text": "Runenzustrom",
                     "type": "augment"
                 }
             ],
@@ -44027,6 +44917,11 @@
                 {
                     "id": "desecrated.stat_4142814612",
                     "text": "Kleine Passive Fertigkeiten im Radius gewähren auch Banner-Fertigkeiten haben #% vergrößerten Wirkungsbereich",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4145229342",
+                    "text": "Bedeutende Passive Fertigkeiten im Radius gewähren auch #% übertreffende Chance, eine zusätzliche Spalte zu erzeugen",
                     "type": "desecrated"
                 },
                 {

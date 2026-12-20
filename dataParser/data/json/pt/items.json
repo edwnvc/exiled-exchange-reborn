@@ -2091,6 +2091,9 @@
                     "type": "Botas de Cavalaria Runiforjadas"
                 },
                 {
+                    "type": "Botas Cravejadas Runimor"
+                },
+                {
                     "type": "Botas de Escamas de Lagarto"
                 },
                 {
@@ -2926,6 +2929,9 @@
                 },
                 {
                     "type": "Ataduras com Fivelas Runiforjadas"
+                },
+                {
+                    "type": "Ataduras com Fivelas Runimor"
                 },
                 {
                     "type": "Ataduras Furtivas"
@@ -4116,6 +4122,9 @@
                     "type": "Broquel Decorado"
                 },
                 {
+                    "type": "Broquel Decorado Runiforjado"
+                },
+                {
                     "type": "Broquel Decorado Runimor"
                 },
                 {
@@ -4407,7 +4416,13 @@
                     "type": "Tarja de Ouro Runiforjado"
                 },
                 {
+                    "type": "Tarja Áureo Runiforjado"
+                },
+                {
                     "type": "Tarja Imponente"
+                },
+                {
+                    "type": "Tarja Imponente Runiforjado"
                 },
                 {
                     "type": "Tarja de Pau-ferro"
@@ -5255,8 +5270,8 @@
                 },
                 {
                     "type": "Luvas de Titã",
-                    "text": "Caged Mammoth Luvas de Titã",
-                    "name": "Caged Mammoth",
+                    "text": "Mamute Enjaulado Luvas de Titã",
+                    "name": "Mamute Enjaulado",
                     "flags": {
                         "unique": true
                     }
@@ -6547,6 +6562,14 @@
                 {
                     "type": "Ataduras com Fivelas",
                     "text": "Desgosto Ataduras com Fivelas",
+                    "name": "Desgosto",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Ataduras com Fivelas Runimor",
+                    "text": "Desgosto Ataduras com Fivelas Runimor",
                     "name": "Desgosto",
                     "flags": {
                         "unique": true
@@ -8167,6 +8190,14 @@
                 {
                     "type": "Botas Cravejadas",
                     "text": "Trovejador Botas Cravejadas",
+                    "name": "Trovejador",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Botas Cravejadas Runimor",
+                    "text": "Trovejador Botas Cravejadas Runimor",
                     "name": "Trovejador",
                     "flags": {
                         "unique": true
@@ -9949,6 +9980,9 @@
                 },
                 {
                     "type": "Legado de Quebra-portões"
+                },
+                {
+                    "type": "Legado de Presa Verde"
                 },
                 {
                     "type": "Legado de Criação Gris"
@@ -12365,6 +12399,9 @@
                     "type": "Ampulheta"
                 },
                 {
+                    "type": "Disparo de Hyrri"
+                },
+                {
                     "type": "Mordida Congelante I"
                 },
                 {
@@ -13601,7 +13638,7 @@
                     "type": "Retribuição de Romira"
                 },
                 {
-                    "type": "Ruptura"
+                    "type": "Fratura Exposta"
                 },
                 {
                     "type": "Estacas Enferrujadas"
@@ -16039,16 +16076,16 @@
                     }
                 },
                 {
-                    "type": "Clava Grande Abatedora Runiforjada",
-                    "text": "Caçada ao Javali Clava Grande Abatedora Runiforjada",
+                    "type": "Clava Grande Abatedora Runimor",
+                    "text": "Caçada ao Javali Clava Grande Abatedora Runimor",
                     "name": "Caçada ao Javali",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Clava Grande Abatedora Runimor",
-                    "text": "Caçada ao Javali Clava Grande Abatedora Runimor",
+                    "type": "Clava Grande Abatedora Runiforjada",
+                    "text": "Caçada ao Javali Clava Grande Abatedora Runiforjada",
                     "name": "Caçada ao Javali",
                     "flags": {
                         "unique": true
@@ -16183,6 +16220,14 @@
                     }
                 },
                 {
+                    "type": "Machado Barbado",
+                    "text": "INCOMPLETO Machado Barbado",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Espada Larga",
                     "text": "INCOMPLETO Espada Larga",
                     "name": "INCOMPLETO",
@@ -16199,24 +16244,16 @@
                     }
                 },
                 {
-                    "type": "Mangual Estilhaçado",
-                    "text": "INCOMPLETO Mangual Estilhaçado",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Machado Barbado",
-                    "text": "INCOMPLETO Machado Barbado",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
                     "type": "Machado Grande Arqueado",
                     "text": "INCOMPLETO Machado Grande Arqueado",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Mangual Estilhaçado",
+                    "text": "INCOMPLETO Mangual Estilhaçado",
                     "name": "INCOMPLETO",
                     "flags": {
                         "unique": true
@@ -16521,16 +16558,16 @@
                     }
                 },
                 {
-                    "type": "Bastão Longo Runiforjado",
-                    "text": "Pilar do Deus Aprisionado Bastão Longo Runiforjado",
+                    "type": "Bastão Longo Runimor",
+                    "text": "Pilar do Deus Aprisionado Bastão Longo Runimor",
                     "name": "Pilar do Deus Aprisionado",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Bastão Longo Runimor",
-                    "text": "Pilar do Deus Aprisionado Bastão Longo Runimor",
+                    "type": "Bastão Longo Runiforjado",
+                    "text": "Pilar do Deus Aprisionado Bastão Longo Runiforjado",
                     "name": "Pilar do Deus Aprisionado",
                     "flags": {
                         "unique": true
@@ -16577,16 +16614,16 @@
                     }
                 },
                 {
-                    "type": "Besta Tensionada Runiforjada",
-                    "text": "Raptor da Muralha Besta Tensionada Runiforjada",
+                    "type": "Besta Tensionada Runimor",
+                    "text": "Raptor da Muralha Besta Tensionada Runimor",
                     "name": "Raptor da Muralha",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Besta Tensionada Runimor",
-                    "text": "Raptor da Muralha Besta Tensionada Runimor",
+                    "type": "Besta Tensionada Runiforjada",
+                    "text": "Raptor da Muralha Besta Tensionada Runiforjada",
                     "name": "Raptor da Muralha",
                     "flags": {
                         "unique": true
@@ -16617,16 +16654,16 @@
                     }
                 },
                 {
-                    "type": "Forcado Rúnico Runimor",
-                    "text": "Vocação do Caça-runas Forcado Rúnico Runimor",
+                    "type": "Forcado Rúnico",
+                    "text": "Vocação do Caça-runas Forcado Rúnico",
                     "name": "Vocação do Caça-runas",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Forcado Rúnico",
-                    "text": "Vocação do Caça-runas Forcado Rúnico",
+                    "type": "Forcado Rúnico Runimor",
+                    "text": "Vocação do Caça-runas Forcado Rúnico Runimor",
                     "name": "Vocação do Caça-runas",
                     "flags": {
                         "unique": true

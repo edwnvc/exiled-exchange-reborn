@@ -259,6 +259,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|6",
+                    "text": "パーフェクトフォージマーク (防具)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|7",
                     "text": "フォージマーク (宝飾品)",
                     "type": "explicit"
@@ -2599,11 +2604,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_175767143",
-                    "text": "4秒ごとに、自動回復による毎秒のライフ回復#ごとに4のライフを回復する",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1769611692",
                     "text": "エリアのデリリウムの霧はプレイヤーにせん妄度#%増加を付与する",
                     "type": "explicit"
@@ -3354,6 +3354,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1994321115",
+                    "text": "プレイヤーに対する敵のクリティカルヒット率は不幸になる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1994551050",
                     "text": "モンスターは状態異常閾値が#%増加する",
                     "type": "explicit"
@@ -4044,6 +4049,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2262081212",
+                    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2262736444",
                     "text": "エルドリッチバッテリー",
                     "type": "explicit"
@@ -4130,7 +4140,7 @@
                 },
                 {
                     "id": "explicit.stat_2293903600",
-                    "text": "埋もれし刃の上限 #",
+                    "text": "埋もれた刃の上限 #",
                     "type": "explicit"
                 },
                 {
@@ -4995,7 +5005,7 @@
                 },
                 {
                     "id": "explicit.stat_2504304878",
-                    "text": "プレイヤーの存在下に埋もれし刃が最低5本ある間ダメージが#%増加する",
+                    "text": "プレイヤーの存在下に埋もれた刃が最低5本ある間ダメージが#%増加する",
                     "type": "explicit"
                 },
                 {
@@ -5141,6 +5151,11 @@
                 {
                     "id": "explicit.stat_2539290279",
                     "text": "モンスターはアーマーが高い",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2540310085",
+                    "text": "Ambushing Hits inflict Poison",
                     "type": "explicit"
                 },
                 {
@@ -6019,6 +6034,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2776884566",
+                    "text": "元素ダメージの#%をライフの前にマナで受ける",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2777224821",
                     "text": "マップで見つかるウェイストーンの数量が#%増加する",
                     "type": "explicit"
@@ -6774,6 +6794,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|11645",
+                    "text": "氷河化 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|1169",
                     "text": "緊急の呼びかけ を割り当てる",
                     "type": "explicit"
@@ -6959,8 +6984,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|14559",
+                    "text": "プロスペロの取り分 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|14602",
                     "text": "特化ショット を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|1466",
+                    "text": "鉤爪の槌 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -6971,6 +7006,11 @@
                 {
                     "id": "explicit.stat_2954116742|14777",
                     "text": "見せかけの勇気 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|14865",
+                    "text": "示威 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -7006,6 +7046,11 @@
                 {
                     "id": "explicit.stat_2954116742|15114",
                     "text": "果てしなき成長 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|15287",
+                    "text": "納骨堂の力 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -7049,6 +7094,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|1594",
+                    "text": "春の森 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|15986",
                     "text": "蓄積する毒 を割り当てる",
                     "type": "explicit"
@@ -7076,6 +7126,11 @@
                 {
                     "id": "explicit.stat_2954116742|16256",
                     "text": "エーテルの流れ を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|16330",
+                    "text": "飽くなき渇望 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -7384,6 +7439,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|20827",
+                    "text": "フルカウンター を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|20916",
                     "text": "盲目にする一撃 を割り当てる",
                     "type": "explicit"
@@ -7451,6 +7511,11 @@
                 {
                     "id": "explicit.stat_2954116742|21784",
                     "text": "群れの鼓舞 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|21877",
+                    "text": "闇からの囁き を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -7529,6 +7594,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|23557",
+                    "text": "タウホアの繁茂 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|23630",
                     "text": "焼身 を割り当てる",
                     "type": "explicit"
@@ -7556,6 +7626,11 @@
                 {
                     "id": "explicit.stat_2954116742|23907",
                     "text": "アイスストーム を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|23935",
+                    "text": "ヒネコラの憤怒 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -7596,6 +7671,11 @@
                 {
                     "id": "explicit.stat_2954116742|24240",
                     "text": "時間操作 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|24344",
+                    "text": "ヴィリディの意思 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -7731,6 +7811,11 @@
                 {
                     "id": "explicit.stat_2954116742|26214",
                     "text": "支配 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|26278",
+                    "text": "巨人の咆哮 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -7884,8 +7969,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|28195",
+                    "text": "度数の高いポートワイン を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|28267",
                     "text": "感受性の低下 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|28272",
+                    "text": "秋の森 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -7966,6 +8061,16 @@
                 {
                     "id": "explicit.stat_2954116742|29527",
                     "text": "最初の接触 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|29530",
+                    "text": "ソラリスの怒り を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|2967",
+                    "text": "永劫の苦痛 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -8069,6 +8174,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|31356",
+                    "text": "雪崩 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|31364",
                     "text": "原始の保護 を割り当てる",
                     "type": "explicit"
@@ -8091,6 +8201,11 @@
                 {
                     "id": "explicit.stat_2954116742|31745",
                     "text": "拘束 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|31755",
+                    "text": "生体解剖 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -8384,6 +8499,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|35356",
+                    "text": "召喚術師の触媒 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|35369",
                     "text": "エネルギー活用 を割り当てる",
                     "type": "explicit"
@@ -8511,6 +8631,11 @@
                 {
                     "id": "explicit.stat_2954116742|36630",
                     "text": "非致死 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|36776",
+                    "text": "死の先の帳 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -8824,6 +8949,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|40904",
+                    "text": "ヴァスティリの嵐 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|4091",
                     "text": "左心室 を割り当てる",
                     "type": "explicit"
@@ -9024,6 +9154,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|43370",
+                    "text": "サーンの覇者 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|43396",
                     "text": "タサリオの激流 を割り当てる",
                     "type": "explicit"
@@ -9136,6 +9271,11 @@
                 {
                     "id": "explicit.stat_2954116742|44765",
                     "text": "モーメンタム を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|44914",
+                    "text": "危機を見抜く目 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -9384,6 +9524,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|47569",
+                    "text": "闇への負債 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|47635",
                     "text": "過負荷 を割り当てる",
                     "type": "explicit"
@@ -9391,6 +9536,11 @@
                 {
                     "id": "explicit.stat_2954116742|47853",
                     "text": "マンバの絆 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|47994",
+                    "text": "綿密な計画 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -9489,6 +9639,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|4914",
+                    "text": "深き聖杯 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|49214",
                     "text": "オオカミの血 を割り当てる",
                     "type": "explicit"
@@ -9501,6 +9656,11 @@
                 {
                     "id": "explicit.stat_2954116742|49356",
                     "text": "ホロウの第一原理 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|49467",
+                    "text": "吸血鬼の抱擁 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -9556,6 +9716,11 @@
                 {
                     "id": "explicit.stat_2954116742|50253",
                     "text": "余震 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|50362",
+                    "text": "湧き水の井戸 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -9694,6 +9859,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|5207",
+                    "text": "偽装 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|52180",
                     "text": "熟練の受け流し を割り当てる",
                     "type": "explicit"
@@ -9814,6 +9984,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|53287",
+                    "text": "工学の謎 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|53294",
                     "text": "焼却 を割り当てる",
                     "type": "explicit"
@@ -9841,6 +10016,11 @@
                 {
                     "id": "explicit.stat_2954116742|53566",
                     "text": "ランアンドガン を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|53600",
+                    "text": "刃の玉座 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -9934,6 +10114,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|55114",
+                    "text": "熟練の工兵 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|55131",
                     "text": "身軽 を割り当てる",
                     "type": "explicit"
@@ -10004,6 +10189,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|55982",
+                    "text": "壊死切除 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|56016",
                     "text": "貫通弾 を割り当てる",
                     "type": "explicit"
@@ -10016,6 +10206,11 @@
                 {
                     "id": "explicit.stat_2954116742|56112",
                     "text": "消火の吐息 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|56156",
+                    "text": "鍛えられた聖杯 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -10164,6 +10359,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|57538",
+                    "text": "荒廃の棘 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|57617",
                     "text": "シェープシフトダメージ を割り当てる",
                     "type": "explicit"
@@ -10171,6 +10371,11 @@
                 {
                     "id": "explicit.stat_2954116742|57785",
                     "text": "熟練砲塔 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|5780",
+                    "text": "採集者 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -10691,6 +10896,11 @@
                 {
                     "id": "explicit.stat_2954116742|65468",
                     "text": "繰り返す爆発 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|665",
+                    "text": "血の河 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -12821,6 +13031,11 @@
                 {
                     "id": "explicit.stat_3507701584",
                     "text": "バルネラビリティスキルのレベル #",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3509044263",
+                    "text": "出血の影響を受けない",
                     "type": "explicit"
                 },
                 {
@@ -14969,6 +15184,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4075649078",
+                    "text": "喪失マナ10%ごとにプレイヤーに対するアーケインサージの効果が#%増加する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4077035099",
                     "text": "範囲内のパッシブはツリーと繋げることなく割り当てることができる",
                     "type": "explicit"
@@ -16539,8 +16759,83 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|245",
+                    "text": "全てのソウルエクストラクションスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|246",
+                    "text": "全てのヴァイパーストライクスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|247",
+                    "text": "全てのアースレンドスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|248",
+                    "text": "全てのブレードプランジスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|249",
+                    "text": "全てのアーケインパリィスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|25",
                     "text": "全てのプラズマブラストスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|250",
+                    "text": "全てのブラッディドブレードスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|251",
+                    "text": "全てのサンドスカースキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|252",
+                    "text": "全てのサイクロンスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|253",
+                    "text": "全てのエンレイジスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|254",
+                    "text": "全てのレンディングダッシュスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|255",
+                    "text": "全てのパーフォレイトスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|256",
+                    "text": "全てのチャージスラッシュスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|257",
+                    "text": "全てのヘモレージスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|258",
+                    "text": "全てのエコーイングストライクスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|259",
+                    "text": "全てのワールドカッタースキルのレベル +#",
                     "type": "explicit"
                 },
                 {
@@ -16549,8 +16844,108 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|260",
+                    "text": "全てのスライシングウィンドスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|261",
+                    "text": "全てのイヴィセレートスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|262",
+                    "text": "全てのレインオブスティールスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|263",
+                    "text": "全てのインティミデイトスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|264",
+                    "text": "全てのシーシングメタルスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|265",
+                    "text": "全てのブレードコンジットスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|266",
+                    "text": "全てのシュラウドスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|267",
+                    "text": "全てのポイズントラップスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|268",
+                    "text": "全てのファイヤートラップスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|269",
+                    "text": "全てのコンカッシブトラップスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|27",
                     "text": "全てのマグネティックサルヴォスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|270",
+                    "text": "全てのフリージングトラップスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|271",
+                    "text": "全てのエレクトロキューショントラップスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|272",
+                    "text": "全てのブラッドレイジスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|273",
+                    "text": "全てのデトネートスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|274",
+                    "text": "全てのエセリアルナイフスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|275",
+                    "text": "全てのぺシティレントボレースキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|276",
+                    "text": "全てのブレードオブナイトスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|277",
+                    "text": "全てのシャドウアサルトスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|278",
+                    "text": "全てのシャドウエクストラクションスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|279",
+                    "text": "全てのワーリングブレードスキルのレベル +#",
                     "type": "explicit"
                 },
                 {
@@ -16559,8 +16954,108 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|280",
+                    "text": "全てのナルトラップスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|281",
+                    "text": "全てのクラスタートラップスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|282",
+                    "text": "全てのウィスパーオブダムドスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|283",
+                    "text": "全てのコンティンジェンシープランスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|284",
+                    "text": "全てのブレードヴォーテックススキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|285",
+                    "text": "全てのヴァイパーズバイトスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|286",
+                    "text": "全てのコブララッシュスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|287",
+                    "text": "全てのスクラップコレクタースキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|288",
+                    "text": "全てのグリムバーゲンスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|289",
+                    "text": "全てのクロークオブダークネススキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|29",
                     "text": "全てのファイヤーストームスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|290",
+                    "text": "全てのエクリプススキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|291",
+                    "text": "全てのジャグドエッジスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|292",
+                    "text": "全てのナイトメアスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|293",
+                    "text": "全てのデュプリシティスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|294",
+                    "text": "全てのグラディエイターズプロウェススキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|295",
+                    "text": "全てのスキュワースキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|296",
+                    "text": "全てのショックアンドオウスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|297",
+                    "text": "全てのサンドブラストスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|298",
+                    "text": "全てのスピリットオブソレライスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|299",
+                    "text": "全てのロア騎乗スキルのレベル +#",
                     "type": "explicit"
                 },
                 {
@@ -16571,6 +17066,16 @@
                 {
                     "id": "explicit.stat_448592698|30",
                     "text": "全てのボールライトニングスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|300",
+                    "text": "全てのモルテンフォージスキルのレベル +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|301",
+                    "text": "全てのウィーバーズトラップスキルのレベル +#",
                     "type": "explicit"
                 },
                 {
@@ -17341,6 +17846,11 @@
                 {
                     "id": "explicit.stat_57896763",
                     "text": "直近ドッジロールをしていればドッジロール距離 #m",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_582172718",
+                    "text": "既にパワーチャージを消費しないスペルは可能ならばパワーチャージを消費しダメージが#%上昇する",
                     "type": "explicit"
                 },
                 {
@@ -18651,7 +19161,7 @@
                 },
                 {
                     "id": "implicit.stat_1197524343",
-                    "text": "埋もれし刃は先祖の加護を受ける",
+                    "text": "埋もれた刃は先祖の加護を受ける",
                     "type": "implicit"
                 },
                 {
@@ -19946,13 +20456,78 @@
         {
             "entries": [
                 {
+                    "id": "fractured.forgemarked|1",
+                    "text": "フォージマーク (武器)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|10",
+                    "text": "フォージマーク (ジュエル)",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.forgemarked|11",
                     "text": "コマキのブラッドマーク",
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.forgemarked|12",
+                    "text": "エルドラのブラッドマーク",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|13",
+                    "text": "リスヴァのブラッドマーク",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|14",
+                    "text": "セヴィラのブラッドマーク (宝飾品)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|18",
+                    "text": "アップグレードフォージマーク (防具)",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.forgemarked|2",
                     "text": "グレーターフォージマーク (武器)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|3",
+                    "text": "パーフェクトフォージマーク (武器)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|4",
+                    "text": "フォージマーク (防具)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|5",
+                    "text": "グレーターフォージマーク (防具)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|6",
+                    "text": "パーフェクトフォージマーク (防具)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|7",
+                    "text": "フォージマーク (宝飾品)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|8",
+                    "text": "グレーターフォージマーク (宝飾品)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|9",
+                    "text": "パーフェクトフォージマーク (宝飾品)",
                     "type": "fractured"
                 },
                 {
@@ -21501,8 +22076,28 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_264262054|5",
+                    "text": "金の遺産",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_264262054|6",
                     "text": "グラナイトの遺産",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|7",
+                    "text": "ヒスイの遺産",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|8",
+                    "text": "水銀の遺産",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|9",
+                    "text": "ルビーの遺産",
                     "type": "fractured"
                 },
                 {
@@ -25161,6 +25756,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_311641062",
+                    "text": "#%の確率でプレイヤーが使用したフラスコのチャージを消費しない",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3119612865",
                     "text": "ミニオンは#%の追加物理ダメージ軽減率を持つ",
                     "type": "fractured"
@@ -25408,6 +26008,11 @@
                 {
                     "id": "fractured.stat_3348123876",
                     "text": "受けた元素ダメージの#%をライフとして回収する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3350279336",
+                    "text": "アタックのコスト効率が#%増加する",
                     "type": "fractured"
                 },
                 {
@@ -27487,6 +28092,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|11645",
+                    "text": "氷河化 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|1169",
                     "text": "緊急の呼びかけ を割り当てる",
                     "type": "crafted"
@@ -27672,8 +28282,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|14559",
+                    "text": "プロスペロの取り分 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|14602",
                     "text": "特化ショット を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|1466",
+                    "text": "鉤爪の槌 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -27684,6 +28304,11 @@
                 {
                     "id": "crafted.stat_2954116742|14777",
                     "text": "見せかけの勇気 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|14865",
+                    "text": "示威 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -27719,6 +28344,11 @@
                 {
                     "id": "crafted.stat_2954116742|15114",
                     "text": "果てしなき成長 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|15287",
+                    "text": "納骨堂の力 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -27762,6 +28392,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|1594",
+                    "text": "春の森 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|15986",
                     "text": "蓄積する毒 を割り当てる",
                     "type": "crafted"
@@ -27789,6 +28424,11 @@
                 {
                     "id": "crafted.stat_2954116742|16256",
                     "text": "エーテルの流れ を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|16330",
+                    "text": "飽くなき渇望 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -28097,6 +28737,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|20827",
+                    "text": "フルカウンター を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|20916",
                     "text": "盲目にする一撃 を割り当てる",
                     "type": "crafted"
@@ -28164,6 +28809,11 @@
                 {
                     "id": "crafted.stat_2954116742|21784",
                     "text": "群れの鼓舞 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|21877",
+                    "text": "闇からの囁き を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -28242,6 +28892,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|23557",
+                    "text": "タウホアの繁茂 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|23630",
                     "text": "焼身 を割り当てる",
                     "type": "crafted"
@@ -28269,6 +28924,11 @@
                 {
                     "id": "crafted.stat_2954116742|23907",
                     "text": "アイスストーム を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|23935",
+                    "text": "ヒネコラの憤怒 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -28309,6 +28969,11 @@
                 {
                     "id": "crafted.stat_2954116742|24240",
                     "text": "時間操作 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|24344",
+                    "text": "ヴィリディの意思 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -28447,6 +29112,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|26278",
+                    "text": "巨人の咆哮 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|26291",
                     "text": "感電する自然 を割り当てる",
                     "type": "crafted"
@@ -28509,6 +29179,11 @@
                 {
                     "id": "crafted.stat_2954116742|27176",
                     "text": "内なる力 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|27290",
+                    "text": "ヘビーブレード を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -28587,8 +29262,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|28195",
+                    "text": "度数の高いポートワイン を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|28267",
                     "text": "感受性の低下 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|28272",
+                    "text": "秋の森 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -28669,6 +29354,16 @@
                 {
                     "id": "crafted.stat_2954116742|29527",
                     "text": "最初の接触 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|29530",
+                    "text": "ソラリスの怒り を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|2967",
+                    "text": "永劫の苦痛 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -28772,6 +29467,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|31356",
+                    "text": "雪崩 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|31364",
                     "text": "原始の保護 を割り当てる",
                     "type": "crafted"
@@ -28794,6 +29494,11 @@
                 {
                     "id": "crafted.stat_2954116742|31745",
                     "text": "拘束 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|31755",
+                    "text": "生体解剖 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -29087,6 +29792,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|35356",
+                    "text": "召喚術師の触媒 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|35369",
                     "text": "エネルギー活用 を割り当てる",
                     "type": "crafted"
@@ -29214,6 +29924,11 @@
                 {
                     "id": "crafted.stat_2954116742|36630",
                     "text": "非致死 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|36776",
+                    "text": "死の先の帳 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -29522,6 +30237,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|40904",
+                    "text": "ヴァスティリの嵐 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|4091",
                     "text": "左心室 を割り当てる",
                     "type": "crafted"
@@ -29722,6 +30442,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|43370",
+                    "text": "サーンの覇者 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|43396",
                     "text": "タサリオの激流 を割り当てる",
                     "type": "crafted"
@@ -29777,6 +30502,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|4423",
+                    "text": "荒廃の刃 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|44293",
                     "text": "加速のバリア を割り当てる",
                     "type": "crafted"
@@ -29829,6 +30559,11 @@
                 {
                     "id": "crafted.stat_2954116742|44765",
                     "text": "モーメンタム を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|44914",
+                    "text": "危機を見抜く目 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -30077,6 +30812,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|47569",
+                    "text": "闇への負債 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|47635",
                     "text": "過負荷 を割り当てる",
                     "type": "crafted"
@@ -30084,6 +30824,11 @@
                 {
                     "id": "crafted.stat_2954116742|47853",
                     "text": "マンバの絆 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|47994",
+                    "text": "綿密な計画 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -30182,6 +30927,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|4914",
+                    "text": "深き聖杯 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|49214",
                     "text": "オオカミの血 を割り当てる",
                     "type": "crafted"
@@ -30194,6 +30944,11 @@
                 {
                     "id": "crafted.stat_2954116742|49356",
                     "text": "ホロウの第一原理 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|49467",
+                    "text": "吸血鬼の抱擁 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -30249,6 +31004,11 @@
                 {
                     "id": "crafted.stat_2954116742|50253",
                     "text": "余震 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|50362",
+                    "text": "湧き水の井戸 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -30387,6 +31147,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|5207",
+                    "text": "偽装 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|52180",
                     "text": "熟練の受け流し を割り当てる",
                     "type": "crafted"
@@ -30507,6 +31272,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|53287",
+                    "text": "工学の謎 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|53294",
                     "text": "焼却 を割り当てる",
                     "type": "crafted"
@@ -30534,6 +31304,11 @@
                 {
                     "id": "crafted.stat_2954116742|53566",
                     "text": "ランアンドガン を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|53600",
+                    "text": "刃の玉座 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -30627,6 +31402,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|55114",
+                    "text": "熟練の工兵 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|55131",
                     "text": "身軽 を割り当てる",
                     "type": "crafted"
@@ -30697,6 +31477,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|55982",
+                    "text": "壊死切除 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|56016",
                     "text": "貫通弾 を割り当てる",
                     "type": "crafted"
@@ -30709,6 +31494,11 @@
                 {
                     "id": "crafted.stat_2954116742|56112",
                     "text": "消火の吐息 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|56156",
+                    "text": "鍛えられた聖杯 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -30852,6 +31642,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|57538",
+                    "text": "荒廃の棘 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|57617",
                     "text": "シェープシフトダメージ を割り当てる",
                     "type": "crafted"
@@ -30859,6 +31654,11 @@
                 {
                     "id": "crafted.stat_2954116742|57785",
                     "text": "熟練砲塔 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|5780",
+                    "text": "採集者 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -31242,6 +32042,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|63659",
+                    "text": "緻密な設計 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|63739",
                     "text": "活力のレムナント を割り当てる",
                     "type": "crafted"
@@ -31364,6 +32169,11 @@
                 {
                     "id": "crafted.stat_2954116742|65468",
                     "text": "繰り返す爆発 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|665",
+                    "text": "血の河 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -37799,6 +38609,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_1207517985",
+                    "text": "ヒットを受け流した時にランダムなチャームを1個使用する",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_1228682002",
                     "text": "エンデュランスチャージを獲得する時に#%の確率でエンデュランスチャージを追加で1個獲得する",
                     "type": "augment"
@@ -38026,6 +38841,11 @@
                 {
                     "id": "rune.stat_1512261731",
                     "text": "絆 ヒット時に敵をノックバックする",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1513447578",
+                    "text": "低ライフ時にダメージが#%増加する",
                     "type": "augment"
                 },
                 {
@@ -38546,6 +39366,11 @@
                 {
                     "id": "rune.stat_2139847597",
                     "text": "アイテムのコラプト化は常に変化する結果になる",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_2140782379",
+                    "text": "絆 パリィダメージが#%増加する",
                     "type": "augment"
                 },
                 {
@@ -39114,6 +39939,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2863421619",
+                    "text": "絆 エナジーシールドリチャージレートが#%増加する",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2875218423",
                     "text": "ブロックしたダメージはマナとして回収される",
                     "type": "augment"
@@ -39421,6 +40251,11 @@
                 {
                     "id": "rune.stat_3257561708",
                     "text": "プレイヤーがエンデュランスチャージを1個生成する時に、プレイヤーの存在下にいる味方がそのチャージを代わりに生成する",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3257673347",
+                    "text": "絆 棘クリティカルヒット率 #%",
                     "type": "augment"
                 },
                 {
@@ -39769,6 +40604,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_3703496511",
+                    "text": "ブロック時に敵を#秒間威嚇する",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_3724971246",
                     "text": "絆 アタックの効果範囲が#%増加する",
                     "type": "augment"
@@ -39861,6 +40701,11 @@
                 {
                     "id": "rune.stat_3842722415",
                     "text": "絆 スプリント中に移動スピードが#%増加する",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3848047105",
+                    "text": "ヒットによる物理ダメージが感電確率にも寄与する",
                     "type": "augment"
                 },
                 {
@@ -40084,6 +40929,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_4153164936",
+                    "text": "絆 ダメージの#%を追加冷気ダメージとして獲得する",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_4168500604",
                     "text": "絆 フラスコによるライフおよびマナの回復量が#%増加する",
                     "type": "augment"
@@ -40101,6 +40951,11 @@
                 {
                     "id": "rune.stat_4200448078",
                     "text": "存在下のコンパニオンはダメージの#%をランダムな元素属性の追加ダメージとして獲得する",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_420762674",
+                    "text": "プレイヤーの存在下の味方はプレイヤーの最大マナの#%と同量のマナを毎秒自動回復する",
                     "type": "augment"
                 },
                 {
@@ -40131,6 +40986,11 @@
                 {
                     "id": "rune.stat_4236566306",
                     "text": "メタスキルの獲得エネルギーが#%増加する",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_4253454700",
+                    "text": "ブロック率 #%",
                     "type": "augment"
                 },
                 {
@@ -40424,6 +41284,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_759088670",
+                    "text": "絆 奇襲スキルのクリティカルヒット率が#%増加する",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_762761075",
                     "text": "マナ自動回復レートが#%低下する",
                     "type": "augment"
@@ -40446,6 +41311,11 @@
                 {
                     "id": "rune.stat_769693350",
                     "text": "絆 1レベルごとに最大ライフ #",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_770512872",
+                    "text": "絆 ボルトを追加で1本装填する",
                     "type": "augment"
                 },
                 {
@@ -40534,6 +41404,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_839061788",
+                    "text": "プレイヤーの存在下の味方はプレイヤーの最大ライフの#%と同量のライフを毎秒自動回復する",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_839375491",
                     "text": "絆 ミニオンは#%速く復活する",
                     "type": "augment"
@@ -40561,6 +41436,11 @@
                 {
                     "id": "rune.stat_864484981",
                     "text": "絆 一時的ミニオンスキルは召喚できるミニオンの上限 #",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_876831634",
+                    "text": "凍結を付与されることがなくなる",
                     "type": "augment"
                 },
                 {
@@ -40654,6 +41534,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_973826230",
+                    "text": "ヒットはフルライフ状態の敵に眩暈を与える",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_975988108",
                     "text": "絆 アルコン待機時間の解消が#%速くなる",
                     "type": "augment"
@@ -40681,6 +41566,11 @@
                 {
                     "id": "rune.stat_995044379",
                     "text": "装備中のヘルメットのアイテムアーマー3ごとに最大マナ #",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_998711981",
+                    "text": "ルーニックインフラックス",
                     "type": "augment"
                 }
             ],
@@ -42031,7 +42921,7 @@
                 },
                 {
                     "id": "desecrated.stat_2293903600",
-                    "text": "埋もれし刃の上限 #",
+                    "text": "埋もれた刃の上限 #",
                     "type": "desecrated"
                 },
                 {
@@ -42281,7 +43171,7 @@
                 },
                 {
                     "id": "desecrated.stat_2504304878",
-                    "text": "プレイヤーの存在下に埋もれし刃が最低5本ある間ダメージが#%増加する",
+                    "text": "プレイヤーの存在下に埋もれた刃が最低5本ある間ダメージが#%増加する",
                     "type": "desecrated"
                 },
                 {
@@ -44027,6 +44917,11 @@
                 {
                     "id": "desecrated.stat_4142814612",
                     "text": "範囲内のスモールパッシブスキルはバナースキルの効果範囲が#%増加するも付与する",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4145229342",
+                    "text": "範囲内のノータブルパッシブスキルは#%の超過可能確率で亀裂を追加で1個引き起こすも付与する",
                     "type": "desecrated"
                 },
                 {

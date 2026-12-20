@@ -2100,6 +2100,9 @@
                     "type": "Botas reforzadas forjadas con runas"
                 },
                 {
+                    "type": "Botas reforzadas perfeccionadas con runas"
+                },
+                {
                     "type": "Botas de lagartija"
                 },
                 {
@@ -2923,6 +2926,9 @@
                 },
                 {
                     "type": "Vendajes con hebillas forjados con runas"
+                },
+                {
+                    "type": "Vendajes con hebillas perfeccionados con runas"
                 },
                 {
                     "type": "Vendajes furtivos"
@@ -4113,6 +4119,9 @@
                     "type": "Broquel con diseño"
                 },
                 {
+                    "type": "Broquel con diseño forjado con runas"
+                },
+                {
                     "type": "Broquel con diseño perfeccionado con runas"
                 },
                 {
@@ -4402,6 +4411,9 @@
                 },
                 {
                     "type": "Targe grandioso"
+                },
+                {
+                    "type": "Targe grandioso forjado con runas"
                 },
                 {
                     "type": "Targe de palofierro"
@@ -5249,8 +5261,8 @@
                 },
                 {
                     "type": "Manoplas titánicas",
-                    "text": "Caged Mammoth Manoplas titánicas",
-                    "name": "Caged Mammoth",
+                    "text": "Mamut enjaulado Manoplas titánicas",
+                    "name": "Mamut enjaulado",
                     "flags": {
                         "unique": true
                     }
@@ -6541,6 +6553,14 @@
                 {
                     "type": "Vendajes con hebillas",
                     "text": "Aguafiestas Vendajes con hebillas",
+                    "name": "Aguafiestas",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Vendajes con hebillas perfeccionados con runas",
+                    "text": "Aguafiestas Vendajes con hebillas perfeccionados con runas",
                     "name": "Aguafiestas",
                     "flags": {
                         "unique": true
@@ -8145,6 +8165,14 @@
                 {
                     "type": "Botas reforzadas",
                     "text": "Paso atronador Botas reforzadas",
+                    "name": "Paso atronador",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Botas reforzadas perfeccionadas con runas",
+                    "text": "Paso atronador Botas reforzadas perfeccionadas con runas",
                     "name": "Paso atronador",
                     "flags": {
                         "unique": true
@@ -9927,6 +9955,9 @@
                 },
                 {
                     "type": "Legado de Intruso"
+                },
+                {
+                    "type": "Legado de Colmillo verde"
                 },
                 {
                     "type": "Legado de Marca gris"
@@ -12337,6 +12368,9 @@
                     "type": "Reloj de arena"
                 },
                 {
+                    "type": "Tensión de Hyrri"
+                },
+                {
                     "type": "Mordida de hielo I"
                 },
                 {
@@ -13583,6 +13617,9 @@
                 },
                 {
                     "type": "Compensación de Romira"
+                },
+                {
+                    "type": "Fractura compuesta"
                 },
                 {
                     "type": "Pinchos oxidados"
@@ -16005,16 +16042,16 @@
                     }
                 },
                 {
-                    "type": "Garrote talado forjado con runas",
-                    "text": "La caza del puerco Garrote talado forjado con runas",
+                    "type": "Garrote talado perfeccionado con runas",
+                    "text": "La caza del puerco Garrote talado perfeccionado con runas",
                     "name": "La caza del puerco",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Garrote talado perfeccionado con runas",
-                    "text": "La caza del puerco Garrote talado perfeccionado con runas",
+                    "type": "Garrote talado forjado con runas",
+                    "text": "La caza del puerco Garrote talado forjado con runas",
                     "name": "La caza del puerco",
                     "flags": {
                         "unique": true
@@ -16149,6 +16186,14 @@
                     }
                 },
                 {
+                    "type": "Hacha barbuda",
+                    "text": "INCOMPLETE Hacha barbuda",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Espada ancha",
                     "text": "INCOMPLETE Espada ancha",
                     "name": "INCOMPLETE",
@@ -16165,24 +16210,16 @@
                     }
                 },
                 {
-                    "type": "Mangual astillado",
-                    "text": "INCOMPLETE Mangual astillado",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Hacha barbuda",
-                    "text": "INCOMPLETE Hacha barbuda",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
                     "type": "Gran hacha arqueada",
                     "text": "INCOMPLETE Gran hacha arqueada",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Mangual astillado",
+                    "text": "INCOMPLETE Mangual astillado",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -16487,16 +16524,16 @@
                     }
                 },
                 {
-                    "type": "Bastón largo forjado con runas",
-                    "text": "Pilar del dios encarcelado Bastón largo forjado con runas",
+                    "type": "Bastón largo perfeccionado con runas",
+                    "text": "Pilar del dios encarcelado Bastón largo perfeccionado con runas",
                     "name": "Pilar del dios encarcelado",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Bastón largo perfeccionado con runas",
-                    "text": "Pilar del dios encarcelado Bastón largo perfeccionado con runas",
+                    "type": "Bastón largo forjado con runas",
+                    "text": "Pilar del dios encarcelado Bastón largo forjado con runas",
                     "name": "Pilar del dios encarcelado",
                     "flags": {
                         "unique": true
@@ -16543,16 +16580,16 @@
                     }
                 },
                 {
-                    "type": "Ballesta tensa forjada con runas",
-                    "text": "Rompemurallas Ballesta tensa forjada con runas",
+                    "type": "Ballesta tensa perfeccionada con runas",
+                    "text": "Rompemurallas Ballesta tensa perfeccionada con runas",
                     "name": "Rompemurallas",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Ballesta tensa perfeccionada con runas",
-                    "text": "Rompemurallas Ballesta tensa perfeccionada con runas",
+                    "type": "Ballesta tensa forjada con runas",
+                    "text": "Rompemurallas Ballesta tensa forjada con runas",
                     "name": "Rompemurallas",
                     "flags": {
                         "unique": true
@@ -16583,16 +16620,16 @@
                     }
                 },
                 {
-                    "type": "Trinche rúnico perfeccionado con runas",
-                    "text": "Llamada del buscador de runas Trinche rúnico perfeccionado con runas",
+                    "type": "Trinche rúnico",
+                    "text": "Llamada del buscador de runas Trinche rúnico",
                     "name": "Llamada del buscador de runas",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Trinche rúnico",
-                    "text": "Llamada del buscador de runas Trinche rúnico",
+                    "type": "Trinche rúnico perfeccionado con runas",
+                    "text": "Llamada del buscador de runas Trinche rúnico perfeccionado con runas",
                     "name": "Llamada del buscador de runas",
                     "flags": {
                         "unique": true

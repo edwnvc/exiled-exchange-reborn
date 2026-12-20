@@ -2100,6 +2100,9 @@
                     "type": "Runeforged Cavalry Boots"
                 },
                 {
+                    "type": "Runemastered Studded Boots"
+                },
+                {
                     "type": "Lizardscale Boots"
                 },
                 {
@@ -2935,6 +2938,9 @@
                 },
                 {
                     "type": "Runeforged Buckled Wraps"
+                },
+                {
+                    "type": "Runemastered Buckled Wraps"
                 },
                 {
                     "type": "Furtive Wraps"
@@ -4140,6 +4146,9 @@
                     "type": "Array Buckler"
                 },
                 {
+                    "type": "Runeforged Array Buckler"
+                },
+                {
                     "type": "Runemastered Array Buckler"
                 },
                 {
@@ -4431,7 +4440,13 @@
                     "type": "Runeforged Golden Targe"
                 },
                 {
+                    "type": "Runeforged Aureate Targe"
+                },
+                {
                     "type": "Grand Targe"
+                },
+                {
+                    "type": "Runeforged Grand Targe"
                 },
                 {
                     "type": "Ironwood Targe"
@@ -6577,6 +6592,14 @@
                     }
                 },
                 {
+                    "type": "Runemastered Buckled Wraps",
+                    "text": "Killjoy Runemastered Buckled Wraps",
+                    "name": "Killjoy",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Linen Wraps",
                     "text": "Killjoy Linen Wraps (Legacy)",
                     "name": "Killjoy",
@@ -8197,6 +8220,14 @@
                     }
                 },
                 {
+                    "type": "Runemastered Studded Boots",
+                    "text": "Thunderstep Runemastered Studded Boots",
+                    "name": "Thunderstep",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Maraketh Cuirass",
                     "text": "Titanrot Cataphract Maraketh Cuirass",
                     "name": "Titanrot Cataphract",
@@ -8619,7 +8650,7 @@
                     "type": "Scarlet Hide"
                 },
                 {
-                    "type": "Crimson Leather"
+                    "type": "Sanguar Thread"
                 },
                 {
                     "type": "Bloodvial of Eldra"
@@ -8637,7 +8668,7 @@
                     "type": "Vermilion Gold"
                 },
                 {
-                    "type": "Crimson Silver"
+                    "type": "Sanguar Oil"
                 },
                 {
                     "type": "Bloodvial of Komaki"
@@ -8658,7 +8689,7 @@
                     "type": "Crimson Iron"
                 },
                 {
-                    "type": "Crimson Copper"
+                    "type": "Sanguar Resin"
                 },
                 {
                     "type": "Artificer's Orb"
@@ -9973,6 +10004,9 @@
                 },
                 {
                     "type": "Legacy of Gatecrasher"
+                },
+                {
+                    "type": "Legacy of Greentusk"
                 },
                 {
                     "type": "Legacy of Greymake"
@@ -12387,6 +12421,9 @@
                 },
                 {
                     "type": "Hourglass"
+                },
+                {
+                    "type": "Hyrri's Draw"
                 },
                 {
                     "type": "Ice Bite I"
@@ -16090,16 +16127,16 @@
                     }
                 },
                 {
-                    "type": "Runeforged Felled Greatclub",
-                    "text": "Hoghunt Runeforged Felled Greatclub",
+                    "type": "Runemastered Felled Greatclub",
+                    "text": "Hoghunt Runemastered Felled Greatclub",
                     "name": "Hoghunt",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runemastered Felled Greatclub",
-                    "text": "Hoghunt Runemastered Felled Greatclub",
+                    "type": "Runeforged Felled Greatclub",
+                    "text": "Hoghunt Runeforged Felled Greatclub",
                     "name": "Hoghunt",
                     "flags": {
                         "unique": true
@@ -16234,6 +16271,14 @@
                     }
                 },
                 {
+                    "type": "Bearded Axe",
+                    "text": "INCOMPLETE Bearded Axe",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Broadsword",
                     "text": "INCOMPLETE Broadsword",
                     "name": "INCOMPLETE",
@@ -16250,24 +16295,16 @@
                     }
                 },
                 {
-                    "type": "Splintered Flail",
-                    "text": "INCOMPLETE Splintered Flail",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Bearded Axe",
-                    "text": "INCOMPLETE Bearded Axe",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
                     "type": "Arched Greataxe",
                     "text": "INCOMPLETE Arched Greataxe",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Splintered Flail",
+                    "text": "INCOMPLETE Splintered Flail",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -16572,16 +16609,16 @@
                     }
                 },
                 {
-                    "type": "Runeforged Long Quarterstaff",
-                    "text": "Pillar of the Caged God Runeforged Long Quarterstaff",
+                    "type": "Runemastered Long Quarterstaff",
+                    "text": "Pillar of the Caged God Runemastered Long Quarterstaff",
                     "name": "Pillar of the Caged God",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runemastered Long Quarterstaff",
-                    "text": "Pillar of the Caged God Runemastered Long Quarterstaff",
+                    "type": "Runeforged Long Quarterstaff",
+                    "text": "Pillar of the Caged God Runeforged Long Quarterstaff",
                     "name": "Pillar of the Caged God",
                     "flags": {
                         "unique": true
@@ -16628,16 +16665,16 @@
                     }
                 },
                 {
-                    "type": "Runeforged Tense Crossbow",
-                    "text": "Rampart Raptor Runeforged Tense Crossbow",
+                    "type": "Runemastered Tense Crossbow",
+                    "text": "Rampart Raptor Runemastered Tense Crossbow",
                     "name": "Rampart Raptor",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runemastered Tense Crossbow",
-                    "text": "Rampart Raptor Runemastered Tense Crossbow",
+                    "type": "Runeforged Tense Crossbow",
+                    "text": "Rampart Raptor Runeforged Tense Crossbow",
                     "name": "Rampart Raptor",
                     "flags": {
                         "unique": true
@@ -16668,16 +16705,16 @@
                     }
                 },
                 {
-                    "type": "Runemastered Runic Fork",
-                    "text": "Runeseeker's Call Runemastered Runic Fork",
+                    "type": "Runic Fork",
+                    "text": "Runeseeker's Call Runic Fork",
                     "name": "Runeseeker's Call",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runic Fork",
-                    "text": "Runeseeker's Call Runic Fork",
+                    "type": "Runemastered Runic Fork",
+                    "text": "Runeseeker's Call Runemastered Runic Fork",
                     "name": "Runeseeker's Call",
                     "flags": {
                         "unique": true

@@ -259,6 +259,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|6",
+                    "text": "완벽한 제련의 징표 (방어구)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|7",
                     "text": "제련의 징표 (장신구)",
                     "type": "explicit"
@@ -1770,7 +1775,7 @@
                 },
                 {
                     "id": "explicit.stat_1471804875",
-                    "text": "#% more Spell Damage while wielding a Melee Weapon",
+                    "text": "근접 무기 장착 시 주문 피해 #% 증폭",
                     "type": "explicit"
                 },
                 {
@@ -1935,7 +1940,7 @@
                 },
                 {
                     "id": "explicit.stat_1523029617",
-                    "text": "Grants Skill: Purity of Fire",
+                    "text": "스킬 부여: 불의 순수함",
                     "type": "explicit"
                 },
                 {
@@ -2245,7 +2250,7 @@
                 },
                 {
                     "id": "explicit.stat_1610325947",
-                    "text": "Grants Skill: Spellslinger",
+                    "text": "스킬 부여: 주문투척",
                     "type": "explicit"
                 },
                 {
@@ -2599,11 +2604,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_175767143",
-                    "text": "4초마다 재생으로 인한 초당 생명력 회복 #당 생명력 4 회복",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1769611692",
                     "text": "지역 내 환영 안개가 플레이어에게 적용하는 환영 #% 증가",
                     "type": "explicit"
@@ -2725,7 +2725,7 @@
                 },
                 {
                     "id": "explicit.stat_1800303440",
-                    "text": "반경 내 주요 패시브 스킬이 #% Surpassing chance to Pierce a target도 부여",
+                    "text": "반경 내 주요 패시브 스킬이 대상을 관통할 초과 확률 #%도 부여",
                     "type": "explicit"
                 },
                 {
@@ -3190,7 +3190,7 @@
                 },
                 {
                     "id": "explicit.stat_1927418181",
-                    "text": "Grants Skill: Sigil of Power",
+                    "text": "스킬 부여: 힘의 부적",
                     "type": "explicit"
                 },
                 {
@@ -3351,6 +3351,11 @@
                 {
                     "id": "explicit.stat_1994296038",
                     "text": "반경 내 소형 패시브 스킬이 회피 #% 증가도 부여",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1994321115",
+                    "text": "플레이어에 대한 적의 치명타 명중 확률에 불운 적용",
                     "type": "explicit"
                 },
                 {
@@ -4044,6 +4049,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2262081212",
+                    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2262736444",
                     "text": "섬뜩한 충전기",
                     "type": "explicit"
@@ -4230,7 +4240,7 @@
                 },
                 {
                     "id": "explicit.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "대상을 관통할 초과 확률 #%",
                     "type": "explicit"
                 },
                 {
@@ -4920,7 +4930,7 @@
                 },
                 {
                     "id": "explicit.stat_2473828449",
-                    "text": "#% more Spell Damage with Spells that cost Life",
+                    "text": "생명력을 소모하는 주문의 주문 피해 #% 증폭",
                     "type": "explicit"
                 },
                 {
@@ -5141,6 +5151,11 @@
                 {
                     "id": "explicit.stat_2539290279",
                     "text": "몬스터가 장갑을 두른 몬스터",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2540310085",
+                    "text": "Ambushing Hits inflict Poison",
                     "type": "explicit"
                 },
                 {
@@ -5955,7 +5970,7 @@
                 },
                 {
                     "id": "explicit.stat_2759282717",
-                    "text": "Grants Skill: Purity of Ice",
+                    "text": "스킬 부여: 얼음의 순수함",
                     "type": "explicit"
                 },
                 {
@@ -6016,6 +6031,11 @@
                 {
                     "id": "explicit.stat_277471322",
                     "text": "종을 생성하는 스킬의 제한 #",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2776884566",
+                    "text": "받는 원소 피해의 #%를 생명력 대신 마나로 소모",
                     "type": "explicit"
                 },
                 {
@@ -6774,6 +6794,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|11645",
+                    "text": "할당 빙하의",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|1169",
                     "text": "할당 다급한 부름",
                     "type": "explicit"
@@ -6959,8 +6984,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|14559",
+                    "text": "할당 프로스페로의 대가",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|14602",
                     "text": "할당 특수 사격",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|1466",
+                    "text": "할당 갈퀴 달린 망치",
                     "type": "explicit"
                 },
                 {
@@ -6971,6 +7006,11 @@
                 {
                     "id": "explicit.stat_2954116742|14777",
                     "text": "할당 허세",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|14865",
+                    "text": "할당 과시 행위",
                     "type": "explicit"
                 },
                 {
@@ -7006,6 +7046,11 @@
                 {
                     "id": "explicit.stat_2954116742|15114",
                     "text": "할당 무한한 성장",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|15287",
+                    "text": "할당 납골당의 힘",
                     "type": "explicit"
                 },
                 {
@@ -7049,6 +7094,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|1594",
+                    "text": "할당 봄 숲",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|15986",
                     "text": "할당 축적되는 독소",
                     "type": "explicit"
@@ -7076,6 +7126,11 @@
                 {
                     "id": "explicit.stat_2954116742|16256",
                     "text": "할당 에테르 흐름",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|16330",
+                    "text": "할당 끝나지 않는 갈증",
                     "type": "explicit"
                 },
                 {
@@ -7384,6 +7439,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|20827",
+                    "text": "할당 가득 찬 계산대",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|20916",
                     "text": "할당 실명의 타격",
                     "type": "explicit"
@@ -7451,6 +7511,11 @@
                 {
                     "id": "explicit.stat_2954116742|21784",
                     "text": "할당 무리 격려",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|21877",
+                    "text": "할당 어둠 속의 속삭임",
                     "type": "explicit"
                 },
                 {
@@ -7529,6 +7594,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|23557",
+                    "text": "할당 타호아의 과성장",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|23630",
                     "text": "할당 자기 번제",
                     "type": "explicit"
@@ -7556,6 +7626,11 @@
                 {
                     "id": "explicit.stat_2954116742|23907",
                     "text": "할당 얼음 폭풍",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|23935",
+                    "text": "할당 히네코라의 광분",
                     "type": "explicit"
                 },
                 {
@@ -7596,6 +7671,11 @@
                 {
                     "id": "explicit.stat_2954116742|24240",
                     "text": "할당 시간 조작",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|24344",
+                    "text": "할당 비리디의 의지",
                     "type": "explicit"
                 },
                 {
@@ -7731,6 +7811,11 @@
                 {
                     "id": "explicit.stat_2954116742|26214",
                     "text": "할당 지배",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|26278",
+                    "text": "할당 거인의 고함",
                     "type": "explicit"
                 },
                 {
@@ -7884,8 +7969,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|28195",
+                    "text": "할당 강력한 포트와인",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|28267",
                     "text": "할당 감각 둔화",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|28272",
+                    "text": "할당 가을 숲",
                     "type": "explicit"
                 },
                 {
@@ -7966,6 +8061,16 @@
                 {
                     "id": "explicit.stat_2954116742|29527",
                     "text": "할당 최초의 접근",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|29530",
+                    "text": "할당 솔라리스의 진노",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|2967",
+                    "text": "할당 영원한 고뇌",
                     "type": "explicit"
                 },
                 {
@@ -8069,6 +8174,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|31356",
+                    "text": "할당 산사태",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|31364",
                     "text": "할당 원시적 보호",
                     "type": "explicit"
@@ -8091,6 +8201,11 @@
                 {
                     "id": "explicit.stat_2954116742|31745",
                     "text": "할당 폐쇄",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|31755",
+                    "text": "할당 해부",
                     "type": "explicit"
                 },
                 {
@@ -8384,6 +8499,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|35356",
+                    "text": "할당 요술사의 기폭제",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|35369",
                     "text": "할당 에너지 투자",
                     "type": "explicit"
@@ -8511,6 +8631,11 @@
                 {
                     "id": "explicit.stat_2954116742|36630",
                     "text": "할당 비치명상",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|36776",
+                    "text": "할당 죽음 너머의 장막",
                     "type": "explicit"
                 },
                 {
@@ -8824,6 +8949,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|40904",
+                    "text": "할당 바스티리 폭풍",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|4091",
                     "text": "할당 좌뇌실",
                     "type": "explicit"
@@ -9024,6 +9154,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|43370",
+                    "text": "할당 사안의 용사",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|43396",
                     "text": "할당 타살리오의 격류",
                     "type": "explicit"
@@ -9136,6 +9271,11 @@
                 {
                     "id": "explicit.stat_2954116742|44765",
                     "text": "할당 기세",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|44914",
+                    "text": "할당 위험을 알아보는 눈",
                     "type": "explicit"
                 },
                 {
@@ -9384,6 +9524,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|47569",
+                    "text": "할당 어둠에 진 빚",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|47635",
                     "text": "할당 과부하",
                     "type": "explicit"
@@ -9391,6 +9536,11 @@
                 {
                     "id": "explicit.stat_2954116742|47853",
                     "text": "할당 큰독사의 유대",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|47994",
+                    "text": "할당 철저한 계획",
                     "type": "explicit"
                 },
                 {
@@ -9489,6 +9639,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|4914",
+                    "text": "할당 깊은 성배",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|49214",
                     "text": "할당 늑대의 피",
                     "type": "explicit"
@@ -9501,6 +9656,11 @@
                 {
                     "id": "explicit.stat_2954116742|49356",
                     "text": "할당 텅 빈 자의 첫 번째 원칙",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|49467",
+                    "text": "할당 흡혈귀의 포옹",
                     "type": "explicit"
                 },
                 {
@@ -9556,6 +9716,11 @@
                 {
                     "id": "explicit.stat_2954116742|50253",
                     "text": "할당 여진",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|50362",
+                    "text": "할당 샘 우물",
                     "type": "explicit"
                 },
                 {
@@ -9694,6 +9859,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|5207",
+                    "text": "할당 위장",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|52180",
                     "text": "할당 숙련된 튕겨내기",
                     "type": "explicit"
@@ -9814,6 +9984,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|53287",
+                    "text": "할당 공학의 수수께끼",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|53294",
                     "text": "할당 태워 없애기",
                     "type": "explicit"
@@ -9841,6 +10016,11 @@
                 {
                     "id": "explicit.stat_2954116742|53566",
                     "text": "할당 뛰고 치기",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|53600",
+                    "text": "할당 칼날의 왕좌",
                     "type": "explicit"
                 },
                 {
@@ -9934,6 +10114,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|55114",
+                    "text": "할당 공병 특기",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|55131",
                     "text": "할당 가벼운 발",
                     "type": "explicit"
@@ -10004,6 +10189,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|55982",
+                    "text": "할당 괴사 조직 절개",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|56016",
                     "text": "할당 통과하는 탄환",
                     "type": "explicit"
@@ -10016,6 +10206,11 @@
                 {
                     "id": "explicit.stat_2954116742|56112",
                     "text": "할당 소진의 고함",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|56156",
+                    "text": "할당 담금질된 성배",
                     "type": "explicit"
                 },
                 {
@@ -10164,6 +10359,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|57538",
+                    "text": "할당 역병 걸린 가시",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|57617",
                     "text": "할당 형태 변환 상태일 때 피해",
                     "type": "explicit"
@@ -10171,6 +10371,11 @@
                 {
                     "id": "explicit.stat_2954116742|57785",
                     "text": "할당 훈련된 포탑",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|5780",
+                    "text": "할당 채집자",
                     "type": "explicit"
                 },
                 {
@@ -10694,6 +10899,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|665",
+                    "text": "할당 피의 강물",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|6655",
                     "text": "할당 가중",
                     "type": "explicit"
@@ -11055,7 +11265,7 @@
                 },
                 {
                     "id": "explicit.stat_2976823491",
-                    "text": "Inflict Haunted for # second on Blinding an enemy",
+                    "text": "적을 실명시키면 #초 동안 빙의 유발",
                     "type": "explicit"
                 },
                 {
@@ -11450,7 +11660,7 @@
                 },
                 {
                     "id": "explicit.stat_309313137",
-                    "text": "Grants Skill: Heart of Ice",
+                    "text": "스킬 부여: 얼음의 심장",
                     "type": "explicit"
                 },
                 {
@@ -11820,7 +12030,7 @@
                 },
                 {
                     "id": "explicit.stat_3201613524",
-                    "text": "Grants Skill: Withering Presence",
+                    "text": "스킬 부여: 고사시키는 존재",
                     "type": "explicit"
                 },
                 {
@@ -11840,7 +12050,7 @@
                 },
                 {
                     "id": "explicit.stat_3215540405",
-                    "text": "Grants Skill: Purity of Lightning",
+                    "text": "스킬 부여: 번개의 순수함",
                     "type": "explicit"
                 },
                 {
@@ -12824,6 +13034,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3509044263",
+                    "text": "출혈의 영향을 받지 않음",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3509362078",
                     "text": "갑옷이 제공하는 회피 #% 증가",
                     "type": "explicit"
@@ -13420,7 +13635,7 @@
                 },
                 {
                     "id": "explicit.stat_3710790978",
-                    "text": "Invocated Spells deal #% more Damage",
+                    "text": "기원 주문으로 주는 피해 #% 증폭",
                     "type": "explicit"
                 },
                 {
@@ -14610,7 +14825,7 @@
                 },
                 {
                     "id": "explicit.stat_3945050822",
-                    "text": "Grants Skill: Decompose",
+                    "text": "스킬 부여: 부패",
                     "type": "explicit"
                 },
                 {
@@ -14969,6 +15184,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4075649078",
+                    "text": "잃은 마나 10%당 플레이어에게 적용되는 비전 쇄도 효과 #% 증가",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4077035099",
                     "text": "반경 내 패시브 스킬이 트리와 연결되지 않아도 할당 가능",
                     "type": "explicit"
@@ -15225,7 +15445,7 @@
                 },
                 {
                     "id": "explicit.stat_4154227677",
-                    "text": "Grants Skill: Unleash",
+                    "text": "스킬 부여: 촉발",
                     "type": "explicit"
                 },
                 {
@@ -16539,8 +16759,83 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|245",
+                    "text": "모든 영혼 추출 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|246",
+                    "text": "모든 맹독 타격 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|247",
+                    "text": "모든 대지 분리 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|248",
+                    "text": "모든 칼날 내리꽂기 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|249",
+                    "text": "모든 비전 흘려보내기 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|25",
                     "text": "모든 플라스마 폭발 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|250",
+                    "text": "모든 피 묻은 칼날 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|251",
+                    "text": "모든 모래 휩쓸기 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|252",
+                    "text": "모든 회오리바람 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|253",
+                    "text": "모든 교전 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|254",
+                    "text": "모든 찢는 질주 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|255",
+                    "text": "모든 천공 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|256",
+                    "text": "모든 충전 베기 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|257",
+                    "text": "모든 실혈 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|258",
+                    "text": "모든 메아리치는 타격 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|259",
+                    "text": "모든 세계절단자 스킬 레벨 +#",
                     "type": "explicit"
                 },
                 {
@@ -16549,8 +16844,108 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|260",
+                    "text": "모든 저미는 바람 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|261",
+                    "text": "모든 내장 적출 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|262",
+                    "text": "모든 강철 비 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|263",
+                    "text": "모든 위협 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|264",
+                    "text": "모든 끓어오르는 금속 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|265",
+                    "text": "모든 칼날 도관 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|266",
+                    "text": "모든 연막 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|267",
+                    "text": "모든 독 덫 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|268",
+                    "text": "모든 화염 덫 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|269",
+                    "text": "모든 뇌진탕 덫 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|27",
                     "text": "모든 자성 포화 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|270",
+                    "text": "모든 동결의 덫 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|271",
+                    "text": "모든 전기 처형 덫 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|272",
+                    "text": "모든 피의 격노 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|273",
+                    "text": "모든 기폭 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|274",
+                    "text": "모든 천상의 단도 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|275",
+                    "text": "모든 전염성 사격 공세 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|276",
+                    "text": "모든 밤의 칼날 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|277",
+                    "text": "모든 그림자 공격 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|278",
+                    "text": "모든 그림자 추출 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|279",
+                    "text": "모든 칼날 선회 스킬 레벨 +#",
                     "type": "explicit"
                 },
                 {
@@ -16559,8 +16954,108 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|280",
+                    "text": "모든 무의 덫 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|281",
+                    "text": "모든 집속 덫 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|282",
+                    "text": "모든 저주받은 자의 속삭임 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|283",
+                    "text": "모든 비상 대책 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|284",
+                    "text": "모든 칼날 소용돌이 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|285",
+                    "text": "모든 독사의 이빨 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|286",
+                    "text": "모든 코브라 채찍 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|287",
+                    "text": "모든 고철 수집가 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|288",
+                    "text": "모든 음울한 협상 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|289",
+                    "text": "모든 어둠의 망토 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|29",
                     "text": "모든 화염 폭풍 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|290",
+                    "text": "모든 일식 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|291",
+                    "text": "모든 삐죽삐죽한 칼날 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|292",
+                    "text": "모든 악몽 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|293",
+                    "text": "모든 이중성 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|294",
+                    "text": "모든 검투사의 기량 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|295",
+                    "text": "모든 꿰기 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|296",
+                    "text": "모든 충격과 경외 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|297",
+                    "text": "모든 모래돌풍 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|298",
+                    "text": "모든 솔레라이의 혼백 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|299",
+                    "text": "모든 로아 탈것 스킬 레벨 +#",
                     "type": "explicit"
                 },
                 {
@@ -16571,6 +17066,16 @@
                 {
                     "id": "explicit.stat_448592698|30",
                     "text": "모든 구형 번개 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|300",
+                    "text": "모든 녹아내린 용광로 스킬 레벨 +#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|301",
+                    "text": "모든 엮는 자의 덫 스킬 레벨 +#",
                     "type": "explicit"
                 },
                 {
@@ -17341,6 +17846,11 @@
                 {
                     "id": "explicit.stat_57896763",
                     "text": "최근 4초 이내 회피 구르기를 사용한 경우 회피 구르기 거리 #미터",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_582172718",
+                    "text": "원래 권능 충전을 소모하지 않던 주문이 가능하면 권능 충전을 소모하여 주는 피해 #% 증폭",
                     "type": "explicit"
                 },
                 {
@@ -18460,7 +18970,7 @@
                 },
                 {
                     "id": "explicit.stat_969061981",
-                    "text": "Grants Skill: Impurity",
+                    "text": "스킬 부여: 부정함",
                     "type": "explicit"
                 },
                 {
@@ -19086,7 +19596,7 @@
                 },
                 {
                     "id": "implicit.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "대상을 관통할 초과 확률 #%",
                     "type": "implicit"
                 },
                 {
@@ -19946,13 +20456,78 @@
         {
             "entries": [
                 {
+                    "id": "fractured.forgemarked|1",
+                    "text": "제련의 징표 (무기)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|10",
+                    "text": "제련의 징표 (주얼)",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.forgemarked|11",
                     "text": "코마키의 피의 징표",
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.forgemarked|12",
+                    "text": "엘드라의 피의 징표",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|13",
+                    "text": "리트바의 피의 징표",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|14",
+                    "text": "세비라의 피의 징표 (장신구)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|18",
+                    "text": "제련의 징표 업그레이드 (방어구)",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.forgemarked|2",
                     "text": "상위 제련의 징표 (무기)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|3",
+                    "text": "완벽한 제련의 징표 (무기)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|4",
+                    "text": "제련의 징표 (방어구)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|5",
+                    "text": "상위 제련의 징표 (방어구)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|6",
+                    "text": "완벽한 제련의 징표 (방어구)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|7",
+                    "text": "제련의 징표 (장신구)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|8",
+                    "text": "상위 제련의 징표 (장신구)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|9",
+                    "text": "완벽한 제련의 징표 (장신구)",
                     "type": "fractured"
                 },
                 {
@@ -20472,7 +21047,7 @@
                 },
                 {
                     "id": "fractured.stat_1523029617",
-                    "text": "Grants Skill: Purity of Fire",
+                    "text": "스킬 부여: 불의 순수함",
                     "type": "fractured"
                 },
                 {
@@ -20572,7 +21147,7 @@
                 },
                 {
                     "id": "fractured.stat_1610325947",
-                    "text": "Grants Skill: Spellslinger",
+                    "text": "스킬 부여: 주문투척",
                     "type": "fractured"
                 },
                 {
@@ -20717,7 +21292,7 @@
                 },
                 {
                     "id": "fractured.stat_1800303440",
-                    "text": "반경 내 주요 패시브 스킬이 #% Surpassing chance to Pierce a target도 부여",
+                    "text": "반경 내 주요 패시브 스킬이 대상을 관통할 초과 확률 #%도 부여",
                     "type": "fractured"
                 },
                 {
@@ -20847,7 +21422,7 @@
                 },
                 {
                     "id": "fractured.stat_1927418181",
-                    "text": "Grants Skill: Sigil of Power",
+                    "text": "스킬 부여: 힘의 부적",
                     "type": "fractured"
                 },
                 {
@@ -21172,7 +21747,7 @@
                 },
                 {
                     "id": "fractured.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "대상을 관통할 초과 확률 #%",
                     "type": "fractured"
                 },
                 {
@@ -21501,8 +22076,28 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_264262054|5",
+                    "text": "금의 유산",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_264262054|6",
                     "text": "화강암의 유산",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|7",
+                    "text": "비취의 유산",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|8",
+                    "text": "수은의 유산",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|9",
+                    "text": "루비의 유산",
                     "type": "fractured"
                 },
                 {
@@ -21602,7 +22197,7 @@
                 },
                 {
                     "id": "fractured.stat_2759282717",
-                    "text": "Grants Skill: Purity of Ice",
+                    "text": "스킬 부여: 얼음의 순수함",
                     "type": "fractured"
                 },
                 {
@@ -25057,7 +25652,7 @@
                 },
                 {
                     "id": "fractured.stat_2976823491",
-                    "text": "Inflict Haunted for # second on Blinding an enemy",
+                    "text": "적을 실명시키면 #초 동안 빙의 유발",
                     "type": "fractured"
                 },
                 {
@@ -25132,7 +25727,7 @@
                 },
                 {
                     "id": "fractured.stat_309313137",
-                    "text": "Grants Skill: Heart of Ice",
+                    "text": "스킬 부여: 얼음의 심장",
                     "type": "fractured"
                 },
                 {
@@ -25158,6 +25753,11 @@
                 {
                     "id": "fractured.stat_3114348029",
                     "text": "강타 시 가능하면 인내 충전을 소모하여 분화구 발동",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_311641062",
+                    "text": "#%의 확률로 자신의 플라스크 충전을 소모하지 않음",
                     "type": "fractured"
                 },
                 {
@@ -25267,7 +25867,7 @@
                 },
                 {
                     "id": "fractured.stat_3201613524",
-                    "text": "Grants Skill: Withering Presence",
+                    "text": "스킬 부여: 고사시키는 존재",
                     "type": "fractured"
                 },
                 {
@@ -25277,7 +25877,7 @@
                 },
                 {
                     "id": "fractured.stat_3215540405",
-                    "text": "Grants Skill: Purity of Lightning",
+                    "text": "스킬 부여: 번개의 순수함",
                     "type": "fractured"
                 },
                 {
@@ -25408,6 +26008,11 @@
                 {
                     "id": "fractured.stat_3348123876",
                     "text": "받은 원소 피해의 #%를 생명력으로 회생",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3350279336",
+                    "text": "공격의 소모 효율 #% 증가",
                     "type": "fractured"
                 },
                 {
@@ -25967,7 +26572,7 @@
                 },
                 {
                     "id": "fractured.stat_3945050822",
-                    "text": "Grants Skill: Decompose",
+                    "text": "스킬 부여: 부패",
                     "type": "fractured"
                 },
                 {
@@ -26157,7 +26762,7 @@
                 },
                 {
                     "id": "fractured.stat_4154227677",
-                    "text": "Grants Skill: Unleash",
+                    "text": "스킬 부여: 촉발",
                     "type": "fractured"
                 },
                 {
@@ -26782,7 +27387,7 @@
                 },
                 {
                     "id": "fractured.stat_969061981",
-                    "text": "Grants Skill: Impurity",
+                    "text": "스킬 부여: 부정함",
                     "type": "fractured"
                 },
                 {
@@ -27487,6 +28092,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|11645",
+                    "text": "할당 빙하의",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|1169",
                     "text": "할당 다급한 부름",
                     "type": "crafted"
@@ -27672,8 +28282,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|14559",
+                    "text": "할당 프로스페로의 대가",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|14602",
                     "text": "할당 특수 사격",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|1466",
+                    "text": "할당 갈퀴 달린 망치",
                     "type": "crafted"
                 },
                 {
@@ -27684,6 +28304,11 @@
                 {
                     "id": "crafted.stat_2954116742|14777",
                     "text": "할당 허세",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|14865",
+                    "text": "할당 과시 행위",
                     "type": "crafted"
                 },
                 {
@@ -27719,6 +28344,11 @@
                 {
                     "id": "crafted.stat_2954116742|15114",
                     "text": "할당 무한한 성장",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|15287",
+                    "text": "할당 납골당의 힘",
                     "type": "crafted"
                 },
                 {
@@ -27762,6 +28392,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|1594",
+                    "text": "할당 봄 숲",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|15986",
                     "text": "할당 축적되는 독소",
                     "type": "crafted"
@@ -27789,6 +28424,11 @@
                 {
                     "id": "crafted.stat_2954116742|16256",
                     "text": "할당 에테르 흐름",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|16330",
+                    "text": "할당 끝나지 않는 갈증",
                     "type": "crafted"
                 },
                 {
@@ -28097,6 +28737,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|20827",
+                    "text": "할당 가득 찬 계산대",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|20916",
                     "text": "할당 실명의 타격",
                     "type": "crafted"
@@ -28164,6 +28809,11 @@
                 {
                     "id": "crafted.stat_2954116742|21784",
                     "text": "할당 무리 격려",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|21877",
+                    "text": "할당 어둠 속의 속삭임",
                     "type": "crafted"
                 },
                 {
@@ -28242,6 +28892,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|23557",
+                    "text": "할당 타호아의 과성장",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|23630",
                     "text": "할당 자기 번제",
                     "type": "crafted"
@@ -28269,6 +28924,11 @@
                 {
                     "id": "crafted.stat_2954116742|23907",
                     "text": "할당 얼음 폭풍",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|23935",
+                    "text": "할당 히네코라의 광분",
                     "type": "crafted"
                 },
                 {
@@ -28309,6 +28969,11 @@
                 {
                     "id": "crafted.stat_2954116742|24240",
                     "text": "할당 시간 조작",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|24344",
+                    "text": "할당 비리디의 의지",
                     "type": "crafted"
                 },
                 {
@@ -28447,6 +29112,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|26278",
+                    "text": "할당 거인의 고함",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|26291",
                     "text": "할당 짜릿한 천성",
                     "type": "crafted"
@@ -28509,6 +29179,11 @@
                 {
                     "id": "crafted.stat_2954116742|27176",
                     "text": "할당 내면의 힘",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|27290",
+                    "text": "할당 묵직한 검",
                     "type": "crafted"
                 },
                 {
@@ -28587,8 +29262,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|28195",
+                    "text": "할당 강력한 포트와인",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|28267",
                     "text": "할당 감각 둔화",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|28272",
+                    "text": "할당 가을 숲",
                     "type": "crafted"
                 },
                 {
@@ -28669,6 +29354,16 @@
                 {
                     "id": "crafted.stat_2954116742|29527",
                     "text": "할당 최초의 접근",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|29530",
+                    "text": "할당 솔라리스의 진노",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|2967",
+                    "text": "할당 영원한 고뇌",
                     "type": "crafted"
                 },
                 {
@@ -28772,6 +29467,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|31356",
+                    "text": "할당 산사태",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|31364",
                     "text": "할당 원시적 보호",
                     "type": "crafted"
@@ -28794,6 +29494,11 @@
                 {
                     "id": "crafted.stat_2954116742|31745",
                     "text": "할당 폐쇄",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|31755",
+                    "text": "할당 해부",
                     "type": "crafted"
                 },
                 {
@@ -29087,6 +29792,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|35356",
+                    "text": "할당 요술사의 기폭제",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|35369",
                     "text": "할당 에너지 투자",
                     "type": "crafted"
@@ -29214,6 +29924,11 @@
                 {
                     "id": "crafted.stat_2954116742|36630",
                     "text": "할당 비치명상",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|36776",
+                    "text": "할당 죽음 너머의 장막",
                     "type": "crafted"
                 },
                 {
@@ -29522,6 +30237,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|40904",
+                    "text": "할당 바스티리 폭풍",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|4091",
                     "text": "할당 좌뇌실",
                     "type": "crafted"
@@ -29722,6 +30442,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|43370",
+                    "text": "할당 사안의 용사",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|43396",
                     "text": "할당 타살리오의 격류",
                     "type": "crafted"
@@ -29777,6 +30502,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|4423",
+                    "text": "할당 역병 걸린 칼날",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|44293",
                     "text": "할당 가속의 방어막",
                     "type": "crafted"
@@ -29829,6 +30559,11 @@
                 {
                     "id": "crafted.stat_2954116742|44765",
                     "text": "할당 기세",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|44914",
+                    "text": "할당 위험을 알아보는 눈",
                     "type": "crafted"
                 },
                 {
@@ -30077,6 +30812,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|47569",
+                    "text": "할당 어둠에 진 빚",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|47635",
                     "text": "할당 과부하",
                     "type": "crafted"
@@ -30084,6 +30824,11 @@
                 {
                     "id": "crafted.stat_2954116742|47853",
                     "text": "할당 큰독사의 유대",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|47994",
+                    "text": "할당 철저한 계획",
                     "type": "crafted"
                 },
                 {
@@ -30182,6 +30927,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|4914",
+                    "text": "할당 깊은 성배",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|49214",
                     "text": "할당 늑대의 피",
                     "type": "crafted"
@@ -30194,6 +30944,11 @@
                 {
                     "id": "crafted.stat_2954116742|49356",
                     "text": "할당 텅 빈 자의 첫 번째 원칙",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|49467",
+                    "text": "할당 흡혈귀의 포옹",
                     "type": "crafted"
                 },
                 {
@@ -30249,6 +31004,11 @@
                 {
                     "id": "crafted.stat_2954116742|50253",
                     "text": "할당 여진",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|50362",
+                    "text": "할당 샘 우물",
                     "type": "crafted"
                 },
                 {
@@ -30387,6 +31147,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|5207",
+                    "text": "할당 위장",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|52180",
                     "text": "할당 숙련된 튕겨내기",
                     "type": "crafted"
@@ -30507,6 +31272,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|53287",
+                    "text": "할당 공학의 수수께끼",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|53294",
                     "text": "할당 태워 없애기",
                     "type": "crafted"
@@ -30534,6 +31304,11 @@
                 {
                     "id": "crafted.stat_2954116742|53566",
                     "text": "할당 뛰고 치기",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|53600",
+                    "text": "할당 칼날의 왕좌",
                     "type": "crafted"
                 },
                 {
@@ -30627,6 +31402,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|55114",
+                    "text": "할당 공병 특기",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|55131",
                     "text": "할당 가벼운 발",
                     "type": "crafted"
@@ -30697,6 +31477,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|55982",
+                    "text": "할당 괴사 조직 절개",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|56016",
                     "text": "할당 통과하는 탄환",
                     "type": "crafted"
@@ -30709,6 +31494,11 @@
                 {
                     "id": "crafted.stat_2954116742|56112",
                     "text": "할당 소진의 고함",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|56156",
+                    "text": "할당 담금질된 성배",
                     "type": "crafted"
                 },
                 {
@@ -30852,6 +31642,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|57538",
+                    "text": "할당 역병 걸린 가시",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|57617",
                     "text": "할당 형태 변환 상태일 때 피해",
                     "type": "crafted"
@@ -30859,6 +31654,11 @@
                 {
                     "id": "crafted.stat_2954116742|57785",
                     "text": "할당 훈련된 포탑",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|5780",
+                    "text": "할당 채집자",
                     "type": "crafted"
                 },
                 {
@@ -31242,6 +32042,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|63659",
+                    "text": "할당 교묘한 구조물",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|63739",
                     "text": "할당 정력적인 잔류물",
                     "type": "crafted"
@@ -31364,6 +32169,11 @@
                 {
                     "id": "crafted.stat_2954116742|65468",
                     "text": "할당 반복되는 폭발물",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|665",
+                    "text": "할당 피의 강물",
                     "type": "crafted"
                 },
                 {
@@ -32429,7 +33239,7 @@
                 },
                 {
                     "id": "enchant.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "대상을 관통할 초과 확률 #%",
                     "type": "enchant"
                 },
                 {
@@ -37799,6 +38609,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_1207517985",
+                    "text": "명중을 튕겨낼 시 무작위 호신부 사용",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_1228682002",
                     "text": "인내 충전 획득 시 #% 확률로 인내 충전 1개 추가 획득",
                     "type": "augment"
@@ -38026,6 +38841,11 @@
                 {
                     "id": "rune.stat_1512261731",
                     "text": "결속됨: 명중 시 적을 밀어냄",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1513447578",
+                    "text": "낮은 생명력 상태일 때 피해 #% 증가",
                     "type": "augment"
                 },
                 {
@@ -38546,6 +39366,11 @@
                 {
                     "id": "rune.stat_2139847597",
                     "text": "타락시킬 시 항상 변화 발생",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_2140782379",
+                    "text": "결속됨: 흘려보내기 피해 #% 증가",
                     "type": "augment"
                 },
                 {
@@ -39114,6 +39939,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2863421619",
+                    "text": "결속됨: 에너지 보호막 재충전 속도 #% 증가",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2875218423",
                     "text": "막아낸 피해가 마나로 회생",
                     "type": "augment"
@@ -39421,6 +40251,11 @@
                 {
                     "id": "rune.stat_3257561708",
                     "text": "플레이어가 인내 충전을 생성할 때, 플레이어가 아닌 접근해 있는 동료들에게 충전이 생성됨",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3257673347",
+                    "text": "결속됨: 가시 치명타 명중 확률 #%",
                     "type": "augment"
                 },
                 {
@@ -39769,6 +40604,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_3703496511",
+                    "text": "막아낼 시 #초 동안 적 위협",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_3724971246",
                     "text": "결속됨: 공격 효과 범위 #% 증가",
                     "type": "augment"
@@ -39861,6 +40701,11 @@
                 {
                     "id": "rune.stat_3842722415",
                     "text": "결속됨: 달리는 동안 이동 속도 #% 증가",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3848047105",
+                    "text": "명중의 물리 피해가 감전 확률에도 반영",
                     "type": "augment"
                 },
                 {
@@ -40084,6 +40929,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_4153164936",
+                    "text": "결속됨: 피해의 #%를 추가 냉기 피해로 획득",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_4168500604",
                     "text": "결속됨: 플라스크로 얻는 생명력과 마나 회복 #% 증가",
                     "type": "augment"
@@ -40101,6 +40951,11 @@
                 {
                     "id": "rune.stat_4200448078",
                     "text": "플레이어에게 접근해 있는 반려수들이 피해의 #%를 무작위 원소 추가 피해로 획득",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_420762674",
+                    "text": "접근해 있는 동료들이 1초마다 플레이어의 최대 마나의 #%만큼 마나 재생",
                     "type": "augment"
                 },
                 {
@@ -40131,6 +40986,11 @@
                 {
                     "id": "rune.stat_4236566306",
                     "text": "메타 스킬의 에너지 획득 #% 증가",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_4253454700",
+                    "text": "막아낼 확률 #%",
                     "type": "augment"
                 },
                 {
@@ -40424,6 +41284,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_759088670",
+                    "text": "결속됨: 매복 스킬의 치명타 명중 확률 #% 증가",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_762761075",
                     "text": "마나 재생 속도 #% 감폭",
                     "type": "augment"
@@ -40446,6 +41311,11 @@
                 {
                     "id": "rune.stat_769693350",
                     "text": "결속됨: 1레벨당 최대 생명력 #",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_770512872",
+                    "text": "결속됨: 볼트 1개 추가 장전",
                     "type": "augment"
                 },
                 {
@@ -40534,6 +41404,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_839061788",
+                    "text": "접근해 있는 동료들이 1초마다 플레이어의 최대 생명력의 #%만큼 생명력 재생",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_839375491",
                     "text": "결속됨: 소환수의 부활 속도 #% 가속",
                     "type": "augment"
@@ -40561,6 +41436,11 @@
                 {
                     "id": "rune.stat_864484981",
                     "text": "결속됨: 소환한 소환수의 일시적 소환수 스킬 제한 #",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_876831634",
+                    "text": "동결될 수 없음",
                     "type": "augment"
                 },
                 {
@@ -40654,6 +41534,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_973826230",
+                    "text": "생명력이 최대인 적 명중 시 혼미 유발",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_975988108",
                     "text": "결속됨: 집정관 회복 시간이 #% 빠르게 만료",
                     "type": "augment"
@@ -40681,6 +41566,11 @@
                 {
                     "id": "rune.stat_995044379",
                     "text": "장착한 투구의 아이템 방어도 3당 마나 최대치 #",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_998711981",
+                    "text": "룬 유입",
                     "type": "augment"
                 }
             ],
@@ -41226,7 +42116,7 @@
                 },
                 {
                     "id": "desecrated.stat_1471804875",
-                    "text": "#% more Spell Damage while wielding a Melee Weapon",
+                    "text": "근접 무기 장착 시 주문 피해 #% 증폭",
                     "type": "desecrated"
                 },
                 {
@@ -41546,7 +42436,7 @@
                 },
                 {
                     "id": "desecrated.stat_1800303440",
-                    "text": "반경 내 주요 패시브 스킬이 #% Surpassing chance to Pierce a target도 부여",
+                    "text": "반경 내 주요 패시브 스킬이 대상을 관통할 초과 확률 #%도 부여",
                     "type": "desecrated"
                 },
                 {
@@ -42061,7 +42951,7 @@
                 },
                 {
                     "id": "desecrated.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "대상을 관통할 초과 확률 #%",
                     "type": "desecrated"
                 },
                 {
@@ -42241,7 +43131,7 @@
                 },
                 {
                     "id": "desecrated.stat_2473828449",
-                    "text": "#% more Spell Damage with Spells that cost Life",
+                    "text": "생명력을 소모하는 주문의 주문 피해 #% 증폭",
                     "type": "desecrated"
                 },
                 {
@@ -43606,7 +44496,7 @@
                 },
                 {
                     "id": "desecrated.stat_3710790978",
-                    "text": "Invocated Spells deal #% more Damage",
+                    "text": "기원 주문으로 주는 피해 #% 증폭",
                     "type": "desecrated"
                 },
                 {
@@ -44027,6 +44917,11 @@
                 {
                     "id": "desecrated.stat_4142814612",
                     "text": "반경 내 소형 패시브 스킬이 깃발 스킬의 효과 범위 #% 증가도 부여",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4145229342",
+                    "text": "반경 내 주요 패시브 스킬이 #%의 초과 확률로 균열 1개 추가 생성도 부여",
                     "type": "desecrated"
                 },
                 {

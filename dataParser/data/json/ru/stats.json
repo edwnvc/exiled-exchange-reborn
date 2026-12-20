@@ -259,6 +259,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|6",
+                    "text": "Совершенная кузнечная метка (Доспехи)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|7",
                     "text": "Кузнечная метка (Бижутерия)",
                     "type": "explicit"
@@ -2599,11 +2604,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_175767143",
-                    "text": "Каждые 4 секунды восстанавливает 4 здоровья за каждые # восстановления здоровья в секунду от регенерации",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1769611692",
                     "text": "Туман Делириума в области накладывает #% увеличение бредовости на игроков",
                     "type": "explicit"
@@ -3354,6 +3354,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1994321115",
+                    "text": "Шанс критического удара врагов по вам неудачлив",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1994551050",
                     "text": "Монстры имеют #% увеличение порога состояний",
                     "type": "explicit"
@@ -4041,6 +4046,11 @@
                 {
                     "id": "explicit.stat_2261942307",
                     "text": "#% увеличение редкости находимых предметов\nВаши другие свойства редкости находимых предметов не применяются",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2262081212",
+                    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
                     "type": "explicit"
                 },
                 {
@@ -5144,6 +5154,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2540310085",
+                    "text": "Ambushing Hits inflict Poison",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2541588185",
                     "text": "#% увеличение длительности (Оберег)",
                     "type": "explicit"
@@ -6019,6 +6034,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2776884566",
+                    "text": "#% получаемого стихийного урона берется из маны вместо здоровья",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2777224821",
                     "text": "#% увеличение количества находимых на карте путевых камней",
                     "type": "explicit"
@@ -6774,6 +6794,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|11645",
+                    "text": "Активирует Glaciated",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|1169",
                     "text": "Активирует Срочный зов",
                     "type": "explicit"
@@ -6959,8 +6984,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|14559",
+                    "text": "Активирует Долг Просперо",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|14602",
                     "text": "Активирует Специализированные выстрелы",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|1466",
+                    "text": "Активирует Clawed Hammer",
                     "type": "explicit"
                 },
                 {
@@ -6971,6 +7006,11 @@
                 {
                     "id": "explicit.stat_2954116742|14777",
                     "text": "Активирует Бравада",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|14865",
+                    "text": "Активирует Grandstanding",
                     "type": "explicit"
                 },
                 {
@@ -7006,6 +7046,11 @@
                 {
                     "id": "explicit.stat_2954116742|15114",
                     "text": "Активирует Безграничный рост",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|15287",
+                    "text": "Активирует Могущество склепа",
                     "type": "explicit"
                 },
                 {
@@ -7049,6 +7094,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|1594",
+                    "text": "Активирует Весенний лес",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|15986",
                     "text": "Активирует Накопительные токсины",
                     "type": "explicit"
@@ -7076,6 +7126,11 @@
                 {
                     "id": "explicit.stat_2954116742|16256",
                     "text": "Активирует Поток эфира",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|16330",
+                    "text": "Активирует Жажда большего",
                     "type": "explicit"
                 },
                 {
@@ -7384,6 +7439,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|20827",
+                    "text": "Активирует Full Counter",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|20916",
                     "text": "Активирует Слепящий удар",
                     "type": "explicit"
@@ -7451,6 +7511,11 @@
                 {
                     "id": "explicit.stat_2954116742|21784",
                     "text": "Активирует Групповое ободрение",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|21877",
+                    "text": "Активирует Шёпот из темноты",
                     "type": "explicit"
                 },
                 {
@@ -7529,6 +7594,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|23557",
+                    "text": "Активирует Заросли Тахоа",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|23630",
                     "text": "Активирует Самосожжение",
                     "type": "explicit"
@@ -7556,6 +7626,11 @@
                 {
                     "id": "explicit.stat_2954116742|23907",
                     "text": "Активирует Ледяная буря",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|23935",
+                    "text": "Активирует Гнев Хинекоры",
                     "type": "explicit"
                 },
                 {
@@ -7596,6 +7671,11 @@
                 {
                     "id": "explicit.stat_2954116742|24240",
                     "text": "Активирует Манипуляция временем",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|24344",
+                    "text": "Активирует Воля Вириди",
                     "type": "explicit"
                 },
                 {
@@ -7731,6 +7811,11 @@
                 {
                     "id": "explicit.stat_2954116742|26214",
                     "text": "Активирует Господство",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|26278",
+                    "text": "Активирует Giants Bellow",
                     "type": "explicit"
                 },
                 {
@@ -7884,8 +7969,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|28195",
+                    "text": "Активирует Крепкое пойло",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|28267",
                     "text": "Активирует Десенсибилизация",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|28272",
+                    "text": "Активирует Осенний лес",
                     "type": "explicit"
                 },
                 {
@@ -7966,6 +8061,16 @@
                 {
                     "id": "explicit.stat_2954116742|29527",
                     "text": "Активирует Первый подход",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|29530",
+                    "text": "Активирует Ярость Солярис",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|2967",
+                    "text": "Активирует Вечная агония",
                     "type": "explicit"
                 },
                 {
@@ -8069,6 +8174,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|31356",
+                    "text": "Активирует Avalanche",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|31364",
                     "text": "Активирует Первобытная защита",
                     "type": "explicit"
@@ -8091,6 +8201,11 @@
                 {
                     "id": "explicit.stat_2954116742|31745",
                     "text": "Активирует Прибивание",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|31755",
+                    "text": "Активирует Вивисекция",
                     "type": "explicit"
                 },
                 {
@@ -8384,6 +8499,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|35356",
+                    "text": "Активирует Катализатор призывателя",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|35369",
                     "text": "Активирует Вложенная энергия",
                     "type": "explicit"
@@ -8511,6 +8631,11 @@
                 {
                     "id": "explicit.stat_2954116742|36630",
                     "text": "Активирует Несмертельность",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|36776",
+                    "text": "Активирует За вуалью смерти",
                     "type": "explicit"
                 },
                 {
@@ -8824,6 +8949,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|40904",
+                    "text": "Активирует Буря Вастири",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|4091",
                     "text": "Активирует Левый желудочек",
                     "type": "explicit"
@@ -9024,6 +9154,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|43370",
+                    "text": "Активирует Чемпион Сарна",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|43396",
                     "text": "Активирует Поток Тасалио",
                     "type": "explicit"
@@ -9136,6 +9271,11 @@
                 {
                     "id": "explicit.stat_2954116742|44765",
                     "text": "Активирует Импульс",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|44914",
+                    "text": "Активирует Искатель неприятностей",
                     "type": "explicit"
                 },
                 {
@@ -9384,6 +9524,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|47569",
+                    "text": "Активирует Долг перед тьмой",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|47635",
                     "text": "Активирует Перегрузка",
                     "type": "explicit"
@@ -9391,6 +9536,11 @@
                 {
                     "id": "explicit.stat_2954116742|47853",
                     "text": "Активирует Сопутствие мамбы",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|47994",
+                    "text": "Активирует Тщательное планирование",
                     "type": "explicit"
                 },
                 {
@@ -9489,6 +9639,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|4914",
+                    "text": "Активирует Глубокий кубок",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|49214",
                     "text": "Активирует Кровь волка",
                     "type": "explicit"
@@ -9501,6 +9656,11 @@
                 {
                     "id": "explicit.stat_2954116742|49356",
                     "text": "Активирует Первый Полый Принцип",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|49467",
+                    "text": "Активирует Вампирские объятия",
                     "type": "explicit"
                 },
                 {
@@ -9556,6 +9716,11 @@
                 {
                     "id": "explicit.stat_2954116742|50253",
                     "text": "Активирует Остаточные волны",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|50362",
+                    "text": "Активирует Колодец к роднику",
                     "type": "explicit"
                 },
                 {
@@ -9694,6 +9859,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|5207",
+                    "text": "Активирует Притворство",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|52180",
                     "text": "Активирует Умелое отклонение",
                     "type": "explicit"
@@ -9814,6 +9984,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|53287",
+                    "text": "Активирует Инженерная энигма",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|53294",
                     "text": "Активирует Обращение в пепел",
                     "type": "explicit"
@@ -9841,6 +10016,11 @@
                 {
                     "id": "explicit.stat_2954116742|53566",
                     "text": "Активирует Стрельба на бегу",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|53600",
+                    "text": "Активирует Трон из клинков",
                     "type": "explicit"
                 },
                 {
@@ -9934,6 +10114,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|55114",
+                    "text": "Активирует Specialty Sapper",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|55131",
                     "text": "Активирует Лёгок на подъём",
                     "type": "explicit"
@@ -10004,6 +10189,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|55982",
+                    "text": "Активирует Некрэктомия",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|56016",
                     "text": "Активирует Пробивающие снаряды",
                     "type": "explicit"
@@ -10016,6 +10206,11 @@
                 {
                     "id": "explicit.stat_2954116742|56112",
                     "text": "Активирует Задувающий выдох",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|56156",
+                    "text": "Активирует Закалённый кубок",
                     "type": "explicit"
                 },
                 {
@@ -10164,6 +10359,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|57538",
+                    "text": "Активирует Заражённые шипы",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|57617",
                     "text": "Активирует Урон при превращении",
                     "type": "explicit"
@@ -10171,6 +10371,11 @@
                 {
                     "id": "explicit.stat_2954116742|57785",
                     "text": "Активирует Опытные орудия",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|5780",
+                    "text": "Активирует Фуражир",
                     "type": "explicit"
                 },
                 {
@@ -10691,6 +10896,11 @@
                 {
                     "id": "explicit.stat_2954116742|65468",
                     "text": "Активирует Повторные взрывы",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|665",
+                    "text": "Активирует Реки крови",
                     "type": "explicit"
                 },
                 {
@@ -12821,6 +13031,11 @@
                 {
                     "id": "explicit.stat_3507701584",
                     "text": "# к уровню умений Беззащитность",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3509044263",
+                    "text": "Невосприимчивость к кровотечению",
                     "type": "explicit"
                 },
                 {
@@ -14969,6 +15184,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4075649078",
+                    "text": "#% усиление эффекта Колдовского всплеска на вас за каждые 10% недостающей маны",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4077035099",
                     "text": "Пассивные умения в радиусе могут быть выбраны без связи с остальным деревом",
                     "type": "explicit"
@@ -16539,8 +16759,83 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|245",
+                    "text": "+# к уровню всех умений Извлечение души",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|246",
+                    "text": "+# к уровню всех умений Удар гадюки",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|247",
+                    "text": "+# к уровню всех умений Разрез земли",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|248",
+                    "text": "+# к уровню всех умений Прокол земли",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|249",
+                    "text": "+# к уровню всех умений Колдовское парирование",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|25",
                     "text": "+# к уровню всех умений Плазменный заряд",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|250",
+                    "text": "+# к уровню всех умений Окровавленный клинок",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|251",
+                    "text": "+# к уровню всех умений Песчаное очищение",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|252",
+                    "text": "+# к уровню всех умений Вихрь",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|253",
+                    "text": "+# к уровню всех умений Наступление",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|254",
+                    "text": "+# к уровню всех умений Разрывающий рывок",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|255",
+                    "text": "+# к уровню всех умений Перфорация",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|256",
+                    "text": "+# к уровню всех умений Заряженный разрез",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|257",
+                    "text": "+# к уровню всех умений Кровоизлияние",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|258",
+                    "text": "+# к уровню всех умений Отдающиеся удары",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|259",
+                    "text": "+# к уровню всех умений Разрубатель миров",
                     "type": "explicit"
                 },
                 {
@@ -16549,8 +16844,108 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|260",
+                    "text": "+# к уровню всех умений Секущие ветра",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|261",
+                    "text": "+# к уровню всех умений Потрошение",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|262",
+                    "text": "+# к уровню всех умений Дождь из стали",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|263",
+                    "text": "+# к уровню всех умений Устрашение",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|264",
+                    "text": "+# к уровню всех умений Бурлящий металл",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|265",
+                    "text": "+# к уровню всех умений Проводящий клинок",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|266",
+                    "text": "+# к уровню всех умений Покров",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|267",
+                    "text": "+# к уровню всех умений Отравляющая ловушка",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|268",
+                    "text": "+# к уровню всех умений Огненная ловушка",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|269",
+                    "text": "+# к уровню всех умений Сотрясающая ловушка",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|27",
                     "text": "+# к уровню всех умений Магнетический залп",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|270",
+                    "text": "+# к уровню всех умений Замораживающая ловушка",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|271",
+                    "text": "+# к уровню всех умений Электризующая ловушка",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|272",
+                    "text": "+# к уровню всех умений Кровавый угар",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|273",
+                    "text": "+# к уровню всех умений Детонация",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|274",
+                    "text": "+# к уровню всех умений Бесплотные ножи",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|275",
+                    "text": "+# к уровню всех умений Моровой залп",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|276",
+                    "text": "+# к уровню всех умений Клинок ночи",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|277",
+                    "text": "+# к уровню всех умений Нападение из тени",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|278",
+                    "text": "+# к уровню всех умений Извлечение тени",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|279",
+                    "text": "+# к уровню всех умений Шквал клинков",
                     "type": "explicit"
                 },
                 {
@@ -16559,8 +16954,108 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|280",
+                    "text": "+# к уровню всех умений Ловушка пустоты",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|281",
+                    "text": "+# к уровню всех умений Кассетная ловушка",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|282",
+                    "text": "+# к уровню всех умений Шёпот проклятых",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|283",
+                    "text": "+# к уровню всех умений Запасной план",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|284",
+                    "text": "+# к уровню всех умений Вихрь клинков",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|285",
+                    "text": "+# к уровню всех умений Укус гадюки",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|286",
+                    "text": "+# к уровню всех умений Бросок кобры",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|287",
+                    "text": "+# к уровню всех умений Собиратель обломков",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|288",
+                    "text": "+# к уровню всех умений Мрачная сделка",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|289",
+                    "text": "+# к уровню всех умений Вуаль тьмы",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|29",
                     "text": "+# к уровню всех умений Огненный шторм",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|290",
+                    "text": "+# к уровню всех умений Затмение",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|291",
+                    "text": "+# к уровню всех умений Зазубренная кромка",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|292",
+                    "text": "+# к уровню всех умений Кошмар",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|293",
+                    "text": "+# к уровню всех умений Доппельгангер",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|294",
+                    "text": "+# к уровню всех умений Отвага гладиатора",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|295",
+                    "text": "+# к уровню всех умений Пронзание",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|296",
+                    "text": "+# к уровню всех умений Шок и трепет",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|297",
+                    "text": "+# к уровню всех умений Песчаный взрыв",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|298",
+                    "text": "+# к уровню всех умений Духи Солераи",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|299",
+                    "text": "+# к уровню всех умений Ездовой роа",
                     "type": "explicit"
                 },
                 {
@@ -16571,6 +17066,16 @@
                 {
                     "id": "explicit.stat_448592698|30",
                     "text": "+# к уровню всех умений Шаровая молния",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|300",
+                    "text": "+# к уровню всех умений Расплавленная кузница",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|301",
+                    "text": "+# к уровню всех умений Паутинная ловушка",
                     "type": "explicit"
                 },
                 {
@@ -17341,6 +17846,11 @@
                 {
                     "id": "explicit.stat_57896763",
                     "text": "# м к дистанции кувырка, если недавно вы совершали кувырок",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_582172718",
+                    "text": "Чары, еще не поглощавшие заряды энергии, поглощают заряд энергии, если это возможно, и наносят на #% больше урона",
                     "type": "explicit"
                 },
                 {
@@ -19951,13 +20461,78 @@
         {
             "entries": [
                 {
+                    "id": "fractured.forgemarked|1",
+                    "text": "Кузнечная метка (Оружие)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|10",
+                    "text": "Кузнечная метка (Самоцвет)",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.forgemarked|11",
                     "text": "Кровавая метка Комаки",
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.forgemarked|12",
+                    "text": "Кровавая метка Эльдры",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|13",
+                    "text": "Кровавая метка Ритвы",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|14",
+                    "text": "Кровавая метка Севиры (Бижутерия)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|18",
+                    "text": "Улучшающая кузнечная метка (Доспехи)",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.forgemarked|2",
                     "text": "Большая кузнечная метка (Оружие)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|3",
+                    "text": "Совершенная кузнечная метка (Оружие)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|4",
+                    "text": "Кузнечная метка (Доспехи)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|5",
+                    "text": "Большая кузнечная метка (Доспехи)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|6",
+                    "text": "Совершенная кузнечная метка (Доспехи)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|7",
+                    "text": "Кузнечная метка (Бижутерия)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|8",
+                    "text": "Большая кузнечная метка (Бижутерия)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|9",
+                    "text": "Совершенная кузнечная метка (Бижутерия)",
                     "type": "fractured"
                 },
                 {
@@ -21506,8 +22081,28 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_264262054|5",
+                    "text": "Наследие - Золото",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_264262054|6",
                     "text": "Наследие - Гранит",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|7",
+                    "text": "Наследие - Нефрит",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|8",
+                    "text": "Наследие - Ртуть",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|9",
+                    "text": "Наследие - Рубин",
                     "type": "fractured"
                 },
                 {
@@ -25166,6 +25761,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_311641062",
+                    "text": "#% шанс сохранить заряды флаконов при их использовании",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3119612865",
                     "text": "Приспешники имеют #% дополнительного уменьшения получаемого физического урона",
                     "type": "fractured"
@@ -25413,6 +26013,11 @@
                 {
                     "id": "fractured.stat_3348123876",
                     "text": "#% получаемого урона от стихий восполняется в виде здоровья",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3350279336",
+                    "text": "#% увеличение эффективности расхода ресурсов атаками",
                     "type": "fractured"
                 },
                 {
@@ -27492,6 +28097,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|11645",
+                    "text": "Активирует Glaciated",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|1169",
                     "text": "Активирует Срочный зов",
                     "type": "crafted"
@@ -27677,8 +28287,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|14559",
+                    "text": "Активирует Долг Просперо",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|14602",
                     "text": "Активирует Специализированные выстрелы",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|1466",
+                    "text": "Активирует Clawed Hammer",
                     "type": "crafted"
                 },
                 {
@@ -27689,6 +28309,11 @@
                 {
                     "id": "crafted.stat_2954116742|14777",
                     "text": "Активирует Бравада",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|14865",
+                    "text": "Активирует Grandstanding",
                     "type": "crafted"
                 },
                 {
@@ -27724,6 +28349,11 @@
                 {
                     "id": "crafted.stat_2954116742|15114",
                     "text": "Активирует Безграничный рост",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|15287",
+                    "text": "Активирует Могущество склепа",
                     "type": "crafted"
                 },
                 {
@@ -27767,6 +28397,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|1594",
+                    "text": "Активирует Весенний лес",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|15986",
                     "text": "Активирует Накопительные токсины",
                     "type": "crafted"
@@ -27794,6 +28429,11 @@
                 {
                     "id": "crafted.stat_2954116742|16256",
                     "text": "Активирует Поток эфира",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|16330",
+                    "text": "Активирует Жажда большего",
                     "type": "crafted"
                 },
                 {
@@ -28102,6 +28742,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|20827",
+                    "text": "Активирует Full Counter",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|20916",
                     "text": "Активирует Слепящий удар",
                     "type": "crafted"
@@ -28169,6 +28814,11 @@
                 {
                     "id": "crafted.stat_2954116742|21784",
                     "text": "Активирует Групповое ободрение",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|21877",
+                    "text": "Активирует Шёпот из темноты",
                     "type": "crafted"
                 },
                 {
@@ -28247,6 +28897,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|23557",
+                    "text": "Активирует Заросли Тахоа",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|23630",
                     "text": "Активирует Самосожжение",
                     "type": "crafted"
@@ -28274,6 +28929,11 @@
                 {
                     "id": "crafted.stat_2954116742|23907",
                     "text": "Активирует Ледяная буря",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|23935",
+                    "text": "Активирует Гнев Хинекоры",
                     "type": "crafted"
                 },
                 {
@@ -28314,6 +28974,11 @@
                 {
                     "id": "crafted.stat_2954116742|24240",
                     "text": "Активирует Манипуляция временем",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|24344",
+                    "text": "Активирует Воля Вириди",
                     "type": "crafted"
                 },
                 {
@@ -28452,6 +29117,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|26278",
+                    "text": "Активирует Giants Bellow",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|26291",
                     "text": "Активирует Искрящая натура",
                     "type": "crafted"
@@ -28514,6 +29184,11 @@
                 {
                     "id": "crafted.stat_2954116742|27176",
                     "text": "Активирует Внутренняя сила",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|27290",
+                    "text": "Активирует Тяжёлый клинок",
                     "type": "crafted"
                 },
                 {
@@ -28592,8 +29267,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|28195",
+                    "text": "Активирует Крепкое пойло",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|28267",
                     "text": "Активирует Десенсибилизация",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|28272",
+                    "text": "Активирует Осенний лес",
                     "type": "crafted"
                 },
                 {
@@ -28674,6 +29359,16 @@
                 {
                     "id": "crafted.stat_2954116742|29527",
                     "text": "Активирует Первый подход",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|29530",
+                    "text": "Активирует Ярость Солярис",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|2967",
+                    "text": "Активирует Вечная агония",
                     "type": "crafted"
                 },
                 {
@@ -28777,6 +29472,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|31356",
+                    "text": "Активирует Avalanche",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|31364",
                     "text": "Активирует Первобытная защита",
                     "type": "crafted"
@@ -28799,6 +29499,11 @@
                 {
                     "id": "crafted.stat_2954116742|31745",
                     "text": "Активирует Прибивание",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|31755",
+                    "text": "Активирует Вивисекция",
                     "type": "crafted"
                 },
                 {
@@ -29092,6 +29797,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|35356",
+                    "text": "Активирует Катализатор призывателя",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|35369",
                     "text": "Активирует Вложенная энергия",
                     "type": "crafted"
@@ -29219,6 +29929,11 @@
                 {
                     "id": "crafted.stat_2954116742|36630",
                     "text": "Активирует Несмертельность",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|36776",
+                    "text": "Активирует За вуалью смерти",
                     "type": "crafted"
                 },
                 {
@@ -29527,6 +30242,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|40904",
+                    "text": "Активирует Буря Вастири",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|4091",
                     "text": "Активирует Левый желудочек",
                     "type": "crafted"
@@ -29727,6 +30447,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|43370",
+                    "text": "Активирует Чемпион Сарна",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|43396",
                     "text": "Активирует Поток Тасалио",
                     "type": "crafted"
@@ -29782,6 +30507,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|4423",
+                    "text": "Активирует Заражённый клинок",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|44293",
                     "text": "Активирует Ускоряющий барьер",
                     "type": "crafted"
@@ -29834,6 +30564,11 @@
                 {
                     "id": "crafted.stat_2954116742|44765",
                     "text": "Активирует Импульс",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|44914",
+                    "text": "Активирует Искатель неприятностей",
                     "type": "crafted"
                 },
                 {
@@ -30082,6 +30817,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|47569",
+                    "text": "Активирует Долг перед тьмой",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|47635",
                     "text": "Активирует Перегрузка",
                     "type": "crafted"
@@ -30089,6 +30829,11 @@
                 {
                     "id": "crafted.stat_2954116742|47853",
                     "text": "Активирует Сопутствие мамбы",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|47994",
+                    "text": "Активирует Тщательное планирование",
                     "type": "crafted"
                 },
                 {
@@ -30187,6 +30932,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|4914",
+                    "text": "Активирует Глубокий кубок",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|49214",
                     "text": "Активирует Кровь волка",
                     "type": "crafted"
@@ -30199,6 +30949,11 @@
                 {
                     "id": "crafted.stat_2954116742|49356",
                     "text": "Активирует Первый Полый Принцип",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|49467",
+                    "text": "Активирует Вампирские объятия",
                     "type": "crafted"
                 },
                 {
@@ -30254,6 +31009,11 @@
                 {
                     "id": "crafted.stat_2954116742|50253",
                     "text": "Активирует Остаточные волны",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|50362",
+                    "text": "Активирует Колодец к роднику",
                     "type": "crafted"
                 },
                 {
@@ -30392,6 +31152,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|5207",
+                    "text": "Активирует Притворство",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|52180",
                     "text": "Активирует Умелое отклонение",
                     "type": "crafted"
@@ -30512,6 +31277,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|53287",
+                    "text": "Активирует Инженерная энигма",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|53294",
                     "text": "Активирует Обращение в пепел",
                     "type": "crafted"
@@ -30539,6 +31309,11 @@
                 {
                     "id": "crafted.stat_2954116742|53566",
                     "text": "Активирует Стрельба на бегу",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|53600",
+                    "text": "Активирует Трон из клинков",
                     "type": "crafted"
                 },
                 {
@@ -30632,6 +31407,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|55114",
+                    "text": "Активирует Specialty Sapper",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|55131",
                     "text": "Активирует Лёгок на подъём",
                     "type": "crafted"
@@ -30702,6 +31482,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|55982",
+                    "text": "Активирует Некрэктомия",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|56016",
                     "text": "Активирует Пробивающие снаряды",
                     "type": "crafted"
@@ -30714,6 +31499,11 @@
                 {
                     "id": "crafted.stat_2954116742|56112",
                     "text": "Активирует Задувающий выдох",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|56156",
+                    "text": "Активирует Закалённый кубок",
                     "type": "crafted"
                 },
                 {
@@ -30857,6 +31647,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|57538",
+                    "text": "Активирует Заражённые шипы",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|57617",
                     "text": "Активирует Урон при превращении",
                     "type": "crafted"
@@ -30864,6 +31659,11 @@
                 {
                     "id": "crafted.stat_2954116742|57785",
                     "text": "Активирует Опытные орудия",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|5780",
+                    "text": "Активирует Фуражир",
                     "type": "crafted"
                 },
                 {
@@ -31247,6 +32047,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|63659",
+                    "text": "Активирует Хитроумная конструкция",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|63739",
                     "text": "Активирует Оживляющие сгустки",
                     "type": "crafted"
@@ -31369,6 +32174,11 @@
                 {
                     "id": "crafted.stat_2954116742|65468",
                     "text": "Активирует Повторные взрывы",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|665",
+                    "text": "Активирует Реки крови",
                     "type": "crafted"
                 },
                 {
@@ -37804,6 +38614,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_1207517985",
+                    "text": "Использует случайный оберег, когда вы отклоняете удар",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_1228682002",
                     "text": "#% шанс при получении вами заряда выносливости получить дополнительный заряд выносливости",
                     "type": "augment"
@@ -38031,6 +38846,11 @@
                 {
                     "id": "rune.stat_1512261731",
                     "text": "Связаны: Отбрасывает врагов при нанесении удара",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1513447578",
+                    "text": "#% увеличение урона при малом количестве здоровья",
                     "type": "augment"
                 },
                 {
@@ -38551,6 +39371,11 @@
                 {
                     "id": "rune.stat_2139847597",
                     "text": "Оскверонение всегда будет приводить к изменениям",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_2140782379",
+                    "text": "Связаны: #% увеличение урона Парирования",
                     "type": "augment"
                 },
                 {
@@ -39119,6 +39944,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2863421619",
+                    "text": "Связаны: #% повышение скорости перезарядки энергетического щита",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2875218423",
                     "text": "Заблокированный урон восполняется в виде маны",
                     "type": "augment"
@@ -39426,6 +40256,11 @@
                 {
                     "id": "rune.stat_3257561708",
                     "text": "Когда вы создаете заряд выносливости, заряд вместо этого создается у союзников в вашем присутствии",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3257673347",
+                    "text": "Связаны: #% к шансу критического удара шипами",
                     "type": "augment"
                 },
                 {
@@ -39774,6 +40609,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_3703496511",
+                    "text": "Устрашает врагов при блоке на # секунду",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_3724971246",
                     "text": "Связаны: #% увеличение области действия атак",
                     "type": "augment"
@@ -39866,6 +40706,11 @@
                 {
                     "id": "rune.stat_3842722415",
                     "text": "Связаны: #% повышение скорости передвижения во время бега",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3848047105",
+                    "text": "Физический урон от ударов также влияет на шанс шока",
                     "type": "augment"
                 },
                 {
@@ -40089,6 +40934,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_4153164936",
+                    "text": "Связаны: Наносит #% урона в виде дополнительного урона от холода",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_4168500604",
                     "text": "Связаны: #% увеличение восстановления здоровья и маны от флаконов",
                     "type": "augment"
@@ -40106,6 +40956,11 @@
                 {
                     "id": "rune.stat_4200448078",
                     "text": "Компаньоны в вашем присутствии наносят #% от урона в виде дополнительного урона от случайной стихии",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_420762674",
+                    "text": "Союзники в вашем присутствии регенерируют ману в размере #% от вашего максимума маны в секунду",
                     "type": "augment"
                 },
                 {
@@ -40136,6 +40991,11 @@
                 {
                     "id": "rune.stat_4236566306",
                     "text": "Мета-умения получают увеличенное на #% количество энергии",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_4253454700",
+                    "text": "#% шанс блока",
                     "type": "augment"
                 },
                 {
@@ -40429,6 +41289,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_759088670",
+                    "text": "Связаны: #% увеличение шанса критического удара умениями нападения из засады",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_762761075",
                     "text": "На #% меньше скорости регенерации маны",
                     "type": "augment"
@@ -40451,6 +41316,11 @@
                 {
                     "id": "rune.stat_769693350",
                     "text": "Связаны: # к максимуму здоровья за уровень",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_770512872",
+                    "text": "Связаны: Заряжает дополнительный болт",
                     "type": "augment"
                 },
                 {
@@ -40539,6 +41409,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_839061788",
+                    "text": "Союзники в вашем присутствии регенерируют здоровье в размере #% от вашего максимума здоровья в секунду",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_839375491",
                     "text": "Связаны: Приспешники воскрешаются на #% быстрее",
                     "type": "augment"
@@ -40566,6 +41441,11 @@
                 {
                     "id": "rune.stat_864484981",
                     "text": "Связаны: # к лимиту приспешников, призываемых умениями временных приспешников",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_876831634",
+                    "text": "Не может быть заморожен",
                     "type": "augment"
                 },
                 {
@@ -40659,6 +41539,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_973826230",
+                    "text": "Удары накладывают оцепенение на врагов с полным здоровьем",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_975988108",
                     "text": "Связаны: Период восстановления архонта истекает на #% быстрее",
                     "type": "augment"
@@ -40686,6 +41571,11 @@
                 {
                     "id": "rune.stat_995044379",
                     "text": "# к максимуму маны за каждые 3 брони на надетом шлеме",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_998711981",
+                    "text": "Рунический приток",
                     "type": "augment"
                 }
             ],
@@ -44032,6 +44922,11 @@
                 {
                     "id": "desecrated.stat_4142814612",
                     "text": "Малые пассивные умения в радиусе также дают: #% увеличение области действия умений знамён",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4145229342",
+                    "text": "Значимые пассивные умения в радиусе также дают: #% к превосходящему шансу создать дополнительную расселину",
                     "type": "desecrated"
                 },
                 {

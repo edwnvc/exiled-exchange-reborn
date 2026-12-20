@@ -259,6 +259,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|6",
+                    "text": "Marca de forja perfecta (armadura)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|7",
                     "text": "Marca de forja (joyería)",
                     "type": "explicit"
@@ -2599,11 +2604,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_175767143",
-                    "text": "Cada 4 segundos, recuperas 4 de vida por cada # de recuperación de vida por segundo de la regeneración",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1769611692",
                     "text": "La niebla del delirio del área aplica delirio aumentado un #% a los jugadores",
                     "type": "explicit"
@@ -3354,6 +3354,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1994321115",
+                    "text": "La probabilidad de impacto crítico de los enemigos es desafortunada contra ti",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1994551050",
                     "text": "Los monstruos tienen el umbral de los estados alterados aumentado un #%",
                     "type": "explicit"
@@ -4041,6 +4046,11 @@
                 {
                     "id": "explicit.stat_2261942307",
                     "text": "Rareza de los objetos encontrados aumentada un #%\nTus otros modificadores de rareza de los objetos encontrados no se aplican",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2262081212",
+                    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
                     "type": "explicit"
                 },
                 {
@@ -5144,6 +5154,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2540310085",
+                    "text": "Ambushing Hits inflict Poison",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2541588185",
                     "text": "Duración aumentada un #% (Vial)",
                     "type": "explicit"
@@ -6019,6 +6034,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2776884566",
+                    "text": "El #% del daño elemental lo recibe el maná antes que la vida",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2777224821",
                     "text": "Cantidad de las piedras guía que encuentras en el mapa aumentada un #%",
                     "type": "explicit"
@@ -6774,6 +6794,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|11645",
+                    "text": "Asigna Glaciación",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|1169",
                     "text": "Asigna Llamada urgente",
                     "type": "explicit"
@@ -6959,8 +6984,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|14559",
+                    "text": "Asigna La deuda de Prospero",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|14602",
                     "text": "Asigna Disparos especializados",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|1466",
+                    "text": "Asigna Martillo de garras",
                     "type": "explicit"
                 },
                 {
@@ -6971,6 +7006,11 @@
                 {
                     "id": "explicit.stat_2954116742|14777",
                     "text": "Asigna Bravuconería",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|14865",
+                    "text": "Asigna Ostentación",
                     "type": "explicit"
                 },
                 {
@@ -7009,6 +7049,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|15287",
+                    "text": "Asigna Poder del osario",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|15374",
                     "text": "Asigna Corazón vigoroso",
                     "type": "explicit"
@@ -7030,7 +7075,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|15617",
-                    "text": "Asigna  Bebedor empedernido",
+                    "text": "Asigna Bebedor empedernido",
                     "type": "explicit"
                 },
                 {
@@ -7046,6 +7091,11 @@
                 {
                     "id": "explicit.stat_2954116742|15829",
                     "text": "Asigna Drenaje",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|1594",
+                    "text": "Asigna Bosque de primavera",
                     "type": "explicit"
                 },
                 {
@@ -7076,6 +7126,11 @@
                 {
                     "id": "explicit.stat_2954116742|16256",
                     "text": "Asigna Flujo de éter",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|16330",
+                    "text": "Asigna Sed de más",
                     "type": "explicit"
                 },
                 {
@@ -7384,6 +7439,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|20827",
+                    "text": "Asigna Contrarresto total",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|20916",
                     "text": "Asigna Golpe cegador",
                     "type": "explicit"
@@ -7451,6 +7511,11 @@
                 {
                     "id": "explicit.stat_2954116742|21784",
                     "text": "Asigna Motivación de grupo",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|21877",
+                    "text": "Asigna Susurros de la oscuridad",
                     "type": "explicit"
                 },
                 {
@@ -7529,6 +7594,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|23557",
+                    "text": "Asigna Frondosidad de Tawhoa",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|23630",
                     "text": "Asigna Autoinmolación",
                     "type": "explicit"
@@ -7556,6 +7626,11 @@
                 {
                     "id": "explicit.stat_2954116742|23907",
                     "text": "Asigna Tormenta de hielo",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|23935",
+                    "text": "Asigna Furia de Hinekora",
                     "type": "explicit"
                 },
                 {
@@ -7596,6 +7671,11 @@
                 {
                     "id": "explicit.stat_2954116742|24240",
                     "text": "Asigna Manipulación temporal",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|24344",
+                    "text": "Asigna Voluntad de Viridi",
                     "type": "explicit"
                 },
                 {
@@ -7731,6 +7811,11 @@
                 {
                     "id": "explicit.stat_2954116742|26214",
                     "text": "Asigna Dominio",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|26278",
+                    "text": "Asigna Bramido de gigante",
                     "type": "explicit"
                 },
                 {
@@ -7884,8 +7969,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|28195",
+                    "text": "Asigna Oporto potente",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|28267",
                     "text": "Asigna Insensibilización",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|28272",
+                    "text": "Asigna Bosque de otoño",
                     "type": "explicit"
                 },
                 {
@@ -7966,6 +8061,16 @@
                 {
                     "id": "explicit.stat_2954116742|29527",
                     "text": "Asigna Primer acercamiento",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|29530",
+                    "text": "Asigna Ira de Solaris",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|2967",
+                    "text": "Asigna Agonía eterna",
                     "type": "explicit"
                 },
                 {
@@ -8069,6 +8174,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|31356",
+                    "text": "Asigna Avalancha",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|31364",
                     "text": "Asigna Protección primitiva",
                     "type": "explicit"
@@ -8091,6 +8201,11 @@
                 {
                     "id": "explicit.stat_2954116742|31745",
                     "text": "Asigna Confinamiento",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|31755",
+                    "text": "Asigna Vivisección",
                     "type": "explicit"
                 },
                 {
@@ -8384,6 +8499,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|35356",
+                    "text": "Asigna Catalizador del conjurador",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|35369",
                     "text": "Asigna Inversión en energías",
                     "type": "explicit"
@@ -8511,6 +8631,11 @@
                 {
                     "id": "explicit.stat_2954116742|36630",
                     "text": "Asigna No letal",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|36776",
+                    "text": "Asigna El velo más allá de la muerte",
                     "type": "explicit"
                 },
                 {
@@ -8824,6 +8949,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|40904",
+                    "text": "Asigna Tormenta del Vastiri",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|4091",
                     "text": "Asigna Ventrículo izquierdo",
                     "type": "explicit"
@@ -9024,6 +9154,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|43370",
+                    "text": "Asigna Campeón de Sarn",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|43396",
                     "text": "Asigna Torrente de Tasalio",
                     "type": "explicit"
@@ -9136,6 +9271,11 @@
                 {
                     "id": "explicit.stat_2954116742|44765",
                     "text": "Asigna Impulso",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|44914",
+                    "text": "Asigna Ojo para los problemas",
                     "type": "explicit"
                 },
                 {
@@ -9384,6 +9524,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|47569",
+                    "text": "Asigna Una deuda con la oscuridad",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|47635",
                     "text": "Asigna Sobrecarga",
                     "type": "explicit"
@@ -9391,6 +9536,11 @@
                 {
                     "id": "explicit.stat_2954116742|47853",
                     "text": "Asigna Vínculo de la mamba",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|47994",
+                    "text": "Asigna Planificación cuidadosa",
                     "type": "explicit"
                 },
                 {
@@ -9489,6 +9639,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|4914",
+                    "text": "Asigna Cáliz profundo",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|49214",
                     "text": "Asigna Sangre del lobo",
                     "type": "explicit"
@@ -9501,6 +9656,11 @@
                 {
                     "id": "explicit.stat_2954116742|49356",
                     "text": "Asigna Primer principio del hueco",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|49467",
+                    "text": "Asigna Abrazo vampírico",
                     "type": "explicit"
                 },
                 {
@@ -9556,6 +9716,11 @@
                 {
                     "id": "explicit.stat_2954116742|50253",
                     "text": "Asigna Réplicas",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|50362",
+                    "text": "Asigna Manantial",
                     "type": "explicit"
                 },
                 {
@@ -9694,6 +9859,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|5207",
+                    "text": "Asigna Disimulo",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|52180",
                     "text": "Asigna Desvío entrenado",
                     "type": "explicit"
@@ -9814,6 +9984,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|53287",
+                    "text": "Asigna Enigma de ingeniería",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|53294",
                     "text": "Asigna Quemazón",
                     "type": "explicit"
@@ -9841,6 +10016,11 @@
                 {
                     "id": "explicit.stat_2954116742|53566",
                     "text": "Asigna Corre y dispara",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|53600",
+                    "text": "Asigna Trono de filos",
                     "type": "explicit"
                 },
                 {
@@ -9934,6 +10114,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|55114",
+                    "text": "Asigna Agotador especializado",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|55131",
                     "text": "Asigna Ligero de pies",
                     "type": "explicit"
@@ -10004,6 +10189,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|55982",
+                    "text": "Asigna Necrosectomía",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|56016",
                     "text": "Asigna Saetas traspasantes",
                     "type": "explicit"
@@ -10016,6 +10206,11 @@
                 {
                     "id": "explicit.stat_2954116742|56112",
                     "text": "Asigna Exhalación extinguidora",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|56156",
+                    "text": "Asigna Cáliz templado",
                     "type": "explicit"
                 },
                 {
@@ -10164,6 +10359,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|57538",
+                    "text": "Asigna Púas infestadas",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|57617",
                     "text": "Asigna Daño mientras estás transformado",
                     "type": "explicit"
@@ -10171,6 +10371,11 @@
                 {
                     "id": "explicit.stat_2954116742|57785",
                     "text": "Asigna Torretas entrenadas",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|5780",
+                    "text": "Asigna Recolector",
                     "type": "explicit"
                 },
                 {
@@ -10691,6 +10896,11 @@
                 {
                     "id": "explicit.stat_2954116742|65468",
                     "text": "Asigna Explosivos repetidores",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|665",
+                    "text": "Asigna Ríos de sangre",
                     "type": "explicit"
                 },
                 {
@@ -12826,6 +13036,11 @@
                 {
                     "id": "explicit.stat_3507701584",
                     "text": "# al nivel de todas las habilidades de Vulnerabilidad",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3509044263",
+                    "text": "No te afecta el sangrado",
                     "type": "explicit"
                 },
                 {
@@ -14979,6 +15194,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4075649078",
+                    "text": "Efecto de sobrecarga arcana sobre ti aumentado un #% por cada diez por ciento de maná faltante",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4077035099",
                     "text": "Las habilidades pasivas dentro del radio se pueden asignar sin que estén conectadas a tu árbol",
                     "type": "explicit"
@@ -16549,8 +16769,83 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|245",
+                    "text": "+# al nivel de todas las habilidades de Extracción de almas",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|246",
+                    "text": "+# al nivel de todas las habilidades de Golpe de víbora",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|247",
+                    "text": "+# al nivel de todas las habilidades de Desgarro terrestre",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|248",
+                    "text": "+# al nivel de todas las habilidades de Clavada de filos",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|249",
+                    "text": "+# al nivel de todas las habilidades de Parada arcana",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|25",
                     "text": "+# al nivel de todas las habilidades de Explosión de plasma",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|250",
+                    "text": "+# al nivel de todas las habilidades de Hoja ensangrentada",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|251",
+                    "text": "+# al nivel de todas las habilidades de Erosión por arena",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|252",
+                    "text": "+# al nivel de todas las habilidades de Ciclón",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|253",
+                    "text": "+# al nivel de todas las habilidades de Agresión",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|254",
+                    "text": "+# al nivel de todas las habilidades de Finta desgarradora",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|255",
+                    "text": "+# al nivel de todas las habilidades de Perforación",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|256",
+                    "text": "+# al nivel de todas las habilidades de Corte cargado",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|257",
+                    "text": "+# al nivel de todas las habilidades de Hemorragia",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|258",
+                    "text": "+# al nivel de todas las habilidades de Golpes resonantes",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|259",
+                    "text": "+# al nivel de todas las habilidades de Cortamundos",
                     "type": "explicit"
                 },
                 {
@@ -16559,8 +16854,108 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|260",
+                    "text": "+# al nivel de todas las habilidades de Vientos cortantes",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|261",
+                    "text": "+# al nivel de todas las habilidades de Eviscerar",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|262",
+                    "text": "+# al nivel de todas las habilidades de Lluvia de acero",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|263",
+                    "text": "+# al nivel de todas las habilidades de Intimidación",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|264",
+                    "text": "+# al nivel de todas las habilidades de Metal hirviente",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|265",
+                    "text": "+# al nivel de todas las habilidades de Conducto de filos",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|266",
+                    "text": "+# al nivel de todas las habilidades de Ocultación",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|267",
+                    "text": "+# al nivel de todas las habilidades de Trampa de veneno",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|268",
+                    "text": "+# al nivel de todas las habilidades de Trampa de fuego",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|269",
+                    "text": "+# al nivel de todas las habilidades de Trampa conmocionante",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|27",
                     "text": "+# al nivel de todas las habilidades de Salva magnética",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|270",
+                    "text": "+# al nivel de todas las habilidades de Trampa helada",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|271",
+                    "text": "+# al nivel de todas las habilidades de Trampa paralizante ",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|272",
+                    "text": "+# al nivel de todas las habilidades de Furia de sangre",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|273",
+                    "text": "+# al nivel de todas las habilidades de Detonar",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|274",
+                    "text": "+# al nivel de todas las habilidades de Cuchillos etéreos",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|275",
+                    "text": "+# al nivel de todas las habilidades de Salva pestilente",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|276",
+                    "text": "+# al nivel de todas las habilidades de Filo de la noche",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|277",
+                    "text": "+# al nivel de todas las habilidades de Asalto sombrío",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|278",
+                    "text": "+# al nivel de todas las habilidades de Extracción de sombras",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|279",
+                    "text": "+# al nivel de todas las habilidades de Filos giratorios",
                     "type": "explicit"
                 },
                 {
@@ -16569,8 +16964,108 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|280",
+                    "text": "+# al nivel de todas las habilidades de Trampa nula",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|281",
+                    "text": "+# al nivel de todas las habilidades de Trampa de racimo",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|282",
+                    "text": "+# al nivel de todas las habilidades de Susurros de los condenados",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|283",
+                    "text": "+# al nivel de todas las habilidades de Plan de contingencia",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|284",
+                    "text": "+# al nivel de todas las habilidades de Vórtice de filos",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|285",
+                    "text": "+# al nivel de todas las habilidades de Mordida de la víbora",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|286",
+                    "text": "+# al nivel de todas las habilidades de Latigazo de cobra",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|287",
+                    "text": "+# al nivel de todas las habilidades de Recolección de chatarra",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|288",
+                    "text": "+# al nivel de todas las habilidades de Trato sombrío",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|289",
+                    "text": "+# al nivel de todas las habilidades de Manto de oscuridad",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|29",
                     "text": "+# al nivel de todas las habilidades de Tormenta de fuego",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|290",
+                    "text": "+# al nivel de todas las habilidades de Eclipse",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|291",
+                    "text": "+# al nivel de todas las habilidades de Hoja dentada",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|292",
+                    "text": "+# al nivel de todas las habilidades de Pesadilla",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|293",
+                    "text": "+# al nivel de todas las habilidades de Duplicidad",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|294",
+                    "text": "+# al nivel de todas las habilidades de Destreza del gladiador",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|295",
+                    "text": "+# al nivel de todas las habilidades de Ensartar",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|296",
+                    "text": "+# al nivel de todas las habilidades de Electrocución y pavor",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|297",
+                    "text": "+# al nivel de todas las habilidades de Explosión de arena",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|298",
+                    "text": "+# al nivel de todas las habilidades de Espíritus de Solerai",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|299",
+                    "text": "+# al nivel de todas las habilidades de Montura de rhoa",
                     "type": "explicit"
                 },
                 {
@@ -16581,6 +17076,16 @@
                 {
                     "id": "explicit.stat_448592698|30",
                     "text": "+# al nivel de todas las habilidades de Bola de rayos",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|300",
+                    "text": "+# al nivel de todas las habilidades de Forja fundida",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|301",
+                    "text": "+# al nivel de todas las habilidades de Trampa del tejedor",
                     "type": "explicit"
                 },
                 {
@@ -17351,6 +17856,11 @@
                 {
                     "id": "explicit.stat_57896763",
                     "text": "# metro a la distancia de esquivar rodando si has esquivado rodando recientemente",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_582172718",
+                    "text": "Los hechizos que no consuman cargas de poder consumen una carga de poder si es posible para infligir un #% más de daño",
                     "type": "explicit"
                 },
                 {
@@ -19956,13 +20466,78 @@
         {
             "entries": [
                 {
+                    "id": "fractured.forgemarked|1",
+                    "text": "Marca de forja (armas)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|10",
+                    "text": "Marca de forja (joya)",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.forgemarked|11",
                     "text": "Marcado por la sangre de Komaki",
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.forgemarked|12",
+                    "text": "Marcado por la sangre de Eldra",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|13",
+                    "text": "Marcado por la sangre de Rithva",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|14",
+                    "text": "Marcado por la sangre de Sevira (joyería)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|18",
+                    "text": "Marca de forja de mejora (armadura)",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.forgemarked|2",
                     "text": "Marca de forja superior (armas)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|3",
+                    "text": "Marca de forja perfecta (armas)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|4",
+                    "text": "Marca de forja (armadura)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|5",
+                    "text": "Marca de forja superior (armadura)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|6",
+                    "text": "Marca de forja perfecta (armadura)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|7",
+                    "text": "Marca de forja (joyería)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|8",
+                    "text": "Marca de forja superior (joyería)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|9",
+                    "text": "Marca de forja perfecta (joyería)",
                     "type": "fractured"
                 },
                 {
@@ -21511,8 +22086,28 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_264262054|5",
+                    "text": "Legado de Oro",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_264262054|6",
                     "text": "Legado de Granito",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|7",
+                    "text": "Legado de Jade",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|8",
+                    "text": "Legado de Celeridad",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|9",
+                    "text": "Legado de Rubí",
                     "type": "fractured"
                 },
                 {
@@ -22077,7 +22672,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|15617",
-                    "text": "Asigna  Bebedor empedernido",
+                    "text": "Asigna Bebedor empedernido",
                     "type": "fractured"
                 },
                 {
@@ -25171,6 +25766,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_311641062",
+                    "text": "#% de probabilidad de que los frascos que usas no consuman cargas",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3119612865",
                     "text": "Los esbirros tienen un #% de reducción de daño físico adicional",
                     "type": "fractured"
@@ -25418,6 +26018,11 @@
                 {
                     "id": "fractured.stat_3348123876",
                     "text": "El #% del daño elemental recibido se recobra como vida",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3350279336",
+                    "text": "Eficiencia del costo de los ataques aumentada un #%",
                     "type": "fractured"
                 },
                 {
@@ -27497,6 +28102,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|11645",
+                    "text": "Asigna Glaciación",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|1169",
                     "text": "Asigna Llamada urgente",
                     "type": "crafted"
@@ -27682,8 +28292,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|14559",
+                    "text": "Asigna La deuda de Prospero",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|14602",
                     "text": "Asigna Disparos especializados",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|1466",
+                    "text": "Asigna Martillo de garras",
                     "type": "crafted"
                 },
                 {
@@ -27694,6 +28314,11 @@
                 {
                     "id": "crafted.stat_2954116742|14777",
                     "text": "Asigna Bravuconería",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|14865",
+                    "text": "Asigna Ostentación",
                     "type": "crafted"
                 },
                 {
@@ -27732,6 +28357,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|15287",
+                    "text": "Asigna Poder del osario",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|15374",
                     "text": "Asigna Corazón vigoroso",
                     "type": "crafted"
@@ -27753,7 +28383,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|15617",
-                    "text": "Asigna  Bebedor empedernido",
+                    "text": "Asigna Bebedor empedernido",
                     "type": "crafted"
                 },
                 {
@@ -27769,6 +28399,11 @@
                 {
                     "id": "crafted.stat_2954116742|15829",
                     "text": "Asigna Drenaje",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|1594",
+                    "text": "Asigna Bosque de primavera",
                     "type": "crafted"
                 },
                 {
@@ -27799,6 +28434,11 @@
                 {
                     "id": "crafted.stat_2954116742|16256",
                     "text": "Asigna Flujo de éter",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|16330",
+                    "text": "Asigna Sed de más",
                     "type": "crafted"
                 },
                 {
@@ -28107,6 +28747,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|20827",
+                    "text": "Asigna Contrarresto total",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|20916",
                     "text": "Asigna Golpe cegador",
                     "type": "crafted"
@@ -28174,6 +28819,11 @@
                 {
                     "id": "crafted.stat_2954116742|21784",
                     "text": "Asigna Motivación de grupo",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|21877",
+                    "text": "Asigna Susurros de la oscuridad",
                     "type": "crafted"
                 },
                 {
@@ -28252,6 +28902,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|23557",
+                    "text": "Asigna Frondosidad de Tawhoa",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|23630",
                     "text": "Asigna Autoinmolación",
                     "type": "crafted"
@@ -28279,6 +28934,11 @@
                 {
                     "id": "crafted.stat_2954116742|23907",
                     "text": "Asigna Tormenta de hielo",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|23935",
+                    "text": "Asigna Furia de Hinekora",
                     "type": "crafted"
                 },
                 {
@@ -28319,6 +28979,11 @@
                 {
                     "id": "crafted.stat_2954116742|24240",
                     "text": "Asigna Manipulación temporal",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|24344",
+                    "text": "Asigna Voluntad de Viridi",
                     "type": "crafted"
                 },
                 {
@@ -28457,6 +29122,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|26278",
+                    "text": "Asigna Bramido de gigante",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|26291",
                     "text": "Asigna Naturaleza electrizante",
                     "type": "crafted"
@@ -28519,6 +29189,11 @@
                 {
                     "id": "crafted.stat_2954116742|27176",
                     "text": "Asigna El poder interior",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|27290",
+                    "text": "Asigna Filo pesado",
                     "type": "crafted"
                 },
                 {
@@ -28597,8 +29272,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|28195",
+                    "text": "Asigna Oporto potente",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|28267",
                     "text": "Asigna Insensibilización",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|28272",
+                    "text": "Asigna Bosque de otoño",
                     "type": "crafted"
                 },
                 {
@@ -28679,6 +29364,16 @@
                 {
                     "id": "crafted.stat_2954116742|29527",
                     "text": "Asigna Primer acercamiento",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|29530",
+                    "text": "Asigna Ira de Solaris",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|2967",
+                    "text": "Asigna Agonía eterna",
                     "type": "crafted"
                 },
                 {
@@ -28782,6 +29477,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|31356",
+                    "text": "Asigna Avalancha",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|31364",
                     "text": "Asigna Protección primitiva",
                     "type": "crafted"
@@ -28804,6 +29504,11 @@
                 {
                     "id": "crafted.stat_2954116742|31745",
                     "text": "Asigna Confinamiento",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|31755",
+                    "text": "Asigna Vivisección",
                     "type": "crafted"
                 },
                 {
@@ -29097,6 +29802,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|35356",
+                    "text": "Asigna Catalizador del conjurador",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|35369",
                     "text": "Asigna Inversión en energías",
                     "type": "crafted"
@@ -29224,6 +29934,11 @@
                 {
                     "id": "crafted.stat_2954116742|36630",
                     "text": "Asigna No letal",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|36776",
+                    "text": "Asigna El velo más allá de la muerte",
                     "type": "crafted"
                 },
                 {
@@ -29532,6 +30247,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|40904",
+                    "text": "Asigna Tormenta del Vastiri",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|4091",
                     "text": "Asigna Ventrículo izquierdo",
                     "type": "crafted"
@@ -29732,6 +30452,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|43370",
+                    "text": "Asigna Campeón de Sarn",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|43396",
                     "text": "Asigna Torrente de Tasalio",
                     "type": "crafted"
@@ -29787,6 +30512,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|4423",
+                    "text": "Asigna Filo infestado",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|44293",
                     "text": "Asigna Barrera aceleradora",
                     "type": "crafted"
@@ -29839,6 +30569,11 @@
                 {
                     "id": "crafted.stat_2954116742|44765",
                     "text": "Asigna Impulso",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|44914",
+                    "text": "Asigna Ojo para los problemas",
                     "type": "crafted"
                 },
                 {
@@ -30087,6 +30822,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|47569",
+                    "text": "Asigna Una deuda con la oscuridad",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|47635",
                     "text": "Asigna Sobrecarga",
                     "type": "crafted"
@@ -30094,6 +30834,11 @@
                 {
                     "id": "crafted.stat_2954116742|47853",
                     "text": "Asigna Vínculo de la mamba",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|47994",
+                    "text": "Asigna Planificación cuidadosa",
                     "type": "crafted"
                 },
                 {
@@ -30192,6 +30937,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|4914",
+                    "text": "Asigna Cáliz profundo",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|49214",
                     "text": "Asigna Sangre del lobo",
                     "type": "crafted"
@@ -30204,6 +30954,11 @@
                 {
                     "id": "crafted.stat_2954116742|49356",
                     "text": "Asigna Primer principio del hueco",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|49467",
+                    "text": "Asigna Abrazo vampírico",
                     "type": "crafted"
                 },
                 {
@@ -30259,6 +31014,11 @@
                 {
                     "id": "crafted.stat_2954116742|50253",
                     "text": "Asigna Réplicas",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|50362",
+                    "text": "Asigna Manantial",
                     "type": "crafted"
                 },
                 {
@@ -30397,6 +31157,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|5207",
+                    "text": "Asigna Disimulo",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|52180",
                     "text": "Asigna Desvío entrenado",
                     "type": "crafted"
@@ -30517,6 +31282,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|53287",
+                    "text": "Asigna Enigma de ingeniería",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|53294",
                     "text": "Asigna Quemazón",
                     "type": "crafted"
@@ -30544,6 +31314,11 @@
                 {
                     "id": "crafted.stat_2954116742|53566",
                     "text": "Asigna Corre y dispara",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|53600",
+                    "text": "Asigna Trono de filos",
                     "type": "crafted"
                 },
                 {
@@ -30637,6 +31412,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|55114",
+                    "text": "Asigna Agotador especializado",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|55131",
                     "text": "Asigna Ligero de pies",
                     "type": "crafted"
@@ -30707,6 +31487,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|55982",
+                    "text": "Asigna Necrosectomía",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|56016",
                     "text": "Asigna Saetas traspasantes",
                     "type": "crafted"
@@ -30719,6 +31504,11 @@
                 {
                     "id": "crafted.stat_2954116742|56112",
                     "text": "Asigna Exhalación extinguidora",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|56156",
+                    "text": "Asigna Cáliz templado",
                     "type": "crafted"
                 },
                 {
@@ -30862,6 +31652,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|57538",
+                    "text": "Asigna Púas infestadas",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|57617",
                     "text": "Asigna Daño mientras estás transformado",
                     "type": "crafted"
@@ -30869,6 +31664,11 @@
                 {
                     "id": "crafted.stat_2954116742|57785",
                     "text": "Asigna Torretas entrenadas",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|5780",
+                    "text": "Asigna Recolector",
                     "type": "crafted"
                 },
                 {
@@ -31252,6 +32052,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|63659",
+                    "text": "Asigna Construcción inteligente",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|63739",
                     "text": "Asigna Remanentes vigorosos",
                     "type": "crafted"
@@ -31374,6 +32179,11 @@
                 {
                     "id": "crafted.stat_2954116742|65468",
                     "text": "Asigna Explosivos repetidores",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|665",
+                    "text": "Asigna Ríos de sangre",
                     "type": "crafted"
                 },
                 {
@@ -32969,7 +33779,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|15617",
-                    "text": "Asigna  Bebedor empedernido",
+                    "text": "Asigna Bebedor empedernido",
                     "type": "enchant"
                 },
                 {
@@ -37809,6 +38619,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_1207517985",
+                    "text": "Usas un vial aleatorio cuando desvías un impacto",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_1228682002",
                     "text": "#% de probabilidad cuando ganas una carga de aguante de ganar una carga de aguante adicional",
                     "type": "augment"
@@ -38036,6 +38851,11 @@
                 {
                     "id": "rune.stat_1512261731",
                     "text": "Chamánico: Empuja a los enemigos al impactar",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1513447578",
+                    "text": "Daño aumentado un #% cuando tienes la vida baja",
                     "type": "augment"
                 },
                 {
@@ -38556,6 +39376,11 @@
                 {
                     "id": "rune.stat_2139847597",
                     "text": "La corrupción siempre provocará un cambio",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_2140782379",
+                    "text": "Chamánico: Parada tiene su daño aumentado un #%",
                     "type": "augment"
                 },
                 {
@@ -39124,6 +39949,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2863421619",
+                    "text": "Chamánico: Velocidad de recarga del escudo de energía aumentada un #%",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2875218423",
                     "text": "El daño bloqueado se recobra como maná",
                     "type": "augment"
@@ -39431,6 +40261,11 @@
                 {
                     "id": "rune.stat_3257561708",
                     "text": "Cuando generas una carga de aguante, son los aliados que están en tu presencia quienes generan esa carga en tu lugar",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3257673347",
+                    "text": "Chamánico: #% a la probabilidad de impacto crítico de las espinas",
                     "type": "augment"
                 },
                 {
@@ -39779,6 +40614,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_3703496511",
+                    "text": "Intimidas a los enemigos al bloquear durante # segundo",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_3724971246",
                     "text": "Chamánico: Área de efecto de los ataques aumentada un #%",
                     "type": "augment"
@@ -39871,6 +40711,11 @@
                 {
                     "id": "rune.stat_3842722415",
                     "text": "Chamánico: Velocidad de movimiento aumentada un #% durante el sprint",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3848047105",
+                    "text": "El daño físico de los impactos también contribuye a la probabilidad de electrocutar",
                     "type": "augment"
                 },
                 {
@@ -40094,6 +40939,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_4153164936",
+                    "text": "Chamánico: Ganas el #% del daño como daño de hielo extra",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_4168500604",
                     "text": "Chamánico: Recuperación de vida y maná de los frascos aumentada un #%",
                     "type": "augment"
@@ -40111,6 +40961,11 @@
                 {
                     "id": "rune.stat_4200448078",
                     "text": "Los compañeros que están en tu presencia ganan el #% del daño como daño extra de un elemento aleatorio",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_420762674",
+                    "text": "Los aliados que están en tu presencia regeneran maná equivalente al #% de tu maná máximo por segundo",
                     "type": "augment"
                 },
                 {
@@ -40141,6 +40996,11 @@
                 {
                     "id": "rune.stat_4236566306",
                     "text": "Las metahabilidades ganan energía aumentada un #%",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_4253454700",
+                    "text": "#% a la probabilidad de bloquear",
                     "type": "augment"
                 },
                 {
@@ -40434,6 +41294,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_759088670",
+                    "text": "Chamánico: Probabilidad de impacto crítico aumentada un #% con las habilidades de emboscada",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_762761075",
                     "text": "#% menos de velocidad de regeneración de maná",
                     "type": "augment"
@@ -40456,6 +41321,11 @@
                 {
                     "id": "rune.stat_769693350",
                     "text": "Chamánico: # de vida máxima por cada nivel",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_770512872",
+                    "text": "Chamánico: Carga una saeta adicional",
                     "type": "augment"
                 },
                 {
@@ -40544,6 +41414,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_839061788",
+                    "text": "Los aliados que están en tu presencia regeneran vida equivalente al #% de tu vida máxima por segundo",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_839375491",
                     "text": "Chamánico: Los esbirros reviven un #% más rápido",
                     "type": "augment"
@@ -40571,6 +41446,11 @@
                 {
                     "id": "rune.stat_864484981",
                     "text": "Chamánico: Las habilidades de esbirros temporales tienen # al límite de esbirros invocados",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_876831634",
+                    "text": "No te pueden congelar",
                     "type": "augment"
                 },
                 {
@@ -40664,6 +41544,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_973826230",
+                    "text": "Los impactos desorientan a los enemigos que tienen la vida llena",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_975988108",
                     "text": "Chamánico: El período de recuperación del arconte expira un #% más rápido",
                     "type": "augment"
@@ -40691,6 +41576,11 @@
                 {
                     "id": "rune.stat_995044379",
                     "text": "# al maná máximo por cada 3 de armadura de objeto del casco equipado",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_998711981",
+                    "text": "Afluencia rúnica",
                     "type": "augment"
                 }
             ],
@@ -44037,6 +44927,11 @@
                 {
                     "id": "desecrated.stat_4142814612",
                     "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Las habilidades de estandarte tienen el área de efecto aumentada un #%",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4145229342",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% de probabilidad sobrepasante de crear una fisura adicional",
                     "type": "desecrated"
                 },
                 {

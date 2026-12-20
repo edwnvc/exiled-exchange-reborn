@@ -259,6 +259,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.forgemarked|6",
+                    "text": "Perfect Forgemark (Armour)",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.forgemarked|7",
                     "text": "Forgemark (Jewellery)",
                     "type": "explicit"
@@ -2599,11 +2604,6 @@
                     "type": "explicit"
                 },
                 {
-                    "id": "explicit.stat_175767143",
-                    "text": "Every 4 seconds, Recover 4 Life for every # Life Recovery per second from Regeneration",
-                    "type": "explicit"
-                },
-                {
                     "id": "explicit.stat_1769611692",
                     "text": "Delirium Fog in Area applies #% increased Deliriousness to Players",
                     "type": "explicit"
@@ -3354,6 +3354,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1994321115",
+                    "text": "Enemy Critical Hit Chance against you is Unlucky",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1994551050",
                     "text": "Monsters have #% increased Ailment Threshold",
                     "type": "explicit"
@@ -4041,6 +4046,11 @@
                 {
                     "id": "explicit.stat_2261942307",
                     "text": "#% increased Rarity of Items found\nYour other Modifiers to Rarity of Items found do not apply",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2262081212",
+                    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
                     "type": "explicit"
                 },
                 {
@@ -5144,6 +5154,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2540310085",
+                    "text": "Ambushing Hits inflict Poison",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2541588185",
                     "text": "#% increased Duration (Charm)",
                     "type": "explicit"
@@ -6019,6 +6034,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2776884566",
+                    "text": "#% of Elemental Damage is taken from Mana before Life",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2777224821",
                     "text": "#% increased Quantity of Waystones found in Map",
                     "type": "explicit"
@@ -6774,6 +6794,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|11645",
+                    "text": "Allocates Glaciated",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|1169",
                     "text": "Allocates Urgent Call",
                     "type": "explicit"
@@ -6959,8 +6984,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|14559",
+                    "text": "Allocates Prospero's Due",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|14602",
                     "text": "Allocates Specialised Shots",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|1466",
+                    "text": "Allocates Clawed Hammer",
                     "type": "explicit"
                 },
                 {
@@ -6971,6 +7006,11 @@
                 {
                     "id": "explicit.stat_2954116742|14777",
                     "text": "Allocates Bravado",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|14865",
+                    "text": "Allocates Grandstanding",
                     "type": "explicit"
                 },
                 {
@@ -7006,6 +7046,11 @@
                 {
                     "id": "explicit.stat_2954116742|15114",
                     "text": "Allocates Boundless Growth",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|15287",
+                    "text": "Allocates Might of the Ossuary",
                     "type": "explicit"
                 },
                 {
@@ -7049,6 +7094,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|1594",
+                    "text": "Allocates Spring Forest",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|15986",
                     "text": "Allocates Building Toxins",
                     "type": "explicit"
@@ -7076,6 +7126,11 @@
                 {
                     "id": "explicit.stat_2954116742|16256",
                     "text": "Allocates Ether Flow",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|16330",
+                    "text": "Allocates A Thirst for More",
                     "type": "explicit"
                 },
                 {
@@ -7384,6 +7439,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|20827",
+                    "text": "Allocates Full Counter",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|20916",
                     "text": "Allocates Blinding Strike",
                     "type": "explicit"
@@ -7451,6 +7511,11 @@
                 {
                     "id": "explicit.stat_2954116742|21784",
                     "text": "Allocates Pack Encouragement",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|21877",
+                    "text": "Allocates Whispers from the Dark",
                     "type": "explicit"
                 },
                 {
@@ -7529,6 +7594,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|23557",
+                    "text": "Allocates Tawhoa's Overgrowth",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|23630",
                     "text": "Allocates Self Immolation",
                     "type": "explicit"
@@ -7556,6 +7626,11 @@
                 {
                     "id": "explicit.stat_2954116742|23907",
                     "text": "Allocates Ice Storm",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|23935",
+                    "text": "Allocates Hinekora's Fury",
                     "type": "explicit"
                 },
                 {
@@ -7596,6 +7671,11 @@
                 {
                     "id": "explicit.stat_2954116742|24240",
                     "text": "Allocates Time Manipulation",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|24344",
+                    "text": "Allocates Viridi's Will",
                     "type": "explicit"
                 },
                 {
@@ -7731,6 +7811,11 @@
                 {
                     "id": "explicit.stat_2954116742|26214",
                     "text": "Allocates Dominion",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|26278",
+                    "text": "Allocates Giants Bellow",
                     "type": "explicit"
                 },
                 {
@@ -7884,8 +7969,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|28195",
+                    "text": "Allocates Potent Port",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|28267",
                     "text": "Allocates Desensitisation",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|28272",
+                    "text": "Allocates Autumn Forest",
                     "type": "explicit"
                 },
                 {
@@ -7966,6 +8061,16 @@
                 {
                     "id": "explicit.stat_2954116742|29527",
                     "text": "Allocates First Approach",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|29530",
+                    "text": "Allocates Solaris' Wrath",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|2967",
+                    "text": "Allocates Eternal Agony",
                     "type": "explicit"
                 },
                 {
@@ -8069,6 +8174,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|31356",
+                    "text": "Allocates Avalanche",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|31364",
                     "text": "Allocates Primal Protection",
                     "type": "explicit"
@@ -8091,6 +8201,11 @@
                 {
                     "id": "explicit.stat_2954116742|31745",
                     "text": "Allocates Lockdown",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|31755",
+                    "text": "Allocates Vivisection",
                     "type": "explicit"
                 },
                 {
@@ -8384,6 +8499,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|35356",
+                    "text": "Allocates Conjurer's Catalyst",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|35369",
                     "text": "Allocates Investing Energies",
                     "type": "explicit"
@@ -8511,6 +8631,11 @@
                 {
                     "id": "explicit.stat_2954116742|36630",
                     "text": "Allocates Non Lethal",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|36776",
+                    "text": "Allocates Veil Beyond Death",
                     "type": "explicit"
                 },
                 {
@@ -8824,6 +8949,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|40904",
+                    "text": "Allocates Vastiri Storm",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|4091",
                     "text": "Allocates Left Ventricle",
                     "type": "explicit"
@@ -9024,6 +9154,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|43370",
+                    "text": "Allocates Champion of Sarn",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|43396",
                     "text": "Allocates Tasalio's Torrent",
                     "type": "explicit"
@@ -9136,6 +9271,11 @@
                 {
                     "id": "explicit.stat_2954116742|44765",
                     "text": "Allocates Momentum",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|44914",
+                    "text": "Allocates Eye for Trouble",
                     "type": "explicit"
                 },
                 {
@@ -9384,6 +9524,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|47569",
+                    "text": "Allocates A Debt to Darkness",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|47635",
                     "text": "Allocates Overload",
                     "type": "explicit"
@@ -9391,6 +9536,11 @@
                 {
                     "id": "explicit.stat_2954116742|47853",
                     "text": "Allocates Bond of the Mamba",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|47994",
+                    "text": "Allocates Careful Planning",
                     "type": "explicit"
                 },
                 {
@@ -9489,6 +9639,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|4914",
+                    "text": "Allocates Deep Chalice",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|49214",
                     "text": "Allocates Blood of the Wolf",
                     "type": "explicit"
@@ -9501,6 +9656,11 @@
                 {
                     "id": "explicit.stat_2954116742|49356",
                     "text": "Allocates First Principle of the Hollow",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|49467",
+                    "text": "Allocates Vampiric Embrace",
                     "type": "explicit"
                 },
                 {
@@ -9556,6 +9716,11 @@
                 {
                     "id": "explicit.stat_2954116742|50253",
                     "text": "Allocates Aftershocks",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|50362",
+                    "text": "Allocates Spring Well",
                     "type": "explicit"
                 },
                 {
@@ -9694,6 +9859,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|5207",
+                    "text": "Allocates Dissimulation",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|52180",
                     "text": "Allocates Trained Deflection",
                     "type": "explicit"
@@ -9814,6 +9984,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|53287",
+                    "text": "Allocates Engineering Enigma",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|53294",
                     "text": "Allocates Burn Away",
                     "type": "explicit"
@@ -9841,6 +10016,11 @@
                 {
                     "id": "explicit.stat_2954116742|53566",
                     "text": "Allocates Run and Gun",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|53600",
+                    "text": "Allocates Throne of Blades",
                     "type": "explicit"
                 },
                 {
@@ -9934,6 +10114,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|55114",
+                    "text": "Allocates Specialty Sapper",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|55131",
                     "text": "Allocates Light on your Feet",
                     "type": "explicit"
@@ -10004,6 +10189,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|55982",
+                    "text": "Allocates Necrosectomy",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|56016",
                     "text": "Allocates Passthrough Rounds",
                     "type": "explicit"
@@ -10016,6 +10206,11 @@
                 {
                     "id": "explicit.stat_2954116742|56112",
                     "text": "Allocates Extinguishing Exhalation",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|56156",
+                    "text": "Allocates Tempered Chalice",
                     "type": "explicit"
                 },
                 {
@@ -10164,6 +10359,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|57538",
+                    "text": "Allocates Blighted Barbs",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|57617",
                     "text": "Allocates Shapeshifted Damage",
                     "type": "explicit"
@@ -10171,6 +10371,11 @@
                 {
                     "id": "explicit.stat_2954116742|57785",
                     "text": "Allocates Trained Turrets",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|5780",
+                    "text": "Allocates Forager",
                     "type": "explicit"
                 },
                 {
@@ -10691,6 +10896,11 @@
                 {
                     "id": "explicit.stat_2954116742|65468",
                     "text": "Allocates Repeating Explosives",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|665",
+                    "text": "Allocates Rivers of Blood",
                     "type": "explicit"
                 },
                 {
@@ -12821,6 +13031,11 @@
                 {
                     "id": "explicit.stat_3507701584",
                     "text": "# to Level of Vulnerability Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3509044263",
+                    "text": "Unaffected by Bleeding",
                     "type": "explicit"
                 },
                 {
@@ -14969,6 +15184,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4075649078",
+                    "text": "#% increased Effect of Arcane Surge on you per ten percent missing Mana",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4077035099",
                     "text": "Passives in Radius can be Allocated without being connected to your tree",
                     "type": "explicit"
@@ -16539,8 +16759,83 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|245",
+                    "text": "+# to Level of all Soul Extraction Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|246",
+                    "text": "+# to Level of all Viper Strike Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|247",
+                    "text": "+# to Level of all Earthrend Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|248",
+                    "text": "+# to Level of all Blade Plunge Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|249",
+                    "text": "+# to Level of all Arcane Parry Skills",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|25",
                     "text": "+# to Level of all Plasma Blast Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|250",
+                    "text": "+# to Level of all Bloodied Blade Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|251",
+                    "text": "+# to Level of all Sand Scour Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|252",
+                    "text": "+# to Level of all Cyclone Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|253",
+                    "text": "+# to Level of all Engage Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|254",
+                    "text": "+# to Level of all Rending Dash Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|255",
+                    "text": "+# to Level of all Perforate Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|256",
+                    "text": "+# to Level of all Charged Slash Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|257",
+                    "text": "+# to Level of all Haemorrhage Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|258",
+                    "text": "+# to Level of all Echoing Strikes Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|259",
+                    "text": "+# to Level of all Worldcutter Skills",
                     "type": "explicit"
                 },
                 {
@@ -16549,8 +16844,108 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|260",
+                    "text": "+# to Level of all Slicing Winds Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|261",
+                    "text": "+# to Level of all Eviscerate Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|262",
+                    "text": "+# to Level of all Rain of Steel Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|263",
+                    "text": "+# to Level of all Intimidate Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|264",
+                    "text": "+# to Level of all Seething Metal Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|265",
+                    "text": "+# to Level of all Blade Conduit Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|266",
+                    "text": "+# to Level of all Shroud Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|267",
+                    "text": "+# to Level of all Poison Trap Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|268",
+                    "text": "+# to Level of all Fire Trap Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|269",
+                    "text": "+# to Level of all Concussive Trap Skills",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|27",
                     "text": "+# to Level of all Magnetic Salvo Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|270",
+                    "text": "+# to Level of all Freezing Trap Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|271",
+                    "text": "+# to Level of all Electrocution Trap Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|272",
+                    "text": "+# to Level of all Blood Rage Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|273",
+                    "text": "+# to Level of all Detonate Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|274",
+                    "text": "+# to Level of all Ethereal Knives Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|275",
+                    "text": "+# to Level of all Pestilent Volley Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|276",
+                    "text": "+# to Level of all Blade of Night Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|277",
+                    "text": "+# to Level of all Shadow Assault Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|278",
+                    "text": "+# to Level of all Shadow Extraction Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|279",
+                    "text": "+# to Level of all Whirling Blades Skills",
                     "type": "explicit"
                 },
                 {
@@ -16559,8 +16954,108 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_448592698|280",
+                    "text": "+# to Level of all Null Trap Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|281",
+                    "text": "+# to Level of all Cluster Trap Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|282",
+                    "text": "+# to Level of all Whispers of the Damned Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|283",
+                    "text": "+# to Level of all Contingency Plan Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|284",
+                    "text": "+# to Level of all Blade Vortex Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|285",
+                    "text": "+# to Level of all Viper's Bite Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|286",
+                    "text": "+# to Level of all Cobra Lash Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|287",
+                    "text": "+# to Level of all Scrap Collector Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|288",
+                    "text": "+# to Level of all Grim Bargain Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|289",
+                    "text": "+# to Level of all Cloak of Darkness Skills",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_448592698|29",
                     "text": "+# to Level of all Firestorm Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|290",
+                    "text": "+# to Level of all Eclipse Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|291",
+                    "text": "+# to Level of all Jagged Edge Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|292",
+                    "text": "+# to Level of all Nightmare Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|293",
+                    "text": "+# to Level of all Duplicity Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|294",
+                    "text": "+# to Level of all Gladiator's Prowess Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|295",
+                    "text": "+# to Level of all Skewer Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|296",
+                    "text": "+# to Level of all Shock and Awe Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|297",
+                    "text": "+# to Level of all Sandblast Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|298",
+                    "text": "+# to Level of all Spirits of Solerai Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|299",
+                    "text": "+# to Level of all Rhoa Mount Skills",
                     "type": "explicit"
                 },
                 {
@@ -16571,6 +17066,16 @@
                 {
                     "id": "explicit.stat_448592698|30",
                     "text": "+# to Level of all Ball Lightning Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|300",
+                    "text": "+# to Level of all Molten Forge Skills",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_448592698|301",
+                    "text": "+# to Level of all Weaver's Trap Skills",
                     "type": "explicit"
                 },
                 {
@@ -17341,6 +17846,11 @@
                 {
                     "id": "explicit.stat_57896763",
                     "text": "# metre to Dodge Roll distance if you've Dodge Rolled Recently",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_582172718",
+                    "text": "Spells which do not already consume Power Charges consume a Power Charge if able to deal #% more Damage",
                     "type": "explicit"
                 },
                 {
@@ -19946,13 +20456,78 @@
         {
             "entries": [
                 {
+                    "id": "fractured.forgemarked|1",
+                    "text": "Forgemark (Weapons)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|10",
+                    "text": "Forgemark (Jewel)",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.forgemarked|11",
                     "text": "Bloodmarked by Komaki",
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.forgemarked|12",
+                    "text": "Bloodmarked by Eldra",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|13",
+                    "text": "Bloodmarked by Rithva",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|14",
+                    "text": "Bloodmarked by Sevira (Jewellery)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|18",
+                    "text": "Upgrading Forgemark (Armour)",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.forgemarked|2",
                     "text": "Greater Forgemark (Weapons)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|3",
+                    "text": "Perfect Forgemark (Weapons)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|4",
+                    "text": "Forgemark (Armour)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|5",
+                    "text": "Greater Forgemark (Armour)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|6",
+                    "text": "Perfect Forgemark (Armour)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|7",
+                    "text": "Forgemark (Jewellery)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|8",
+                    "text": "Greater Forgemark (Jewellery)",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|9",
+                    "text": "Perfect Forgemark (Jewellery)",
                     "type": "fractured"
                 },
                 {
@@ -21501,8 +22076,28 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_264262054|5",
+                    "text": "Legacy of Gold",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_264262054|6",
                     "text": "Legacy of Granite",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|7",
+                    "text": "Legacy of Jade",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|8",
+                    "text": "Legacy of Quicksilver",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|9",
+                    "text": "Legacy of Ruby",
                     "type": "fractured"
                 },
                 {
@@ -25161,6 +25756,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_311641062",
+                    "text": "#% chance for Flasks you use to not consume Charges",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3119612865",
                     "text": "Minions have #% additional Physical Damage Reduction",
                     "type": "fractured"
@@ -25408,6 +26008,11 @@
                 {
                     "id": "fractured.stat_3348123876",
                     "text": "#% of Elemental Damage taken Recouped as Life",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_3350279336",
+                    "text": "#% increased Cost Efficiency of Attacks",
                     "type": "fractured"
                 },
                 {
@@ -27487,6 +28092,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|11645",
+                    "text": "Allocates Glaciated",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|1169",
                     "text": "Allocates Urgent Call",
                     "type": "crafted"
@@ -27672,8 +28282,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|14559",
+                    "text": "Allocates Prospero's Due",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|14602",
                     "text": "Allocates Specialised Shots",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|1466",
+                    "text": "Allocates Clawed Hammer",
                     "type": "crafted"
                 },
                 {
@@ -27684,6 +28304,11 @@
                 {
                     "id": "crafted.stat_2954116742|14777",
                     "text": "Allocates Bravado",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|14865",
+                    "text": "Allocates Grandstanding",
                     "type": "crafted"
                 },
                 {
@@ -27719,6 +28344,11 @@
                 {
                     "id": "crafted.stat_2954116742|15114",
                     "text": "Allocates Boundless Growth",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|15287",
+                    "text": "Allocates Might of the Ossuary",
                     "type": "crafted"
                 },
                 {
@@ -27762,6 +28392,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|1594",
+                    "text": "Allocates Spring Forest",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|15986",
                     "text": "Allocates Building Toxins",
                     "type": "crafted"
@@ -27789,6 +28424,11 @@
                 {
                     "id": "crafted.stat_2954116742|16256",
                     "text": "Allocates Ether Flow",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|16330",
+                    "text": "Allocates A Thirst for More",
                     "type": "crafted"
                 },
                 {
@@ -28097,6 +28737,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|20827",
+                    "text": "Allocates Full Counter",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|20916",
                     "text": "Allocates Blinding Strike",
                     "type": "crafted"
@@ -28164,6 +28809,11 @@
                 {
                     "id": "crafted.stat_2954116742|21784",
                     "text": "Allocates Pack Encouragement",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|21877",
+                    "text": "Allocates Whispers from the Dark",
                     "type": "crafted"
                 },
                 {
@@ -28242,6 +28892,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|23557",
+                    "text": "Allocates Tawhoa's Overgrowth",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|23630",
                     "text": "Allocates Self Immolation",
                     "type": "crafted"
@@ -28269,6 +28924,11 @@
                 {
                     "id": "crafted.stat_2954116742|23907",
                     "text": "Allocates Ice Storm",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|23935",
+                    "text": "Allocates Hinekora's Fury",
                     "type": "crafted"
                 },
                 {
@@ -28309,6 +28969,11 @@
                 {
                     "id": "crafted.stat_2954116742|24240",
                     "text": "Allocates Time Manipulation",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|24344",
+                    "text": "Allocates Viridi's Will",
                     "type": "crafted"
                 },
                 {
@@ -28447,6 +29112,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|26278",
+                    "text": "Allocates Giants Bellow",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|26291",
                     "text": "Allocates Electrifying Nature",
                     "type": "crafted"
@@ -28509,6 +29179,11 @@
                 {
                     "id": "crafted.stat_2954116742|27176",
                     "text": "Allocates The Power Within",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|27290",
+                    "text": "Allocates Heavy Blade",
                     "type": "crafted"
                 },
                 {
@@ -28587,8 +29262,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|28195",
+                    "text": "Allocates Potent Port",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|28267",
                     "text": "Allocates Desensitisation",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|28272",
+                    "text": "Allocates Autumn Forest",
                     "type": "crafted"
                 },
                 {
@@ -28669,6 +29354,16 @@
                 {
                     "id": "crafted.stat_2954116742|29527",
                     "text": "Allocates First Approach",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|29530",
+                    "text": "Allocates Solaris' Wrath",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|2967",
+                    "text": "Allocates Eternal Agony",
                     "type": "crafted"
                 },
                 {
@@ -28772,6 +29467,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|31356",
+                    "text": "Allocates Avalanche",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|31364",
                     "text": "Allocates Primal Protection",
                     "type": "crafted"
@@ -28794,6 +29494,11 @@
                 {
                     "id": "crafted.stat_2954116742|31745",
                     "text": "Allocates Lockdown",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|31755",
+                    "text": "Allocates Vivisection",
                     "type": "crafted"
                 },
                 {
@@ -29087,6 +29792,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|35356",
+                    "text": "Allocates Conjurer's Catalyst",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|35369",
                     "text": "Allocates Investing Energies",
                     "type": "crafted"
@@ -29214,6 +29924,11 @@
                 {
                     "id": "crafted.stat_2954116742|36630",
                     "text": "Allocates Non Lethal",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|36776",
+                    "text": "Allocates Veil Beyond Death",
                     "type": "crafted"
                 },
                 {
@@ -29522,6 +30237,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|40904",
+                    "text": "Allocates Vastiri Storm",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|4091",
                     "text": "Allocates Left Ventricle",
                     "type": "crafted"
@@ -29722,6 +30442,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|43370",
+                    "text": "Allocates Champion of Sarn",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|43396",
                     "text": "Allocates Tasalio's Torrent",
                     "type": "crafted"
@@ -29777,6 +30502,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|4423",
+                    "text": "Allocates Blighted Blade",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|44293",
                     "text": "Allocates Hastening Barrier",
                     "type": "crafted"
@@ -29829,6 +30559,11 @@
                 {
                     "id": "crafted.stat_2954116742|44765",
                     "text": "Allocates Momentum",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|44914",
+                    "text": "Allocates Eye for Trouble",
                     "type": "crafted"
                 },
                 {
@@ -30077,6 +30812,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|47569",
+                    "text": "Allocates A Debt to Darkness",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|47635",
                     "text": "Allocates Overload",
                     "type": "crafted"
@@ -30084,6 +30824,11 @@
                 {
                     "id": "crafted.stat_2954116742|47853",
                     "text": "Allocates Bond of the Mamba",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|47994",
+                    "text": "Allocates Careful Planning",
                     "type": "crafted"
                 },
                 {
@@ -30182,6 +30927,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|4914",
+                    "text": "Allocates Deep Chalice",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|49214",
                     "text": "Allocates Blood of the Wolf",
                     "type": "crafted"
@@ -30194,6 +30944,11 @@
                 {
                     "id": "crafted.stat_2954116742|49356",
                     "text": "Allocates First Principle of the Hollow",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|49467",
+                    "text": "Allocates Vampiric Embrace",
                     "type": "crafted"
                 },
                 {
@@ -30249,6 +31004,11 @@
                 {
                     "id": "crafted.stat_2954116742|50253",
                     "text": "Allocates Aftershocks",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|50362",
+                    "text": "Allocates Spring Well",
                     "type": "crafted"
                 },
                 {
@@ -30387,6 +31147,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|5207",
+                    "text": "Allocates Dissimulation",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|52180",
                     "text": "Allocates Trained Deflection",
                     "type": "crafted"
@@ -30507,6 +31272,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|53287",
+                    "text": "Allocates Engineering Enigma",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|53294",
                     "text": "Allocates Burn Away",
                     "type": "crafted"
@@ -30534,6 +31304,11 @@
                 {
                     "id": "crafted.stat_2954116742|53566",
                     "text": "Allocates Run and Gun",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|53600",
+                    "text": "Allocates Throne of Blades",
                     "type": "crafted"
                 },
                 {
@@ -30627,6 +31402,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|55114",
+                    "text": "Allocates Specialty Sapper",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|55131",
                     "text": "Allocates Light on your Feet",
                     "type": "crafted"
@@ -30697,6 +31477,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|55982",
+                    "text": "Allocates Necrosectomy",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|56016",
                     "text": "Allocates Passthrough Rounds",
                     "type": "crafted"
@@ -30709,6 +31494,11 @@
                 {
                     "id": "crafted.stat_2954116742|56112",
                     "text": "Allocates Extinguishing Exhalation",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|56156",
+                    "text": "Allocates Tempered Chalice",
                     "type": "crafted"
                 },
                 {
@@ -30852,6 +31642,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|57538",
+                    "text": "Allocates Blighted Barbs",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|57617",
                     "text": "Allocates Shapeshifted Damage",
                     "type": "crafted"
@@ -30859,6 +31654,11 @@
                 {
                     "id": "crafted.stat_2954116742|57785",
                     "text": "Allocates Trained Turrets",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|5780",
+                    "text": "Allocates Forager",
                     "type": "crafted"
                 },
                 {
@@ -31242,6 +32042,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|63659",
+                    "text": "Allocates Clever Construction",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|63739",
                     "text": "Allocates Vigorous Remnants",
                     "type": "crafted"
@@ -31364,6 +32169,11 @@
                 {
                     "id": "crafted.stat_2954116742|65468",
                     "text": "Allocates Repeating Explosives",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|665",
+                    "text": "Allocates Rivers of Blood",
                     "type": "crafted"
                 },
                 {
@@ -37799,6 +38609,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_1207517985",
+                    "text": "Use a Random Charm when you Deflect a Hit",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_1228682002",
                     "text": "#% chance when you gain an Endurance Charge to gain an additional Endurance Charge",
                     "type": "augment"
@@ -38026,6 +38841,11 @@
                 {
                     "id": "rune.stat_1512261731",
                     "text": "Bonded: Knocks Enemies Back on Hit",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1513447578",
+                    "text": "#% increased Damage while on Low Life",
                     "type": "augment"
                 },
                 {
@@ -38546,6 +39366,11 @@
                 {
                     "id": "rune.stat_2139847597",
                     "text": "Corrupting will always result in change",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_2140782379",
+                    "text": "Bonded: #% increased Parry Damage",
                     "type": "augment"
                 },
                 {
@@ -39114,6 +39939,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_2863421619",
+                    "text": "Bonded: #% increased Energy Shield Recharge Rate",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_2875218423",
                     "text": "Damage Blocked is Recouped as Mana",
                     "type": "augment"
@@ -39421,6 +40251,11 @@
                 {
                     "id": "rune.stat_3257561708",
                     "text": "When you generate an Endurance Charge, Allies in your Presence generate that Charge instead",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3257673347",
+                    "text": "Bonded: #% to Thorns Critical Hit Chance",
                     "type": "augment"
                 },
                 {
@@ -39769,6 +40604,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_3703496511",
+                    "text": "Intimidate Enemies on Block for # second",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_3724971246",
                     "text": "Bonded: #% increased Area of Effect for Attacks",
                     "type": "augment"
@@ -39861,6 +40701,11 @@
                 {
                     "id": "rune.stat_3842722415",
                     "text": "Bonded: #% increased Movement Speed while Sprinting",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3848047105",
+                    "text": "Physical Damage from Hits also Contributes to Shock Chance",
                     "type": "augment"
                 },
                 {
@@ -40084,6 +40929,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_4153164936",
+                    "text": "Bonded: Gain #% of Damage as Extra Cold Damage",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_4168500604",
                     "text": "Bonded: #% increased Life and Mana Recovery from Flasks",
                     "type": "augment"
@@ -40101,6 +40951,11 @@
                 {
                     "id": "rune.stat_4200448078",
                     "text": "Companions in your Presence Gain #% of Damage as Extra Damage of a random Element",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_420762674",
+                    "text": "Allies in your Presence Regenerate Mana equal to #% of your maximum Mana per second",
                     "type": "augment"
                 },
                 {
@@ -40131,6 +40986,11 @@
                 {
                     "id": "rune.stat_4236566306",
                     "text": "Meta Skills gain #% increased Energy",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_4253454700",
+                    "text": "#% Chance to Block",
                     "type": "augment"
                 },
                 {
@@ -40424,6 +41284,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_759088670",
+                    "text": "Bonded: #% increased Critical Hit chance with Ambushing Skills",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_762761075",
                     "text": "#% less Mana Regeneration Rate",
                     "type": "augment"
@@ -40446,6 +41311,11 @@
                 {
                     "id": "rune.stat_769693350",
                     "text": "Bonded: # Maximum Life per Level",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_770512872",
+                    "text": "Bonded: Loads an additional bolt",
                     "type": "augment"
                 },
                 {
@@ -40534,6 +41404,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_839061788",
+                    "text": "Allies in your Presence Regenerate Life equal to #% of your maximum Life per second",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_839375491",
                     "text": "Bonded: Minions Revive #% faster",
                     "type": "augment"
@@ -40561,6 +41436,11 @@
                 {
                     "id": "rune.stat_864484981",
                     "text": "Bonded: Temporary Minion Skills have # to Limit of Minions summoned",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_876831634",
+                    "text": "Cannot be Frozen",
                     "type": "augment"
                 },
                 {
@@ -40654,6 +41534,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_973826230",
+                    "text": "Hits Daze enemies that are on full life",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_975988108",
                     "text": "Bonded: Archon recovery period expires #% faster",
                     "type": "augment"
@@ -40681,6 +41566,11 @@
                 {
                     "id": "rune.stat_995044379",
                     "text": "# to maximum Mana per 3 Item Armour on Equipped Helmet",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_998711981",
+                    "text": "Runic Influx",
                     "type": "augment"
                 }
             ],
@@ -44027,6 +44917,11 @@
                 {
                     "id": "desecrated.stat_4142814612",
                     "text": "Small Passive Skills in Radius also grant Banner Skills have #% increased Area of Effect",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_4145229342",
+                    "text": "Notable Passive Skills in Radius also grant #% Surpassing Chance to create an additional Fissure",
                     "type": "desecrated"
                 },
                 {
