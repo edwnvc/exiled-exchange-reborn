@@ -17,6 +17,9 @@ from constants.known_stats import (
     BETTER_LOOKUP,
     DISCONNECTED_PASSIVES_AROUND_KEYSTONE,
     JEWEL_RADIUS_CHANGE,
+    GREATER_AFFINITY,
+    LESSER_AFFINITY,
+    MODERATE_AFFINITY,
     JEWEL_RING_RADIUS,
     SUPPORTED_VALUES,
     TIME_LOST_HISTORIC_JEWEL,
@@ -83,6 +86,8 @@ class ValueConverterService:
         elif hash == DISCONNECTED_PASSIVES_AROUND_KEYSTONE:
             return self.simple_agg(in_df)
         elif hash == UNIQUE_JEWEL_PLUS_LEVEL:
+            return self.simple_agg(in_df)
+        elif hash in (LESSER_AFFINITY, MODERATE_AFFINITY, GREATER_AFFINITY):
             return self.simple_agg(in_df)
 
         return in_df

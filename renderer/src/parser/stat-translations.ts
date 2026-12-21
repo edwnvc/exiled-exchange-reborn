@@ -112,6 +112,7 @@ function* _statPlaceholderGenerator(stat: string) {
   }> = [];
   const withPlaceholders = stat
     .replace(/\(\)/gm, "") // when GGG didn't provide advanced desc, like in "Passives in Radius of Wicked Ward() can be Allocated"
+    .replace(/\((?:\.\.\.|…)\)/gm, "") // option stats with many choices, like "Grants Lesser Entropy Affinity(...)"
     .replace(
       /(?<value>(?<!\d|\))[+-]?\d+(?:\.\d+)?)(?:\((?<min>.[^)-]*)(?:-(?<max>[^)]+))?\))?/gm,
       (_, roll: string, min?: string, max?: string) => {

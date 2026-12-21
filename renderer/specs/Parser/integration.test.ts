@@ -7,6 +7,7 @@ import { CharmQuality, NormalItem, RareItem, SpectreIncSpirit } from "./items";
 import { beforeEach, describe, expect, it } from "vitest";
 import { setupTests } from "@specs/vitest.setup";
 import { init } from "@/assets/data";
+import { initUiModFilters } from "@/web/price-check/filters/create-stat-filters";
 
 describe("Uniques whose base changed in a patch", () => {
   beforeEach(async () => {
@@ -155,5 +156,52 @@ describe("Parse Charm Properties", () => {
     const parsedItem = item._unsafeUnwrap();
 
     expect(parsedItem.quality).toBe(CharmQuality.quality);
+  });
+});
+
+describe("Pale Sovereign's Demand", () => {
+  beforeEach(async () => {
+    setupTests();
+    await init("en");
+  });
+
+  it.each(["", "(...)"])("parses the Affinity options %#", (adv) => {
+    const item = parseClipboard(`Item Class: Jewels
+Rarity: Unique
+Pale Sovereign's Demand
+Diamond
+--------
+Item Level: 80
+--------
+{ Unique Modifier }
+Grants Lesser Entropy Affinity${adv} — Unscalable Value
+{ Unique Modifier }
+Grants Moderate Aegis Affinity${adv} — Unscalable Value
+{ Unique Modifier }
+Grants Greater Resilience Affinity${adv} — Unscalable Value
+--------
+Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to remove from the Socket.
+`)._unsafeUnwrap();
+
+    expect(item.unknownModifiers).toEqual([]);
+    expect(
+      item.statsByType.map((s) => [s.stat.ref, s.sources[0].contributes?.value]),
+    ).toEqual([
+      ["Grants Lesser # Affinity", 4],
+      ["Grants Moderate # Affinity", 30],
+      ["Grants Greater # Affinity", 9],
+    ]);
+
+    const filters = initUiModFilters(item, {
+      searchStatRange: 10,
+      defaultAllSelected: false,
+    });
+    expect(
+      filters.map((f) => [f.tradeId[0], f.option?.value, f.hidden]),
+    ).toEqual([
+      ["explicit.stat_1867001943", 4, undefined],
+      ["explicit.stat_3850797892", 30, undefined],
+      ["explicit.stat_2541588780", 9, undefined],
+    ]);
   });
 });

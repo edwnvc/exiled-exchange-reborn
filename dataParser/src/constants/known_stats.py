@@ -52,6 +52,10 @@ ULTIMATUM_WAGER_TYPE = 3076483222
 UNIQUE_JEWEL_PLUS_LEVEL = 448592698
 DISCONNECTED_PASSIVES_AROUND_KEYSTONE = 2422708892
 TIME_LOST_HISTORIC_JEWEL = 3418580811
+# Pale Sovereign's Demand
+LESSER_AFFINITY = 1867001943
+MODERATE_AFFINITY = 3850797892
+GREATER_AFFINITY = 2541588780
 
 # =============================================================================
 #
@@ -112,6 +116,9 @@ VALUE_TO_DESCRIPTION_ID: dict[int, str] = {
     UNIQUE_JEWEL_PLUS_LEVEL: "unique_jewel_specific_skill_level_+_level",
     DISCONNECTED_PASSIVES_AROUND_KEYSTONE: "local_unique_jewel_disconnected_passives_can_be_allocated_around_keystone_hash",
     TIME_LOST_HISTORIC_JEWEL: "local_unique_jewel_alternate_tree_seed",
+    LESSER_AFFINITY: "unique_jewel_conquerors_demand_lesser_affinity_selection",
+    MODERATE_AFFINITY: "unique_jewel_conquerors_demand_medium_affinity_selection",
+    GREATER_AFFINITY: "unique_jewel_conquerors_demand_greater_affinity_selection",
 }
 
 VALUE_TO_REF: dict[int, str] = {
@@ -122,6 +129,9 @@ VALUE_TO_REF: dict[int, str] = {
     UNIQUE_JEWEL_PLUS_LEVEL: "# to Level of all # Skills",
     DISCONNECTED_PASSIVES_AROUND_KEYSTONE: "Passives in Radius of # can be Allocated\nwithout being connected to your tree",
     TIME_LOST_HISTORIC_JEWEL: "Remembrancing # songworthy deeds by the line of #\nPassives in radius are Conquered by the Kalguur",
+    LESSER_AFFINITY: "Grants Lesser # Affinity",
+    MODERATE_AFFINITY: "Grants Moderate # Affinity",
+    GREATER_AFFINITY: "Grants Greater # Affinity",
 }
 
 SUPPORTED_VALUES: set[int] = {
@@ -131,6 +141,9 @@ SUPPORTED_VALUES: set[int] = {
     TIME_LOST_HISTORIC_JEWEL,
     DISCONNECTED_PASSIVES_AROUND_KEYSTONE,
     UNIQUE_JEWEL_PLUS_LEVEL,
+    LESSER_AFFINITY,
+    MODERATE_AFFINITY,
+    GREATER_AFFINITY,
 }
 
 UNIQUE_ITEMS_FIXED_STATS: dict[str, list[str]] = {
