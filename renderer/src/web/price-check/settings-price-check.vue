@@ -106,6 +106,9 @@
     <ui-checkbox class="mb-4" v-model="rememberCurrency">{{
       t(":remember_currency")
     }}</ui-checkbox>
+    <ui-checkbox class="mb-4" v-model="copyPrice">{{
+      t(":copy_price")
+    }}</ui-checkbox>
 
     <div class="mb-2">
       <ui-checkbox class="mb-1" v-model="rememberListingType">{{
@@ -314,6 +317,7 @@ export default defineComponent({
         () => configWidget.value,
         "rememberCurrency",
       ),
+      copyPrice: configModelValue(() => configWidget.value, "copyPrice"),
       rememberListingType: configModelValue(
         () => configWidget.value,
         "rememberListingType",

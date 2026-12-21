@@ -155,6 +155,7 @@ import { useTradeApi } from "./trade-api";
 import { GEM, GRANTS_REAL_SKILL } from "@/parser/meta";
 import ItemSumPrice from "@/web/ui/ItemSumPrice.vue";
 import ExtractionValue from "./ExtractionValue.vue";
+import { commonListingPrice, copyPrice } from "../copy-price";
 
 const slowdown = artificialSlowdown(900);
 
@@ -196,6 +197,12 @@ export default defineComponent({
     );
 
     const { error, searchResult, groupedResults, search } = useTradeApi();
+
+    // listings beat the poe.ninja average (copied earlier by PriceTrend)
+    watch(groupedResults, (results) => {
+      const price = commonListingPrice(results);
+      if (price != null) copyPrice(price);
+    });
 
     const showBrowser = inject<(url: string) => void>("builtin-browser")!;
 

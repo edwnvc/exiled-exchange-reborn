@@ -420,6 +420,7 @@
     "select_stock": "Always select \"Stock\" filter",
     "show_prediction": "Show price prediction",
     "remember_currency": "Remember the Buyout Currency filter",
+    "copy_price": "Copy the average price (poe.ninja) to the clipboard, to paste with Ctrl+V when selling",
     "show_suggest_warning": "Price check wrong warning",
     "show_suggest_warning_none": "Disable",
     "show_suggest_warning_warn": "Show alert",

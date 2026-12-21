@@ -199,6 +199,7 @@ export default defineComponent({
         showCursor: true,
         requestPricePrediction: false,
         rememberCurrency: false,
+        copyPrice: false,
         // New Settings EE2
         defaultAllSelected: false,
         itemHoverTooltip: "keybind",

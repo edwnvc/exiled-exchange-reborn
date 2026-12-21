@@ -276,6 +276,7 @@
     "select_stock": "Sempre selecionar o filtro \"Stock\"",
     "show_prediction": "Mostrar previsão de preço",
     "remember_currency": "Lembrar o filtro de Buyout Currency",
+    "copy_price": "Copiar o preço médio (poe.ninja) para colar com Ctrl+V ao vender",
     "show_suggest_warning": "Aviso de price check possivelmente errado",
     "show_suggest_warning_none": "Desativado",
     "show_suggest_warning_warn": "Mostrar alerta",

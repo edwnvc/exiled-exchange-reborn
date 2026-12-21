@@ -69,6 +69,13 @@ pub fn copy_item_text(mods: &[u16], initial_delay: u64, restore: bool) -> Option
     }
 }
 
+/// Leaves `text` on the clipboard (e.g. the price, to paste in game).
+pub fn set_text(text: &str) {
+    if let Ok(mut cb) = Clipboard::new() {
+        let _ = cb.set_text(text);
+    }
+}
+
 /// Puts `text` on the clipboard, runs `keys`, restores the clipboard shortly after.
 fn with_clipboard(text: &str, restore: bool, keys: impl FnOnce()) {
     let Ok(mut cb) = Clipboard::new() else { return };

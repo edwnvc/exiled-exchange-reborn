@@ -153,6 +153,7 @@ import { AppConfig } from "@/web/Config";
 import { PriceCheckWidget } from "@/web/overlay/interfaces";
 import UiItemImg from "@/web/ui/UiItemImg.vue";
 import CoreCurrencyImg from "@/web/ui/CoreCurrencyImg.vue";
+import { copyPrice } from "../copy-price";
 
 const slowdown = artificialSlowdown(800);
 
@@ -237,6 +238,16 @@ export default defineComponent({
 
       return data;
     });
+
+    // leaves the number on the clipboard, to paste it as the price when selling
+    watch(
+      () => [props.item, priceData.value?.price.min] as const,
+      ([item, price]) => {
+        if (price == null || isValuableBasetype(item)) return;
+        copyPrice(price);
+      },
+      { immediate: true },
+    );
 
     return {
       t,

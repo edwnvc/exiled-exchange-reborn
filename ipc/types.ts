@@ -226,6 +226,10 @@ type IpcUserAction = Event<
       action: "stash-search";
       text: string;
     }
+  | {
+      action: "copy-text";
+      text: string;
+    }
 >;
 
 type IpcWriteToFile = Event<
