@@ -1,4 +1,8 @@
-import { __testExports, NinjaSchema } from "@/web/background/Prices";
+import {
+  __testExports,
+  lowPriceInExalted,
+  NinjaSchema,
+} from "@/web/background/Prices";
 import { beforeEach, describe, expect, it, vi } from "vitest";
 import { setupTests } from "@specs/vitest.setup";
 import { init } from "@/assets/data";
@@ -43,6 +47,30 @@ describe("useTradeApi", () => {
 
     const result = __testExports.splitJsonBlob(blob, blobSchema);
     expect(result).toHaveLength(1);
+  });
+
+  it("lowPriceInExalted: only prices under 1 chaos become exalted", () => {
+    // 1 div = 28 chaos = 364 exalted
+    const chaos = (divines: number) => ({
+      min: divines * 28,
+      max: divines * 28,
+      currency: "chaos" as const,
+    });
+    const low = lowPriceInExalted(chaos(1 / 364), 1 / 364, 1 / 364);
+    expect(low.currency).toBe("exalted");
+    expect(low.min).toBeCloseTo(1);
+
+    const medium = chaos(7 / 28);
+    expect(lowPriceInExalted(medium, 7 / 28, 1 / 364)).toBe(medium);
+    // exactly 1 chaos stays in chaos
+    const one = { min: 1, max: 1, currency: "chaos" as const };
+    expect(lowPriceInExalted(one, 1 / 28, 1 / 364)).toBe(one);
+
+    const div = { min: 0.99, max: 0.99, currency: "div" as const };
+    expect(lowPriceInExalted(div, 0.99, 1 / 364)).toBe(div);
+    // no exalted price loaded: keep what we have
+    const noRate = chaos(1 / 364);
+    expect(lowPriceInExalted(noRate, 1 / 364, undefined)).toBe(noRate);
   });
 
   it("ninjaExchangeToDb: Forgemarks from poe.ninja can be found by name", () => {

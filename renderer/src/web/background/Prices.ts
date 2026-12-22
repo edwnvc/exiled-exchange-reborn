@@ -571,6 +571,19 @@ function splitJsonBlob(jsonBlob: string, schema: NinjaSchema): PriceDatabase {
   return database;
 }
 
+/** Prices under 1 chaos are traded in exalted, so show them that way. */
+export function lowPriceInExalted(
+  price: CurrencyValue,
+  divines: number,
+  exaltedInDivines: number | undefined,
+): CurrencyValue {
+  if (price.currency !== "chaos" || price.min >= 1 || !exaltedInDivines) {
+    return price;
+  }
+  const amount = divines / exaltedInDivines;
+  return { min: amount, max: amount, currency: "exalted" };
+}
+
 export function displayRounding(
   value: number,
   fraction: boolean = false,

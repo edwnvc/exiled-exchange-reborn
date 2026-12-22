@@ -141,6 +141,7 @@ import { useI18nNs } from "@/web/i18n";
 import {
   CurrencyValue,
   displayRounding,
+  lowPriceInExalted,
   usePoeninja,
 } from "@/web/background/Prices";
 import { isValuableBasetype, getDetailsId } from "./getDetailsId";
@@ -194,10 +195,20 @@ export default defineComponent({
       const detailsId = getDetailsId(props.item);
       const entry = detailsId && findPriceByQuery(detailsId);
       if (!entry) return;
-      const price = autoCurrency(
+      const { refName } = props.item.info;
+      const exalted = findPriceByQuery({ ns: "ITEM", name: "Exalted Orb" });
+      const corePrice = autoCurrency(
         entry.primaryValue,
-        props.item.info.refName === "Divine Orb",
+        refName === "Divine Orb",
       );
+      const price =
+        refName === "Exalted Orb"
+          ? corePrice
+          : lowPriceInExalted(
+              corePrice,
+              entry.primaryValue,
+              exalted?.primaryValue,
+            );
 
       const data: {
         price: CurrencyValue;
@@ -224,14 +235,12 @@ export default defineComponent({
       if ("volumePrimaryValue" in entry) {
         const perHour = autoCurrency(entry.volumePrimaryValue);
 
-        const itemsPerHour =
-          perHour!.min /
-          (perHour!.currency === "div" ? entry.primaryValue : price.min);
+        const itemsPerHour = entry.volumePrimaryValue / entry.primaryValue;
 
         data.volume = {
           currency: perHour!.currency,
           primaryVolumePerHour: displayRounding(perHour!.min),
-          itemsPerHour: displayRounding(itemsPerHour!, false, true),
+          itemsPerHour: displayRounding(itemsPerHour, false, true),
           highestVolumeCurrency: entry.maxVolumeCurrency,
         };
       }
