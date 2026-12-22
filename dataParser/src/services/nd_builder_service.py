@@ -41,6 +41,8 @@ from stores.trade_store import TradeStore
 
 logger = logging.getLogger(__name__)
 
+UNIQUE_WORDLIST = 6  # Words rows that are unique item names
+
 
 class NdBuilderService:
     local_lookup: dict[str, str]
@@ -391,6 +393,14 @@ class NdBuilderService:
             {"refName": "type"}, axis=1
         )
 
+    def unique_internal_names(self) -> dict[str, str]:
+        """{English name shown in game: internal name}, only for renamed uniques."""
+        words = self.ref_game_store.get(WORDS)
+        renamed = words[
+            (words["Wordlist"] == UNIQUE_WORDLIST) & (words["Text"] != words["Text2"])
+        ]
+        return dict(zip(renamed["Text2"], renamed["Text"]))
+
     def unique_items(self) -> pd.DataFrame:
         ts_items = self.ref_trade_store.items()
         words = self.game_store.get(WORDS)
@@ -400,20 +410,14 @@ class NdBuilderService:
         unique_items = ts_items.loc[unique_mask].copy()
         unique_items["namespace"] = "UNIQUE"
 
-        # Edge case fix: Rename specific items
-        outdated_names = {
-            "Sekhema's Resolve": "Sekhema's Resolve Fire",
-            "The Road Warrior": "The Immortan",
-            "Byrnabas": "Brynabas",
-            "Splinter of Lorrata": "Splinter of Loratta",
-        }
-        unique_items["name"] = unique_items["name"].replace(outdated_names)
+        # Text is an internal name GGG keeps when it renames a unique, Text2 is what players
+        # and trade see. All languages share Text, so go trade name -> Text -> translation
+        unique_items = unique_items.rename({"name": "refName"}, axis=1)
+        unique_items["Text"] = unique_items["refName"].replace(self.unique_internal_names())
 
         named_unique_items = unique_items.merge(
-            words[["Text", "Text2"]], left_on="name", right_on="Text", how="left"
-        )[["type", "namespace", "Text2", "Text"]].rename(
-            {"Text2": "name", "Text": "refName"}, axis=1
-        )
+            words[["Text", "Text2"]], on="Text", how="left"
+        )[["type", "namespace", "Text2", "refName"]].rename({"Text2": "name"}, axis=1)
 
         named_unique_items["unique"] = named_unique_items.apply(
             lambda row: {"base": row["type"]}

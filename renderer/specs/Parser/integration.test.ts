@@ -205,3 +205,29 @@ Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to r
     ]);
   });
 });
+
+describe("Uniques GGG renamed, but whose internal name stayed", () => {
+  beforeEach(async () => {
+    setupTests();
+    await init("en");
+  });
+
+  it.each([
+    ["Molten Tenet", "Plate Belt"],
+    ["Zaida's Longevity", "Ring"],
+    ["The Road Warrior", "Raider Plate"],
+    ["Byrnabas", "Wide Belt"],
+  ])("recognizes %s", (name, base) => {
+    const item = parseClipboard(`Item Class: Belts
+Rarity: Unique
+${name}
+${base}
+--------
+Item Level: 80
+`)._unsafeUnwrap();
+
+    expect(item.info.namespace).toBe("UNIQUE");
+    expect(item.info.refName).toBe(name);
+    expect(item.info.icon).toMatch(/^https:/);
+  });
+});

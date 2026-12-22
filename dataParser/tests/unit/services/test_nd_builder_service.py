@@ -950,3 +950,38 @@ def test_join_trade_and_descriptions_merges_and_groups_correctly():
         expected.sort_values("ref").reset_index(drop=True),
         check_like=True,
     )
+
+
+def test_unique_items_finds_uniques_renamed_by_ggg():
+    """Words keeps the old internal name in Text; Text2 is what the game and trade show."""
+
+    def words(shown, shown_kept):
+        return pd.DataFrame(
+            {
+                "Wordlist": [6, 6],
+                "Text": ["Infernoclasp", "Mageblood"],
+                "Text2": [shown, shown_kept],
+            }
+        )
+
+    service = NdBuilderService("pt", "noLookup")
+    service.ref_trade_store = MagicMock()
+    service.ref_trade_store.items.return_value = pd.DataFrame(
+        {
+            "name": ["Molten Tenet", "Mageblood"],
+            "type": ["Plate Belt", "Heavy Belt"],
+            "unique": [True, True],
+        }
+    )
+    service.ref_game_store = MagicMock()
+    service.ref_game_store.get.return_value = words("Molten Tenet", "Mageblood")
+    service.game_store = MagicMock()
+    service.game_store.get.return_value = words("Dogma Fundido", "Mago de Sangue")
+    service.get_items_base_types = lambda: pd.DataFrame(
+        {"type": ["Plate Belt", "Heavy Belt"], "Name": ["a", "b"]}
+    )
+
+    result = service.unique_items()
+
+    assert result["refName"].tolist() == ["Molten Tenet", "Mageblood"]
+    assert result["name"].tolist() == ["Dogma Fundido", "Mago de Sangue"]
