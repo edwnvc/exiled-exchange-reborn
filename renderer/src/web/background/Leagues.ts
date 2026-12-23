@@ -49,15 +49,17 @@ export const useLeagues = createGlobalState(() => {
 
     try {
       // TODO: swap back to /api/leagues?realm=poe2 when available (allows detection of Hardcore leagues)
-      const response = await Host.proxy(
-        `${poeWebApi()}/api/trade2/data/leagues`,
-      );
-      if (!response.ok)
-        throw new Error(JSON.stringify(Object.fromEntries(response.headers)));
-      const leagues: { result: TradeLeague[] } = await response.json();
-      // trade maintenance; carrying on would erase the league the user picked
-      if (!leagues.result.length) throw new Error("No leagues on trade site");
-      tradeLeagues.value = leagues.result.map((league) => {
+      let leagues = await fetchTradeLeagues(poeWebApi());
+      // www has answered with an empty list while trade and the other subdomains worked
+      if (!leagues.length) {
+        leagues = await fetchTradeLeagues("br.pathofexile.com").catch(() => []);
+      }
+      const { leagueId } = AppConfig();
+      if (!leagues.length && leagueId) {
+        leagues = [{ id: leagueId, text: leagueId }];
+      }
+      if (!leagues.length) throw new Error("No leagues on trade site");
+      tradeLeagues.value = leagues.map((league) => {
         return { id: league.id, isPopular: true, text: league.text };
       });
 
@@ -85,6 +87,13 @@ export const useLeagues = createGlobalState(() => {
     load,
   };
 });
+
+async function fetchTradeLeagues(host: string): Promise<TradeLeague[]> {
+  const response = await Host.proxy(`${host}/api/trade2/data/leagues`);
+  if (!response.ok)
+    throw new Error(JSON.stringify(Object.fromEntries(response.headers)));
+  return (await response.json()).result;
+}
 
 /** Current softcore trade challenge league, falling back to the old positional guess. */
 export function pickDefaultLeague(ids: string[]): string | undefined {

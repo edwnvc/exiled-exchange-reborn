@@ -2,7 +2,7 @@ import { pickDefaultLeague, useLeagues } from "@/web/background/Leagues";
 import { AppConfig } from "@/web/Config";
 import { Host } from "@/web/background/IPC";
 import { setupTests } from "@specs/vitest.setup";
-import { describe, expect, it, vi } from "vitest";
+import { beforeEach, describe, expect, it, vi } from "vitest";
 
 describe("pickDefaultLeague", () => {
   it("picks the softcore challenge league regardless of position", () => {
@@ -37,18 +37,49 @@ describe("pickDefaultLeague", () => {
 });
 
 describe("useLeagues", () => {
-  it("keeps the chosen league while the trade site is down", async () => {
+  const mockHosts = (byHost: Record<string, string[]>) =>
+    vi.spyOn(Host, "proxy").mockImplementation(async (url) => {
+      const ids = byHost[String(url).split("/")[0]];
+      if (!ids) throw new Error("offline");
+      return {
+        ok: true,
+        json: async () => ({ result: ids.map((id) => ({ id, text: id })) }),
+      } as Response;
+    });
+
+  beforeEach(() => {
     setupTests();
     AppConfig().leagueId = "HC New League";
-    vi.spyOn(Host, "proxy").mockResolvedValue({
-      ok: true,
-      json: async () => ({ result: [] }),
-    } as Response);
+  });
 
+  it("reads another subdomain when www has no leagues", async () => {
+    mockHosts({
+      "www.pathofexile.com": [],
+      "br.pathofexile.com": ["New League", "HC New League", "Standard"],
+    });
+    const leagues = useLeagues();
+    await leagues.load();
+
+    expect(leagues.error.value).toBeNull();
+    expect(leagues.list.value).toHaveLength(3);
+    expect(leagues.selectedId.value).toBe("HC New League");
+  });
+
+  it("falls back to the chosen league when no list is available", async () => {
+    mockHosts({ "www.pathofexile.com": [] });
+    const leagues = useLeagues();
+    await leagues.load();
+
+    expect(leagues.error.value).toBeNull();
+    expect(leagues.selectedId.value).toBe("HC New League");
+  });
+
+  it("fails when there is no list and no chosen league", async () => {
+    AppConfig().leagueId = undefined;
+    mockHosts({ "www.pathofexile.com": [], "br.pathofexile.com": [] });
     const leagues = useLeagues();
     await leagues.load();
 
     expect(leagues.error.value).not.toBeNull();
-    expect(AppConfig().leagueId).toBe("HC New League");
   });
 });
