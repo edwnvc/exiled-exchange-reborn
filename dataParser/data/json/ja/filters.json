@@ -172,19 +172,19 @@
                             },
                             {
                                 "id": "armour.shield",
-                                "text": "Any Shield"
+                                "text": "いずれかの盾"
                             },
                             {
                                 "id": "armour.towershield",
-                                "text": "Tower Shield"
+                                "text": "タワーシールド"
                             },
                             {
                                 "id": "armour.targe",
-                                "text": "Targe"
+                                "text": "タージ"
                             },
                             {
                                 "id": "armour.crestshield",
-                                "text": "Crest Shield"
+                                "text": "クレストシールド"
                             },
                             {
                                 "id": "armour.focus",

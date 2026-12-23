@@ -639,6 +639,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1095321948",
+                    "text": "過去10秒間に対象をヘビースタンさせていればヒット時に溶けた金を付与する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1099200124",
                     "text": "直近パワーチャージを失っていなければ毎秒パワーチャージを1個獲得する",
                     "type": "explicit"
@@ -2920,97 +2925,97 @@
                 },
                 {
                     "id": "explicit.stat_1867001943|1",
-                    "text": "Lesser Molten Affinityを付与する",
+                    "text": "溶融アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|10",
-                    "text": "Lesser Elusion Affinityを付与する",
+                    "text": "回避アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|11",
-                    "text": "Lesser Aegis Affinityを付与する",
+                    "text": "防護アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|12",
-                    "text": "Lesser Menace Affinityを付与する",
+                    "text": "脅威アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|13",
-                    "text": "Lesser Agility Affinityを付与する",
+                    "text": "俊敏アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|14",
-                    "text": "Lesser Influence Affinityを付与する",
+                    "text": "威光アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|15",
-                    "text": "Lesser Assault Affinityを付与する",
+                    "text": "攻撃アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|16",
-                    "text": "Lesser Arcana Affinityを付与する",
+                    "text": "秘術アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|17",
-                    "text": "Lesser Defiance Affinityを付与する",
+                    "text": "抵抗アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|18",
-                    "text": "Lesser Wasting Affinityを付与する",
+                    "text": "衰弱アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|19",
-                    "text": "Lesser Bewitchment Affinityを付与する",
+                    "text": "呪術アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|2",
-                    "text": "Lesser Glacial Affinityを付与する",
+                    "text": "氷河アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|3",
-                    "text": "Lesser Fulmination Affinityを付与する",
+                    "text": "雷撃アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|4",
-                    "text": "Lesser Entropy Affinityを付与する",
+                    "text": "崩壊アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|5",
-                    "text": "Lesser Impact Affinityを付与する",
+                    "text": "衝撃アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|6",
-                    "text": "Lesser Leadership Affinityを付与する",
+                    "text": "統率アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|7",
-                    "text": "Lesser Vitae Affinityを付与する",
+                    "text": "生命アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|8",
-                    "text": "Lesser Anima Affinityを付与する",
+                    "text": "霊魂アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|9",
-                    "text": "Lesser Resilience Affinityを付与する",
+                    "text": "強靭アフィニティー (下級)を付与する",
                     "type": "explicit"
                 },
                 {
@@ -3271,6 +3276,11 @@
                 {
                     "id": "explicit.stat_1955786041",
                     "text": "#から#の物理ダメージ、ぶちのめしたボスの顔ごとに#から#を持つ",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1956823238",
+                    "text": "ストライクは麻痺状態の対象を凍結状態でもあると仮定して扱う\n対象から麻痺が凍結であると仮定して消費できる",
                     "type": "explicit"
                 },
                 {
@@ -3576,6 +3586,11 @@
                 {
                     "id": "explicit.stat_2092597503",
                     "text": "サンドディスクは吸血になる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2095463804",
+                    "text": "プレイヤーが現在持っているマナ100ごとにチャネリング以外のスペルはダメージの#%を追加火ダメージとして獲得する",
                     "type": "explicit"
                 },
                 {
@@ -4050,7 +4065,7 @@
                 },
                 {
                     "id": "explicit.stat_2262081212",
-                    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+                    "text": "4秒ごとに自動回復による毎秒のライフ回復0.5ごとに4のライフを回復する",
                     "type": "explicit"
                 },
                 {
@@ -5155,7 +5170,7 @@
                 },
                 {
                     "id": "explicit.stat_2540310085",
-                    "text": "Ambushing Hits inflict Poison",
+                    "text": "奇襲ヒットは毒を付与する",
                     "type": "explicit"
                 },
                 {
@@ -5165,97 +5180,97 @@
                 },
                 {
                     "id": "explicit.stat_2541588780|1",
-                    "text": "Greater Molten Affinityを付与する",
+                    "text": "溶融アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|10",
-                    "text": "Greater Elusion Affinityを付与する",
+                    "text": "回避アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|11",
-                    "text": "Greater Aegis Affinityを付与する",
+                    "text": "防護アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|12",
-                    "text": "Greater Menace Affinityを付与する",
+                    "text": "脅威アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|13",
-                    "text": "Greater Agility Affinityを付与する",
+                    "text": "俊敏アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|14",
-                    "text": "Greater Influence Affinityを付与する",
+                    "text": "威光アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|15",
-                    "text": "Greater Assault Affinityを付与する",
+                    "text": "攻撃アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|16",
-                    "text": "Greater Arcana Affinityを付与する",
+                    "text": "秘術アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|17",
-                    "text": "Greater Defiance Affinityを付与する",
+                    "text": "抵抗アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|18",
-                    "text": "Greater Wasting Affinityを付与する",
+                    "text": "衰弱アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|19",
-                    "text": "Greater Bewitchment Affinityを付与する",
+                    "text": "呪術アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|2",
-                    "text": "Greater Glacial Affinityを付与する",
+                    "text": "氷河アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|3",
-                    "text": "Greater Fulmination Affinityを付与する",
+                    "text": "雷撃アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|4",
-                    "text": "Greater Entropy Affinityを付与する",
+                    "text": "崩壊アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|5",
-                    "text": "Greater Impact Affinityを付与する",
+                    "text": "衝撃アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|6",
-                    "text": "Greater Leadership Affinityを付与する",
+                    "text": "統率アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|7",
-                    "text": "Greater Vitae Affinityを付与する",
+                    "text": "生命アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|8",
-                    "text": "Greater Anima Affinityを付与する",
+                    "text": "霊魂アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|9",
-                    "text": "Greater Resilience Affinityを付与する",
+                    "text": "強靭アフィニティー (上級)を付与する",
                     "type": "explicit"
                 },
                 {
@@ -5524,6 +5539,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2635869389",
+                    "text": "発火の影響を受けない",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2637470878",
                     "text": "アーマー破壊の持続時間が#%増加する",
                     "type": "explicit"
@@ -5754,6 +5774,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2692607668",
+                    "text": "パペットマスターの効果が#%増加する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2694482655",
                     "text": "クリティカルダメージボーナス #%",
                     "type": "explicit"
@@ -5811,6 +5836,11 @@
                 {
                     "id": "explicit.stat_2706625504",
                     "text": "投射物は6mより遠くにいる敵に対するクリティカルヒット率が#%増加する",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2707870225",
+                    "text": "アタックはダメージの#%を追加物理ダメージとして獲得する",
                     "type": "explicit"
                 },
                 {
@@ -6664,6 +6694,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|10048",
+                    "text": "グレートソード を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|10169",
                     "text": "束縛なき を割り当てる",
                     "type": "explicit"
@@ -7009,6 +7044,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|14799",
+                    "text": "ネクロライト を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|14865",
                     "text": "示威 を割り当てる",
                     "type": "explicit"
@@ -7159,8 +7199,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|16820",
+                    "text": "勇者の心 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|16940",
                     "text": "アーケインの本質 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|16981",
+                    "text": "正義のために を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -7279,6 +7329,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|18357",
+                    "text": "拷問者の愉悦 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|18397",
                     "text": "堪能された血 を割り当てる",
                     "type": "explicit"
@@ -7324,6 +7379,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|19183",
+                    "text": "的確な一撃 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|19195",
+                    "text": "大地の聖杯 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|19236",
                     "text": "投射物防護壁 を割り当てる",
                     "type": "explicit"
@@ -7336,6 +7401,11 @@
                 {
                     "id": "explicit.stat_2954116742|19337",
                     "text": "精密掃射 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|19391",
+                    "text": "薙ぎ払う炎 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -7519,6 +7589,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|2226",
+                    "text": "腐敗の使徒 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|22532",
                     "text": "恐怖による麻痺 を割り当てる",
                     "type": "explicit"
@@ -7676,6 +7751,11 @@
                 {
                     "id": "explicit.stat_2954116742|24344",
                     "text": "ヴィリディの意思 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|24387",
+                    "text": "デカーラの迅速 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -7839,6 +7919,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|26363",
+                    "text": "疲れ果てた旅人 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|26447",
                     "text": "最集中 を割り当てる",
                     "type": "explicit"
@@ -7900,7 +7985,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|27417",
-                    "text": "プロスペロの盟約 を割り当てる",
+                    "text": "爆発物専門家 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -8586,6 +8671,11 @@
                 {
                     "id": "explicit.stat_2954116742|35966",
                     "text": "心臓の組織 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|3608",
+                    "text": "戦舞 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -9689,6 +9779,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|49770",
+                    "text": "ブレードトランジスター を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|4985",
                     "text": "シナリオを逆転させる を割り当てる",
                     "type": "explicit"
@@ -10069,6 +10164,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|54425",
+                    "text": "天上の調合訳 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|54603",
+                    "text": "大災害 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|54640",
                     "text": "締め付け を割り当てる",
                     "type": "explicit"
@@ -10085,7 +10190,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|54911",
-                    "text": "火つけ を割り当てる",
+                    "text": "可燃性強度および発火ダメージ を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -10146,6 +10251,11 @@
                 {
                     "id": "explicit.stat_2954116742|55375",
                     "text": "傷舐め を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|55449",
+                    "text": "ストッピングパワー を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -10569,6 +10679,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|60955",
+                    "text": "カオムの咆哮 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|60992",
                     "text": "護りの守護者 を割り当てる",
                     "type": "explicit"
@@ -10586,6 +10701,11 @@
                 {
                     "id": "explicit.stat_2954116742|61112",
                     "text": "回避からの一撃 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|61197",
+                    "text": "血の儀式 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -10804,6 +10924,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|64321",
+                    "text": "踏みつけ を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|64326",
+                    "text": "至近支援射撃 を割り当てる",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|64415",
                     "text": "粉砕する眩暈 を割り当てる",
                     "type": "explicit"
@@ -10981,6 +11111,11 @@
                 {
                     "id": "explicit.stat_2954116742|7668",
                     "text": "押し潰す恐怖 を割り当てる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|7706",
+                    "text": "地下納骨堂の侍祭 を割り当てる",
                     "type": "explicit"
                 },
                 {
@@ -12814,6 +12949,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3444701933",
+                    "text": "Hulking Form",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3445551832",
                     "text": "マナフラスコを使用した時にアーケインサージを獲得する",
                     "type": "explicit"
@@ -14230,297 +14370,297 @@
                 },
                 {
                     "id": "explicit.stat_3850797892|1",
-                    "text": "Moderate Molten Affinityを付与する",
+                    "text": "溶融アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|10",
-                    "text": "Moderate Entropy Affinityを付与する",
+                    "text": "崩壊アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|11",
-                    "text": "Moderate Viscera Affinityを付与する",
+                    "text": "臓腑アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|12",
-                    "text": "Moderate Lancing Affinityを付与する",
+                    "text": "刺突アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|13",
-                    "text": "Moderate Subdual Affinityを付与する",
+                    "text": "制圧アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|14",
-                    "text": "Moderate Crushing Affinityを付与する",
+                    "text": "粉砕アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|15",
-                    "text": "Moderate Osteomancy Affinityを付与する",
+                    "text": "骨術アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|16",
-                    "text": "Moderate Root Affinityを付与する",
+                    "text": "根茎アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|17",
-                    "text": "Moderate Leadership Affinityを付与する",
+                    "text": "統率アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|18",
-                    "text": "Moderate Horde Affinityを付与する",
+                    "text": "大群アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|19",
-                    "text": "Moderate Bond Affinityを付与する",
+                    "text": "絆アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|2",
-                    "text": "Moderate Scorching Affinityを付与する",
+                    "text": "灼熱アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|20",
-                    "text": "Moderate Adjuration Affinityを付与する",
+                    "text": "号令アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|21",
-                    "text": "Moderate Vitae Affinityを付与する",
+                    "text": "生命アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|22",
-                    "text": "Moderate Thirst Affinityを付与する",
+                    "text": "渇きアフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|23",
-                    "text": "Moderate Hunger Affinityを付与する",
+                    "text": "飢餓アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|24",
-                    "text": "Moderate Sanguimancy Affinityを付与する",
+                    "text": "血術アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|25",
-                    "text": "Moderate Anima Affinityを付与する",
+                    "text": "霊魂アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|26",
-                    "text": "Moderate Welling Affinityを付与する",
+                    "text": "湧出アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|27",
-                    "text": "Moderate Satiety Affinityを付与する",
+                    "text": "豊満アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|28",
-                    "text": "Moderate Resilience Affinityを付与する",
+                    "text": "強靭アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|29",
-                    "text": "Moderate Elusion Affinityを付与する",
+                    "text": "回避アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|3",
-                    "text": "Moderate Infernal Affinityを付与する",
+                    "text": "業火アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|30",
-                    "text": "Moderate Aegis Affinityを付与する",
+                    "text": "防護アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|31",
-                    "text": "Moderate Initiative Affinityを付与する",
+                    "text": "先制アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|32",
-                    "text": "Moderate Marksman Affinityを付与する",
+                    "text": "射手アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|33",
-                    "text": "Moderate Reaper Affinityを付与する",
+                    "text": "死神アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|34",
-                    "text": "Moderate Skulking Affinityを付与する",
+                    "text": "潜伏アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|35",
-                    "text": "Moderate Agility Affinityを付与する",
+                    "text": "俊敏アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|36",
-                    "text": "Moderate Tumble Affinityを付与する",
+                    "text": "転身アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|37",
-                    "text": "Moderate Alacrity Affinityを付与する",
+                    "text": "機敏アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|38",
-                    "text": "Moderate Influence Affinityを付与する",
+                    "text": "威光アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|39",
-                    "text": "Moderate Vigour Affinityを付与する",
+                    "text": "活力アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|4",
-                    "text": "Moderate Glacial Affinityを付与する",
+                    "text": "氷河アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|40",
-                    "text": "Moderate Morale Affinityを付与する",
+                    "text": "士気アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|41",
-                    "text": "Moderate Enhancement Affinityを付与する",
+                    "text": "増強アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|42",
-                    "text": "Moderate Bastion Affinityを付与する",
+                    "text": "要塞アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|43",
-                    "text": "Moderate Berserk Affinityを付与する",
+                    "text": "狂戦士アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|44",
-                    "text": "Moderate Flow Affinityを付与する",
+                    "text": "流転アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|45",
-                    "text": "Moderate Boast Affinityを付与する",
+                    "text": "豪語アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|46",
-                    "text": "Moderate Monument Affinityを付与する",
+                    "text": "石碑アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|47",
-                    "text": "Moderate Siege Affinityを付与する",
+                    "text": "攻城アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|48",
-                    "text": "Moderate Slinger Affinityを付与する",
+                    "text": "投射アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|49",
-                    "text": "Moderate Idolatry Affinityを付与する",
+                    "text": "偶像崇拝アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|5",
-                    "text": "Moderate Arctic Affinityを付与する",
+                    "text": "極寒アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|50",
-                    "text": "Moderate Principle Affinityを付与する",
+                    "text": "真理アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|51",
-                    "text": "Moderate Dispersion Affinityを付与する",
+                    "text": "拡散アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|52",
-                    "text": "Moderate Insulation Affinityを付与する",
+                    "text": "断熱アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|53",
-                    "text": "Moderate Conduction Affinityを付与する",
+                    "text": "伝道アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|54",
-                    "text": "Moderate Order Affinityを付与する",
+                    "text": "秩序アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|55",
-                    "text": "Moderate Virulence Affinityを付与する",
+                    "text": "猛毒アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|56",
-                    "text": "Moderate Anemia Affinityを付与する",
+                    "text": "貧血アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|57",
-                    "text": "Moderate Bewitchment Affinityを付与する",
+                    "text": "呪術アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|58",
-                    "text": "Moderate Ruination Affinityを付与する",
+                    "text": "破滅アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|59",
-                    "text": "Moderate Liturgy Affinityを付与する",
+                    "text": "典礼アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|6",
-                    "text": "Moderate Gelid Affinityを付与する",
+                    "text": "氷結アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|7",
-                    "text": "Moderate Fulmination Affinityを付与する",
+                    "text": "雷撃アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|8",
-                    "text": "Moderate Static Affinityを付与する",
+                    "text": "静電アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|9",
-                    "text": "Moderate Charged Affinityを付与する",
+                    "text": "帯電アフィニティー (中級)を付与する",
                     "type": "explicit"
                 },
                 {
@@ -15461,6 +15601,11 @@
                 {
                     "id": "explicit.stat_4157613372",
                     "text": "アビスの穴は#%の確率でスポーンする全てのモンスターが最低でもマジックになる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4158776678",
+                    "text": "ウェアウルフとアイスフラグメントのダメージの#%を雷ダメージに変換する",
                     "type": "explicit"
                 },
                 {
@@ -16805,7 +16950,7 @@
                 },
                 {
                     "id": "explicit.stat_448592698|253",
-                    "text": "全てのエンレイジスキルのレベル +#",
+                    "text": "全てのエンゲージスキルのレベル +#",
                     "type": "explicit"
                 },
                 {
@@ -18124,6 +18269,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_678416802",
+                    "text": "直近プレイヤーが憤怒を獲得していれば存在下にいる味方は毎秒#の憤怒を自動回復する",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_679019978",
                     "text": "低マナ状態でない間ダメージの#%をライフの前にマナで受ける",
                     "type": "explicit"
@@ -18356,6 +18506,11 @@
                 {
                     "id": "explicit.stat_77150784",
                     "text": "凍結させた対象の出血を悪化させる",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_772107001",
+                    "text": "チャネリング以外のスペルはプレイヤーの最大マナの#%を追加のコストとする",
                     "type": "explicit"
                 },
                 {
@@ -20206,7 +20361,7 @@
                 },
                 {
                     "id": "implicit.stat_4196525409",
-                    "text": "武器ダメージの#%のラリィを行う",
+                    "text": "武器ダメージの#%の鼓舞を行う",
                     "type": "implicit"
                 },
                 {
@@ -22123,6 +22278,11 @@
                 {
                     "id": "fractured.stat_2690740379",
                     "text": "範囲内のスモールパッシブスキルはバナースキルの持続時間が#%増加するも付与する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2692607668",
+                    "text": "パペットマスターの効果が#%増加する",
                     "type": "fractured"
                 },
                 {
@@ -24226,6 +24386,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2954116742|43791",
+                    "text": "結集の象徴 を割り当てる",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2954116742|43829",
                     "text": "先進的弾薬 を割り当てる",
                     "type": "fractured"
@@ -24278,6 +24443,11 @@
                 {
                     "id": "fractured.stat_2954116742|44952",
                     "text": "耐久性 を割り当てる",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2954116742|44974",
+                    "text": "雹 を割り当てる",
                     "type": "fractured"
                 },
                 {
@@ -24837,7 +25007,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|54911",
-                    "text": "火つけ を割り当てる",
+                    "text": "可燃性強度および発火ダメージ を割り当てる",
                     "type": "fractured"
                 },
                 {
@@ -26881,6 +27051,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_429867172",
+                    "text": "召喚できるトーテムの最大数 #",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_440490623",
                     "text": "プレイヤーがクリティカルヒットで付与したダメージ性状態異常の強度が#%増加する",
                     "type": "fractured"
@@ -26923,6 +27098,11 @@
                 {
                     "id": "fractured.stat_473917671",
                     "text": "範囲内のスモールパッシブスキルはトリガーで発動したスペルのスペルダメージが#%増加するも付与する",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_480796730",
+                    "text": "ブロック率の最大値 #%",
                     "type": "fractured"
                 },
                 {
@@ -27108,6 +27288,11 @@
                 {
                     "id": "fractured.stat_669069897",
                     "text": "物理ダメージの#%をマナとしてリーチする",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_678416802",
+                    "text": "直近プレイヤーが憤怒を獲得していれば存在下にいる味方は毎秒#の憤怒を自動回復する",
                     "type": "fractured"
                 },
                 {
@@ -27962,6 +28147,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|10048",
+                    "text": "グレートソード を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|10169",
                     "text": "束縛なき を割り当てる",
                     "type": "crafted"
@@ -28307,6 +28497,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|14799",
+                    "text": "ネクロライト を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|14865",
                     "text": "示威 を割り当てる",
                     "type": "crafted"
@@ -28457,8 +28652,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|16820",
+                    "text": "勇者の心 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|16940",
                     "text": "アーケインの本質 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|16981",
+                    "text": "正義のために を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -28577,6 +28782,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|18357",
+                    "text": "拷問者の愉悦 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|18397",
                     "text": "堪能された血 を割り当てる",
                     "type": "crafted"
@@ -28622,6 +28832,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|19183",
+                    "text": "的確な一撃 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|19195",
+                    "text": "大地の聖杯 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|19236",
                     "text": "投射物防護壁 を割り当てる",
                     "type": "crafted"
@@ -28634,6 +28854,11 @@
                 {
                     "id": "crafted.stat_2954116742|19337",
                     "text": "精密掃射 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|19391",
+                    "text": "薙ぎ払う炎 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -28817,6 +29042,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|2226",
+                    "text": "腐敗の使徒 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|22532",
                     "text": "恐怖による麻痺 を割り当てる",
                     "type": "crafted"
@@ -28974,6 +29204,11 @@
                 {
                     "id": "crafted.stat_2954116742|24344",
                     "text": "ヴィリディの意思 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|24387",
+                    "text": "デカーラの迅速 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -29137,6 +29372,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|26363",
+                    "text": "疲れ果てた旅人 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|26447",
                     "text": "最集中 を割り当てる",
                     "type": "crafted"
@@ -29194,6 +29434,11 @@
                 {
                     "id": "crafted.stat_2954116742|27388",
                     "text": "志す天才 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|27417",
+                    "text": "爆発物専門家 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -29879,6 +30124,11 @@
                 {
                     "id": "crafted.stat_2954116742|35966",
                     "text": "心臓の組織 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|3608",
+                    "text": "戦舞 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -30977,6 +31227,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|49770",
+                    "text": "ブレードトランジスター を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|4985",
                     "text": "シナリオを逆転させる を割り当てる",
                     "type": "crafted"
@@ -31357,6 +31612,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|54425",
+                    "text": "天上の調合訳 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|54603",
+                    "text": "大災害 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|54640",
                     "text": "締め付け を割り当てる",
                     "type": "crafted"
@@ -31373,7 +31638,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|54911",
-                    "text": "火つけ を割り当てる",
+                    "text": "可燃性強度および発火ダメージ を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -31434,6 +31699,11 @@
                 {
                     "id": "crafted.stat_2954116742|55375",
                     "text": "傷舐め を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|55449",
+                    "text": "ストッピングパワー を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -31847,6 +32117,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|60955",
+                    "text": "カオムの咆哮 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|60992",
                     "text": "護りの守護者 を割り当てる",
                     "type": "crafted"
@@ -31864,6 +32139,11 @@
                 {
                     "id": "crafted.stat_2954116742|61112",
                     "text": "回避からの一撃 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|61197",
+                    "text": "血の儀式 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -32077,6 +32357,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|64321",
+                    "text": "踏みつけ を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|64326",
+                    "text": "至近支援射撃 を割り当てる",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|64415",
                     "text": "粉砕する眩暈 を割り当てる",
                     "type": "crafted"
@@ -32254,6 +32544,11 @@
                 {
                     "id": "crafted.stat_2954116742|7668",
                     "text": "押し潰す恐怖 を割り当てる",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|7706",
+                    "text": "地下納骨堂の侍祭 を割り当てる",
                     "type": "crafted"
                 },
                 {
@@ -34669,7 +34964,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|27417",
-                    "text": "プロスペロの盟約 を割り当てる",
+                    "text": "爆発物専門家 を割り当てる",
                     "type": "enchant"
                 },
                 {
@@ -36954,7 +37249,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|54911",
-                    "text": "火つけ を割り当てる",
+                    "text": "可燃性強度および発火ダメージ を割り当てる",
                     "type": "enchant"
                 },
                 {
@@ -38821,6 +39116,11 @@
                 {
                     "id": "rune.stat_1480688478",
                     "text": "オファリングの効果が切れた時に永続ミニオンの一体が復活する",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1482170859",
+                    "text": "低マナ時にダメージが#%増加する",
                     "type": "augment"
                 },
                 {
@@ -47067,6 +47367,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.kinetic_overload",
+                    "text": "スキルを付与: レベル# キネティックオーバーロード",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.life_remnants",
                     "text": "スキルを付与: レベル# ライフレムナント",
                     "type": "skill"
@@ -47414,6 +47719,11 @@
                 {
                     "id": "skill.stone_ward",
                     "text": "スキルを付与: レベル# ストーンワード",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.stormhunt",
+                    "text": "スキルを付与: レベル# ストームハント",
                     "type": "skill"
                 },
                 {

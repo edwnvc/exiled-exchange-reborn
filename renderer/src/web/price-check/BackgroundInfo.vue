@@ -1,7 +1,15 @@
 <template>
-  <div v-if="updateInfo" class="bg-gray-900 mt-2 mx-4 rounded py-1 px-2">
-    <p>{{ updateInfo.str1 }}</p>
-    <p class="text-gray-500">{{ updateInfo.str2 }}</p>
+  <div
+    v-if="updateInfo"
+    class="bg-gray-900 mt-2 mx-4 rounded py-1 px-2 flex items-center justify-between gap-2"
+  >
+    <div>
+      <p>{{ updateInfo.str1 }}</p>
+      <p v-if="updateInfo.str2" class="text-gray-500">{{ updateInfo.str2 }}</p>
+    </div>
+    <button v-if="updateInfo.canInstall" class="btn" @click="installUpdate">
+      {{ t("updates.install_now") }}
+    </button>
   </div>
   <div v-if="leagues.isLoading.value" class="pt-2 px-4">
     <i class="fas fa-info-circle text-gray-600"></i>
@@ -33,6 +41,11 @@ const { t } = useI18n();
 const updateInfo = computed(() => {
   const rawInfo = Host.updateInfo.value;
   switch (rawInfo.state) {
+    case "update-found":
+      return {
+        str1: t("updates.available", [rawInfo.version]),
+        canInstall: true,
+      };
     case "update-downloaded":
       return {
         str1: t("updates.available", [rawInfo.version]),
@@ -47,11 +60,21 @@ const updateInfo = computed(() => {
                 ? t("updates.download_manually")
                 : t("updates.download_disabled"),
           }
-        : null;
+        : {
+            str1: t("updates.available", [rawInfo.version]),
+            str2: t("updates.downloading"),
+          };
     default:
       return null;
   }
 });
+
+function installUpdate() {
+  Host.sendEvent({
+    name: "CLIENT->MAIN::user-action",
+    payload: { action: "update-and-restart" },
+  });
+}
 
 const leagues = useLeagues();
 

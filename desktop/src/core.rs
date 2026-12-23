@@ -254,8 +254,12 @@ impl Core {
                 Some("quit") => self.app.exit(0),
                 Some("stash-search") => self.stash_search(p["text"].as_str().unwrap_or_default().to_string()),
                 Some("copy-text") => clipboard::set_text(p["text"].as_str().unwrap_or_default()),
-                Some("check-for-update" | "update-and-restart") => {
-                    tauri::async_runtime::spawn(crate::updater::update(self.app.clone(), self.bus.clone()));
+                Some("check-for-update") => {
+                    let (app, bus) = (self.app.clone(), self.bus.clone());
+                    tauri::async_runtime::spawn(async move { crate::updater::check(&app, &bus, true).await });
+                }
+                Some("update-and-restart") => {
+                    tauri::async_runtime::spawn(crate::updater::install(self.app.clone(), self.bus.clone()));
                 }
                 _ => {}
             },

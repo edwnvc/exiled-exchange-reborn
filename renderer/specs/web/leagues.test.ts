@@ -1,5 +1,8 @@
-import { pickDefaultLeague } from "@/web/background/Leagues";
-import { describe, expect, it } from "vitest";
+import { pickDefaultLeague, useLeagues } from "@/web/background/Leagues";
+import { AppConfig } from "@/web/Config";
+import { Host } from "@/web/background/IPC";
+import { setupTests } from "@specs/vitest.setup";
+import { describe, expect, it, vi } from "vitest";
 
 describe("pickDefaultLeague", () => {
   it("picks the softcore challenge league regardless of position", () => {
@@ -30,5 +33,22 @@ describe("pickDefaultLeague", () => {
 
   it("handles an empty list", () => {
     expect(pickDefaultLeague([])).toBeUndefined();
+  });
+});
+
+describe("useLeagues", () => {
+  it("keeps the chosen league while the trade site is down", async () => {
+    setupTests();
+    AppConfig().leagueId = "HC New League";
+    vi.spyOn(Host, "proxy").mockResolvedValue({
+      ok: true,
+      json: async () => ({ result: [] }),
+    } as Response);
+
+    const leagues = useLeagues();
+    await leagues.load();
+
+    expect(leagues.error.value).not.toBeNull();
+    expect(AppConfig().leagueId).toBe("HC New League");
   });
 });

@@ -231,3 +231,41 @@ Item Level: 80
     expect(item.info.icon).toMatch(/^https:/);
   });
 });
+
+describe("Items the trade site's item list doesn't have yet", () => {
+  beforeEach(async () => {
+    setupTests();
+    await init("en");
+  });
+
+  it.each([
+    ["Currency", "Bloodbound Essence", "bloodbound-essence"],
+    ["Currency", "Essence of the Sanguar", "essence-of-the-sanguar"],
+    ["Currency", "Mark of Silas", "mark-of-silas"],
+    ["Currency", "Bat Idol", "bat-idol"],
+  ])("recognizes %s %s", (rarity, name, tradeTag) => {
+    const item = parseClipboard(`Item Class: Stackable Currency
+Rarity: ${rarity}
+${name}
+--------
+Stack Size: 1/20
+`)._unsafeUnwrap();
+
+    expect(item.info.refName).toBe(name);
+    expect(item.info.tradeTag).toBe(tradeTag);
+    expect(item.info.icon).toMatch(/^https:/);
+  });
+
+  it("recognizes the Enriched amulets as bases", () => {
+    const item = parseClipboard(`Item Class: Amulets
+Rarity: Rare
+Doom Choker
+Enriched Crimson Amulet
+--------
+Item Level: 80
+`)._unsafeUnwrap();
+
+    expect(item.info.refName).toBe("Enriched Crimson Amulet");
+    expect(item.category).toBe("Amulet");
+  });
+});

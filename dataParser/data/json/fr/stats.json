@@ -639,6 +639,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1095321948",
+                    "text": "Inflige Or en fusion au Toucher si vous avez infligé un Étourdissement massif a une cible au cours des 10 dernières secondes",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1099200124",
                     "text": "Vous gagnez une Charge de pouvoir par seconde si vous n'avez pas perdu de Charges de pouvoir Récemment",
                     "type": "explicit"
@@ -3274,6 +3279,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1956823238",
+                    "text": "Vos Aptitudes traitent les cibles Foudroyées comme si elles étaient également Gelées\nVous pouvez Consommer le Foudroiement des cibles comme si elles étaient Gelées",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1961849903",
                     "text": "Vous ne pouvez pas utiliser d'Attaques à Projectiles",
                     "type": "explicit"
@@ -3576,6 +3586,11 @@
                 {
                     "id": "explicit.stat_2092597503",
                     "text": "Your Sand Disks are Vampiric",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2095463804",
+                    "text": "Les Sorts non Canalisés Rajoutent #% de leurs Dégâts sous forme de Dégâts de Feu par tranche de 100 de votre Mana actuel",
                     "type": "explicit"
                 },
                 {
@@ -4470,7 +4485,7 @@
                 },
                 {
                     "id": "explicit.stat_239702896",
-                    "text": "Requires no charge to use",
+                    "text": "Requires no charge to use\nCannot be used more than once per second",
                     "type": "explicit"
                 },
                 {
@@ -5524,6 +5539,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2635869389",
+                    "text": "Vous êtes Insensible à l'Embrasement",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2637470878",
                     "text": "Le Bris d'Armure a #% d'Augmentation de Durée",
                     "type": "explicit"
@@ -5754,6 +5774,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2692607668",
+                    "text": "#% d'Augmentation de l'Effet de Marionnettiste",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2694482655",
                     "text": "#% au Bonus de Dégâts Critiques",
                     "type": "explicit"
@@ -5811,6 +5836,11 @@
                 {
                     "id": "explicit.stat_2706625504",
                     "text": "Les Projectiles ont #% d'Augmentation des chances de Touche critique contre les Ennemis situés à plus de 6m",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2707870225",
+                    "text": "Les Attaques Rajoutent #% de leurs Dégâts sous forme de Dégâts Physiques",
                     "type": "explicit"
                 },
                 {
@@ -6664,6 +6694,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|10048",
+                    "text": "Attribue Greatsword",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|10169",
                     "text": "Attribue Sans entraves",
                     "type": "explicit"
@@ -7009,6 +7044,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|14799",
+                    "text": "Attribue Necrolyte",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|14865",
                     "text": "Attribue Grandstanding",
                     "type": "explicit"
@@ -7159,8 +7199,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|16820",
+                    "text": "Attribue Heart of the Brave",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|16940",
                     "text": "Attribue Nature arcanique",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|16981",
+                    "text": "Attribue For Justice",
                     "type": "explicit"
                 },
                 {
@@ -7279,6 +7329,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|18357",
+                    "text": "Attribue Torturer's Thrill",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|18397",
                     "text": "Attribue Dégustation de sang",
                     "type": "explicit"
@@ -7324,6 +7379,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|19183",
+                    "text": "Attribue Frapper juste",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|19195",
+                    "text": "Attribue Calice ancré",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|19236",
                     "text": "Attribue Rempart anti-projectiles",
                     "type": "explicit"
@@ -7336,6 +7401,11 @@
                 {
                     "id": "explicit.stat_2954116742|19337",
                     "text": "Attribue Salve de précision",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|19391",
+                    "text": "Attribue Flamme ravageuse",
                     "type": "explicit"
                 },
                 {
@@ -7519,6 +7589,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|2226",
+                    "text": "Attribue Apostle of Decay",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|22532",
                     "text": "Attribue Paralysie redoutable",
                     "type": "explicit"
@@ -7676,6 +7751,11 @@
                 {
                     "id": "explicit.stat_2954116742|24344",
                     "text": "Attribue Viridi's Will",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|24387",
+                    "text": "Attribue Dekhara Swiftness",
                     "type": "explicit"
                 },
                 {
@@ -7839,6 +7919,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|26363",
+                    "text": "Attribue Voyageur exténué",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|26447",
                     "text": "Attribue Refocalisation",
                     "type": "explicit"
@@ -7900,7 +7985,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|27417",
-                    "text": "Attribue Pacte de Prospéro",
+                    "text": "Attribue Expert en explosifs",
                     "type": "explicit"
                 },
                 {
@@ -8586,6 +8671,11 @@
                 {
                     "id": "explicit.stat_2954116742|35966",
                     "text": "Attribue Tissu cardiaque",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|3608",
+                    "text": "Attribue Battle Dance",
                     "type": "explicit"
                 },
                 {
@@ -9689,6 +9779,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|49770",
+                    "text": "Attribue Blade Transistor",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|4985",
                     "text": "Attribue Volte-face",
                     "type": "explicit"
@@ -10069,6 +10164,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|54425",
+                    "text": "Attribue Concoction céleste",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|54603",
+                    "text": "Attribue Cataclysm",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|54640",
                     "text": "Attribue Constrictif",
                     "type": "explicit"
@@ -10146,6 +10251,11 @@
                 {
                     "id": "explicit.stat_2954116742|55375",
                     "text": "Attribue Léchage de blessures",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|55449",
+                    "text": "Attribue Stopping Power",
                     "type": "explicit"
                 },
                 {
@@ -10569,6 +10679,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|60955",
+                    "text": "Attribue Kaom's Roar",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|60992",
                     "text": "Attribue Gardien attentionné",
                     "type": "explicit"
@@ -10586,6 +10701,11 @@
                 {
                     "id": "explicit.stat_2954116742|61112",
                     "text": "Attribue Rouler et Frapper",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|61197",
+                    "text": "Attribue Sanguine Rite",
                     "type": "explicit"
                 },
                 {
@@ -10804,6 +10924,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|64321",
+                    "text": "Attribue Stomped",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|64326",
+                    "text": "Attribue Danger Close",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|64415",
                     "text": "Attribue Hébétement fracassant",
                     "type": "explicit"
@@ -10981,6 +11111,11 @@
                 {
                     "id": "explicit.stat_2954116742|7668",
                     "text": "Attribue Peur écrasante",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|7706",
+                    "text": "Attribue Crypt Acolyte",
                     "type": "explicit"
                 },
                 {
@@ -12816,6 +12951,11 @@
                 {
                     "id": "explicit.stat_3441651621",
                     "text": "# Dégâts Physiques subis de la part des Attaques au Toucher",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_3444701933",
+                    "text": "Hulking Form",
                     "type": "explicit"
                 },
                 {
@@ -15469,6 +15609,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4158776678",
+                    "text": "#% of Damage with Werewolf and Ice Fragment Skills Converted to Lightning Damage",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4159248054",
                     "text": "#% d'Augmentation de la Vitesse de recharge des Cris de guerre",
                     "type": "explicit"
@@ -15955,1507 +16100,1507 @@
                 },
                 {
                     "id": "explicit.stat_448592698|1",
-                    "text": "+# au Niveau de toutes les Aptitudes de Déclenchement lors de Critiques",
+                    "text": "+# au Niveau de toutes les Aptitudes « Déclenchement lors de Critiques »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|10",
-                    "text": "+# au Niveau de toutes les Aptitudes de Sacrifice",
+                    "text": "+# au Niveau de toutes les Aptitudes « Sacrifice »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|100",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tir de barrage",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tir de barrage »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|101",
-                    "text": "+# au Niveau de toutes les Aptitudes de Mages de givre squelettiques",
+                    "text": "+# au Niveau de toutes les Aptitudes « Mages de givre squelettiques »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|102",
-                    "text": "+# au Niveau de toutes les Aptitudes de Rafale de vent",
+                    "text": "+# au Niveau de toutes les Aptitudes « Rafale de vent »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|103",
-                    "text": "+# au Niveau de toutes les Aptitudes de Frappe de glace",
+                    "text": "+# au Niveau de toutes les Aptitudes « Frappe de glace »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|104",
-                    "text": "+# au Niveau de toutes les Aptitudes de Grenade suffocante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Grenade suffocante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|105",
-                    "text": "+# au Niveau de toutes les Aptitudes de Offrande de douleur",
+                    "text": "+# au Niveau de toutes les Aptitudes « Offrande de douleur »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|106",
-                    "text": "+# au Niveau de toutes les Aptitudes de Déluge céraunien",
+                    "text": "+# au Niveau de toutes les Aptitudes « Déluge céraunien »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|107",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tempête d'ossements",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tempête d'ossements »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|108",
-                    "text": "+# au Niveau de toutes les Aptitudes de Prolifération toxique",
+                    "text": "+# au Niveau de toutes les Aptitudes « Prolifération toxique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|109",
-                    "text": "+# au Niveau de toutes les Aptitudes de Orbe solaire",
+                    "text": "+# au Niveau de toutes les Aptitudes « Orbe solaire »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|11",
-                    "text": "+# au Niveau de toutes les Aptitudes de Archimage",
+                    "text": "+# au Niveau de toutes les Aptitudes « Archimage »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|110",
-                    "text": "+# au Niveau de toutes les Aptitudes de Flèche foudroyante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Flèche foudroyante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|111",
-                    "text": "+# au Niveau de toutes les Aptitudes de Claquement",
+                    "text": "+# au Niveau de toutes les Aptitudes « Claquement »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|112",
-                    "text": "+# au Niveau de toutes les Aptitudes de Frappe parfaite",
+                    "text": "+# au Niveau de toutes les Aptitudes « Frappe parfaite »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|113",
-                    "text": "+# au Niveau de toutes les Aptitudes de Bouclier résonnant",
+                    "text": "+# au Niveau de toutes les Aptitudes « Bouclier résonnant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|114",
-                    "text": "+# au Niveau de toutes les Aptitudes de Déflagration volcanique",
+                    "text": "+# au Niveau de toutes les Aptitudes « Déflagration volcanique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|115",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tir rapide",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tir rapide »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|116",
-                    "text": "+# au Niveau de toutes les Aptitudes de Éclats de glace",
+                    "text": "+# au Niveau de toutes les Aptitudes « Éclats de glace »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|117",
-                    "text": "+# au Niveau de toutes les Aptitudes de Éclats électrochoquants",
+                    "text": "+# au Niveau de toutes les Aptitudes « Éclats électrochoquants »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|118",
-                    "text": "+# au Niveau de toutes les Aptitudes de Salve glaçante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Salve glaçante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|119",
-                    "text": "+# au Niveau de toutes les Aptitudes de Armure arctique",
+                    "text": "+# au Niveau de toutes les Aptitudes « Armure arctique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|12",
-                    "text": "+# au Niveau de toutes les Aptitudes de Berserk",
+                    "text": "+# au Niveau de toutes les Aptitudes « Berserk »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|120",
-                    "text": "+# au Niveau de toutes les Aptitudes de Héraut de la cendre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Héraut de la cendre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|121",
-                    "text": "+# au Niveau de toutes les Aptitudes de Héraut de la glace",
+                    "text": "+# au Niveau de toutes les Aptitudes « Héraut de la glace »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|122",
-                    "text": "+# au Niveau de toutes les Aptitudes de Héraut du tonnerre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Héraut du tonnerre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|123",
-                    "text": "+# au Niveau de toutes les Aptitudes de Porte-peste",
+                    "text": "+# au Niveau de toutes les Aptitudes « Porte-peste »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|124",
-                    "text": "+# au Niveau de toutes les Aptitudes de Danse fantomatique",
+                    "text": "+# au Niveau de toutes les Aptitudes « Danse fantomatique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|125",
-                    "text": "+# au Niveau de toutes les Aptitudes de Reliquats de Mana",
+                    "text": "+# au Niveau de toutes les Aptitudes « Reliquats de Mana »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|126",
-                    "text": "+# au Niveau de toutes les Aptitudes de Barrière magmatique",
+                    "text": "+# au Niveau de toutes les Aptitudes « Barrière magmatique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|127",
-                    "text": "+# au Niveau de toutes les Aptitudes de Esprits enragés",
+                    "text": "+# au Niveau de toutes les Aptitudes « Esprits enragés »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|128",
-                    "text": "+# au Niveau de toutes les Aptitudes de Danseur du vent",
+                    "text": "+# au Niveau de toutes les Aptitudes « Danseur du vent »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|129",
-                    "text": "+# au Niveau de toutes les Aptitudes de Festin sinistre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Festin sinistre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|13",
-                    "text": "+# au Niveau de toutes les Aptitudes de Frappe fulgurante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Frappe fulgurante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|130",
-                    "text": "+# au Niveau de toutes les Aptitudes de Armure de récupération",
+                    "text": "+# au Niveau de toutes les Aptitudes « Armure de récupération »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|131",
-                    "text": "+# au Niveau de toutes les Aptitudes de Étendard de guerre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Étendard de guerre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|132",
-                    "text": "+# au Niveau de toutes les Aptitudes de Présence flétrissante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Présence flétrissante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|133",
-                    "text": "+# au Niveau de toutes les Aptitudes de Charge au bouclier",
+                    "text": "+# au Niveau de toutes les Aptitudes « Charge au bouclier »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|134",
-                    "text": "+# au Niveau de toutes les Aptitudes de Affaiblissement",
+                    "text": "+# au Niveau de toutes les Aptitudes « Affaiblissement »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|135",
-                    "text": "+# au Niveau de toutes les Aptitudes de Brise-armure",
+                    "text": "+# au Niveau de toutes les Aptitudes « Brise-armure »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|136",
-                    "text": "+# au Niveau de toutes les Aptitudes de Totem sismique",
+                    "text": "+# au Niveau de toutes les Aptitudes « Totem sismique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|137",
-                    "text": "+# au Niveau de toutes les Aptitudes de Cri infernal",
+                    "text": "+# au Niveau de toutes les Aptitudes « Cri infernal »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|138",
-                    "text": "+# au Niveau de toutes les Aptitudes de Orbe des orages",
+                    "text": "+# au Niveau de toutes les Aptitudes « Orbe des orages »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|139",
-                    "text": "+# au Niveau de toutes les Aptitudes de Drain d'essence",
+                    "text": "+# au Niveau de toutes les Aptitudes « Drain d'essence »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|14",
-                    "text": "+# au Niveau de toutes les Aptitudes de Chaînes temporelles",
+                    "text": "+# au Niveau de toutes les Aptitudes « Chaînes temporelles »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|140",
-                    "text": "+# au Niveau de toutes les Aptitudes de Globe de givre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Globe de givre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|141",
-                    "text": "+# au Niveau de toutes les Aptitudes de Incendiaires squelettiques",
+                    "text": "+# au Niveau de toutes les Aptitudes « Incendiaires squelettiques »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|142",
-                    "text": "+# au Niveau de toutes les Aptitudes de Grenade assourdissante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Grenade assourdissante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|143",
-                    "text": "+# au Niveau de toutes les Aptitudes de Paume stupéfiante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Paume stupéfiante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|144",
-                    "text": "+# au Niveau de toutes les Aptitudes de Cloche tempétueuse",
+                    "text": "+# au Niveau de toutes les Aptitudes « Cloche tempétueuse »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|145",
-                    "text": "+# au Niveau de toutes les Aptitudes de Cage d'ossements",
+                    "text": "+# au Niveau de toutes les Aptitudes « Cage d'ossements »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|146",
-                    "text": "+# au Niveau de toutes les Aptitudes de Flèche mande-orage",
+                    "text": "+# au Niveau de toutes les Aptitudes « Flèche mande-orage »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|147",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tir d'élite",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tir d'élite »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|148",
-                    "text": "+# au Niveau de toutes les Aptitudes de Flèche agrippante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Flèche agrippante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|149",
-                    "text": "+# au Niveau de toutes les Aptitudes de Fusillade de braises",
+                    "text": "+# au Niveau de toutes les Aptitudes « Fusillade de braises »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|15",
-                    "text": "+# au Niveau de toutes les Aptitudes de Conflagration",
+                    "text": "+# au Niveau de toutes les Aptitudes « Conflagration »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|150",
-                    "text": "+# au Niveau de toutes les Aptitudes de Carreaux à haute vélocité",
+                    "text": "+# au Niveau de toutes les Aptitudes « Carreaux à haute vélocité »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|151",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tir incendiaire",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tir incendiaire »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|152",
-                    "text": "+# au Niveau de toutes les Aptitudes de Bond abasourdissant",
+                    "text": "+# au Niveau de toutes les Aptitudes « Bond abasourdissant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|153",
-                    "text": "+# au Niveau de toutes les Aptitudes de Nova de glace",
+                    "text": "+# au Niveau de toutes les Aptitudes « Nova de glace »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|154",
-                    "text": "+# au Niveau de toutes les Aptitudes de Étincelle",
+                    "text": "+# au Niveau de toutes les Aptitudes « Étincelle »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|155",
-                    "text": "+# au Niveau de toutes les Aptitudes de Grondement de tonnerre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Grondement de tonnerre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|156",
-                    "text": "+# au Niveau de toutes les Aptitudes de Flèche de foudre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Flèche de foudre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|157",
-                    "text": "+# au Niveau de toutes les Aptitudes de Bombe de givre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Bombe de givre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|158",
-                    "text": "+# au Niveau de toutes les Aptitudes de Séisme",
+                    "text": "+# au Niveau de toutes les Aptitudes « Séisme »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|159",
-                    "text": "+# au Niveau de toutes les Aptitudes de Contagion",
+                    "text": "+# au Niveau de toutes les Aptitudes « Contagion »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|16",
-                    "text": "+# au Niveau de toutes les Aptitudes de Brutes squelettiques",
+                    "text": "+# au Niveau de toutes les Aptitudes « Brutes squelettiques »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|160",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tireurs d'élite squelettiques",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tireurs d'élite squelettiques »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|161",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tireurs d'élite squelettiques",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tireurs d'élite squelettiques »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|162",
-                    "text": "+# au Niveau de toutes les Aptitudes de Mur de flammes",
+                    "text": "+# au Niveau de toutes les Aptitudes « Mur de flammes »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|163",
-                    "text": "+# au Niveau de toutes les Aptitudes de Brise-os",
+                    "text": "+# au Niveau de toutes les Aptitudes « Brise-os »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|164",
-                    "text": "+# au Niveau de toutes les Aptitudes de Fracas déferlant",
+                    "text": "+# au Niveau de toutes les Aptitudes « Fracas déferlant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|165",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tir de fuite",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tir de fuite »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|166",
-                    "text": "+# au Niveau de toutes les Aptitudes de Déferlement de glace",
+                    "text": "+# au Niveau de toutes les Aptitudes « Déferlement de glace »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|167",
-                    "text": "+# au Niveau de toutes les Aptitudes de Paume meurtrière",
+                    "text": "+# au Niveau de toutes les Aptitudes « Paume meurtrière »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|168",
-                    "text": "+# au Niveau de toutes les Aptitudes de Grenade explosive",
+                    "text": "+# au Niveau de toutes les Aptitudes « Grenade explosive »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|169",
-                    "text": "+# au Niveau de toutes les Aptitudes de Terre gelée",
+                    "text": "+# au Niveau de toutes les Aptitudes « Terre gelée »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|17",
-                    "text": "+# au Niveau de toutes les Aptitudes de Clercs squelettiques",
+                    "text": "+# au Niveau de toutes les Aptitudes « Clercs squelettiques »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|170",
-                    "text": "+# au Niveau de toutes les Aptitudes de Exhumation",
+                    "text": "+# au Niveau de toutes les Aptitudes « Exhumation »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|171",
-                    "text": "+# au Niveau de toutes les Aptitudes de Flèche éclate-poison",
+                    "text": "+# au Niveau de toutes les Aptitudes « Flèche éclate-poison »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|172",
-                    "text": "+# au Niveau de toutes les Aptitudes de Flèche paratonnerre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Flèche paratonnerre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|173",
-                    "text": "+# au Niveau de toutes les Aptitudes de Carreaux à fragmentation",
+                    "text": "+# au Niveau de toutes les Aptitudes « Carreaux à fragmentation »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|174",
-                    "text": "+# au Niveau de toutes les Aptitudes de Carreaux perceurs d'armure",
+                    "text": "+# au Niveau de toutes les Aptitudes « Carreaux perceurs d'armure »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|175",
-                    "text": "+# au Niveau de toutes les Aptitudes de Carreaux de permagivre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Carreaux de permagivre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|176",
-                    "text": "+# au Niveau de toutes les Aptitudes de Assaut rapide",
+                    "text": "+# au Niveau de toutes les Aptitudes « Assaut rapide »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|177",
-                    "text": "+# au Niveau de toutes les Aptitudes de Désengagement",
+                    "text": "+# au Niveau de toutes les Aptitudes « Désengagement »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|178",
-                    "text": "+# au Niveau de toutes les Aptitudes de Traque sanguinaire",
+                    "text": "+# au Niveau de toutes les Aptitudes « Traque sanguinaire »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|179",
-                    "text": "+# au Niveau de toutes les Aptitudes de Taillade tourbillonnante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Taillade tourbillonnante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|18",
-                    "text": "+# au Niveau de toutes les Aptitudes de Œil de l'hiver",
+                    "text": "+# au Niveau de toutes les Aptitudes « Œil de l'hiver »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|180",
-                    "text": "+# au Niveau de toutes les Aptitudes de Champ de lances",
+                    "text": "+# au Niveau de toutes les Aptitudes « Champ de lances »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|181",
-                    "text": "+# au Niveau de toutes les Aptitudes de Lance de foudre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Lance de foudre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|182",
-                    "text": "+# au Niveau de toutes les Aptitudes de Lance glaciale",
+                    "text": "+# au Niveau de toutes les Aptitudes « Lance glaciale »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|183",
-                    "text": "+# au Niveau de toutes les Aptitudes de Trombe",
+                    "text": "+# au Niveau de toutes les Aptitudes « Trombe »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|184",
-                    "text": "+# au Niveau de toutes les Aptitudes de Lance explosive",
+                    "text": "+# au Niveau de toutes les Aptitudes « Lance explosive »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|185",
-                    "text": "+# au Niveau de toutes les Aptitudes de Bond tonitruant",
+                    "text": "+# au Niveau de toutes les Aptitudes « Bond tonitruant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|186",
-                    "text": "+# au Niveau de toutes les Aptitudes de Héraut du sang",
+                    "text": "+# au Niveau de toutes les Aptitudes « Héraut du sang »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|187",
-                    "text": "+# au Niveau de toutes les Aptitudes de Lance tourbillon",
+                    "text": "+# au Niveau de toutes les Aptitudes « Lance tourbillon »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|188",
-                    "text": "+# au Niveau de toutes les Aptitudes de Frappes primitives",
+                    "text": "+# au Niveau de toutes les Aptitudes « Frappes primitives »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|189",
-                    "text": "+# au Niveau de toutes les Aptitudes de Crocs de givre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Crocs de givre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|19",
-                    "text": "+# au Niveau de toutes les Aptitudes de Vecteur de foudre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Vecteur de foudre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|190",
-                    "text": "+# au Niveau de toutes les Aptitudes de Furie du serpent des vents",
+                    "text": "+# au Niveau de toutes les Aptitudes « Furie du serpent des vents »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|191",
-                    "text": "+# au Niveau de toutes les Aptitudes de Râtissage",
+                    "text": "+# au Niveau de toutes les Aptitudes « Râtissage »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|192",
-                    "text": "+# au Niveau de toutes les Aptitudes de Marque du limier",
+                    "text": "+# au Niveau de toutes les Aptitudes « Marque du limier »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|193",
-                    "text": "+# au Niveau de toutes les Aptitudes de Compagnon dompté",
+                    "text": "+# au Niveau de toutes les Aptitudes « Compagnon dompté »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|194",
-                    "text": "+# au Niveau de toutes les Aptitudes de Lance de Solaris",
+                    "text": "+# au Niveau de toutes les Aptitudes « Lance de Solaris »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|195",
-                    "text": "+# au Niveau de toutes les Aptitudes de Lance de tempête",
+                    "text": "+# au Niveau de toutes les Aptitudes « Lance de tempête »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|196",
-                    "text": "+# au Niveau de toutes les Aptitudes de Déchirure élémentaire",
+                    "text": "+# au Niveau de toutes les Aptitudes « Déchirure élémentaire »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|197",
-                    "text": "+# au Niveau de toutes les Aptitudes de Trinité",
+                    "text": "+# au Niveau de toutes les Aptitudes « Trinité »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|198",
-                    "text": "+# au Niveau de toutes les Aptitudes de Traînée de Chausse-trappes",
+                    "text": "+# au Niveau de toutes les Aptitudes « Traînée de Chausse-trappes »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|199",
-                    "text": "+# au Niveau de toutes les Aptitudes de Héraut du sang",
+                    "text": "+# au Niveau de toutes les Aptitudes « Héraut du sang »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|2",
-                    "text": "+# au Niveau de toutes les Aptitudes de Déclenchement lors de l'Esquive",
+                    "text": "+# au Niveau de toutes les Aptitudes « Déclenchement lors de l'Esquive »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|20",
-                    "text": "+# au Niveau de toutes les Aptitudes de Volée en spirale",
+                    "text": "+# au Niveau de toutes les Aptitudes « Volée en spirale »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|200",
-                    "text": "+# au Niveau de toutes les Aptitudes de Invocation de Spectre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Invocation de Spectre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|201",
-                    "text": "+# au Niveau de toutes les Aptitudes de Compagnon dompté",
+                    "text": "+# au Niveau de toutes les Aptitudes « Compagnon dompté »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|202",
-                    "text": "+# au Niveau de toutes les Aptitudes de Convalescence",
+                    "text": "+# au Niveau de toutes les Aptitudes « Convalescence »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|203",
-                    "text": "+# au Niveau de toutes les Aptitudes de Exécution des faibles",
+                    "text": "+# au Niveau de toutes les Aptitudes « Exécution des faibles »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|204",
-                    "text": "+# au Niveau de toutes les Aptitudes de Essaim vorace",
+                    "text": "+# au Niveau de toutes les Aptitudes « Essaim vorace »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|205",
-                    "text": "+# au Niveau de toutes les Aptitudes de Protection de fer",
+                    "text": "+# au Niveau de toutes les Aptitudes « Protection de fer »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|206",
-                    "text": "+# au Niveau de toutes les Aptitudes de Cri fortifiant",
+                    "text": "+# au Niveau de toutes les Aptitudes « Cri fortifiant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|207",
-                    "text": "+# au Niveau de toutes les Aptitudes de Marteau de forge",
+                    "text": "+# au Niveau de toutes les Aptitudes « Marteau de forge »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|208",
-                    "text": "+# au Niveau de toutes les Aptitudes de Cri ancestral",
+                    "text": "+# au Niveau de toutes les Aptitudes « Cri ancestral »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|209",
-                    "text": "+# au Niveau de toutes les Aptitudes de Domaine toxique",
+                    "text": "+# au Niveau de toutes les Aptitudes « Domaine toxique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|21",
-                    "text": "+# au Niveau de toutes les Aptitudes de Totem Guerrier ancestral",
+                    "text": "+# au Niveau de toutes les Aptitudes « Totem Guerrier ancestral »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|210",
-                    "text": "+# au Niveau de toutes les Aptitudes de Flèches à pointe de glace",
+                    "text": "+# au Niveau de toutes les Aptitudes « Flèches à pointe de glace »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|211",
-                    "text": "+# au Niveau de toutes les Aptitudes de Dards de givre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Dards de givre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|212",
-                    "text": "+# au Niveau de toutes les Aptitudes de Canon mortier",
+                    "text": "+# au Niveau de toutes les Aptitudes « Canon mortier »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|213",
-                    "text": "+# au Niveau de toutes les Aptitudes de Mirage projeté",
+                    "text": "+# au Niveau de toutes les Aptitudes « Mirage projeté »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|214",
-                    "text": "+# au Niveau de toutes les Aptitudes de Siphonnage des éléments",
+                    "text": "+# au Niveau de toutes les Aptitudes « Siphonnage des éléments »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|215",
-                    "text": "+# au Niveau de toutes les Aptitudes de Déclenchement lors d'Altérations élémentaires",
+                    "text": "+# au Niveau de toutes les Aptitudes « Déclenchement lors d'Altérations élémentaires »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|216",
-                    "text": "+# au Niveau de toutes les Aptitudes de Sensibilité aux éléments",
+                    "text": "+# au Niveau de toutes les Aptitudes « Sensibilité aux éléments »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|217",
-                    "text": "+# au Niveau de toutes les Aptitudes de Magma déferlant",
+                    "text": "+# au Niveau de toutes les Aptitudes « Magma déferlant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|218",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tornade",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tornade »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|219",
-                    "text": "+# au Niveau de toutes les Aptitudes de Volcan",
+                    "text": "+# au Niveau de toutes les Aptitudes « Volcan »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|22",
-                    "text": "+# au Niveau de toutes les Aptitudes de Offrande de l'âme",
+                    "text": "+# au Niveau de toutes les Aptitudes « Offrande de l'âme »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|220",
-                    "text": "+# au Niveau de toutes les Aptitudes de Meute de loups",
+                    "text": "+# au Niveau de toutes les Aptitudes « Meute de loups »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|221",
-                    "text": "+# au Niveau de toutes les Aptitudes de Bondissement",
+                    "text": "+# au Niveau de toutes les Aptitudes « Bondissement »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|222",
-                    "text": "+# au Niveau de toutes les Aptitudes de Charge sauvage",
+                    "text": "+# au Niveau de toutes les Aptitudes « Charge sauvage »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|223",
-                    "text": "+# au Niveau de toutes les Aptitudes de Orage",
+                    "text": "+# au Niveau de toutes les Aptitudes « Orage »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|224",
-                    "text": "+# au Niveau de toutes les Aptitudes de Fracas bestial",
+                    "text": "+# au Niveau de toutes les Aptitudes « Fracas bestial »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|225",
-                    "text": "+# au Niveau de toutes les Aptitudes de Rugissement féroce",
+                    "text": "+# au Niveau de toutes les Aptitudes « Rugissement féroce »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|226",
-                    "text": "+# au Niveau de toutes les Aptitudes de Totem incantateur",
+                    "text": "+# au Niveau de toutes les Aptitudes « Totem incantateur »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|227",
-                    "text": "+# au Niveau de toutes les Aptitudes de Coup d'aile",
+                    "text": "+# au Niveau de toutes les Aptitudes « Coup d'aile »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|228",
-                    "text": "+# au Niveau de toutes les Aptitudes de Barrage d'huile",
+                    "text": "+# au Niveau de toutes les Aptitudes « Barrage d'huile »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|229",
-                    "text": "+# au Niveau de toutes les Aptitudes de Souffle de flammes",
+                    "text": "+# au Niveau de toutes les Aptitudes « Souffle de flammes »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|23",
-                    "text": "+# au Niveau de toutes les Aptitudes de Marteau des Dieux",
+                    "text": "+# au Niveau de toutes les Aptitudes « Marteau des Dieux »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|230",
-                    "text": "+# au Niveau de toutes les Aptitudes de Enchevêtrement",
+                    "text": "+# au Niveau de toutes les Aptitudes « Enchevêtrement »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|231",
-                    "text": "+# au Niveau de toutes les Aptitudes de Fureur de la montagne",
+                    "text": "+# au Niveau de toutes les Aptitudes « Fureur de la montagne »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|232",
-                    "text": "+# au Niveau de toutes les Aptitudes de Taillade croisée",
+                    "text": "+# au Niveau de toutes les Aptitudes « Taillade croisée »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|233",
-                    "text": "+# au Niveau de toutes les Aptitudes de Assaut lunaire",
+                    "text": "+# au Niveau de toutes les Aptitudes « Assaut lunaire »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|234",
-                    "text": "+# au Niveau de toutes les Aptitudes de Dévoration",
+                    "text": "+# au Niveau de toutes les Aptitudes « Dévoration »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|235",
-                    "text": "+# au Niveau de toutes les Aptitudes de Lianes cinglantes",
+                    "text": "+# au Niveau de toutes les Aptitudes « Lianes cinglantes »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|236",
-                    "text": "+# au Niveau de toutes les Aptitudes de Bénédiction lunaire",
+                    "text": "+# au Niveau de toutes les Aptitudes « Bénédiction lunaire »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|237",
-                    "text": "+# au Niveau de toutes les Aptitudes de Hurlement arctique",
+                    "text": "+# au Niveau de toutes les Aptitudes « Hurlement arctique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|238",
-                    "text": "+# au Niveau de toutes les Aptitudes de Roncier",
+                    "text": "+# au Niveau de toutes les Aptitudes « Roncier »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|239",
-                    "text": "+# au Niveau de toutes les Aptitudes de Rage éternelle",
+                    "text": "+# au Niveau de toutes les Aptitudes « Rage éternelle »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|24",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tir en cascade",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tir en cascade »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|240",
-                    "text": "+# au Niveau de toutes les Aptitudes de Fureur sauvage",
+                    "text": "+# au Niveau de toutes les Aptitudes « Fureur sauvage »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|241",
-                    "text": "+# au Niveau de toutes les Aptitudes de Calamité ambulante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Calamité ambulante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|242",
-                    "text": "+# au Niveau de toutes les Aptitudes de Peau d'écorce",
+                    "text": "+# au Niveau de toutes les Aptitudes « Peau d'écorce »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|243",
-                    "text": "+# au Niveau de toutes les Aptitudes de Évocation féroce",
+                    "text": "+# au Niveau de toutes les Aptitudes « Évocation féroce »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|244",
-                    "text": "+# au Niveau de toutes les Aptitudes de Bombe vivante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Bombe vivante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|245",
-                    "text": "+# au Niveau de toutes les Aptitudes de Soul Extraction",
+                    "text": "+# au Niveau de toutes les Aptitudes « Extraction d'âme »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|246",
-                    "text": "+# au Niveau de toutes les Aptitudes de Frappe de vipère",
+                    "text": "+# au Niveau de toutes les Aptitudes « Frappe de vipère »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|247",
-                    "text": "+# au Niveau de toutes les Aptitudes de Entaille tellurique",
+                    "text": "+# au Niveau de toutes les Aptitudes « Entaille tellurique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|248",
-                    "text": "+# au Niveau de toutes les Aptitudes de Plongée de lame",
+                    "text": "+# au Niveau de toutes les Aptitudes « Plongée de lame »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|249",
-                    "text": "+# au Niveau de toutes les Aptitudes de Arcane Parry",
+                    "text": "+# au Niveau de toutes les Aptitudes « Parade arcanique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|25",
-                    "text": "+# au Niveau de toutes les Aptitudes de Explosion de plasma",
+                    "text": "+# au Niveau de toutes les Aptitudes « Explosion de plasma »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|250",
-                    "text": "+# au Niveau de toutes les Aptitudes de Lame ensanglantée",
+                    "text": "+# au Niveau de toutes les Aptitudes « Lame ensanglantée »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|251",
-                    "text": "+# au Niveau de toutes les Aptitudes de Balayage de sable",
+                    "text": "+# au Niveau de toutes les Aptitudes « Balayage de sable »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|252",
-                    "text": "+# au Niveau de toutes les Aptitudes de Cyclone",
+                    "text": "+# au Niveau de toutes les Aptitudes « Cyclone »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|253",
-                    "text": "+# au Niveau de toutes les Aptitudes de Engagement",
+                    "text": "+# au Niveau de toutes les Aptitudes « Engagement »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|254",
-                    "text": "+# au Niveau de toutes les Aptitudes de Ruée lacérante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Ruée lacérante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|255",
-                    "text": "+# au Niveau de toutes les Aptitudes de Perforation",
+                    "text": "+# au Niveau de toutes les Aptitudes « Perforation »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|256",
-                    "text": "+# au Niveau de toutes les Aptitudes de Taillade chargée",
+                    "text": "+# au Niveau de toutes les Aptitudes « Taillade chargée »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|257",
-                    "text": "+# au Niveau de toutes les Aptitudes de Hémorragie",
+                    "text": "+# au Niveau de toutes les Aptitudes « Hémorragie »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|258",
-                    "text": "+# au Niveau de toutes les Aptitudes de Echoing Strikes",
+                    "text": "+# au Niveau de toutes les Aptitudes « Frappes résonnantes »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|259",
-                    "text": "+# au Niveau de toutes les Aptitudes de Worldcutter",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tranche-monde »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|26",
-                    "text": "+# au Niveau de toutes les Aptitudes de Grenade à fragmentation",
+                    "text": "+# au Niveau de toutes les Aptitudes « Grenade à fragmentation »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|260",
-                    "text": "+# au Niveau de toutes les Aptitudes de Slicing Winds",
+                    "text": "+# au Niveau de toutes les Aptitudes « Vents tranchants »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|261",
-                    "text": "+# au Niveau de toutes les Aptitudes de Eviscerate",
+                    "text": "+# au Niveau de toutes les Aptitudes « Éviscération »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|262",
-                    "text": "+# au Niveau de toutes les Aptitudes de Rain of Steel",
+                    "text": "+# au Niveau de toutes les Aptitudes « Pluie d'acier »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|263",
-                    "text": "+# au Niveau de toutes les Aptitudes de Intimidate",
+                    "text": "+# au Niveau de toutes les Aptitudes « Intimidation »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|264",
-                    "text": "+# au Niveau de toutes les Aptitudes de Seething Metal",
+                    "text": "+# au Niveau de toutes les Aptitudes « Métal bouillonnant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|265",
-                    "text": "+# au Niveau de toutes les Aptitudes de Blade Conduit",
+                    "text": "+# au Niveau de toutes les Aptitudes « Lame conductrice »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|266",
-                    "text": "+# au Niveau de toutes les Aptitudes de Linceul",
+                    "text": "+# au Niveau de toutes les Aptitudes « Linceul »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|267",
-                    "text": "+# au Niveau de toutes les Aptitudes de Poison Trap",
+                    "text": "+# au Niveau de toutes les Aptitudes « Piège de poison »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|268",
-                    "text": "+# au Niveau de toutes les Aptitudes de Fire Trap",
+                    "text": "+# au Niveau de toutes les Aptitudes « Piège incendiaire »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|269",
-                    "text": "+# au Niveau de toutes les Aptitudes de Piège percutant",
+                    "text": "+# au Niveau de toutes les Aptitudes « Piège percutant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|27",
-                    "text": "+# au Niveau de toutes les Aptitudes de Salve magnétique",
+                    "text": "+# au Niveau de toutes les Aptitudes « Salve magnétique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|270",
-                    "text": "+# au Niveau de toutes les Aptitudes de Piège gelant",
+                    "text": "+# au Niveau de toutes les Aptitudes « Piège gelant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|271",
-                    "text": "+# au Niveau de toutes les Aptitudes de Electrocution Trap",
+                    "text": "+# au Niveau de toutes les Aptitudes « Piège foudroyant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|272",
-                    "text": "+# au Niveau de toutes les Aptitudes de Blood Rage",
+                    "text": "+# au Niveau de toutes les Aptitudes « Rage sanguinaire  »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|273",
-                    "text": "+# au Niveau de toutes les Aptitudes de Detonate",
+                    "text": "+# au Niveau de toutes les Aptitudes « Détonation »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|274",
-                    "text": "+# au Niveau de toutes les Aptitudes de Couteaux éthérés",
+                    "text": "+# au Niveau de toutes les Aptitudes « Couteaux éthérés »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|275",
-                    "text": "+# au Niveau de toutes les Aptitudes de Pestilent Volley",
+                    "text": "+# au Niveau de toutes les Aptitudes « Volée pestilentielle »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|276",
-                    "text": "+# au Niveau de toutes les Aptitudes de Lame de la nuit",
+                    "text": "+# au Niveau de toutes les Aptitudes « Lame de la nuit »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|277",
-                    "text": "+# au Niveau de toutes les Aptitudes de Assaut ombreux",
+                    "text": "+# au Niveau de toutes les Aptitudes « Assaut ombreux »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|278",
-                    "text": "+# au Niveau de toutes les Aptitudes de Shadow Extraction",
+                    "text": "+# au Niveau de toutes les Aptitudes « Extraction ombreuse »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|279",
-                    "text": "+# au Niveau de toutes les Aptitudes de Whirling Blades",
+                    "text": "+# au Niveau de toutes les Aptitudes « Lames tourbillonnantes »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|28",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tempête imminente",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tempête imminente »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|280",
-                    "text": "+# au Niveau de toutes les Aptitudes de Null Trap",
+                    "text": "+# au Niveau de toutes les Aptitudes « Piège du néant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|281",
-                    "text": "+# au Niveau de toutes les Aptitudes de Cluster Trap",
+                    "text": "+# au Niveau de toutes les Aptitudes « Piège à dispersion »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|282",
-                    "text": "+# au Niveau de toutes les Aptitudes de Whispers of the Damned",
+                    "text": "+# au Niveau de toutes les Aptitudes « Murmures des damnés »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|283",
-                    "text": "+# au Niveau de toutes les Aptitudes de Contingency Plan",
+                    "text": "+# au Niveau de toutes les Aptitudes « Plan de secours »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|284",
-                    "text": "+# au Niveau de toutes les Aptitudes de Blade Vortex",
+                    "text": "+# au Niveau de toutes les Aptitudes « Vortex de lames »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|285",
-                    "text": "+# au Niveau de toutes les Aptitudes de Viper's Bite",
+                    "text": "+# au Niveau de toutes les Aptitudes « Morsure de vipère »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|286",
-                    "text": "+# au Niveau de toutes les Aptitudes de Cobra Lash",
+                    "text": "+# au Niveau de toutes les Aptitudes « Croc de cobra »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|287",
-                    "text": "+# au Niveau de toutes les Aptitudes de Scrap Collector",
+                    "text": "+# au Niveau de toutes les Aptitudes « Collecteur de débris »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|288",
-                    "text": "+# au Niveau de toutes les Aptitudes de Grim Bargain",
+                    "text": "+# au Niveau de toutes les Aptitudes « Marché sinistre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|289",
-                    "text": "+# au Niveau de toutes les Aptitudes de Cloak of Darkness",
+                    "text": "+# au Niveau de toutes les Aptitudes « Voile des ténèbres »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|29",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tempête de feu",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tempête de feu »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|290",
-                    "text": "+# au Niveau de toutes les Aptitudes de Eclipse",
+                    "text": "+# au Niveau de toutes les Aptitudes « Éclipse »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|291",
-                    "text": "+# au Niveau de toutes les Aptitudes de Jagged Edge",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tranchant dentelé »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|292",
-                    "text": "+# au Niveau de toutes les Aptitudes de Cauchemar",
+                    "text": "+# au Niveau de toutes les Aptitudes « Cauchemar »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|293",
-                    "text": "+# au Niveau de toutes les Aptitudes de Duplicity",
+                    "text": "+# au Niveau de toutes les Aptitudes « Duplicité »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|294",
-                    "text": "+# au Niveau de toutes les Aptitudes de Gladiator's Prowess",
+                    "text": "+# au Niveau de toutes les Aptitudes « Prouesse du gladiateur »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|295",
-                    "text": "+# au Niveau de toutes les Aptitudes de Skewer",
+                    "text": "+# au Niveau de toutes les Aptitudes « Embrochement »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|296",
-                    "text": "+# au Niveau de toutes les Aptitudes de Shock and Awe",
+                    "text": "+# au Niveau de toutes les Aptitudes « Électrocution et sidération »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|297",
-                    "text": "+# au Niveau de toutes les Aptitudes de Sandblast",
+                    "text": "+# au Niveau de toutes les Aptitudes « Vortex de sable »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|298",
-                    "text": "+# au Niveau de toutes les Aptitudes de Spirits of Solerai",
+                    "text": "+# au Niveau de toutes les Aptitudes « Esprits de Soléraï »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|299",
-                    "text": "+# au Niveau de toutes les Aptitudes de Monture Rhoa",
+                    "text": "+# au Niveau de toutes les Aptitudes « Monture Rhoa »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|3",
-                    "text": "+# au Niveau de toutes les Aptitudes de Transfert",
+                    "text": "+# au Niveau de toutes les Aptitudes « Transfert »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|30",
-                    "text": "+# au Niveau de toutes les Aptitudes de Boule de foudre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Boule de foudre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|300",
-                    "text": "+# au Niveau de toutes les Aptitudes de Molten Forge",
+                    "text": "+# au Niveau de toutes les Aptitudes « Forge en fusion »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|301",
-                    "text": "+# au Niveau de toutes les Aptitudes de Weaver's Trap",
+                    "text": "+# au Niveau de toutes les Aptitudes « Piège du tisseur »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|31",
-                    "text": "+# au Niveau de toutes les Aptitudes de Offrande d'os",
+                    "text": "+# au Niveau de toutes les Aptitudes « Offrande d'os »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|32",
-                    "text": "+# au Niveau de toutes les Aptitudes de Mages de l'orage squelettiques",
+                    "text": "+# au Niveau de toutes les Aptitudes « Mages de l'orage squelettiques »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|33",
-                    "text": "+# au Niveau de toutes les Aptitudes de Cri sismique",
+                    "text": "+# au Niveau de toutes les Aptitudes « Cri sismique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|34",
-                    "text": "+# au Niveau de toutes les Aptitudes de Explosion calamiteuse",
+                    "text": "+# au Niveau de toutes les Aptitudes « Explosion calamiteuse »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|35",
-                    "text": "+# au Niveau de toutes les Aptitudes de Assaut tourbillonnant",
+                    "text": "+# au Niveau de toutes les Aptitudes « Assaut tourbillonnant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|36",
-                    "text": "+# au Niveau de toutes les Aptitudes de Fracas superchargé",
+                    "text": "+# au Niveau de toutes les Aptitudes « Fracas superchargé »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|37",
-                    "text": "+# au Niveau de toutes les Aptitudes de Comète",
+                    "text": "+# au Niveau de toutes les Aptitudes « Comète »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|38",
-                    "text": "+# au Niveau de toutes les Aptitudes de Paume fracassante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Paume fracassante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|39",
-                    "text": "+# au Niveau de toutes les Aptitudes de Ruée effrénée",
+                    "text": "+# au Niveau de toutes les Aptitudes « Ruée effrénée »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|4",
-                    "text": "+# au Niveau de toutes les Aptitudes de Étendard de terreur",
+                    "text": "+# au Niveau de toutes les Aptitudes « Étendard de terreur »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|40",
-                    "text": "+# au Niveau de toutes les Aptitudes de Carreaux de grêle",
+                    "text": "+# au Niveau de toutes les Aptitudes « Carreaux de grêle »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|41",
-                    "text": "+# au Niveau de toutes les Aptitudes de Carreaux galvaniques",
+                    "text": "+# au Niveau de toutes les Aptitudes « Carreaux galvaniques »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|42",
-                    "text": "+# au Niveau de toutes les Aptitudes de Flèche électro-ricochante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Flèche électro-ricochante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|43",
-                    "text": "+# au Niveau de toutes les Aptitudes de Rechargement d'urgence",
+                    "text": "+# au Niveau de toutes les Aptitudes « Rechargement d'urgence »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|44",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tornade de flèches",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tornade de flèches »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|45",
-                    "text": "+# au Niveau de toutes les Aptitudes de Mur de glace",
+                    "text": "+# au Niveau de toutes les Aptitudes « Mur de glace »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|46",
-                    "text": "+# au Niveau de toutes les Aptitudes de Désespoir",
+                    "text": "+# au Niveau de toutes les Aptitudes « Désespoir »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|47",
-                    "text": "+# au Niveau de toutes les Aptitudes de Téléportation foudroyante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Téléportation foudroyante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|48",
-                    "text": "+# au Niveau de toutes les Aptitudes de Pluie de flèches",
+                    "text": "+# au Niveau de toutes les Aptitudes « Pluie de flèches »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|49",
-                    "text": "+# au Niveau de toutes les Aptitudes de Déferlement tellurique",
+                    "text": "+# au Niveau de toutes les Aptitudes « Déferlement tellurique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|5",
-                    "text": "+# au Niveau de toutes les Aptitudes de Attrition",
+                    "text": "+# au Niveau de toutes les Aptitudes « Attrition »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|50",
-                    "text": "+# au Niveau de toutes les Aptitudes de Ravageurs squelettiques",
+                    "text": "+# au Niveau de toutes les Aptitudes « Ravageurs squelettiques »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|51",
-                    "text": "+# au Niveau de toutes les Aptitudes de Baliste de siège",
+                    "text": "+# au Niveau de toutes les Aptitudes « Baliste de siège »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|52",
-                    "text": "+# au Niveau de toutes les Aptitudes de Fissure volcanique",
+                    "text": "+# au Niveau de toutes les Aptitudes « Fissure volcanique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|53",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tempête de mana",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tempête de mana »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|54",
-                    "text": "+# au Niveau de toutes les Aptitudes de Grenade à huile",
+                    "text": "+# au Niveau de toutes les Aptitudes « Grenade à huile »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|55",
-                    "text": "+# au Niveau de toutes les Aptitudes de Bâton chargé",
+                    "text": "+# au Niveau de toutes les Aptitudes « Bâton chargé »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|56",
-                    "text": "+# au Niveau de toutes les Aptitudes de Flèche détonante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Flèche détonante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|57",
-                    "text": "+# au Niveau de toutes les Aptitudes de Boule de feu",
+                    "text": "+# au Niveau de toutes les Aptitudes « Boule de feu »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|58",
-                    "text": "+# au Niveau de toutes les Aptitudes de Sombre effigie",
+                    "text": "+# au Niveau de toutes les Aptitudes « Sombre effigie »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|59",
-                    "text": "+# au Niveau de toutes les Aptitudes de Carreaux à déflagration orageuse",
+                    "text": "+# au Niveau de toutes les Aptitudes « Carreaux à déflagration orageuse »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|6",
-                    "text": "+# au Niveau de toutes les Aptitudes de Conflux élémentaire",
+                    "text": "+# au Niveau de toutes les Aptitudes « Conflux élémentaire »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|60",
-                    "text": "+# au Niveau de toutes les Aptitudes de Mantra de destruction",
+                    "text": "+# au Niveau de toutes les Aptitudes « Mantra de destruction »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|61",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tir de glace",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tir de glace »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|62",
-                    "text": "+# au Niveau de toutes les Aptitudes de Main de Chayula",
+                    "text": "+# au Niveau de toutes les Aptitudes « Main de Chayula »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|63",
-                    "text": "+# au Niveau de toutes les Aptitudes de Blasphème",
+                    "text": "+# au Niveau de toutes les Aptitudes « Blasphème »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|64",
-                    "text": "+# au Niveau de toutes les Aptitudes de Déclenchement en Électrocutant",
+                    "text": "+# au Niveau de toutes les Aptitudes « Déclenchement en Électrocutant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|65",
-                    "text": "+# au Niveau de toutes les Aptitudes de Déclenchement en Gelant",
+                    "text": "+# au Niveau de toutes les Aptitudes « Déclenchement en Gelant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|66",
-                    "text": "+# au Niveau de toutes les Aptitudes de Déclenchement en Embrasant",
+                    "text": "+# au Niveau de toutes les Aptitudes « Déclenchement en Embrasant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|67",
-                    "text": "+# au Niveau de toutes les Aptitudes de Évocation de barrière",
+                    "text": "+# au Niveau de toutes les Aptitudes « Évocation de barrière »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|68",
-                    "text": "+# au Niveau de toutes les Aptitudes de Illusion persistante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Illusion persistante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|69",
-                    "text": "+# au Niveau de toutes les Aptitudes de Déclenchement lors de la mort d'une Créature",
+                    "text": "+# au Niveau de toutes les Aptitudes « Déclenchement lors de la mort d'une Créature »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|7",
-                    "text": "+# au Niveau de toutes les Aptitudes de Régulation des charges",
+                    "text": "+# au Niveau de toutes les Aptitudes « Régulation des charges »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|70",
-                    "text": "+# au Niveau de toutes les Aptitudes de Étendard de défi",
+                    "text": "+# au Niveau de toutes les Aptitudes « Étendard de défi »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|71",
-                    "text": "+# au Niveau de toutes les Aptitudes de Moment de détresse",
+                    "text": "+# au Niveau de toutes les Aptitudes « Moment de détresse »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|72",
-                    "text": "+# au Niveau de toutes les Aptitudes de Évocation élémentaire",
+                    "text": "+# au Niveau de toutes les Aptitudes « Évocation élémentaire »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|73",
-                    "text": "+# au Niveau de toutes les Aptitudes de Rechargement opportun",
+                    "text": "+# au Niveau de toutes les Aptitudes « Rechargement opportun »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|74",
-                    "text": "+# au Niveau de toutes les Aptitudes de Présence accablante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Présence accablante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|75",
-                    "text": "+# au Niveau de toutes les Aptitudes de Héraut de la peste",
+                    "text": "+# au Niveau de toutes les Aptitudes « Héraut de la peste »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|76",
-                    "text": "+# au Niveau de toutes les Aptitudes de Frénésie du combat",
+                    "text": "+# au Niveau de toutes les Aptitudes « Frénésie du combat »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|77",
-                    "text": "+# au Niveau de toutes les Aptitudes de Bond percutant",
+                    "text": "+# au Niveau de toutes les Aptitudes « Bond percutant »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|78",
-                    "text": "+# au Niveau de toutes les Aptitudes de Explosion cadavérique",
+                    "text": "+# au Niveau de toutes les Aptitudes « Explosion cadavérique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|79",
-                    "text": "+# au Niveau de toutes les Aptitudes de Marque du tireur d'élite",
+                    "text": "+# au Niveau de toutes les Aptitudes « Marque du tireur d'élite »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|8",
-                    "text": "+# au Niveau de toutes les Aptitudes de Faveur de l'alchimiste",
+                    "text": "+# au Niveau de toutes les Aptitudes « Faveur de l'alchimiste »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|80",
-                    "text": "+# au Niveau de toutes les Aptitudes de Inflammabilité",
+                    "text": "+# au Niveau de toutes les Aptitudes « Inflammabilité »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|81",
-                    "text": "+# au Niveau de toutes les Aptitudes de Hypothermie",
+                    "text": "+# au Niveau de toutes les Aptitudes « Hypothermie »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|82",
-                    "text": "+# au Niveau de toutes les Aptitudes de Conductivité",
+                    "text": "+# au Niveau de toutes les Aptitudes « Conductivité »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|83",
-                    "text": "+# au Niveau de toutes les Aptitudes de Vulnérabilité",
+                    "text": "+# au Niveau de toutes les Aptitudes « Vulnérabilité »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|84",
-                    "text": "+# au Niveau de toutes les Aptitudes de Pieux telluriques",
+                    "text": "+# au Niveau de toutes les Aptitudes « Pieux telluriques »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|85",
-                    "text": "+# au Niveau de toutes les Aptitudes de Vague de givre",
+                    "text": "+# au Niveau de toutes les Aptitudes « Vague de givre »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|86",
-                    "text": "+# au Niveau de toutes les Aptitudes de Baliste d'artillerie",
+                    "text": "+# au Niveau de toutes les Aptitudes « Baliste d'artillerie »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|87",
-                    "text": "+# au Niveau de toutes les Aptitudes de Grenade voltaïque",
+                    "text": "+# au Niveau de toutes les Aptitudes « Grenade voltaïque »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|88",
-                    "text": "+# au Niveau de toutes les Aptitudes de Frappe siphonnante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Frappe siphonnante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|89",
-                    "text": "+# au Niveau de toutes les Aptitudes de Flèche suffocante",
+                    "text": "+# au Niveau de toutes les Aptitudes « Flèche suffocante »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|9",
-                    "text": "+# au Niveau de toutes les Aptitudes de Évocation de Ravageur",
+                    "text": "+# au Niveau de toutes les Aptitudes « Évocation de Ravageur »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|90",
-                    "text": "+# au Niveau de toutes les Aptitudes de Rituel profane",
+                    "text": "+# au Niveau de toutes les Aptitudes « Rituel profane »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|91",
-                    "text": "+# au Niveau de toutes les Aptitudes de Mur de boucliers",
+                    "text": "+# au Niveau de toutes les Aptitudes « Mur de boucliers »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|92",
-                    "text": "+# au Niveau de toutes les Aptitudes de Tir explosif",
+                    "text": "+# au Niveau de toutes les Aptitudes « Tir explosif »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|93",
-                    "text": "+# au Niveau de toutes les Aptitudes de Carreau glacial",
+                    "text": "+# au Niveau de toutes les Aptitudes « Carreau glacial »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|94",
-                    "text": "+# au Niveau de toutes les Aptitudes de Vague orageuse",
+                    "text": "+# au Niveau de toutes les Aptitudes « Vague orageuse »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|95",
-                    "text": "+# au Niveau de toutes les Aptitudes de Marque glaciale",
+                    "text": "+# au Niveau de toutes les Aptitudes « Marque glaciale »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|96",
-                    "text": "+# au Niveau de toutes les Aptitudes de Marque voltaïque",
+                    "text": "+# au Niveau de toutes les Aptitudes « Marque voltaïque »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|97",
-                    "text": "+# au Niveau de toutes les Aptitudes de Réanimation en Zombie",
+                    "text": "+# au Niveau de toutes les Aptitudes « Réanimation en Zombie »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|98",
-                    "text": "+# au Niveau de toutes les Aptitudes de Arc électrique",
+                    "text": "+# au Niveau de toutes les Aptitudes « Arc électrique »",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_448592698|99",
-                    "text": "+# au Niveau de toutes les Aptitudes de Incinération",
+                    "text": "+# au Niveau de toutes les Aptitudes « Incinération »",
                     "type": "explicit"
                 },
                 {
@@ -18129,6 +18274,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_678416802",
+                    "text": "Les Alliés dans votre Présence Régénèrent # de Rage par seconde si vous avez gagné de la Rage Récemment",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_679019978",
                     "text": "#% des Dégâts retirent du Mana avant de retirer de la Vie tant que votre Mana n'est pas Bas",
                     "type": "explicit"
@@ -18361,6 +18511,11 @@
                 {
                     "id": "explicit.stat_77150784",
                     "text": "Vous Aggravez le Saignement affectant les cibles que vous Gelez",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_772107001",
+                    "text": "Les Sorts non Canalisés ont pour Coût supplémentaire #% de votre Mana maximal",
                     "type": "explicit"
                 },
                 {
@@ -19836,7 +19991,7 @@
                 },
                 {
                     "id": "implicit.stat_3035440454",
-                    "text": "Ajoute Balises vaal à une Carte \n# utilisation restante",
+                    "text": "Ajoute des Balises vaal à une Carte \n# utilisation restante",
                     "type": "implicit"
                 },
                 {
@@ -22131,6 +22286,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2692607668",
+                    "text": "#% d'Augmentation de l'Effet de Marionnettiste",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2694482655",
                     "text": "#% au Bonus de Dégâts Critiques",
                     "type": "fractured"
@@ -24231,6 +24391,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2954116742|43791",
+                    "text": "Attribue Icône de ralliement",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2954116742|43829",
                     "text": "Attribue Munitions sophistiquées",
                     "type": "fractured"
@@ -24283,6 +24448,11 @@
                 {
                     "id": "fractured.stat_2954116742|44952",
                     "text": "Attribue Fait pour durer",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2954116742|44974",
+                    "text": "Attribue Grêle",
                     "type": "fractured"
                 },
                 {
@@ -26886,6 +27056,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_429867172",
+                    "text": "# au nombre maximum de Totems Invoqués",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_440490623",
                     "text": "Les Altérations infligeant des Dégâts que vous infligez avec des Touches critiques ont #% d'Augmentation d'Amplitude",
                     "type": "fractured"
@@ -26928,6 +27103,11 @@
                 {
                     "id": "fractured.stat_473917671",
                     "text": "Les Talents Mineurs dans le Rayon octroient également Les Sorts Déclenchés ont #% d'Augmentation des Dégâts des Sorts",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_480796730",
+                    "text": "#% aux chances de Bloquer maximales",
                     "type": "fractured"
                 },
                 {
@@ -27113,6 +27293,11 @@
                 {
                     "id": "fractured.stat_669069897",
                     "text": "#% des Dégâts Physiques Drainent du Mana",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_678416802",
+                    "text": "Les Alliés dans votre Présence Régénèrent # de Rage par seconde si vous avez gagné de la Rage Récemment",
                     "type": "fractured"
                 },
                 {
@@ -27967,6 +28152,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|10048",
+                    "text": "Attribue Greatsword",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|10169",
                     "text": "Attribue Sans entraves",
                     "type": "crafted"
@@ -28312,6 +28502,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|14799",
+                    "text": "Attribue Necrolyte",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|14865",
                     "text": "Attribue Grandstanding",
                     "type": "crafted"
@@ -28462,8 +28657,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|16820",
+                    "text": "Attribue Heart of the Brave",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|16940",
                     "text": "Attribue Nature arcanique",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|16981",
+                    "text": "Attribue For Justice",
                     "type": "crafted"
                 },
                 {
@@ -28582,6 +28787,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|18357",
+                    "text": "Attribue Torturer's Thrill",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|18397",
                     "text": "Attribue Dégustation de sang",
                     "type": "crafted"
@@ -28627,6 +28837,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|19183",
+                    "text": "Attribue Frapper juste",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|19195",
+                    "text": "Attribue Calice ancré",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|19236",
                     "text": "Attribue Rempart anti-projectiles",
                     "type": "crafted"
@@ -28639,6 +28859,11 @@
                 {
                     "id": "crafted.stat_2954116742|19337",
                     "text": "Attribue Salve de précision",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|19391",
+                    "text": "Attribue Flamme ravageuse",
                     "type": "crafted"
                 },
                 {
@@ -28822,6 +29047,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|2226",
+                    "text": "Attribue Apostle of Decay",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|22532",
                     "text": "Attribue Paralysie redoutable",
                     "type": "crafted"
@@ -28979,6 +29209,11 @@
                 {
                     "id": "crafted.stat_2954116742|24344",
                     "text": "Attribue Viridi's Will",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|24387",
+                    "text": "Attribue Dekhara Swiftness",
                     "type": "crafted"
                 },
                 {
@@ -29142,6 +29377,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|26363",
+                    "text": "Attribue Voyageur exténué",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|26447",
                     "text": "Attribue Refocalisation",
                     "type": "crafted"
@@ -29199,6 +29439,11 @@
                 {
                     "id": "crafted.stat_2954116742|27388",
                     "text": "Attribue Génie en herbe",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|27417",
+                    "text": "Attribue Expert en explosifs",
                     "type": "crafted"
                 },
                 {
@@ -29884,6 +30129,11 @@
                 {
                     "id": "crafted.stat_2954116742|35966",
                     "text": "Attribue Tissu cardiaque",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|3608",
+                    "text": "Attribue Battle Dance",
                     "type": "crafted"
                 },
                 {
@@ -30982,6 +31232,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|49770",
+                    "text": "Attribue Blade Transistor",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|4985",
                     "text": "Attribue Volte-face",
                     "type": "crafted"
@@ -31362,6 +31617,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|54425",
+                    "text": "Attribue Concoction céleste",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|54603",
+                    "text": "Attribue Cataclysm",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|54640",
                     "text": "Attribue Constrictif",
                     "type": "crafted"
@@ -31439,6 +31704,11 @@
                 {
                     "id": "crafted.stat_2954116742|55375",
                     "text": "Attribue Léchage de blessures",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|55449",
+                    "text": "Attribue Stopping Power",
                     "type": "crafted"
                 },
                 {
@@ -31852,6 +32122,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|60955",
+                    "text": "Attribue Kaom's Roar",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|60992",
                     "text": "Attribue Gardien attentionné",
                     "type": "crafted"
@@ -31869,6 +32144,11 @@
                 {
                     "id": "crafted.stat_2954116742|61112",
                     "text": "Attribue Rouler et Frapper",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|61197",
+                    "text": "Attribue Sanguine Rite",
                     "type": "crafted"
                 },
                 {
@@ -32082,6 +32362,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|64321",
+                    "text": "Attribue Stomped",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|64326",
+                    "text": "Attribue Danger Close",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|64415",
                     "text": "Attribue Hébétement fracassant",
                     "type": "crafted"
@@ -32259,6 +32549,11 @@
                 {
                     "id": "crafted.stat_2954116742|7668",
                     "text": "Attribue Peur écrasante",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|7706",
+                    "text": "Attribue Crypt Acolyte",
                     "type": "crafted"
                 },
                 {
@@ -34674,7 +34969,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|27417",
-                    "text": "Attribue Pacte de Prospéro",
+                    "text": "Attribue Expert en explosifs",
                     "type": "enchant"
                 },
                 {
@@ -38826,6 +39121,11 @@
                 {
                     "id": "rune.stat_1480688478",
                     "text": "L'une de vos Créatures Persistantes ressuscite lorsqu'une Offrande expire",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1482170859",
+                    "text": "#% d'Augmentation de Dégâts tant que votre Mana est Bas",
                     "type": "augment"
                 },
                 {
@@ -46583,7 +46883,7 @@
                 },
                 {
                     "id": "skill.arohongui_blood_moon",
-                    "text": "Octroie l'Aptitude: Niveau # Arohongui's Bloodmoon",
+                    "text": "Octroie l'Aptitude: Niveau # Lune de sang d'Arohongui",
                     "type": "skill"
                 },
                 {
@@ -46618,7 +46918,7 @@
                 },
                 {
                     "id": "skill.batwing_brume",
-                    "text": "Octroie l'Aptitude: Niveau # Brume des chauves-souris",
+                    "text": "Octroie l'Aptitude: Niveau # Brume de chauves-souris",
                     "type": "skill"
                 },
                 {
@@ -46643,7 +46943,7 @@
                 },
                 {
                     "id": "skill.blazing_glare",
-                    "text": "Octroie l'Aptitude: Niveau # Blazing Glare",
+                    "text": "Octroie l'Aptitude: Niveau # Éclat ardent",
                     "type": "skill"
                 },
                 {
@@ -46673,7 +46973,7 @@
                 },
                 {
                     "id": "skill.blood_sacrifice",
-                    "text": "Octroie l'Aptitude: Niveau # Blood Sacrifice",
+                    "text": "Octroie l'Aptitude: Niveau # Sacrifice de sang",
                     "type": "skill"
                 },
                 {
@@ -46763,7 +47063,7 @@
                 },
                 {
                     "id": "skill.chayulas_grasp",
-                    "text": "Octroie l'Aptitude: Niveau # Chayula's Grasp",
+                    "text": "Octroie l'Aptitude: Niveau # Étreinte de Chayula",
                     "type": "skill"
                 },
                 {
@@ -46973,7 +47273,7 @@
                 },
                 {
                     "id": "skill.graven_stakes_ammo",
-                    "text": "Octroie l'Aptitude: Niveau # Load Graven Stakes",
+                    "text": "Octroie l'Aptitude: Niveau # Chargement de Pieux gravés",
                     "type": "skill"
                 },
                 {
@@ -47069,6 +47369,11 @@
                 {
                     "id": "skill.jagged_edge",
                     "text": "Octroie l'Aptitude: Niveau # Tranchant dentelé",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.kinetic_overload",
+                    "text": "Octroie l'Aptitude: Niveau # Surcharge cinétique",
                     "type": "skill"
                 },
                 {
@@ -47203,7 +47508,7 @@
                 },
                 {
                     "id": "skill.power_leylines",
-                    "text": "Octroie l'Aptitude: Niveau # Lignes telluriques de puissance",
+                    "text": "Octroie l'Aptitude: Niveau # Lignes telluriques de pouvoir",
                     "type": "skill"
                 },
                 {
@@ -47338,7 +47643,7 @@
                 },
                 {
                     "id": "skill.shard_of_winter",
-                    "text": "Octroie l'Aptitude: Niveau # Shard of Winter",
+                    "text": "Octroie l'Aptitude: Niveau # Éclat de l'hiver",
                     "type": "skill"
                 },
                 {
@@ -47408,7 +47713,7 @@
                 },
                 {
                     "id": "skill.spirits_of_solerai",
-                    "text": "Octroie l'Aptitude: Niveau # Spirits of Solerai",
+                    "text": "Octroie l'Aptitude: Niveau # Esprits de Soléraï",
                     "type": "skill"
                 },
                 {
@@ -47419,6 +47724,11 @@
                 {
                     "id": "skill.stone_ward",
                     "text": "Octroie l'Aptitude: Niveau # Protection de pierre",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.stormhunt",
+                    "text": "Octroie l'Aptitude: Niveau # Traque-tempête",
                     "type": "skill"
                 },
                 {
@@ -47453,7 +47763,7 @@
                 },
                 {
                     "id": "skill.suspend_in_time",
-                    "text": "Octroie l'Aptitude: Niveau # Suspend in Time",
+                    "text": "Octroie l'Aptitude: Niveau # Suspendu dans le temps",
                     "type": "skill"
                 },
                 {
@@ -47493,7 +47803,7 @@
                 },
                 {
                     "id": "skill.triggered_blood_moon_crystal",
-                    "text": "Octroie l'Aptitude: Niveau # Bloodmoon Crystals",
+                    "text": "Octroie l'Aptitude: Niveau # Cristaux de lune de sang",
                     "type": "skill"
                 },
                 {
@@ -47508,7 +47818,7 @@
                 },
                 {
                     "id": "skill.triggered_elemental_discharge_on_consume_ignite",
-                    "text": "Octroie l'Aptitude: Niveau # Elemental Discharge",
+                    "text": "Octroie l'Aptitude: Niveau # Décharge élémentaire",
                     "type": "skill"
                 },
                 {

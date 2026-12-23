@@ -444,6 +444,7 @@ class NdBuilderService:
         "CrestShield": "armour",
         "Shield": "armour",
         "Buckler": "armour",
+        "Amulet": "accessory",
     }
 
     def prelisted_items(self, ts_items: pd.DataFrame) -> pd.DataFrame:
@@ -466,13 +467,12 @@ class NdBuilderService:
             {"id": self.PRELISTED_BASE_CLASSES[c], "type": n, "unique": False}
             for n, c in zip(bases.loc[keep, "Name"], cat[keep])
         ]
-        static = self.ref_trade_store.static()
-        new_currency = static.loc[
-            (static["type"] == "Forgemarks")
-            | static["text"].fillna("").str.startswith("Sevira's"),
-            "text",
+        game_names = set(bases["Name"]) - {""}
+        rows += [
+            {"id": "currency", "type": n, "unique": False}
+            for n in self.ref_trade_store.static()["text"]
+            if n in game_names
         ]
-        rows += [{"id": "currency", "type": n, "unique": False} for n in new_currency if n in set(bases["Name"])]
         extra = pd.DataFrame(rows, columns=["id", "type", "unique"])
         extra = extra.loc[~extra["type"].isin(listed)].drop_duplicates("type")
         logger.info(f"Adding {len(extra)} items not yet on trade items.json")

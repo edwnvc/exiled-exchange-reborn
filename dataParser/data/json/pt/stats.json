@@ -639,6 +639,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1095321948",
+                    "text": "Inflige Ouro Derretido ao atingir, se você atordoou totalmente um alvo nos últimos 10 segundos",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1099200124",
                     "text": "Ganha 1 carga de poder por segundo, se você não perdeu cargas de poder recentemente",
                     "type": "explicit"
@@ -2920,97 +2925,97 @@
                 },
                 {
                     "id": "explicit.stat_1867001943|1",
-                    "text": "Concede Lesser Molten Affinity",
+                    "text": "Concede Afinidade Ígnea Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|10",
-                    "text": "Concede Lesser Elusion Affinity",
+                    "text": "Concede Afinidade de Evasão Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|11",
-                    "text": "Concede Lesser Aegis Affinity",
+                    "text": "Concede Afinidade de Égide Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|12",
-                    "text": "Concede Lesser Menace Affinity",
+                    "text": "Concede Afinidade de Ameaça Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|13",
-                    "text": "Concede Lesser Agility Affinity",
+                    "text": "Concede Afinidade de Agilidade Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|14",
-                    "text": "Concede Lesser Influence Affinity",
+                    "text": "Concede Afinidade de Influência Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|15",
-                    "text": "Concede Lesser Assault Affinity",
+                    "text": "Concede Afinidade de Ataque Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|16",
-                    "text": "Concede Lesser Arcana Affinity",
+                    "text": "Concede Afinidade Arcana Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|17",
-                    "text": "Concede Lesser Defiance Affinity",
+                    "text": "Concede Afinidade de Desafio Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|18",
-                    "text": "Concede Lesser Wasting Affinity",
+                    "text": "Concede Afinidade de Assolamento Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|19",
-                    "text": "Concede Lesser Bewitchment Affinity",
+                    "text": "Concede Afinidade de Bruxaria Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|2",
-                    "text": "Concede Lesser Glacial Affinity",
+                    "text": "Concede Afinidade Glacial Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|3",
-                    "text": "Concede Lesser Fulmination Affinity",
+                    "text": "Concede Afinidade de Fulminação Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|4",
-                    "text": "Concede Lesser Entropy Affinity",
+                    "text": "Concede Afinidade de Entropia Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|5",
-                    "text": "Concede Lesser Impact Affinity",
+                    "text": "Concede Afinidade de Impacto Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|6",
-                    "text": "Concede Lesser Leadership Affinity",
+                    "text": "Concede Afinidade de Liderança Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|7",
-                    "text": "Concede Lesser Vitae Affinity",
+                    "text": "Concede Afinidade de Vida Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|8",
-                    "text": "Concede Lesser Anima Affinity",
+                    "text": "Concede Afinidade de Alma Menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|9",
-                    "text": "Concede Lesser Resilience Affinity",
+                    "text": "Concede Afinidade de Resiliência Menor",
                     "type": "explicit"
                 },
                 {
@@ -3271,6 +3276,11 @@
                 {
                     "id": "explicit.stat_1955786041",
                     "text": "Tem de # a # de dano físico, # a # por rosto de chefe destruído",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1956823238",
+                    "text": "Suas habilidades tratam alvos eletrocutados como se também estivessem congelados\nPodem consumir a eletrocussão de alvos como se fosse congelamento",
                     "type": "explicit"
                 },
                 {
@@ -3576,6 +3586,11 @@
                 {
                     "id": "explicit.stat_2092597503",
                     "text": "Seus Discos de Areia são vampíricos",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2095463804",
+                    "text": "Magias não canalizadoras ganham #% do dano como dano de fogo adicional por 100 de mana que você tiver no momento",
                     "type": "explicit"
                 },
                 {
@@ -5165,97 +5180,97 @@
                 },
                 {
                     "id": "explicit.stat_2541588780|1",
-                    "text": "Concede Greater Molten Affinity",
+                    "text": "Concede Afinidade Ígnea Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|10",
-                    "text": "Concede Greater Elusion Affinity",
+                    "text": "Concede Afinidade de Evasão Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|11",
-                    "text": "Concede Greater Aegis Affinity",
+                    "text": "Concede Afinidade de Égide Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|12",
-                    "text": "Concede Greater Menace Affinity",
+                    "text": "Concede Afinidade de Ameaça Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|13",
-                    "text": "Concede Greater Agility Affinity",
+                    "text": "Concede Afinidade de Agilidade Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|14",
-                    "text": "Concede Greater Influence Affinity",
+                    "text": "Concede Afinidade de Influência Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|15",
-                    "text": "Concede Greater Assault Affinity",
+                    "text": "Concede Afinidade de Ataque Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|16",
-                    "text": "Concede Greater Arcana Affinity",
+                    "text": "Concede Afinidade Arcana Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|17",
-                    "text": "Concede Greater Defiance Affinity",
+                    "text": "Concede Afinidade de Desafio Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|18",
-                    "text": "Concede Greater Wasting Affinity",
+                    "text": "Concede Afinidade de Assolamento Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|19",
-                    "text": "Concede Greater Bewitchment Affinity",
+                    "text": "Concede Afinidade de Bruxaria Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|2",
-                    "text": "Concede Greater Glacial Affinity",
+                    "text": "Concede Afinidade Glacial Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|3",
-                    "text": "Concede Greater Fulmination Affinity",
+                    "text": "Concede Afinidade de Fulminação Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|4",
-                    "text": "Concede Greater Entropy Affinity",
+                    "text": "Concede Afinidade de Entropia Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|5",
-                    "text": "Concede Greater Impact Affinity",
+                    "text": "Concede Afinidade de Impacto Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|6",
-                    "text": "Concede Greater Leadership Affinity",
+                    "text": "Concede Afinidade de Liderança Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|7",
-                    "text": "Concede Greater Vitae Affinity",
+                    "text": "Concede Afinidade de Vida Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|8",
-                    "text": "Concede Greater Anima Affinity",
+                    "text": "Concede Afinidade de Alma Maior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|9",
-                    "text": "Concede Greater Resilience Affinity",
+                    "text": "Concede Afinidade de Resiliência Maior",
                     "type": "explicit"
                 },
                 {
@@ -5524,6 +5539,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2635869389",
+                    "text": "Você não é afetado por incêndio",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2637470878",
                     "text": "Duração de quebra de armadura aumentada em #%",
                     "type": "explicit"
@@ -5754,6 +5774,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2692607668",
+                    "text": "Efeito de Mestre das Marionetes aumentado em #%",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2694482655",
                     "text": "#% ao bônus de dano crítico",
                     "type": "explicit"
@@ -5811,6 +5836,11 @@
                 {
                     "id": "explicit.stat_2706625504",
                     "text": "Projéteis têm uma chance de golpe crítico contra inimigos a mais de 6 m aumentada em #%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2707870225",
+                    "text": "Ataques ganham #% do dano como dano físico adicional",
                     "type": "explicit"
                 },
                 {
@@ -6664,6 +6694,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|10048",
+                    "text": "Atribui Espada Grande",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|10169",
                     "text": "Atribui Livre",
                     "type": "explicit"
@@ -7009,6 +7044,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|14799",
+                    "text": "Atribui Necrólito",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|14865",
                     "text": "Atribui Ostentação",
                     "type": "explicit"
@@ -7159,8 +7199,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|16820",
+                    "text": "Atribui Coração dos Bravos",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|16940",
                     "text": "Atribui Natureza Arcana",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|16981",
+                    "text": "Atribui Pela Justiça",
                     "type": "explicit"
                 },
                 {
@@ -7279,6 +7329,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|18357",
+                    "text": "Atribui Êxtase do Torturador",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|18397",
                     "text": "Atribui Sabor de Sangue",
                     "type": "explicit"
@@ -7324,6 +7379,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|19183",
+                    "text": "Atribui Golpe Certeiro",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|19195",
+                    "text": "Atribui Cálice Assentado",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|19236",
                     "text": "Atribui Baluarte de Projéteis",
                     "type": "explicit"
@@ -7336,6 +7401,11 @@
                 {
                     "id": "explicit.stat_2954116742|19337",
                     "text": "Atribui Salva Precisa",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|19391",
+                    "text": "Atribui Chama Varredora",
                     "type": "explicit"
                 },
                 {
@@ -7519,6 +7589,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|2226",
+                    "text": "Atribui Apóstolo da Podridão",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|22532",
                     "text": "Atribui Paralisia Temível",
                     "type": "explicit"
@@ -7676,6 +7751,11 @@
                 {
                     "id": "explicit.stat_2954116742|24344",
                     "text": "Atribui Vontade de Viridi",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|24387",
+                    "text": "Atribui Velocidade de Dekhara",
                     "type": "explicit"
                 },
                 {
@@ -7839,6 +7919,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|26363",
+                    "text": "Atribui Viajante Cansado",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|26447",
                     "text": "Atribui Reconcentração",
                     "type": "explicit"
@@ -7900,7 +7985,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|27417",
-                    "text": "Atribui Pacto de Prospero",
+                    "text": "Atribui Especialista em Explosivos",
                     "type": "explicit"
                 },
                 {
@@ -8586,6 +8671,11 @@
                 {
                     "id": "explicit.stat_2954116742|35966",
                     "text": "Atribui Tecido Cardíaco",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|3608",
+                    "text": "Atribui Dança de Batalha",
                     "type": "explicit"
                 },
                 {
@@ -9689,6 +9779,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|49770",
+                    "text": "Atribui Transistor de Lâmina",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|4985",
                     "text": "Atribui Virar o Jogo",
                     "type": "explicit"
@@ -10069,6 +10164,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|54425",
+                    "text": "Atribui Composto Celestial",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|54603",
+                    "text": "Atribui Cataclismo",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|54640",
                     "text": "Atribui Constrição",
                     "type": "explicit"
@@ -10146,6 +10251,11 @@
                 {
                     "id": "explicit.stat_2954116742|55375",
                     "text": "Atribui Lambendo Feridas",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|55449",
+                    "text": "Atribui Poder de Parada",
                     "type": "explicit"
                 },
                 {
@@ -10569,6 +10679,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|60955",
+                    "text": "Atribui Rugido de Kaom",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|60992",
                     "text": "Atribui Guardião do Amparo",
                     "type": "explicit"
@@ -10586,6 +10701,11 @@
                 {
                     "id": "explicit.stat_2954116742|61112",
                     "text": "Atribui Rolar e Atacar",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|61197",
+                    "text": "Atribui Rito Sanguíneo",
                     "type": "explicit"
                 },
                 {
@@ -10804,6 +10924,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|64321",
+                    "text": "Atribui Pisoteado",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|64326",
+                    "text": "Atribui Perigo Próximo",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|64415",
                     "text": "Atribui Desorientação Estilhaçante",
                     "type": "explicit"
@@ -10981,6 +11111,11 @@
                 {
                     "id": "explicit.stat_2954116742|7668",
                     "text": "Atribui Medo Devastador",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|7706",
+                    "text": "Atribui Acólito da Cripta",
                     "type": "explicit"
                 },
                 {
@@ -12814,6 +12949,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3444701933",
+                    "text": "Hulking Form",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3445551832",
                     "text": "Ganha Fúria Arcana ao usar um frasco de mana",
                     "type": "explicit"
@@ -14230,297 +14370,297 @@
                 },
                 {
                     "id": "explicit.stat_3850797892|1",
-                    "text": "Concede Moderate Molten Affinity",
+                    "text": "Concede Afinidade Ígnea Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|10",
-                    "text": "Concede Moderate Entropy Affinity",
+                    "text": "Concede Afinidade de Entropia Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|11",
-                    "text": "Concede Moderate Viscera Affinity",
+                    "text": "Concede Afinidade de Vísceras Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|12",
-                    "text": "Concede Moderate Lancing Affinity",
+                    "text": "Concede Afinidade de Lancetagem Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|13",
-                    "text": "Concede Moderate Subdual Affinity",
+                    "text": "Concede Afinidade de Sujeição Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|14",
-                    "text": "Concede Moderate Crushing Affinity",
+                    "text": "Concede Afinidade de Devastação Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|15",
-                    "text": "Concede Moderate Osteomancy Affinity",
+                    "text": "Concede Afinidade de Osteomancia Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|16",
-                    "text": "Concede Moderate Root Affinity",
+                    "text": "Concede Afinidade de Raiz Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|17",
-                    "text": "Concede Moderate Leadership Affinity",
+                    "text": "Concede Afinidade de Liderança Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|18",
-                    "text": "Concede Moderate Horde Affinity",
+                    "text": "Concede Afinidade de Horda Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|19",
-                    "text": "Concede Moderate Bond Affinity",
+                    "text": "Concede Afinidade de Vínculo Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|2",
-                    "text": "Concede Moderate Scorching Affinity",
+                    "text": "Concede Afinidade Calcinante Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|20",
-                    "text": "Concede Moderate Adjuration Affinity",
+                    "text": "Concede Afinidade de Adjuração Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|21",
-                    "text": "Concede Moderate Vitae Affinity",
+                    "text": "Concede Afinidade de Vida Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|22",
-                    "text": "Concede Moderate Thirst Affinity",
+                    "text": "Concede Afinidade de Sede Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|23",
-                    "text": "Concede Moderate Hunger Affinity",
+                    "text": "Concede Afinidade de Fome Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|24",
-                    "text": "Concede Moderate Sanguimancy Affinity",
+                    "text": "Concede Afinidade de Sanguimancia Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|25",
-                    "text": "Concede Moderate Anima Affinity",
+                    "text": "Concede Afinidade de Alma Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|26",
-                    "text": "Concede Moderate Welling Affinity",
+                    "text": "Concede Afinidade Crescente Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|27",
-                    "text": "Concede Moderate Satiety Affinity",
+                    "text": "Concede Afinidade de Saciedade Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|28",
-                    "text": "Concede Moderate Resilience Affinity",
+                    "text": "Concede Afinidade de Resiliência Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|29",
-                    "text": "Concede Moderate Elusion Affinity",
+                    "text": "Concede Afinidade de Evasão Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|3",
-                    "text": "Concede Moderate Infernal Affinity",
+                    "text": "Concede Afinidade Infernal Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|30",
-                    "text": "Concede Moderate Aegis Affinity",
+                    "text": "Concede Afinidade de Égide Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|31",
-                    "text": "Concede Moderate Initiative Affinity",
+                    "text": "Concede Afinidade de Iniciativa Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|32",
-                    "text": "Concede Moderate Marksman Affinity",
+                    "text": "Concede Afinidade de Atirador Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|33",
-                    "text": "Concede Moderate Reaper Affinity",
+                    "text": "Concede Afinidade de Ceifador Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|34",
-                    "text": "Concede Moderate Skulking Affinity",
+                    "text": "Concede Afinidade Sorrateira Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|35",
-                    "text": "Concede Moderate Agility Affinity",
+                    "text": "Concede Afinidade de Agilidade Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|36",
-                    "text": "Concede Moderate Tumble Affinity",
+                    "text": "Concede Afinidade de Tombo Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|37",
-                    "text": "Concede Moderate Alacrity Affinity",
+                    "text": "Concede Afinidade de Diligência Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|38",
-                    "text": "Concede Moderate Influence Affinity",
+                    "text": "Concede Afinidade de Influência Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|39",
-                    "text": "Concede Moderate Vigour Affinity",
+                    "text": "Concede Afinidade de Vigor Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|4",
-                    "text": "Concede Moderate Glacial Affinity",
+                    "text": "Concede Afinidade Glacial Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|40",
-                    "text": "Concede Moderate Morale Affinity",
+                    "text": "Concede Afinidade de Moral Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|41",
-                    "text": "Concede Moderate Enhancement Affinity",
+                    "text": "Concede Afinidade de Melhoria Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|42",
-                    "text": "Concede Moderate Bastion Affinity",
+                    "text": "Concede Afinidade de Bastião Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|43",
-                    "text": "Concede Moderate Berserk Affinity",
+                    "text": "Concede Afinidade de Loucura Furiosa Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|44",
-                    "text": "Concede Moderate Flow Affinity",
+                    "text": "Concede Afinidade de Fluxo Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|45",
-                    "text": "Concede Moderate Boast Affinity",
+                    "text": "Concede Afinidade de Ostentação Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|46",
-                    "text": "Concede Moderate Monument Affinity",
+                    "text": "Concede Afinidade de Monumento Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|47",
-                    "text": "Concede Moderate Siege Affinity",
+                    "text": "Concede Afinidade de Cerco Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|48",
-                    "text": "Concede Moderate Slinger Affinity",
+                    "text": "Concede Afinidade de Fundeiro Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|49",
-                    "text": "Concede Moderate Idolatry Affinity",
+                    "text": "Concede Afinidade de Idolatria Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|5",
-                    "text": "Concede Moderate Arctic Affinity",
+                    "text": "Concede Afinidade Ártica Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|50",
-                    "text": "Concede Moderate Principle Affinity",
+                    "text": "Concede Afinidade de Princípio Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|51",
-                    "text": "Concede Moderate Dispersion Affinity",
+                    "text": "Concede Afinidade de Dispersão Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|52",
-                    "text": "Concede Moderate Insulation Affinity",
+                    "text": "Concede Afinidade de Isolamento Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|53",
-                    "text": "Concede Moderate Conduction Affinity",
+                    "text": "Concede Afinidade de Condução Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|54",
-                    "text": "Concede Moderate Order Affinity",
+                    "text": "Concede Afinidade de Ordem Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|55",
-                    "text": "Concede Moderate Virulence Affinity",
+                    "text": "Concede Afinidade de Virulência Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|56",
-                    "text": "Concede Moderate Anemia Affinity",
+                    "text": "Concede Afinidade de Anemia Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|57",
-                    "text": "Concede Moderate Bewitchment Affinity",
+                    "text": "Concede Afinidade de Bruxaria Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|58",
-                    "text": "Concede Moderate Ruination Affinity",
+                    "text": "Concede Afinidade de Ruína Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|59",
-                    "text": "Concede Moderate Liturgy Affinity",
+                    "text": "Concede Afinidade de Liturgia Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|6",
-                    "text": "Concede Moderate Gelid Affinity",
+                    "text": "Concede Afinidade Gélida Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|7",
-                    "text": "Concede Moderate Fulmination Affinity",
+                    "text": "Concede Afinidade de Fulminação Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|8",
-                    "text": "Concede Moderate Static Affinity",
+                    "text": "Concede Afinidade Estática Moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|9",
-                    "text": "Concede Moderate Charged Affinity",
+                    "text": "Concede Afinidade Carregada Moderada",
                     "type": "explicit"
                 },
                 {
@@ -15461,6 +15601,11 @@
                 {
                     "id": "explicit.stat_4157613372",
                     "text": "Fossos Abissais têm #% de chance de gerar todos os monstros como mágicos ou mais fortes",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4158776678",
+                    "text": "#% do dano com habilidades de lobisomem e de fragmento de gelo convertido em dano elétrico",
                     "type": "explicit"
                 },
                 {
@@ -18124,6 +18269,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_678416802",
+                    "text": "Aliados em sua presença regeneram # de fúria por segundo, se você ganhou fúria recentemente",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_679019978",
                     "text": "#% do dano é subtraído do mana antes da vida, se não estiver em mana baixo",
                     "type": "explicit"
@@ -18356,6 +18506,11 @@
                 {
                     "id": "explicit.stat_77150784",
                     "text": "Agrava os sangramentos em alvos ao congelá-los",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_772107001",
+                    "text": "Magias não canalizadoras custam um adicional de #% de seu mana máximo",
                     "type": "explicit"
                 },
                 {
@@ -19546,7 +19701,7 @@
                 },
                 {
                     "id": "implicit.stat_2163604775",
-                    "text": "Intimida inimigos por # s ao ser atingido por eles",
+                    "text": "Intimida os inimigos ao ser atingido",
                     "type": "implicit"
                 },
                 {
@@ -22126,6 +22281,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2692607668",
+                    "text": "Efeito de Mestre das Marionetes aumentado em #%",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2694482655",
                     "text": "#% ao bônus de dano crítico",
                     "type": "fractured"
@@ -24226,6 +24386,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2954116742|43791",
+                    "text": "Atribui Ícone Inspirador",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2954116742|43829",
                     "text": "Atribui Munições Avançadas",
                     "type": "fractured"
@@ -24278,6 +24443,11 @@
                 {
                     "id": "fractured.stat_2954116742|44952",
                     "text": "Atribui Feita para Durar",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2954116742|44974",
+                    "text": "Atribui Granizo",
                     "type": "fractured"
                 },
                 {
@@ -26881,6 +27051,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_429867172",
+                    "text": "# à quantidade máxima de totens criados",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_440490623",
                     "text": "Intensidade das afecções danosas infligidas por você com golpes críticos aumentada em #%",
                     "type": "fractured"
@@ -26923,6 +27098,11 @@
                 {
                     "id": "fractured.stat_473917671",
                     "text": "Habilidades passivas pequenas ao alcance também concedem Magias ativadas causam dano mágico aumentado em #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_480796730",
+                    "text": "#% de chance de bloqueio máxima",
                     "type": "fractured"
                 },
                 {
@@ -27108,6 +27288,11 @@
                 {
                     "id": "fractured.stat_669069897",
                     "text": "#% do dano de ataques físicos é roubado como mana",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_678416802",
+                    "text": "Aliados em sua presença regeneram # de fúria por segundo, se você ganhou fúria recentemente",
                     "type": "fractured"
                 },
                 {
@@ -27962,6 +28147,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|10048",
+                    "text": "Atribui Espada Grande",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|10169",
                     "text": "Atribui Livre",
                     "type": "crafted"
@@ -28307,6 +28497,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|14799",
+                    "text": "Atribui Necrólito",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|14865",
                     "text": "Atribui Ostentação",
                     "type": "crafted"
@@ -28457,8 +28652,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|16820",
+                    "text": "Atribui Coração dos Bravos",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|16940",
                     "text": "Atribui Natureza Arcana",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|16981",
+                    "text": "Atribui Pela Justiça",
                     "type": "crafted"
                 },
                 {
@@ -28577,6 +28782,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|18357",
+                    "text": "Atribui Êxtase do Torturador",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|18397",
                     "text": "Atribui Sabor de Sangue",
                     "type": "crafted"
@@ -28622,6 +28832,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|19183",
+                    "text": "Atribui Golpe Certeiro",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|19195",
+                    "text": "Atribui Cálice Assentado",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|19236",
                     "text": "Atribui Baluarte de Projéteis",
                     "type": "crafted"
@@ -28634,6 +28854,11 @@
                 {
                     "id": "crafted.stat_2954116742|19337",
                     "text": "Atribui Salva Precisa",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|19391",
+                    "text": "Atribui Chama Varredora",
                     "type": "crafted"
                 },
                 {
@@ -28817,6 +29042,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|2226",
+                    "text": "Atribui Apóstolo da Podridão",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|22532",
                     "text": "Atribui Paralisia Temível",
                     "type": "crafted"
@@ -28974,6 +29204,11 @@
                 {
                     "id": "crafted.stat_2954116742|24344",
                     "text": "Atribui Vontade de Viridi",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|24387",
+                    "text": "Atribui Velocidade de Dekhara",
                     "type": "crafted"
                 },
                 {
@@ -29137,6 +29372,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|26363",
+                    "text": "Atribui Viajante Cansado",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|26447",
                     "text": "Atribui Reconcentração",
                     "type": "crafted"
@@ -29194,6 +29434,11 @@
                 {
                     "id": "crafted.stat_2954116742|27388",
                     "text": "Atribui Aspirante a Gênio",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|27417",
+                    "text": "Atribui Especialista em Explosivos",
                     "type": "crafted"
                 },
                 {
@@ -29879,6 +30124,11 @@
                 {
                     "id": "crafted.stat_2954116742|35966",
                     "text": "Atribui Tecido Cardíaco",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|3608",
+                    "text": "Atribui Dança de Batalha",
                     "type": "crafted"
                 },
                 {
@@ -30977,6 +31227,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|49770",
+                    "text": "Atribui Transistor de Lâmina",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|4985",
                     "text": "Atribui Virar o Jogo",
                     "type": "crafted"
@@ -31357,6 +31612,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|54425",
+                    "text": "Atribui Composto Celestial",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|54603",
+                    "text": "Atribui Cataclismo",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|54640",
                     "text": "Atribui Constrição",
                     "type": "crafted"
@@ -31434,6 +31699,11 @@
                 {
                     "id": "crafted.stat_2954116742|55375",
                     "text": "Atribui Lambendo Feridas",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|55449",
+                    "text": "Atribui Poder de Parada",
                     "type": "crafted"
                 },
                 {
@@ -31847,6 +32117,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|60955",
+                    "text": "Atribui Rugido de Kaom",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|60992",
                     "text": "Atribui Guardião do Amparo",
                     "type": "crafted"
@@ -31864,6 +32139,11 @@
                 {
                     "id": "crafted.stat_2954116742|61112",
                     "text": "Atribui Rolar e Atacar",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|61197",
+                    "text": "Atribui Rito Sanguíneo",
                     "type": "crafted"
                 },
                 {
@@ -32077,6 +32357,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|64321",
+                    "text": "Atribui Pisoteado",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|64326",
+                    "text": "Atribui Perigo Próximo",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|64415",
                     "text": "Atribui Desorientação Estilhaçante",
                     "type": "crafted"
@@ -32254,6 +32544,11 @@
                 {
                     "id": "crafted.stat_2954116742|7668",
                     "text": "Atribui Medo Devastador",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|7706",
+                    "text": "Atribui Acólito da Cripta",
                     "type": "crafted"
                 },
                 {
@@ -34669,7 +34964,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|27417",
-                    "text": "Atribui Pacto de Prospero",
+                    "text": "Atribui Especialista em Explosivos",
                     "type": "enchant"
                 },
                 {
@@ -38821,6 +39116,11 @@
                 {
                     "id": "rune.stat_1480688478",
                     "text": "Um dos seus lacaios recorrentes revive quando uma oferenda desaparece",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1482170859",
+                    "text": "Dano aumentado em #%, se em mana baixo",
                     "type": "augment"
                 },
                 {
@@ -47067,6 +47367,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.kinetic_overload",
+                    "text": "Concede Habilidade: Sobrecarga Cinética nível #",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.life_remnants",
                     "text": "Concede Habilidade: Vestígios de Vida nível #",
                     "type": "skill"
@@ -47414,6 +47719,11 @@
                 {
                     "id": "skill.stone_ward",
                     "text": "Concede Habilidade: Salvaguarda de Pedra nível #",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.stormhunt",
+                    "text": "Concede Habilidade: Caça à Tempestade nível #",
                     "type": "skill"
                 },
                 {

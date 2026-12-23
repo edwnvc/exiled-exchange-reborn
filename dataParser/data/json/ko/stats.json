@@ -639,6 +639,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1095321948",
+                    "text": "최근 10초 이내 대상을 강력 기절시킨 경우 명중 시 녹아내린 금 유발",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1099200124",
                     "text": "최근 4초 이내 권능 충전을 잃지 않은 경우 1초마다 권능 충전 획득",
                     "type": "explicit"
@@ -2920,97 +2925,97 @@
                 },
                 {
                     "id": "explicit.stat_1867001943|1",
-                    "text": "Lesser Molten Affinity 부여",
+                    "text": "하위 용암 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|10",
-                    "text": "Lesser Elusion Affinity 부여",
+                    "text": "하위 도피 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|11",
-                    "text": "Lesser Aegis Affinity 부여",
+                    "text": "하위 비호 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|12",
-                    "text": "Lesser Menace Affinity 부여",
+                    "text": "하위 위협 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|13",
-                    "text": "Lesser Agility Affinity 부여",
+                    "text": "하위 날렵함 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|14",
-                    "text": "Lesser Influence Affinity 부여",
+                    "text": "하위 영향력 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|15",
-                    "text": "Lesser Assault Affinity 부여",
+                    "text": "하위 습격 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|16",
-                    "text": "Lesser Arcana Affinity 부여",
+                    "text": "하위 비전 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|17",
-                    "text": "Lesser Defiance Affinity 부여",
+                    "text": "하위 반항 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|18",
-                    "text": "Lesser Wasting Affinity 부여",
+                    "text": "하위 피폐 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|19",
-                    "text": "Lesser Bewitchment Affinity 부여",
+                    "text": "하위 마술 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|2",
-                    "text": "Lesser Glacial Affinity 부여",
+                    "text": "하위 빙하 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|3",
-                    "text": "Lesser Fulmination Affinity 부여",
+                    "text": "하위 뇌전 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|4",
-                    "text": "Lesser Entropy Affinity 부여",
+                    "text": "하위 엔트로피 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|5",
-                    "text": "Lesser Impact Affinity 부여",
+                    "text": "하위 충격 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|6",
-                    "text": "Lesser Leadership Affinity 부여",
+                    "text": "하위 통솔력 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|7",
-                    "text": "Lesser Vitae Affinity 부여",
+                    "text": "하위 활력 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|8",
-                    "text": "Lesser Anima Affinity 부여",
+                    "text": "하위 아니무스 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|9",
-                    "text": "Lesser Resilience Affinity 부여",
+                    "text": "하위 탄력성 친화력 부여",
                     "type": "explicit"
                 },
                 {
@@ -3271,6 +3276,11 @@
                 {
                     "id": "explicit.stat_1955786041",
                     "text": "물리 피해 #~# 보유, 보스의 부서진 얼굴 하나당 #~#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1956823238",
+                    "text": "스킬이 전기 처형된 대상을 동결된 것으로도 취급\n대상에게 걸린 전기 처형을 동결인 것처럼 소모 가능",
                     "type": "explicit"
                 },
                 {
@@ -3576,6 +3586,11 @@
                 {
                     "id": "explicit.stat_2092597503",
                     "text": "모래 원반이 흡혈",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2095463804",
+                    "text": "비-집중 유지 주문이 플레이어가 보유한 현재 마나 100당 피해의 #%를 추가 화염 피해로 획득",
                     "type": "explicit"
                 },
                 {
@@ -4050,7 +4065,7 @@
                 },
                 {
                     "id": "explicit.stat_2262081212",
-                    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+                    "text": "4초마다 재생으로 인한 초당 생명력 회복 0.5당 생명력 4 회복",
                     "type": "explicit"
                 },
                 {
@@ -5155,7 +5170,7 @@
                 },
                 {
                     "id": "explicit.stat_2540310085",
-                    "text": "Ambushing Hits inflict Poison",
+                    "text": "매복 명중이 중독 유발",
                     "type": "explicit"
                 },
                 {
@@ -5165,97 +5180,97 @@
                 },
                 {
                     "id": "explicit.stat_2541588780|1",
-                    "text": "Greater Molten Affinity 부여",
+                    "text": "상위 용암 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|10",
-                    "text": "Greater Elusion Affinity 부여",
+                    "text": "상위 도피 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|11",
-                    "text": "Greater Aegis Affinity 부여",
+                    "text": "상위 비호 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|12",
-                    "text": "Greater Menace Affinity 부여",
+                    "text": "상위 위협 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|13",
-                    "text": "Greater Agility Affinity 부여",
+                    "text": "상위 날렵함 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|14",
-                    "text": "Greater Influence Affinity 부여",
+                    "text": "상위 영향력 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|15",
-                    "text": "Greater Assault Affinity 부여",
+                    "text": "상위 습격 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|16",
-                    "text": "Greater Arcana Affinity 부여",
+                    "text": "상위 비전 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|17",
-                    "text": "Greater Defiance Affinity 부여",
+                    "text": "상위 반항 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|18",
-                    "text": "Greater Wasting Affinity 부여",
+                    "text": "상위 피폐 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|19",
-                    "text": "Greater Bewitchment Affinity 부여",
+                    "text": "상위 마술 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|2",
-                    "text": "Greater Glacial Affinity 부여",
+                    "text": "상위 빙하 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|3",
-                    "text": "Greater Fulmination Affinity 부여",
+                    "text": "상위 뇌전 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|4",
-                    "text": "Greater Entropy Affinity 부여",
+                    "text": "상위 엔트로피 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|5",
-                    "text": "Greater Impact Affinity 부여",
+                    "text": "상위 충격 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|6",
-                    "text": "Greater Leadership Affinity 부여",
+                    "text": "상위 통솔력 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|7",
-                    "text": "Greater Vitae Affinity 부여",
+                    "text": "상위 활력 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|8",
-                    "text": "Greater Anima Affinity 부여",
+                    "text": "상위 아니무스 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|9",
-                    "text": "Greater Resilience Affinity 부여",
+                    "text": "상위 탄력성 친화력 부여",
                     "type": "explicit"
                 },
                 {
@@ -5524,6 +5539,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2635869389",
+                    "text": "점화의 영향을 받지 않음",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2637470878",
                     "text": "방어구 파괴 지속시간 #% 증가",
                     "type": "explicit"
@@ -5754,6 +5774,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2692607668",
+                    "text": "인형사 효과 #% 증가",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2694482655",
                     "text": "치명타 피해 보너스 #%",
                     "type": "explicit"
@@ -5811,6 +5836,11 @@
                 {
                     "id": "explicit.stat_2706625504",
                     "text": "6미터보다 멀리 있는 적에 대한 투사체의 치명타 명중 확률 #% 증가",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2707870225",
+                    "text": "공격이 피해의 #%를 추가 물리 피해로 획득",
                     "type": "explicit"
                 },
                 {
@@ -6664,6 +6694,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|10048",
+                    "text": "할당 대검",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|10169",
                     "text": "할당 자유분방",
                     "type": "explicit"
@@ -7009,6 +7044,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|14799",
+                    "text": "할당 강령시종",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|14865",
                     "text": "할당 과시 행위",
                     "type": "explicit"
@@ -7159,8 +7199,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|16820",
+                    "text": "할당 용자의 심장",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|16940",
                     "text": "할당 비전의 천성",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|16981",
+                    "text": "할당 정의를 위하여",
                     "type": "explicit"
                 },
                 {
@@ -7279,6 +7329,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|18357",
+                    "text": "할당 고문자의 전율",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|18397",
                     "text": "할당 피 음미",
                     "type": "explicit"
@@ -7324,6 +7379,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|19183",
+                    "text": "할당 정곡 노리기",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|19195",
+                    "text": "할당 대지의 성배",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|19236",
                     "text": "할당 투사체 방벽",
                     "type": "explicit"
@@ -7336,6 +7401,11 @@
                 {
                     "id": "explicit.stat_2954116742|19337",
                     "text": "할당 정밀 포화",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|19391",
+                    "text": "할당 휩쓰는 화염",
                     "type": "explicit"
                 },
                 {
@@ -7519,6 +7589,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|2226",
+                    "text": "할당 부패의 사도",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|22532",
                     "text": "할당 두려운 마비",
                     "type": "explicit"
@@ -7676,6 +7751,11 @@
                 {
                     "id": "explicit.stat_2954116742|24344",
                     "text": "할당 비리디의 의지",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|24387",
+                    "text": "할당 데카라의 재빠름",
                     "type": "explicit"
                 },
                 {
@@ -7839,6 +7919,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|26363",
+                    "text": "할당 지친 여행자",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|26447",
                     "text": "할당 재집중",
                     "type": "explicit"
@@ -7900,7 +7985,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|27417",
-                    "text": "할당 프로스페로의 계약",
+                    "text": "할당 폭발물 전문가",
                     "type": "explicit"
                 },
                 {
@@ -8586,6 +8671,11 @@
                 {
                     "id": "explicit.stat_2954116742|35966",
                     "text": "할당 심장 조직",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|3608",
+                    "text": "할당 전투 춤",
                     "type": "explicit"
                 },
                 {
@@ -9689,6 +9779,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|49770",
+                    "text": "할당 칼날 트랜지스터",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|4985",
                     "text": "할당 상황 반전",
                     "type": "explicit"
@@ -10069,6 +10164,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|54425",
+                    "text": "할당 천공의 혼합물",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|54603",
+                    "text": "할당 대재앙",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|54640",
                     "text": "할당 옥죄기",
                     "type": "explicit"
@@ -10146,6 +10251,11 @@
                 {
                     "id": "explicit.stat_2954116742|55375",
                     "text": "할당 상처 핥기",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|55449",
+                    "text": "할당 저지력",
                     "type": "explicit"
                 },
                 {
@@ -10569,6 +10679,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|60955",
+                    "text": "할당 카옴의 포효",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|60992",
                     "text": "할당 자양분을 주는 수호자",
                     "type": "explicit"
@@ -10586,6 +10701,11 @@
                 {
                     "id": "explicit.stat_2954116742|61112",
                     "text": "할당 구르기 타격",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|61197",
+                    "text": "할당 피투성이 의례",
                     "type": "explicit"
                 },
                 {
@@ -10804,6 +10924,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|64321",
+                    "text": "할당 발 구름",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|64326",
+                    "text": "할당 닥친 위험",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|64415",
                     "text": "할당 산산조각의 혼미",
                     "type": "explicit"
@@ -10981,6 +11111,11 @@
                 {
                     "id": "explicit.stat_2954116742|7668",
                     "text": "할당 타쇄하는 공포",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|7706",
+                    "text": "할당 지하실 조수",
                     "type": "explicit"
                 },
                 {
@@ -12814,6 +12949,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3444701933",
+                    "text": "Hulking Form",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3445551832",
                     "text": "마나 플라스크 사용 시 비전 쇄도 획득",
                     "type": "explicit"
@@ -14230,297 +14370,297 @@
                 },
                 {
                     "id": "explicit.stat_3850797892|1",
-                    "text": "Moderate Molten Affinity 부여",
+                    "text": "중위 용암 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|10",
-                    "text": "Moderate Entropy Affinity 부여",
+                    "text": "중위 엔트로피 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|11",
-                    "text": "Moderate Viscera Affinity 부여",
+                    "text": "중위 살덩이 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|12",
-                    "text": "Moderate Lancing Affinity 부여",
+                    "text": "중위 자창 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|13",
-                    "text": "Moderate Subdual Affinity 부여",
+                    "text": "중위 진압 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|14",
-                    "text": "Moderate Crushing Affinity 부여",
+                    "text": "중위 타쇄 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|15",
-                    "text": "Moderate Osteomancy Affinity 부여",
+                    "text": "중위 뼈점술 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|16",
-                    "text": "Moderate Root Affinity 부여",
+                    "text": "중위 뿌리 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|17",
-                    "text": "Moderate Leadership Affinity 부여",
+                    "text": "중위 통솔력 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|18",
-                    "text": "Moderate Horde Affinity 부여",
+                    "text": "중위 떼 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|19",
-                    "text": "Moderate Bond Affinity 부여",
+                    "text": "중위 결속 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|2",
-                    "text": "Moderate Scorching Affinity 부여",
+                    "text": "중위 작열 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|20",
-                    "text": "Moderate Adjuration Affinity 부여",
+                    "text": "중위 포기 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|21",
-                    "text": "Moderate Vitae Affinity 부여",
+                    "text": "중위 활력 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|22",
-                    "text": "Moderate Thirst Affinity 부여",
+                    "text": "중위 갈증 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|23",
-                    "text": "Moderate Hunger Affinity 부여",
+                    "text": "중위 허기 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|24",
-                    "text": "Moderate Sanguimancy Affinity 부여",
+                    "text": "중위 혈액술 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|25",
-                    "text": "Moderate Anima Affinity 부여",
+                    "text": "중위 아니무스 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|26",
-                    "text": "Moderate Welling Affinity 부여",
+                    "text": "중위 용출 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|27",
-                    "text": "Moderate Satiety Affinity 부여",
+                    "text": "중위 포만감 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|28",
-                    "text": "Moderate Resilience Affinity 부여",
+                    "text": "중위 탄력성 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|29",
-                    "text": "Moderate Elusion Affinity 부여",
+                    "text": "중위 도피 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|3",
-                    "text": "Moderate Infernal Affinity 부여",
+                    "text": "중위 지옥불 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|30",
-                    "text": "Moderate Aegis Affinity 부여",
+                    "text": "중위 비호 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|31",
-                    "text": "Moderate Initiative Affinity 부여",
+                    "text": "중위 선제공격 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|32",
-                    "text": "Moderate Marksman Affinity 부여",
+                    "text": "중위 지정사수 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|33",
-                    "text": "Moderate Reaper Affinity 부여",
+                    "text": "중위 수확자 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|34",
-                    "text": "Moderate Skulking Affinity 부여",
+                    "text": "중위 은밀함 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|35",
-                    "text": "Moderate Agility Affinity 부여",
+                    "text": "중위 날렵함 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|36",
-                    "text": "Moderate Tumble Affinity 부여",
+                    "text": "중위 구르기 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|37",
-                    "text": "Moderate Alacrity Affinity 부여",
+                    "text": "중위 기민성 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|38",
-                    "text": "Moderate Influence Affinity 부여",
+                    "text": "중위 영향력 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|39",
-                    "text": "Moderate Vigour Affinity 부여",
+                    "text": "중위 원기 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|4",
-                    "text": "Moderate Glacial Affinity 부여",
+                    "text": "중위 빙하 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|40",
-                    "text": "Moderate Morale Affinity 부여",
+                    "text": "중위 사기 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|41",
-                    "text": "Moderate Enhancement Affinity 부여",
+                    "text": "중위 향상 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|42",
-                    "text": "Moderate Bastion Affinity 부여",
+                    "text": "중위 보루 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|43",
-                    "text": "Moderate Berserk Affinity 부여",
+                    "text": "중위 광폭 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|44",
-                    "text": "Moderate Flow Affinity 부여",
+                    "text": "중위 흐름 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|45",
-                    "text": "Moderate Boast Affinity 부여",
+                    "text": "중위 호령 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|46",
-                    "text": "Moderate Monument Affinity 부여",
+                    "text": "중위 기념물 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|47",
-                    "text": "Moderate Siege Affinity 부여",
+                    "text": "중위 포위 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|48",
-                    "text": "Moderate Slinger Affinity 부여",
+                    "text": "중위 팔매질 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|49",
-                    "text": "Moderate Idolatry Affinity 부여",
+                    "text": "중위 우상 숭배 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|5",
-                    "text": "Moderate Arctic Affinity 부여",
+                    "text": "중위 한기 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|50",
-                    "text": "Moderate Principle Affinity 부여",
+                    "text": "중위 원칙 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|51",
-                    "text": "Moderate Dispersion Affinity 부여",
+                    "text": "중위 분산 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|52",
-                    "text": "Moderate Insulation Affinity 부여",
+                    "text": "중위 단열 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|53",
-                    "text": "Moderate Conduction Affinity 부여",
+                    "text": "중위 전도 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|54",
-                    "text": "Moderate Order Affinity 부여",
+                    "text": "중위 질서 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|55",
-                    "text": "Moderate Virulence Affinity 부여",
+                    "text": "중위 병독성 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|56",
-                    "text": "Moderate Anemia Affinity 부여",
+                    "text": "중위 빈혈 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|57",
-                    "text": "Moderate Bewitchment Affinity 부여",
+                    "text": "중위 마술 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|58",
-                    "text": "Moderate Ruination Affinity 부여",
+                    "text": "중위 파멸 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|59",
-                    "text": "Moderate Liturgy Affinity 부여",
+                    "text": "중위 기도문 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|6",
-                    "text": "Moderate Gelid Affinity 부여",
+                    "text": "중위 극한 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|7",
-                    "text": "Moderate Fulmination Affinity 부여",
+                    "text": "중위 뇌전 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|8",
-                    "text": "Moderate Static Affinity 부여",
+                    "text": "중위 정전기 친화력 부여",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|9",
-                    "text": "Moderate Charged Affinity 부여",
+                    "text": "중위 충전 친화력 부여",
                     "type": "explicit"
                 },
                 {
@@ -15461,6 +15601,11 @@
                 {
                     "id": "explicit.stat_4157613372",
                     "text": "심연 구덩이에서 #%의 확률로 모든 몬스터를 마법 등급 이상으로 생성",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4158776678",
+                    "text": "늑대인간 및 얼음 파편 스킬로 주는 피해의 #%를 번개 피해로 전환",
                     "type": "explicit"
                 },
                 {
@@ -18124,6 +18269,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_678416802",
+                    "text": "최근 4초 이내 격노를 획득한 경우 접근해 있는 동료들이 1초마다 격노 # 재생",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_679019978",
                     "text": "낮은 마나 상태가 아닐 때 받는 피해의 #%를 생명력 대신 마나로 소모",
                     "type": "explicit"
@@ -18356,6 +18506,11 @@
                 {
                     "id": "explicit.stat_77150784",
                     "text": "플레이어가 동결시키는 대상의 출혈 가중",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_772107001",
+                    "text": "비-집중 유지 주문이 최대 마나의 #% 추가 소모",
                     "type": "explicit"
                 },
                 {
@@ -22126,6 +22281,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2692607668",
+                    "text": "인형사 효과 #% 증가",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2694482655",
                     "text": "치명타 피해 보너스 #%",
                     "type": "fractured"
@@ -24226,6 +24386,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2954116742|43791",
+                    "text": "할당 집결의 우상",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2954116742|43829",
                     "text": "할당 고급 탄약",
                     "type": "fractured"
@@ -24278,6 +24443,11 @@
                 {
                     "id": "fractured.stat_2954116742|44952",
                     "text": "할당 긴 수명",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2954116742|44974",
+                    "text": "할당 우박",
                     "type": "fractured"
                 },
                 {
@@ -26881,6 +27051,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_429867172",
+                    "text": "소환 가능한 토템 최대치 #",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_440490623",
                     "text": "플레이어가 치명타 명중으로 유발하는 피해를 주는 상태 이상의 강도 #% 증가",
                     "type": "fractured"
@@ -26923,6 +27098,11 @@
                 {
                     "id": "fractured.stat_473917671",
                     "text": "반경 내 소형 패시브 스킬이 발동형 주문으로 주는 주문 피해 #% 증가도 부여",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_480796730",
+                    "text": "최대 막기 확률 #%",
                     "type": "fractured"
                 },
                 {
@@ -27108,6 +27288,11 @@
                 {
                     "id": "fractured.stat_669069897",
                     "text": "물리 공격 피해의 #%를 마나로 흡수",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_678416802",
+                    "text": "최근 4초 이내 격노를 획득한 경우 접근해 있는 동료들이 1초마다 격노 # 재생",
                     "type": "fractured"
                 },
                 {
@@ -27962,6 +28147,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|10048",
+                    "text": "할당 대검",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|10169",
                     "text": "할당 자유분방",
                     "type": "crafted"
@@ -28307,6 +28497,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|14799",
+                    "text": "할당 강령시종",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|14865",
                     "text": "할당 과시 행위",
                     "type": "crafted"
@@ -28457,8 +28652,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|16820",
+                    "text": "할당 용자의 심장",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|16940",
                     "text": "할당 비전의 천성",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|16981",
+                    "text": "할당 정의를 위하여",
                     "type": "crafted"
                 },
                 {
@@ -28577,6 +28782,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|18357",
+                    "text": "할당 고문자의 전율",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|18397",
                     "text": "할당 피 음미",
                     "type": "crafted"
@@ -28622,6 +28832,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|19183",
+                    "text": "할당 정곡 노리기",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|19195",
+                    "text": "할당 대지의 성배",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|19236",
                     "text": "할당 투사체 방벽",
                     "type": "crafted"
@@ -28634,6 +28854,11 @@
                 {
                     "id": "crafted.stat_2954116742|19337",
                     "text": "할당 정밀 포화",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|19391",
+                    "text": "할당 휩쓰는 화염",
                     "type": "crafted"
                 },
                 {
@@ -28817,6 +29042,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|2226",
+                    "text": "할당 부패의 사도",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|22532",
                     "text": "할당 두려운 마비",
                     "type": "crafted"
@@ -28974,6 +29204,11 @@
                 {
                     "id": "crafted.stat_2954116742|24344",
                     "text": "할당 비리디의 의지",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|24387",
+                    "text": "할당 데카라의 재빠름",
                     "type": "crafted"
                 },
                 {
@@ -29137,6 +29372,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|26363",
+                    "text": "할당 지친 여행자",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|26447",
                     "text": "할당 재집중",
                     "type": "crafted"
@@ -29194,6 +29434,11 @@
                 {
                     "id": "crafted.stat_2954116742|27388",
                     "text": "할당 천재 지망생",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|27417",
+                    "text": "할당 폭발물 전문가",
                     "type": "crafted"
                 },
                 {
@@ -29879,6 +30124,11 @@
                 {
                     "id": "crafted.stat_2954116742|35966",
                     "text": "할당 심장 조직",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|3608",
+                    "text": "할당 전투 춤",
                     "type": "crafted"
                 },
                 {
@@ -30977,6 +31227,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|49770",
+                    "text": "할당 칼날 트랜지스터",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|4985",
                     "text": "할당 상황 반전",
                     "type": "crafted"
@@ -31357,6 +31612,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|54425",
+                    "text": "할당 천공의 혼합물",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|54603",
+                    "text": "할당 대재앙",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|54640",
                     "text": "할당 옥죄기",
                     "type": "crafted"
@@ -31434,6 +31699,11 @@
                 {
                     "id": "crafted.stat_2954116742|55375",
                     "text": "할당 상처 핥기",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|55449",
+                    "text": "할당 저지력",
                     "type": "crafted"
                 },
                 {
@@ -31847,6 +32117,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|60955",
+                    "text": "할당 카옴의 포효",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|60992",
                     "text": "할당 자양분을 주는 수호자",
                     "type": "crafted"
@@ -31864,6 +32139,11 @@
                 {
                     "id": "crafted.stat_2954116742|61112",
                     "text": "할당 구르기 타격",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|61197",
+                    "text": "할당 피투성이 의례",
                     "type": "crafted"
                 },
                 {
@@ -32077,6 +32357,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|64321",
+                    "text": "할당 발 구름",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|64326",
+                    "text": "할당 닥친 위험",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|64415",
                     "text": "할당 산산조각의 혼미",
                     "type": "crafted"
@@ -32254,6 +32544,11 @@
                 {
                     "id": "crafted.stat_2954116742|7668",
                     "text": "할당 타쇄하는 공포",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|7706",
+                    "text": "할당 지하실 조수",
                     "type": "crafted"
                 },
                 {
@@ -34669,7 +34964,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|27417",
-                    "text": "할당 프로스페로의 계약",
+                    "text": "할당 폭발물 전문가",
                     "type": "enchant"
                 },
                 {
@@ -38821,6 +39116,11 @@
                 {
                     "id": "rune.stat_1480688478",
                     "text": "공물이 만료되면 유지형 소환수 중 하나 부활",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1482170859",
+                    "text": "낮은 마나 상태일 때 피해 #% 증가",
                     "type": "augment"
                 },
                 {
@@ -47067,6 +47367,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.kinetic_overload",
+                    "text": "스킬 부여: #레벨 역학 과부하",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.life_remnants",
                     "text": "스킬 부여: #레벨 생명력 잔류물",
                     "type": "skill"
@@ -47414,6 +47719,11 @@
                 {
                     "id": "skill.stone_ward",
                     "text": "스킬 부여: #레벨 돌의 수호",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.stormhunt",
+                    "text": "스킬 부여: #레벨 폭풍사냥",
                     "type": "skill"
                 },
                 {

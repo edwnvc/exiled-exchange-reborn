@@ -1209,7 +1209,7 @@
                     "type": "Runengeschmiedeter Kalkulatorrock"
                 },
                 {
-                    "type": "Runenveredelter Folterrock"
+                    "type": "Runenveredelter Kalkulatorrock"
                 },
                 {
                     "type": "Schattengewandung"
@@ -1876,6 +1876,9 @@
                 },
                 {
                     "type": "Maji-Plattenpanzer"
+                },
+                {
+                    "type": "Runenveredelter Maji-Plattenpanzer"
                 },
                 {
                     "type": "Pilgergewand"
@@ -4563,6 +4566,9 @@
                     "type": "Runengeschmiedeter Vergötterter Wappenschild"
                 },
                 {
+                    "type": "Runenveredelter Vergötterter Wappenschild"
+                },
+                {
                     "type": "Bemalter Wappenschild"
                 },
                 {
@@ -4748,6 +4754,14 @@
                 {
                     "type": "Vergötterter Wappenschild",
                     "text": "Aegis Aurora Vergötterter Wappenschild",
+                    "name": "Aegis Aurora",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runenveredelter Vergötterter Wappenschild",
+                    "text": "Aegis Aurora Runenveredelter Vergötterter Wappenschild",
                     "name": "Aegis Aurora",
                     "flags": {
                         "unique": true
@@ -5286,6 +5300,14 @@
                 {
                     "type": "Titanen-Stulpenhandschuhe",
                     "text": "Gefangenes Mammut Titanen-Stulpenhandschuhe",
+                    "name": "Gefangenes Mammut",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runenveredelte Titanen-Stulpenhandschuhe",
+                    "text": "Gefangenes Mammut Runenveredelte Titanen-Stulpenhandschuhe",
                     "name": "Gefangenes Mammut",
                     "flags": {
                         "unique": true
@@ -7097,8 +7119,8 @@
                     }
                 },
                 {
-                    "type": "Runenveredelte Entdecker-Rüstung",
-                    "text": "Pragmatismus Runenveredelte Entdecker-Rüstung",
+                    "type": "Runenveredelter Maji-Plattenpanzer",
+                    "text": "Pragmatismus Runenveredelter Maji-Plattenpanzer",
                     "name": "Pragmatismus",
                     "flags": {
                         "unique": true
@@ -7107,6 +7129,15 @@
                 {
                     "type": "Entdecker-Rüstung",
                     "text": "Pragmatismus Entdecker-Rüstung (Legacy)",
+                    "name": "Pragmatismus",
+                    "disc": "legacy",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runenveredelte Entdecker-Rüstung",
+                    "text": "Pragmatismus Runenveredelte Entdecker-Rüstung (Legacy)",
                     "name": "Pragmatismus",
                     "disc": "legacy",
                     "flags": {
@@ -8564,8 +8595,8 @@
                     }
                 },
                 {
-                    "type": "Runenveredelter Folterrock",
-                    "text": "Zerphis Umhang Runenveredelter Folterrock",
+                    "type": "Runenveredelter Kalkulatorrock",
+                    "text": "Zerphis Umhang Runenveredelter Kalkulatorrock",
                     "name": "Zerphis Umhang",
                     "flags": {
                         "unique": true
@@ -8641,7 +8672,7 @@
                     "type": "Blutiges Leder"
                 },
                 {
-                    "type": "Blutleder"
+                    "type": "Sanguarfaden"
                 },
                 {
                     "type": "Blutviole von Eldra"
@@ -8659,7 +8690,7 @@
                     "type": "Zinnobergold"
                 },
                 {
-                    "type": "Blutsilber"
+                    "type": "Sanguaröl"
                 },
                 {
                     "type": "Blutviole von Komaki"
@@ -8680,7 +8711,7 @@
                     "type": "Bluteisen"
                 },
                 {
-                    "type": "Blutkupfer"
+                    "type": "Sanguarharz"
                 },
                 {
                     "type": "Handwerkersphäre"
@@ -12600,7 +12631,7 @@
                     "type": "Momentum"
                 },
                 {
-                    "type": "Mehrzweckfalle"
+                    "type": "Mehrfachfalle"
                 },
                 {
                     "type": "Mörderische Absichten"
@@ -12775,6 +12806,9 @@
                 },
                 {
                     "type": "Sandsturm"
+                },
+                {
+                    "type": "Verstreute Fragmente"
                 },
                 {
                     "type": "Mehrfachschuss I"
@@ -13794,6 +13828,9 @@
                     "type": "Unermüdlich"
                 },
                 {
+                    "type": "Giftige Rückstände"
+                },
+                {
                     "type": "Erschütterungen"
                 },
                 {
@@ -14416,6 +14453,15 @@
                     "type": "Geflügelter Dolch"
                 },
                 {
+                    "type": "Runengeschmiedete Umwickelte Scherbe"
+                },
+                {
+                    "type": "Runengeschmiedetes Küchenmesser"
+                },
+                {
+                    "type": "Runengeschmiedeter Aderlass-Dolch"
+                },
+                {
                     "type": "Splitterflegel"
                 },
                 {
@@ -14782,6 +14828,12 @@
                     "type": "Messer"
                 },
                 {
+                    "type": "Runengeschmiedetes Kurzschwert"
+                },
+                {
+                    "type": "Runengeschmiedetes Heiliges Schwert"
+                },
+                {
                     "type": "Rasselndes Zepter"
                 },
                 {
@@ -15043,10 +15095,16 @@
                     "type": "Runengeschmiedete Einfache Armbrust"
                 },
                 {
+                    "type": "Runengeschmiedete Durchbohrende Armbrust"
+                },
+                {
                     "type": "Runengeschmiedete Gespannte Armbrust"
                 },
                 {
                     "type": "Runenveredelte Gespannte Armbrust"
+                },
+                {
+                    "type": "Runengeschmiedete Stabile Armbrust"
                 },
                 {
                     "type": "Runengeschmiedete Doppelarmbrust"
@@ -15666,6 +15724,14 @@
                     }
                 },
                 {
+                    "type": "Runengeschmiedete Durchbohrende Armbrust",
+                    "text": "Armbrustschütze der Ahnen Runengeschmiedete Durchbohrende Armbrust",
+                    "name": "Armbrustschütze der Ahnen",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Sengender Zauberstab",
                     "text": "Aschenbringer Sengender Zauberstab",
                     "name": "Aschenbringer",
@@ -15708,6 +15774,14 @@
                 {
                     "type": "Kurzschwert",
                     "text": "Blauzunge Kurzschwert",
+                    "name": "Blauzunge",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runengeschmiedetes Kurzschwert",
+                    "text": "Blauzunge Runengeschmiedetes Kurzschwert",
                     "name": "Blauzunge",
                     "flags": {
                         "unique": true
@@ -15946,6 +16020,14 @@
                     }
                 },
                 {
+                    "type": "Runengeschmiedete Gebogene Klinge",
+                    "text": "Klinge der Vereinigung Runengeschmiedete Gebogene Klinge",
+                    "name": "Klinge der Vereinigung",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Sichelschwert",
                     "text": "Elysium Sichelschwert",
                     "name": "Elysium",
@@ -16010,6 +16092,30 @@
                     }
                 },
                 {
+                    "type": "Stabile Armbrust",
+                    "text": "Pfortenbrecher Stabile Armbrust",
+                    "name": "Pfortenbrecher",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runengeschmiedete Stabile Armbrust",
+                    "text": "Pfortenbrecher Runengeschmiedete Stabile Armbrust",
+                    "name": "Pfortenbrecher",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Konstruktionshammer",
+                    "text": "Goldformer Konstruktionshammer",
+                    "name": "Goldformer",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Galvanischer Zauberstab",
                     "text": "Griff der Untoten Galvanischer Zauberstab",
                     "name": "Griff der Untoten",
@@ -16020,6 +16126,14 @@
                 {
                     "type": "Heiliges Schwert",
                     "text": "Grüner Stoßzahn Heiliges Schwert",
+                    "name": "Grüner Stoßzahn",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runengeschmiedetes Heiliges Schwert",
+                    "text": "Grüner Stoßzahn Runengeschmiedetes Heiliges Schwert",
                     "name": "Grüner Stoßzahn",
                     "flags": {
                         "unique": true
@@ -16155,6 +16269,14 @@
                     }
                 },
                 {
+                    "type": "Stumpfes Kriegsbeil",
+                    "text": "INCOMPLETE Stumpfes Kriegsbeil",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Verkohltes Kurzschwert",
                     "text": "INCOMPLETE Verkohltes Kurzschwert",
                     "name": "INCOMPLETE",
@@ -16171,14 +16293,6 @@
                     }
                 },
                 {
-                    "type": "Stumpfes Kriegsbeil",
-                    "text": "INCOMPLETE Stumpfes Kriegsbeil",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
                     "type": "Leichte Hellebarde",
                     "text": "INCOMPLETE Leichte Hellebarde",
                     "name": "INCOMPLETE",
@@ -16189,14 +16303,6 @@
                 {
                     "type": "Geriffeltes Langschwert",
                     "text": "INCOMPLETE Geriffeltes Langschwert",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Kettenflegel",
-                    "text": "INCOMPLETE Kettenflegel",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -16243,6 +16349,14 @@
                     }
                 },
                 {
+                    "type": "Heiliger Flegel",
+                    "text": "INCOMPLETE Heiliger Flegel",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Breitschwert",
                     "text": "INCOMPLETE Breitschwert",
                     "name": "INCOMPLETE",
@@ -16251,8 +16365,24 @@
                     }
                 },
                 {
+                    "type": "Spaltende Großaxt",
+                    "text": "INCOMPLETE Spaltende Großaxt",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Anderthalbhänder",
                     "text": "INCOMPLETE Anderthalbhänder",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Kettenflegel",
+                    "text": "INCOMPLETE Kettenflegel",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -16277,22 +16407,6 @@
                 {
                     "type": "Monddolch",
                     "text": "INCOMPLETE Monddolch",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Heiliger Flegel",
-                    "text": "INCOMPLETE Heiliger Flegel",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Spaltende Großaxt",
-                    "text": "INCOMPLETE Spaltende Großaxt",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -16653,6 +16767,14 @@
                     }
                 },
                 {
+                    "type": "Runengeschmiedetes Kurzschwert",
+                    "text": "Rotspitze Runengeschmiedetes Kurzschwert",
+                    "name": "Rotspitze",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Trarthanische Kanone",
                     "text": "Erlösung Trarthanische Kanone",
                     "name": "Erlösung",
@@ -16669,16 +16791,16 @@
                     }
                 },
                 {
-                    "type": "Runengabel",
-                    "text": "Ruf des Runensuchers Runengabel",
+                    "type": "Runenveredelte Runengabel",
+                    "text": "Ruf des Runensuchers Runenveredelte Runengabel",
                     "name": "Ruf des Runensuchers",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Runenveredelte Runengabel",
-                    "text": "Ruf des Runensuchers Runenveredelte Runengabel",
+                    "type": "Runengabel",
+                    "text": "Ruf des Runensuchers Runengabel",
                     "name": "Ruf des Runensuchers",
                     "flags": {
                         "unique": true
@@ -16800,6 +16922,14 @@
                 {
                     "type": "Küchenmesser",
                     "text": "Seskes Löffel Küchenmesser",
+                    "name": "Seskes Löffel",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Runengeschmiedetes Küchenmesser",
+                    "text": "Seskes Löffel Runengeschmiedetes Küchenmesser",
                     "name": "Seskes Löffel",
                     "flags": {
                         "unique": true
@@ -17270,6 +17400,14 @@
                     }
                 },
                 {
+                    "type": "Runengeschmiedeter Aderlass-Dolch",
+                    "text": "Gelübde der Viper Runengeschmiedeter Aderlass-Dolch",
+                    "name": "Gelübde der Viper",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Fanatikerbogen",
                     "text": "Voltaxische Kluft Fanatikerbogen",
                     "name": "Voltaxische Kluft",
@@ -17310,9 +17448,25 @@
                     }
                 },
                 {
+                    "type": "Runengeschmiedete Umwickelte Scherbe",
+                    "text": "Winterbiss Runengeschmiedete Umwickelte Scherbe",
+                    "name": "Winterbiss",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Schmiedehammer",
                     "text": "Wylunds Pfahl Schmiedehammer",
                     "name": "Wylunds Pfahl",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Verurteilter Talisman",
+                    "text": "Zalatls Zorn Verurteilter Talisman",
+                    "name": "Zalatls Zorn",
                     "flags": {
                         "unique": true
                     }

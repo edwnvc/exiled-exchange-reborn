@@ -1209,7 +1209,7 @@
                     "type": "Chaqueta de calculador forjada con runas"
                 },
                 {
-                    "type": "Chaqueta de tormento perfeccionada con runas"
+                    "type": "Chaqueta de calculador perfeccionada con runas"
                 },
                 {
                     "type": "Traje umbral"
@@ -1873,6 +1873,9 @@
                 },
                 {
                     "type": "Peto de placas maji"
+                },
+                {
+                    "type": "Peto de placas maji perfeccionado con runas"
                 },
                 {
                     "type": "Vestimenta de peregrino"
@@ -4539,6 +4542,9 @@
                     "type": "Escudo heráldico endiosado forjado con runas"
                 },
                 {
+                    "type": "Escudo heráldico endiosado perfeccionado con runas"
+                },
+                {
                     "type": "Escudo heráldico pintado"
                 },
                 {
@@ -4724,6 +4730,14 @@
                 {
                     "type": "Escudo heráldico endiosado",
                     "text": "Égida de la aurora Escudo heráldico endiosado",
+                    "name": "Égida de la aurora",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Escudo heráldico endiosado perfeccionado con runas",
+                    "text": "Égida de la aurora Escudo heráldico endiosado perfeccionado con runas",
                     "name": "Égida de la aurora",
                     "flags": {
                         "unique": true
@@ -5262,6 +5276,14 @@
                 {
                     "type": "Manoplas titánicas",
                     "text": "Mamut enjaulado Manoplas titánicas",
+                    "name": "Mamut enjaulado",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Manoplas titánicas perfeccionadas con runas",
+                    "text": "Mamut enjaulado Manoplas titánicas perfeccionadas con runas",
                     "name": "Mamut enjaulado",
                     "flags": {
                         "unique": true
@@ -7073,8 +7095,8 @@
                     }
                 },
                 {
-                    "type": "Armadura de explorador perfeccionada con runas",
-                    "text": "Pragmatismo Armadura de explorador perfeccionada con runas",
+                    "type": "Peto de placas maji perfeccionado con runas",
+                    "text": "Pragmatismo Peto de placas maji perfeccionado con runas",
                     "name": "Pragmatismo",
                     "flags": {
                         "unique": true
@@ -7083,6 +7105,15 @@
                 {
                     "type": "Armadura de explorador",
                     "text": "Pragmatismo Armadura de explorador (Legado)",
+                    "name": "Pragmatismo",
+                    "disc": "legacy",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Armadura de explorador perfeccionada con runas",
+                    "text": "Pragmatismo Armadura de explorador perfeccionada con runas (Legado)",
                     "name": "Pragmatismo",
                     "disc": "legacy",
                     "flags": {
@@ -8524,8 +8555,8 @@
                     }
                 },
                 {
-                    "type": "Chaqueta de tormento perfeccionada con runas",
-                    "text": "Sarape de Zerphi Chaqueta de tormento perfeccionada con runas",
+                    "type": "Chaqueta de calculador perfeccionada con runas",
+                    "text": "Sarape de Zerphi Chaqueta de calculador perfeccionada con runas",
                     "name": "Sarape de Zerphi",
                     "flags": {
                         "unique": true
@@ -8601,7 +8632,7 @@
                     "type": "Piel escarlata"
                 },
                 {
-                    "type": "Cuero carmesí"
+                    "type": "Hilo de sanguar"
                 },
                 {
                     "type": "Vial de sangre de Eldra"
@@ -8619,7 +8650,7 @@
                     "type": "Oro bermellón"
                 },
                 {
-                    "type": "Plata carmesí"
+                    "type": "Aceite de sanguar"
                 },
                 {
                     "type": "Vial de sangre de Komaki"
@@ -8640,7 +8671,7 @@
                     "type": "Hierro carmesí"
                 },
                 {
-                    "type": "Cobre carmesí"
+                    "type": "Resina de sanguar"
                 },
                 {
                     "type": "Orbe del artesano"
@@ -12731,6 +12762,9 @@
                     "type": "Tormenta de arena"
                 },
                 {
+                    "type": "Fragmentos dispersos"
+                },
+                {
                     "type": "Disparo múltiple I"
                 },
                 {
@@ -13751,6 +13785,9 @@
                     "type": "Incansable"
                 },
                 {
+                    "type": "Residuo tóxico"
+                },
+                {
                     "type": "Temblores"
                 },
                 {
@@ -14373,6 +14410,15 @@
                     "type": "Daga alada"
                 },
                 {
+                    "type": "Navaja de vidrio forjada con runas"
+                },
+                {
+                    "type": "Cuchillo de bruja forjado con runas"
+                },
+                {
+                    "type": "Daga de sangría forjada con runas"
+                },
+                {
                     "type": "Mangual astillado"
                 },
                 {
@@ -14736,6 +14782,12 @@
                     "type": "Messer"
                 },
                 {
+                    "type": "Espada corta forjada con runas"
+                },
+                {
+                    "type": "Espada de santuario forjada con runas"
+                },
+                {
                     "type": "Cetro traqueteante"
                 },
                 {
@@ -14991,10 +15043,16 @@
                     "type": "Ballesta improvisada forjada con runas"
                 },
                 {
+                    "type": "Ballesta perforante forjada con runas"
+                },
+                {
                     "type": "Ballesta tensa forjada con runas"
                 },
                 {
                     "type": "Ballesta tensa perfeccionada con runas"
+                },
+                {
+                    "type": "Ballesta maciza forjada con runas"
                 },
                 {
                     "type": "Ballesta de díada forjada con runas"
@@ -15617,6 +15675,14 @@
                     }
                 },
                 {
+                    "type": "Ballesta perforante forjada con runas",
+                    "text": "Arbalesta ancestral Ballesta perforante forjada con runas",
+                    "name": "Arbalesta ancestral",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Varita abrasadora",
                     "text": "Visitante de ceniza Varita abrasadora",
                     "name": "Visitante de ceniza",
@@ -15659,6 +15725,14 @@
                 {
                     "type": "Espada corta",
                     "text": "Lengua azul Espada corta",
+                    "name": "Lengua azul",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Espada corta forjada con runas",
+                    "text": "Lengua azul Espada corta forjada con runas",
                     "name": "Lengua azul",
                     "flags": {
                         "unique": true
@@ -15897,6 +15971,14 @@
                     }
                 },
                 {
+                    "type": "Hoja arqueada forjada con runas",
+                    "text": "Filo de la confluencia Hoja arqueada forjada con runas",
+                    "name": "Filo de la confluencia",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Espada segadora",
                     "text": "Elysium Espada segadora",
                     "name": "Elysium",
@@ -15961,6 +16043,30 @@
                     }
                 },
                 {
+                    "type": "Ballesta maciza",
+                    "text": "Intruso Ballesta maciza",
+                    "name": "Intruso",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Ballesta maciza forjada con runas",
+                    "text": "Intruso Ballesta maciza forjada con runas",
+                    "name": "Intruso",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Martillo de construcción",
+                    "text": "Forjador de oro Martillo de construcción",
+                    "name": "Forjador de oro",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Varita galvánica",
                     "text": "Agarre de la no muerte Varita galvánica",
                     "name": "Agarre de la no muerte",
@@ -15971,6 +16077,14 @@
                 {
                     "type": "Espada de santuario",
                     "text": "Colmillo verde Espada de santuario",
+                    "name": "Colmillo verde",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Espada de santuario forjada con runas",
+                    "text": "Colmillo verde Espada de santuario forjada con runas",
                     "name": "Colmillo verde",
                     "flags": {
                         "unique": true
@@ -16106,6 +16220,14 @@
                     }
                 },
                 {
+                    "type": "Hachuela opaca",
+                    "text": "INCOMPLETE Hachuela opaca",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Espada corta quemada",
                     "text": "INCOMPLETE Espada corta quemada",
                     "name": "INCOMPLETE",
@@ -16122,14 +16244,6 @@
                     }
                 },
                 {
-                    "type": "Hachuela opaca",
-                    "text": "INCOMPLETE Hachuela opaca",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
                     "type": "Alabarda ligera",
                     "text": "INCOMPLETE Alabarda ligera",
                     "name": "INCOMPLETE",
@@ -16140,14 +16254,6 @@
                 {
                     "type": "Espada larga ondulada",
                     "text": "INCOMPLETE Espada larga ondulada",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Mangual con cadena",
-                    "text": "INCOMPLETE Mangual con cadena",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -16194,6 +16300,14 @@
                     }
                 },
                 {
+                    "type": "Mangual sagrado",
+                    "text": "INCOMPLETE Mangual sagrado",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Espada ancha",
                     "text": "INCOMPLETE Espada ancha",
                     "name": "INCOMPLETE",
@@ -16202,8 +16316,24 @@
                     }
                 },
                 {
+                    "type": "Gran hacha fragmentadora",
+                    "text": "INCOMPLETE Gran hacha fragmentadora",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Espada bastarda",
                     "text": "INCOMPLETE Espada bastarda",
+                    "name": "INCOMPLETE",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Mangual con cadena",
+                    "text": "INCOMPLETE Mangual con cadena",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -16228,22 +16358,6 @@
                 {
                     "type": "Daga de la luna",
                     "text": "INCOMPLETE Daga de la luna",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Mangual sagrado",
-                    "text": "INCOMPLETE Mangual sagrado",
-                    "name": "INCOMPLETE",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Gran hacha fragmentadora",
-                    "text": "INCOMPLETE Gran hacha fragmentadora",
                     "name": "INCOMPLETE",
                     "flags": {
                         "unique": true
@@ -16604,6 +16718,14 @@
                     }
                 },
                 {
+                    "type": "Espada corta forjada con runas",
+                    "text": "Pico rojo Espada corta forjada con runas",
+                    "name": "Pico rojo",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Cañón trarthano",
                     "text": "Redención Cañón trarthano",
                     "name": "Redención",
@@ -16620,16 +16742,16 @@
                     }
                 },
                 {
-                    "type": "Trinche rúnico",
-                    "text": "Llamada del buscador de runas Trinche rúnico",
+                    "type": "Trinche rúnico perfeccionado con runas",
+                    "text": "Llamada del buscador de runas Trinche rúnico perfeccionado con runas",
                     "name": "Llamada del buscador de runas",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Trinche rúnico perfeccionado con runas",
-                    "text": "Llamada del buscador de runas Trinche rúnico perfeccionado con runas",
+                    "type": "Trinche rúnico",
+                    "text": "Llamada del buscador de runas Trinche rúnico",
                     "name": "Llamada del buscador de runas",
                     "flags": {
                         "unique": true
@@ -16751,6 +16873,14 @@
                 {
                     "type": "Cuchillo de bruja",
                     "text": "Cuchara de Seske Cuchillo de bruja",
+                    "name": "Cuchara de Seske",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Cuchillo de bruja forjado con runas",
+                    "text": "Cuchara de Seske Cuchillo de bruja forjado con runas",
                     "name": "Cuchara de Seske",
                     "flags": {
                         "unique": true
@@ -17221,6 +17351,14 @@
                     }
                 },
                 {
+                    "type": "Daga de sangría forjada con runas",
+                    "text": "Promesa de la víbora Daga de sangría forjada con runas",
+                    "name": "Promesa de la víbora",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Arco de fanático",
                     "text": "Hendidura voltáxica Arco de fanático",
                     "name": "Hendidura voltáxica",
@@ -17261,9 +17399,25 @@
                     }
                 },
                 {
+                    "type": "Navaja de vidrio forjada con runas",
+                    "text": "Filo del invierno Navaja de vidrio forjada con runas",
+                    "name": "Filo del invierno",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Martillo de herrería",
                     "text": "Estaca de Wylund Martillo de herrería",
                     "name": "Estaca de Wylund",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Talismán condenado",
+                    "text": "Ira de Zalatl Talismán condenado",
+                    "name": "Ira de Zalatl",
                     "flags": {
                         "unique": true
                     }

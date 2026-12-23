@@ -78,6 +78,7 @@ fn main() {
 
             bus.log(format!("info Windows / v{version} (tauri), ui at http://127.0.0.1:{port}"));
             win::start_input_thread(tx);
+            tauri::async_runtime::spawn(updater::watch(handle.clone(), bus.clone()));
             tauri::async_runtime::spawn(
                 core::Core::new(bus, handle.clone(), window, overlay_hwnd, dev_url.is_some()).run(rx),
             );

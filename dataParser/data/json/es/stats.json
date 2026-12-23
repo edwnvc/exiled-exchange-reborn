@@ -350,7 +350,7 @@
                 },
                 {
                     "id": "explicit.stat_101185621",
-                    "text": "Trigger Accelerated Growth when you Drench an enemy",
+                    "text": "Activas Crecimiento acelerado cuando empapas a un enemigo",
                     "type": "explicit"
                 },
                 {
@@ -455,7 +455,7 @@
                 },
                 {
                     "id": "explicit.stat_1040141381",
-                    "text": "Recuperas un #% de vida cuando usas un grito de guerra",
+                    "text": "Recuperas un #% de tu vida máxima cuando usas un grito de guerra",
                     "type": "explicit"
                 },
                 {
@@ -639,6 +639,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1095321948",
+                    "text": "Aplica oro fundido al impactar si has aturdido totalmente a un objetivo en los últimos 10 segundos",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1099200124",
                     "text": "Ganas una carga de poder cada segundo si no has perdido ninguna carga de poder recientemente",
                     "type": "explicit"
@@ -725,7 +730,7 @@
                 },
                 {
                     "id": "explicit.stat_113503923",
-                    "text": "Melee Skills have #% increased Detonation Time",
+                    "text": "Las habilidades cuerpo a cuerpo tienen el tiempo de detonación aumentado un #%",
                     "type": "explicit"
                 },
                 {
@@ -1480,7 +1485,7 @@
                 },
                 {
                     "id": "explicit.stat_1374233449",
-                    "text": "Trigger Blood Nova when you use a Life Flask",
+                    "text": "Activas Nova de sangre cuando usas un frasco de vida",
                     "type": "explicit"
                 },
                 {
@@ -1705,7 +1710,7 @@
                 },
                 {
                     "id": "explicit.stat_145581225",
-                    "text": "Velocidad de lanzamiento de hechizos aumentada un #% durante cualquier efecto de frasco",
+                    "text": "Velocidad de lanzamiento de hechizos aumentada un #% durante cualquier efecto de frasco de maná",
                     "type": "explicit"
                 },
                 {
@@ -1775,7 +1780,7 @@
                 },
                 {
                     "id": "explicit.stat_1471804875",
-                    "text": "#% more Spell Damage while wielding a Melee Weapon",
+                    "text": "#% más de daño de hechizos mientras empuñes un arma cuerpo a cuerpo",
                     "type": "explicit"
                 },
                 {
@@ -1915,7 +1920,7 @@
                 },
                 {
                     "id": "explicit.stat_1516616862",
-                    "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+                    "text": "Calamidad andante permanece activa en las formas de hombre lobo y guiverno",
                     "type": "explicit"
                 },
                 {
@@ -1940,7 +1945,7 @@
                 },
                 {
                     "id": "explicit.stat_1523029617",
-                    "text": "Grants Skill: Purity of Fire",
+                    "text": "Otorga la habilidad: Pureza de fuego",
                     "type": "explicit"
                 },
                 {
@@ -2045,7 +2050,7 @@
                 },
                 {
                     "id": "explicit.stat_1549421412",
-                    "text": "Trigger Flesh Chunks on kill",
+                    "text": "Activas Trozos de carne al matar",
                     "type": "explicit"
                 },
                 {
@@ -2250,7 +2255,7 @@
                 },
                 {
                     "id": "explicit.stat_1610325947",
-                    "text": "Grants Skill: Spellslinger",
+                    "text": "Otorga la habilidad: Lanzahechizos",
                     "type": "explicit"
                 },
                 {
@@ -2555,7 +2560,7 @@
                 },
                 {
                     "id": "explicit.stat_1745542449",
-                    "text": "#% increased bonuses gained from Shapeshifting forms",
+                    "text": "Bonificaciones ganadas de las formas de transformación aumentadas un #%",
                     "type": "explicit"
                 },
                 {
@@ -2725,7 +2730,7 @@
                 },
                 {
                     "id": "explicit.stat_1800303440",
-                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% Surpassing chance to Pierce a target",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% de probabilidad sobrepasante de perforar a un objetivo",
                     "type": "explicit"
                 },
                 {
@@ -2920,97 +2925,97 @@
                 },
                 {
                     "id": "explicit.stat_1867001943|1",
-                    "text": "Otorga Lesser Molten Affinity",
+                    "text": "Otorga Afinidad fundida menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|10",
-                    "text": "Otorga Lesser Elusion Affinity",
+                    "text": "Otorga Afinidad elusiva menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|11",
-                    "text": "Otorga Lesser Aegis Affinity",
+                    "text": "Otorga Afinidad de égida menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|12",
-                    "text": "Otorga Lesser Menace Affinity",
+                    "text": "Otorga Afinidad de amenaza menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|13",
-                    "text": "Otorga Lesser Agility Affinity",
+                    "text": "Otorga Afinidad de agilidad menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|14",
-                    "text": "Otorga Lesser Influence Affinity",
+                    "text": "Otorga Afinidad de influencia menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|15",
-                    "text": "Otorga Lesser Assault Affinity",
+                    "text": "Otorga Afinidad de asalto menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|16",
-                    "text": "Otorga Lesser Arcana Affinity",
+                    "text": "Otorga Afinidad arcana menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|17",
-                    "text": "Otorga Lesser Defiance Affinity",
+                    "text": "Otorga Afinidad de desafío menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|18",
-                    "text": "Otorga Lesser Wasting Affinity",
+                    "text": "Otorga Afinidad de desgaste menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|19",
-                    "text": "Otorga Lesser Bewitchment Affinity",
+                    "text": "Otorga Afinidad de embrujo menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|2",
-                    "text": "Otorga Lesser Glacial Affinity",
+                    "text": "Otorga Afinidad glacial menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|3",
-                    "text": "Otorga Lesser Fulmination Affinity",
+                    "text": "Otorga Afinidad de fulminación menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|4",
-                    "text": "Otorga Lesser Entropy Affinity",
+                    "text": "Otorga Afinidad de entropía menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|5",
-                    "text": "Otorga Lesser Impact Affinity",
+                    "text": "Otorga Afinidad de impacto menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|6",
-                    "text": "Otorga Lesser Leadership Affinity",
+                    "text": "Otorga Afinidad de liderazgo menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|7",
-                    "text": "Otorga Lesser Vitae Affinity",
+                    "text": "Otorga Afinidad vital menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|8",
-                    "text": "Otorga Lesser Anima Affinity",
+                    "text": "Otorga Afinidad de ánima menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|9",
-                    "text": "Otorga Lesser Resilience Affinity",
+                    "text": "Otorga Afinidad de resiliencia menor",
                     "type": "explicit"
                 },
                 {
@@ -3190,7 +3195,7 @@
                 },
                 {
                     "id": "explicit.stat_1927418181",
-                    "text": "Grants Skill: Sigil of Power",
+                    "text": "Otorga la habilidad: Runa de poder",
                     "type": "explicit"
                 },
                 {
@@ -3271,6 +3276,11 @@
                 {
                     "id": "explicit.stat_1955786041",
                     "text": "Tiene de # a # de daño físico, # a # por cada cara de jefe rota",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1956823238",
+                    "text": "Tus habilidades tratan a los objetivos paralizados como si también estuvieran congelados\nPueden consumir la parálisis de los objetivos como si fuera congelamiento",
                     "type": "explicit"
                 },
                 {
@@ -3550,7 +3560,7 @@
                 },
                 {
                     "id": "explicit.stat_2083919829",
-                    "text": "Trigger Elemental Discharge when you Consume Ignite",
+                    "text": "Activas Descarga elemental cuando consumes la quemadura",
                     "type": "explicit"
                 },
                 {
@@ -3576,6 +3586,11 @@
                 {
                     "id": "explicit.stat_2092597503",
                     "text": "Tus discos de arena son vampíricos",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2095463804",
+                    "text": "Los hechizos que no son de canalización ganan el #% del daño como daño de fuego extra por cada 100 de maná actual que tengas",
                     "type": "explicit"
                 },
                 {
@@ -3915,7 +3930,7 @@
                 },
                 {
                     "id": "explicit.stat_221714616",
-                    "text": "Enemies take #% increased Cold Damage for each time you have Consumed Freeze from them in the past 8 seconds",
+                    "text": "Los enemigos reciben el daño de hielo aumentado un #% por cada vez que hayas consumido su congelamiento en los últimos 8 segundos",
                     "type": "explicit"
                 },
                 {
@@ -4050,7 +4065,7 @@
                 },
                 {
                     "id": "explicit.stat_2262081212",
-                    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+                    "text": "Cada 4 segundos, recuperas 4 de vida por cada 0.5 de recuperación de vida por segundo de la regeneración",
                     "type": "explicit"
                 },
                 {
@@ -4240,7 +4255,7 @@
                 },
                 {
                     "id": "explicit.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#% de probabilidad sobrepasante de perforar a un objetivo",
                     "type": "explicit"
                 },
                 {
@@ -4470,7 +4485,7 @@
                 },
                 {
                     "id": "explicit.stat_239702896",
-                    "text": "No requiere ninguna carga para usarse",
+                    "text": "No requiere ninguna carga para usarse\nNo se puede usar más de una vez por segundo",
                     "type": "explicit"
                 },
                 {
@@ -4930,7 +4945,7 @@
                 },
                 {
                     "id": "explicit.stat_2473828449",
-                    "text": "#% more Spell Damage with Spells that cost Life",
+                    "text": "#% más de daño de hechizos con hechizos que cuestan vida",
                     "type": "explicit"
                 },
                 {
@@ -5080,7 +5095,7 @@
                 },
                 {
                     "id": "explicit.stat_2523260499",
-                    "text": "#% chance to double Projectiles of Merging Skills",
+                    "text": "#% de probabilidad de duplicar los proyectiles de las habilidades de fusión",
                     "type": "explicit"
                 },
                 {
@@ -5155,7 +5170,7 @@
                 },
                 {
                     "id": "explicit.stat_2540310085",
-                    "text": "Ambushing Hits inflict Poison",
+                    "text": "Los impactos emboscadores aplican veneno",
                     "type": "explicit"
                 },
                 {
@@ -5165,97 +5180,97 @@
                 },
                 {
                     "id": "explicit.stat_2541588780|1",
-                    "text": "Otorga Greater Molten Affinity",
+                    "text": "Otorga Afinidad fundida superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|10",
-                    "text": "Otorga Greater Elusion Affinity",
+                    "text": "Otorga Afinidad elusiva superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|11",
-                    "text": "Otorga Greater Aegis Affinity",
+                    "text": "Otorga Afinidad de égida superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|12",
-                    "text": "Otorga Greater Menace Affinity",
+                    "text": "Otorga Afinidad de amenaza superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|13",
-                    "text": "Otorga Greater Agility Affinity",
+                    "text": "Otorga Afinidad de agilidad superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|14",
-                    "text": "Otorga Greater Influence Affinity",
+                    "text": "Otorga Afinidad de influencia superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|15",
-                    "text": "Otorga Greater Assault Affinity",
+                    "text": "Otorga Afinidad de asalto superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|16",
-                    "text": "Otorga Greater Arcana Affinity",
+                    "text": "Otorga Afinidad arcana superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|17",
-                    "text": "Otorga Greater Defiance Affinity",
+                    "text": "Otorga Afinidad de desafío superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|18",
-                    "text": "Otorga Greater Wasting Affinity",
+                    "text": "Otorga Afinidad de desgaste menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|19",
-                    "text": "Otorga Greater Bewitchment Affinity",
+                    "text": "Otorga Afinidad de embrujo superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|2",
-                    "text": "Otorga Greater Glacial Affinity",
+                    "text": "Otorga Afinidad glacial superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|3",
-                    "text": "Otorga Greater Fulmination Affinity",
+                    "text": "Otorga Afinidad de fulminación superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|4",
-                    "text": "Otorga Greater Entropy Affinity",
+                    "text": "Otorga Afinidad de entropía superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|5",
-                    "text": "Otorga Greater Impact Affinity",
+                    "text": "Otorga Afinidad de impacto superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|6",
-                    "text": "Otorga Greater Leadership Affinity",
+                    "text": "Otorga Afinidad de liderazgo superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|7",
-                    "text": "Otorga Greater Vitae Affinity",
+                    "text": "Otorga Afinidad vital superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|8",
-                    "text": "Otorga Greater Anima Affinity",
+                    "text": "Otorga Afinidad de ánima superior",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|9",
-                    "text": "Otorga Greater Resilience Affinity",
+                    "text": "Otorga Afinidad de resiliencia menor",
                     "type": "explicit"
                 },
                 {
@@ -5524,6 +5539,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2635869389",
+                    "text": "No te afecta la quemadura",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2637470878",
                     "text": "Duración de la rotura de armadura aumentada un #%",
                     "type": "explicit"
@@ -5754,6 +5774,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2692607668",
+                    "text": "Efecto de Maestro titiritero aumentado un #%",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2694482655",
                     "text": "#% a la bonificación de daño crítico",
                     "type": "explicit"
@@ -5811,6 +5836,11 @@
                 {
                     "id": "explicit.stat_2706625504",
                     "text": "Los proyectiles tienen la probabilidad de impacto crítico aumentada un #% contra los enemigos que estén a más de 6 m",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2707870225",
+                    "text": "Los ataques ganan el #% del daño como daño físico extra",
                     "type": "explicit"
                 },
                 {
@@ -5970,7 +6000,7 @@
                 },
                 {
                     "id": "explicit.stat_2759282717",
-                    "text": "Grants Skill: Purity of Ice",
+                    "text": "Otorga la habilidad: Pureza de hielo",
                     "type": "explicit"
                 },
                 {
@@ -6280,7 +6310,7 @@
                 },
                 {
                     "id": "explicit.stat_2852392113",
-                    "text": "Impales # time on Hit with Slam Skills",
+                    "text": "Empalas # vez al impactar con habilidades de embate",
                     "type": "explicit"
                 },
                 {
@@ -6664,6 +6694,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|10048",
+                    "text": "Asigna Mandoble",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|10169",
                     "text": "Asigna Sin restricciones",
                     "type": "explicit"
@@ -7009,6 +7044,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|14799",
+                    "text": "Asigna Necrólito",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|14865",
                     "text": "Asigna Ostentación",
                     "type": "explicit"
@@ -7159,8 +7199,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|16820",
+                    "text": "Asigna Corazón del valiente",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|16940",
                     "text": "Asigna Naturaleza arcana",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|16981",
+                    "text": "Asigna Por la justicia",
                     "type": "explicit"
                 },
                 {
@@ -7279,6 +7329,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|18357",
+                    "text": "Asigna Emoción del torturador",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|18397",
                     "text": "Asigna Saborear la sangre",
                     "type": "explicit"
@@ -7324,6 +7379,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|19183",
+                    "text": "Asigna Golpe certero",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|19195",
+                    "text": "Asigna Cáliz anclado",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|19236",
                     "text": "Asigna Bastión de proyectiles",
                     "type": "explicit"
@@ -7336,6 +7401,11 @@
                 {
                     "id": "explicit.stat_2954116742|19337",
                     "text": "Asigna Salva de precisión",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|19391",
+                    "text": "Asigna Llama arrolladora",
                     "type": "explicit"
                 },
                 {
@@ -7519,6 +7589,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|2226",
+                    "text": "Asigna Apóstol del decaimiento",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|22532",
                     "text": "Asigna Parálisis por miedo",
                     "type": "explicit"
@@ -7676,6 +7751,11 @@
                 {
                     "id": "explicit.stat_2954116742|24344",
                     "text": "Asigna Voluntad de Viridi",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|24387",
+                    "text": "Asigna Celeridad del dekhara",
                     "type": "explicit"
                 },
                 {
@@ -7839,6 +7919,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|26363",
+                    "text": "Asigna Viajero cansado",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|26447",
                     "text": "Asigna Reenfoque",
                     "type": "explicit"
@@ -7900,7 +7985,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|27417",
-                    "text": "Asigna El pacto de Prospero",
+                    "text": "Asigna Experto en explosivos",
                     "type": "explicit"
                 },
                 {
@@ -8586,6 +8671,11 @@
                 {
                     "id": "explicit.stat_2954116742|35966",
                     "text": "Asigna Tejido cardíaco",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|3608",
+                    "text": "Asigna Baile de batalla",
                     "type": "explicit"
                 },
                 {
@@ -9689,6 +9779,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|49770",
+                    "text": "Asigna Transistor de filos",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|4985",
                     "text": "Asigna Inclinar la balanza",
                     "type": "explicit"
@@ -10069,6 +10164,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|54425",
+                    "text": "Asigna Sustancia celestial",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|54603",
+                    "text": "Asigna Cataclismo",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|54640",
                     "text": "Asigna Constricción",
                     "type": "explicit"
@@ -10146,6 +10251,11 @@
                 {
                     "id": "explicit.stat_2954116742|55375",
                     "text": "Asigna Lamer las heridas",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|55449",
+                    "text": "Asigna Poder de detención",
                     "type": "explicit"
                 },
                 {
@@ -10569,6 +10679,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|60955",
+                    "text": "Asigna Rugido de Kaom",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|60992",
                     "text": "Asigna Guardián afectuoso",
                     "type": "explicit"
@@ -10586,6 +10701,11 @@
                 {
                     "id": "explicit.stat_2954116742|61112",
                     "text": "Asigna Rodar y golpear",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|61197",
+                    "text": "Asigna Rito sanguino",
                     "type": "explicit"
                 },
                 {
@@ -10804,6 +10924,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|64321",
+                    "text": "Asigna Pisoteado",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|64326",
+                    "text": "Asigna Peligro cercano",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|64415",
                     "text": "Asigna Desorientación fragmentadora",
                     "type": "explicit"
@@ -10981,6 +11111,11 @@
                 {
                     "id": "explicit.stat_2954116742|7668",
                     "text": "Asigna Miedo devastador",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|7706",
+                    "text": "Asigna Acólito de la cripta",
                     "type": "explicit"
                 },
                 {
@@ -11265,7 +11400,7 @@
                 },
                 {
                     "id": "explicit.stat_2976823491",
-                    "text": "Inflict Haunted for # second on Blinding an enemy",
+                    "text": "Aplicas acechamiento durante # segundo al cegar a un enemigo",
                     "type": "explicit"
                 },
                 {
@@ -11660,7 +11795,7 @@
                 },
                 {
                     "id": "explicit.stat_309313137",
-                    "text": "Grants Skill: Heart of Ice",
+                    "text": "Otorga la habilidad: Corazón de hielo",
                     "type": "explicit"
                 },
                 {
@@ -11715,7 +11850,7 @@
                 },
                 {
                     "id": "explicit.stat_3114348029",
-                    "text": "Spend an Endurance Charge if able when you Slam to Trigger Crater",
+                    "text": "Gastas una carga de aguante si es posible cuando ejecutas un embate para activar Cráter",
                     "type": "explicit"
                 },
                 {
@@ -11960,7 +12095,7 @@
                 },
                 {
                     "id": "explicit.stat_3182919012",
-                    "text": "Repeatable Attacks have #% chance to Repeat an additional time",
+                    "text": "Los ataques repetibles tienen un #% de probabilidad de repetirse una vez adicional",
                     "type": "explicit"
                 },
                 {
@@ -12035,7 +12170,7 @@
                 },
                 {
                     "id": "explicit.stat_3201613524",
-                    "text": "Grants Skill: Withering Presence",
+                    "text": "Otorga la habilidad: Presencia marchitante",
                     "type": "explicit"
                 },
                 {
@@ -12055,7 +12190,7 @@
                 },
                 {
                     "id": "explicit.stat_3215540405",
-                    "text": "Grants Skill: Purity of Lightning",
+                    "text": "Otorga la habilidad: Pureza de rayo",
                     "type": "explicit"
                 },
                 {
@@ -12819,6 +12954,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3444701933",
+                    "text": "Hulking Form",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3445551832",
                     "text": "Ganas sobrecarga arcana cuando usas un frasco de maná",
                     "type": "explicit"
@@ -12900,7 +13040,7 @@
                 },
                 {
                     "id": "explicit.stat_3471964705",
-                    "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
+                    "text": "La Bendición lunar permanece activa en las formas de oso y guiverno",
                     "type": "explicit"
                 },
                 {
@@ -13185,7 +13325,7 @@
                 },
                 {
                     "id": "explicit.stat_3563595647",
-                    "text": "Los esbirros no muertos infligen un #% más de daño por cada 5% de vida que les falte",
+                    "text": "Los esbirros no muertos infligen un #% más de daño por cada 5% de vida máxima que les falte",
                     "type": "explicit"
                 },
                 {
@@ -13200,7 +13340,7 @@
                 },
                 {
                     "id": "explicit.stat_3566888924",
-                    "text": "Trigger Impaling Blade when you Heavy Stun an enemy",
+                    "text": "Activas Filo empalador cuando aturdes totalmente a un enemigo",
                     "type": "explicit"
                 },
                 {
@@ -13305,7 +13445,7 @@
                 },
                 {
                     "id": "explicit.stat_3595175826",
-                    "text": "The final bolt of Crossbow Attacks inflicts Bleeding on Hit",
+                    "text": "La última saeta de los ataques de ballesta aplica sangrado al impactar",
                     "type": "explicit"
                 },
                 {
@@ -13640,7 +13780,7 @@
                 },
                 {
                     "id": "explicit.stat_3710790978",
-                    "text": "Invocated Spells deal #% more Damage",
+                    "text": "Los hechizos conjurados infligen un #% más de daño",
                     "type": "explicit"
                 },
                 {
@@ -13855,7 +13995,7 @@
                 },
                 {
                     "id": "explicit.stat_3793216008",
-                    "text": "Pinned you inflict on Rare or Unique targets can be Consumed # time before being removed",
+                    "text": "La retención que aplicas a los objetivos raros o únicos se puede consumir # vez antes de que se elimine",
                     "type": "explicit"
                 },
                 {
@@ -14235,297 +14375,297 @@
                 },
                 {
                     "id": "explicit.stat_3850797892|1",
-                    "text": "Otorga Moderate Molten Affinity",
+                    "text": "Otorga Afinidad fundida moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|10",
-                    "text": "Otorga Moderate Entropy Affinity",
+                    "text": "Otorga Afinidad de entropía moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|11",
-                    "text": "Otorga Moderate Viscera Affinity",
+                    "text": "Otorga Afinidad de vísceras moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|12",
-                    "text": "Otorga Moderate Lancing Affinity",
+                    "text": "Otorga Afinidad de lanzada moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|13",
-                    "text": "Otorga Moderate Subdual Affinity",
+                    "text": "Otorga Afinidad de subyugación moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|14",
-                    "text": "Otorga Moderate Crushing Affinity",
+                    "text": "Otorga Afinidad aplastante moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|15",
-                    "text": "Otorga Moderate Osteomancy Affinity",
+                    "text": "Otorga Afinidad de osteomancia moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|16",
-                    "text": "Otorga Moderate Root Affinity",
+                    "text": "Otorga Afinidad de raíces moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|17",
-                    "text": "Otorga Moderate Leadership Affinity",
+                    "text": "Otorga Afinidad de liderazgo moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|18",
-                    "text": "Otorga Moderate Horde Affinity",
+                    "text": "Otorga Afinidad de la horda moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|19",
-                    "text": "Otorga Moderate Bond Affinity",
+                    "text": "Otorga Afinidad de vínculo moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|2",
-                    "text": "Otorga Moderate Scorching Affinity",
+                    "text": "Otorga Afinidad abrasadora moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|20",
-                    "text": "Otorga Moderate Adjuration Affinity",
+                    "text": "Otorga Afinidad de adjuración moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|21",
-                    "text": "Otorga Moderate Vitae Affinity",
+                    "text": "Otorga Afinidad vital moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|22",
-                    "text": "Otorga Moderate Thirst Affinity",
+                    "text": "Otorga Afinidad de sed moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|23",
-                    "text": "Otorga Moderate Hunger Affinity",
+                    "text": "Otorga Afinidad de hambre moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|24",
-                    "text": "Otorga Moderate Sanguimancy Affinity",
+                    "text": "Otorga Afinidad de sanguimancia moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|25",
-                    "text": "Otorga Moderate Anima Affinity",
+                    "text": "Otorga Afinidad de ánima moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|26",
-                    "text": "Otorga Moderate Welling Affinity",
+                    "text": "Otorga Afinidad de afloramiento moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|27",
-                    "text": "Otorga Moderate Satiety Affinity",
+                    "text": "Otorga Afinidad de saciedad moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|28",
-                    "text": "Otorga Moderate Resilience Affinity",
+                    "text": "Otorga Afinidad de resiliencia moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|29",
-                    "text": "Otorga Moderate Elusion Affinity",
+                    "text": "Otorga Afinidad elusiva moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|3",
-                    "text": "Otorga Moderate Infernal Affinity",
+                    "text": "Otorga Afinidad infernal moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|30",
-                    "text": "Otorga Moderate Aegis Affinity",
+                    "text": "Otorga Afinidad de égida moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|31",
-                    "text": "Otorga Moderate Initiative Affinity",
+                    "text": "Otorga Afinidad de iniciativa moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|32",
-                    "text": "Otorga Moderate Marksman Affinity",
+                    "text": "Otorga Afinidad del tirador moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|33",
-                    "text": "Otorga Moderate Reaper Affinity",
+                    "text": "Otorga Afinidad del segador moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|34",
-                    "text": "Otorga Moderate Skulking Affinity",
+                    "text": "Otorga Afinidad del merodeador moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|35",
-                    "text": "Otorga Moderate Agility Affinity",
+                    "text": "Otorga Afinidad de agilidad moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|36",
-                    "text": "Otorga Moderate Tumble Affinity",
+                    "text": "Otorga Afinidad de rodamiento moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|37",
-                    "text": "Otorga Moderate Alacrity Affinity",
+                    "text": "Otorga Afinidad de presteza moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|38",
-                    "text": "Otorga Moderate Influence Affinity",
+                    "text": "Otorga Afinidad de influencia moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|39",
-                    "text": "Otorga Moderate Vigour Affinity",
+                    "text": "Otorga Afinidad de vigor moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|4",
-                    "text": "Otorga Moderate Glacial Affinity",
+                    "text": "Otorga Afinidad glacial moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|40",
-                    "text": "Otorga Moderate Morale Affinity",
+                    "text": "Otorga Afinidad de moral moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|41",
-                    "text": "Otorga Moderate Enhancement Affinity",
+                    "text": "Otorga Afinidad de mejora moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|42",
-                    "text": "Otorga Moderate Bastion Affinity",
+                    "text": "Otorga Afinidad de bastión moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|43",
-                    "text": "Otorga Moderate Berserk Affinity",
+                    "text": "Otorga Afinidad de berserker moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|44",
-                    "text": "Otorga Moderate Flow Affinity",
+                    "text": "Otorga Afinidad de flujo moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|45",
-                    "text": "Otorga Moderate Boast Affinity",
+                    "text": "Otorga Afinidad de jactancia moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|46",
-                    "text": "Otorga Moderate Monument Affinity",
+                    "text": "Otorga Afinidad de monumentos moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|47",
-                    "text": "Otorga Moderate Siege Affinity",
+                    "text": "Otorga Afinidad de asedio moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|48",
-                    "text": "Otorga Moderate Slinger Affinity",
+                    "text": "Otorga Afinidad del lanzador moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|49",
-                    "text": "Otorga Moderate Idolatry Affinity",
+                    "text": "Otorga Afinidad de idolatría moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|5",
-                    "text": "Otorga Moderate Arctic Affinity",
+                    "text": "Otorga Afinidad ártica moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|50",
-                    "text": "Otorga Moderate Principle Affinity",
+                    "text": "Otorga Afinidad de principios moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|51",
-                    "text": "Otorga Moderate Dispersion Affinity",
+                    "text": "Otorga Afinidad de dispersión moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|52",
-                    "text": "Otorga Moderate Insulation Affinity",
+                    "text": "Otorga Afinidad de aislamiento moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|53",
-                    "text": "Otorga Moderate Conduction Affinity",
+                    "text": "Otorga Afinidad de conducción moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|54",
-                    "text": "Otorga Moderate Order Affinity",
+                    "text": "Otorga Afinidad de orden moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|55",
-                    "text": "Otorga Moderate Virulence Affinity",
+                    "text": "Otorga Afinidad de virulencia moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|56",
-                    "text": "Otorga Moderate Anemia Affinity",
+                    "text": "Otorga Afinidad de anemia moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|57",
-                    "text": "Otorga Moderate Bewitchment Affinity",
+                    "text": "Otorga Afinidad de embrujo moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|58",
-                    "text": "Otorga Moderate Ruination Affinity",
+                    "text": "Otorga Afinidad de perdición moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|59",
-                    "text": "Otorga Moderate Liturgy Affinity",
+                    "text": "Otorga Afinidad de liturgia moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|6",
-                    "text": "Otorga Moderate Gelid Affinity",
+                    "text": "Otorga Afinidad gélida moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|7",
-                    "text": "Otorga Moderate Fulmination Affinity",
+                    "text": "Otorga Afinidad de fulminación menor",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|8",
-                    "text": "Otorga Moderate Static Affinity",
+                    "text": "Otorga Afinidad de estática moderada",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|9",
-                    "text": "Otorga Moderate Charged Affinity",
+                    "text": "Otorga Afinidad cargada moderada",
                     "type": "explicit"
                 },
                 {
@@ -14561,11 +14701,6 @@
                 {
                     "id": "explicit.stat_3859848445",
                     "text": "Las habilidades pasivas notables dentro del radio también otorgan Área de efecto de las maldiciones aumentada un #%",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_3860150265",
-                    "text": "Los jefes de mapas otorgan un #% más de experiencia",
                     "type": "explicit"
                 },
                 {
@@ -14835,7 +14970,7 @@
                 },
                 {
                     "id": "explicit.stat_3945050822",
-                    "text": "Grants Skill: Decompose",
+                    "text": "Otorga la habilidad: Descomposición",
                     "type": "explicit"
                 },
                 {
@@ -15280,7 +15415,7 @@
                 },
                 {
                     "id": "explicit.stat_4101210464",
-                    "text": "Trigger Skittering Stone on Slam",
+                    "text": "Activas Roca escurridiza al ejecutar un embate",
                     "type": "explicit"
                 },
                 {
@@ -15455,7 +15590,7 @@
                 },
                 {
                     "id": "explicit.stat_4154227677",
-                    "text": "Grants Skill: Unleash",
+                    "text": "Otorga la habilidad: Descarga",
                     "type": "explicit"
                 },
                 {
@@ -15471,6 +15606,11 @@
                 {
                     "id": "explicit.stat_4157613372",
                     "text": "Los fosos de abismo tienen un #% de probabilidad de que todos los monstruos que se generen sean al menos mágicos",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4158776678",
+                    "text": "El #% del daño de las habilidades de hombre lobo y de Fragmento de hielo se convierte en daño de rayo",
                     "type": "explicit"
                 },
                 {
@@ -15510,7 +15650,7 @@
                 },
                 {
                     "id": "explicit.stat_4172329735",
-                    "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
+                    "text": "Activas Fragmentos de hielo cuando impactas a un enemigo congelado",
                     "type": "explicit"
                 },
                 {
@@ -15835,7 +15975,7 @@
                 },
                 {
                     "id": "explicit.stat_4272554393",
-                    "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
+                    "text": "Aplica sangre corrupta equivalente al #% del daño físico de los impactos",
                     "type": "explicit"
                 },
                 {
@@ -17940,7 +18080,7 @@
                 },
                 {
                     "id": "explicit.stat_608798325",
-                    "text": "Spend a Power Charge if able when you Hit an enemy to Trigger Moonbeams",
+                    "text": "Gastas una carga de poder si es posible al impactar a un enemigo para activar Haces de luna",
                     "type": "explicit"
                 },
                 {
@@ -17955,7 +18095,7 @@
                 },
                 {
                     "id": "explicit.stat_613752285",
-                    "text": "Sacrificas un #% de tu vida para ganar esa misma cantidad de escudo de energía cuando lanzas un hechizo",
+                    "text": "Sacrificas un #% de tu vida máxima para ganar esa misma cantidad de escudo de energía cuando lanzas un hechizo",
                     "type": "explicit"
                 },
                 {
@@ -18131,6 +18271,11 @@
                 {
                     "id": "explicit.stat_67637087",
                     "text": "#% menos de daño recibido si no has recibido ningún impacto recientemente",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_678416802",
+                    "text": "Los aliados que están en tu presencia regeneran # de furia por segundo si has ganado furia recientemente",
                     "type": "explicit"
                 },
                 {
@@ -18369,6 +18514,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_772107001",
+                    "text": "Los hechizos que no son de canalización cuestan un #% adicional de tu maná máximo",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_774059442",
                     "text": "# a la barrera rúnica máxima",
                     "type": "explicit"
@@ -18410,7 +18560,7 @@
                 },
                 {
                     "id": "explicit.stat_784771706",
-                    "text": "Trigger Toxic Pustule when you Poison an enemy",
+                    "text": "Activas Pústula tóxica cuando envenenas a un enemigo",
                     "type": "explicit"
                 },
                 {
@@ -18665,7 +18815,7 @@
                 },
                 {
                     "id": "explicit.stat_860496443",
-                    "text": "Physical Spell Hits inflict Bleeding",
+                    "text": "Los impactos de hechizos físicos aplican sangrado",
                     "type": "explicit"
                 },
                 {
@@ -18980,7 +19130,7 @@
                 },
                 {
                     "id": "explicit.stat_969061981",
-                    "text": "Grants Skill: Impurity",
+                    "text": "Otorga la habilidad: Impureza",
                     "type": "explicit"
                 },
                 {
@@ -19606,7 +19756,7 @@
                 },
                 {
                     "id": "implicit.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#% de probabilidad sobrepasante de perforar a un objetivo",
                     "type": "implicit"
                 },
                 {
@@ -19671,7 +19821,7 @@
                 },
                 {
                     "id": "implicit.stat_2523260499",
-                    "text": "#% chance to double Projectiles of Merging Skills",
+                    "text": "#% de probabilidad de duplicar los proyectiles de las habilidades de fusión",
                     "type": "implicit"
                 },
                 {
@@ -19881,7 +20031,7 @@
                 },
                 {
                     "id": "implicit.stat_3182919012",
-                    "text": "Repeatable Attacks have #% chance to Repeat an additional time",
+                    "text": "Los ataques repetibles tienen un #% de probabilidad de repetirse una vez adicional",
                     "type": "implicit"
                 },
                 {
@@ -20567,7 +20717,7 @@
                 },
                 {
                     "id": "fractured.stat_101185621",
-                    "text": "Trigger Accelerated Growth when you Drench an enemy",
+                    "text": "Activas Crecimiento acelerado cuando empapas a un enemigo",
                     "type": "fractured"
                 },
                 {
@@ -20602,7 +20752,7 @@
                 },
                 {
                     "id": "fractured.stat_1040141381",
-                    "text": "Recuperas un #% de vida cuando usas un grito de guerra",
+                    "text": "Recuperas un #% de tu vida máxima cuando usas un grito de guerra",
                     "type": "fractured"
                 },
                 {
@@ -20897,7 +21047,7 @@
                 },
                 {
                     "id": "fractured.stat_1374233449",
-                    "text": "Trigger Blood Nova when you use a Life Flask",
+                    "text": "Activas Nova de sangre cuando usas un frasco de vida",
                     "type": "fractured"
                 },
                 {
@@ -20997,7 +21147,7 @@
                 },
                 {
                     "id": "fractured.stat_145581225",
-                    "text": "Velocidad de lanzamiento de hechizos aumentada un #% durante cualquier efecto de frasco",
+                    "text": "Velocidad de lanzamiento de hechizos aumentada un #% durante cualquier efecto de frasco de maná",
                     "type": "fractured"
                 },
                 {
@@ -21052,12 +21202,12 @@
                 },
                 {
                     "id": "fractured.stat_1516616862",
-                    "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+                    "text": "Calamidad andante permanece activa en las formas de hombre lobo y guiverno",
                     "type": "fractured"
                 },
                 {
                     "id": "fractured.stat_1523029617",
-                    "text": "Grants Skill: Purity of Fire",
+                    "text": "Otorga la habilidad: Pureza de fuego",
                     "type": "fractured"
                 },
                 {
@@ -21077,7 +21227,7 @@
                 },
                 {
                     "id": "fractured.stat_1549421412",
-                    "text": "Trigger Flesh Chunks on kill",
+                    "text": "Activas Trozos de carne al matar",
                     "type": "fractured"
                 },
                 {
@@ -21157,7 +21307,7 @@
                 },
                 {
                     "id": "fractured.stat_1610325947",
-                    "text": "Grants Skill: Spellslinger",
+                    "text": "Otorga la habilidad: Lanzahechizos",
                     "type": "fractured"
                 },
                 {
@@ -21237,7 +21387,7 @@
                 },
                 {
                     "id": "fractured.stat_1745542449",
-                    "text": "#% increased bonuses gained from Shapeshifting forms",
+                    "text": "Bonificaciones ganadas de las formas de transformación aumentadas un #%",
                     "type": "fractured"
                 },
                 {
@@ -21302,7 +21452,7 @@
                 },
                 {
                     "id": "fractured.stat_1800303440",
-                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% Surpassing chance to Pierce a target",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% de probabilidad sobrepasante de perforar a un objetivo",
                     "type": "fractured"
                 },
                 {
@@ -21432,7 +21582,7 @@
                 },
                 {
                     "id": "fractured.stat_1927418181",
-                    "text": "Grants Skill: Sigil of Power",
+                    "text": "Otorga la habilidad: Runa de poder",
                     "type": "fractured"
                 },
                 {
@@ -21567,7 +21717,7 @@
                 },
                 {
                     "id": "fractured.stat_2083919829",
-                    "text": "Trigger Elemental Discharge when you Consume Ignite",
+                    "text": "Activas Descarga elemental cuando consumes la quemadura",
                     "type": "fractured"
                 },
                 {
@@ -21757,7 +21907,7 @@
                 },
                 {
                     "id": "fractured.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#% de probabilidad sobrepasante de perforar a un objetivo",
                     "type": "fractured"
                 },
                 {
@@ -21927,7 +22077,7 @@
                 },
                 {
                     "id": "fractured.stat_2523260499",
-                    "text": "#% chance to double Projectiles of Merging Skills",
+                    "text": "#% de probabilidad de duplicar los proyectiles de las habilidades de fusión",
                     "type": "fractured"
                 },
                 {
@@ -22136,6 +22286,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2692607668",
+                    "text": "Efecto de Maestro titiritero aumentado un #%",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2694482655",
                     "text": "#% a la bonificación de daño crítico",
                     "type": "fractured"
@@ -22207,7 +22362,7 @@
                 },
                 {
                     "id": "fractured.stat_2759282717",
-                    "text": "Grants Skill: Purity of Ice",
+                    "text": "Otorga la habilidad: Pureza de hielo",
                     "type": "fractured"
                 },
                 {
@@ -22272,7 +22427,7 @@
                 },
                 {
                     "id": "fractured.stat_2852392113",
-                    "text": "Impales # time on Hit with Slam Skills",
+                    "text": "Empalas # vez al impactar con habilidades de embate",
                     "type": "fractured"
                 },
                 {
@@ -24236,6 +24391,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2954116742|43791",
+                    "text": "Asigna Icono de movilización",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2954116742|43829",
                     "text": "Asigna Municiones avanzadas",
                     "type": "fractured"
@@ -24288,6 +24448,11 @@
                 {
                     "id": "fractured.stat_2954116742|44952",
                     "text": "Asigna Hecho para durar",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2954116742|44974",
+                    "text": "Asigna Granizo",
                     "type": "fractured"
                 },
                 {
@@ -25662,7 +25827,7 @@
                 },
                 {
                     "id": "fractured.stat_2976823491",
-                    "text": "Inflict Haunted for # second on Blinding an enemy",
+                    "text": "Aplicas acechamiento durante # segundo al cegar a un enemigo",
                     "type": "fractured"
                 },
                 {
@@ -25737,7 +25902,7 @@
                 },
                 {
                     "id": "fractured.stat_309313137",
-                    "text": "Grants Skill: Heart of Ice",
+                    "text": "Otorga la habilidad: Corazón de hielo",
                     "type": "fractured"
                 },
                 {
@@ -25762,7 +25927,7 @@
                 },
                 {
                     "id": "fractured.stat_3114348029",
-                    "text": "Spend an Endurance Charge if able when you Slam to Trigger Crater",
+                    "text": "Gastas una carga de aguante si es posible cuando ejecutas un embate para activar Cráter",
                     "type": "fractured"
                 },
                 {
@@ -25852,7 +26017,7 @@
                 },
                 {
                     "id": "fractured.stat_3182919012",
-                    "text": "Repeatable Attacks have #% chance to Repeat an additional time",
+                    "text": "Los ataques repetibles tienen un #% de probabilidad de repetirse una vez adicional",
                     "type": "fractured"
                 },
                 {
@@ -25877,7 +26042,7 @@
                 },
                 {
                     "id": "fractured.stat_3201613524",
-                    "text": "Grants Skill: Withering Presence",
+                    "text": "Otorga la habilidad: Presencia marchitante",
                     "type": "fractured"
                 },
                 {
@@ -25887,7 +26052,7 @@
                 },
                 {
                     "id": "fractured.stat_3215540405",
-                    "text": "Grants Skill: Purity of Lightning",
+                    "text": "Otorga la habilidad: Pureza de rayo",
                     "type": "fractured"
                 },
                 {
@@ -26157,7 +26322,7 @@
                 },
                 {
                     "id": "fractured.stat_3471964705",
-                    "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
+                    "text": "La Bendición lunar permanece activa en las formas de oso y guiverno",
                     "type": "fractured"
                 },
                 {
@@ -26242,7 +26407,7 @@
                 },
                 {
                     "id": "fractured.stat_3566888924",
-                    "text": "Trigger Impaling Blade when you Heavy Stun an enemy",
+                    "text": "Activas Filo empalador cuando aturdes totalmente a un enemigo",
                     "type": "fractured"
                 },
                 {
@@ -26277,7 +26442,7 @@
                 },
                 {
                     "id": "fractured.stat_3595175826",
-                    "text": "The final bolt of Crossbow Attacks inflicts Bleeding on Hit",
+                    "text": "La última saeta de los ataques de ballesta aplica sangrado al impactar",
                     "type": "fractured"
                 },
                 {
@@ -26442,7 +26607,7 @@
                 },
                 {
                     "id": "fractured.stat_3793216008",
-                    "text": "Pinned you inflict on Rare or Unique targets can be Consumed # time before being removed",
+                    "text": "La retención que aplicas a los objetivos raros o únicos se puede consumir # vez antes de que se elimine",
                     "type": "fractured"
                 },
                 {
@@ -26582,7 +26747,7 @@
                 },
                 {
                     "id": "fractured.stat_3945050822",
-                    "text": "Grants Skill: Decompose",
+                    "text": "Otorga la habilidad: Descomposición",
                     "type": "fractured"
                 },
                 {
@@ -26717,7 +26882,7 @@
                 },
                 {
                     "id": "fractured.stat_4101210464",
-                    "text": "Trigger Skittering Stone on Slam",
+                    "text": "Activas Roca escurridiza al ejecutar un embate",
                     "type": "fractured"
                 },
                 {
@@ -26772,7 +26937,7 @@
                 },
                 {
                     "id": "fractured.stat_4154227677",
-                    "text": "Grants Skill: Unleash",
+                    "text": "Otorga la habilidad: Descarga",
                     "type": "fractured"
                 },
                 {
@@ -26787,7 +26952,7 @@
                 },
                 {
                     "id": "fractured.stat_4172329735",
-                    "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
+                    "text": "Activas Fragmentos de hielo cuando impactas a un enemigo congelado",
                     "type": "fractured"
                 },
                 {
@@ -26872,7 +27037,7 @@
                 },
                 {
                     "id": "fractured.stat_4272554393",
-                    "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
+                    "text": "Aplica sangre corrupta equivalente al #% del daño físico de los impactos",
                     "type": "fractured"
                 },
                 {
@@ -26888,6 +27053,11 @@
                 {
                     "id": "fractured.stat_429143663",
                     "text": "Las habilidades de estandarte tienen el área de efecto aumentada un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_429867172",
+                    "text": "# a la cantidad máxima de tótems que puedes invocar",
                     "type": "fractured"
                 },
                 {
@@ -26933,6 +27103,11 @@
                 {
                     "id": "fractured.stat_473917671",
                     "text": "Las habilidades pasivas pequeñas dentro del radio también otorgan Los hechizos activados infligen el daño de hechizos aumentado un #%",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_480796730",
+                    "text": "#% a la probabilidad de bloqueo máxima",
                     "type": "fractured"
                 },
                 {
@@ -27077,7 +27252,7 @@
                 },
                 {
                     "id": "fractured.stat_608798325",
-                    "text": "Spend a Power Charge if able when you Hit an enemy to Trigger Moonbeams",
+                    "text": "Gastas una carga de poder si es posible al impactar a un enemigo para activar Haces de luna",
                     "type": "fractured"
                 },
                 {
@@ -27118,6 +27293,11 @@
                 {
                     "id": "fractured.stat_669069897",
                     "text": "El #% del daño físico se absorbe como maná",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_678416802",
+                    "text": "Los aliados que están en tu presencia regeneran # de furia por segundo si has ganado furia recientemente",
                     "type": "fractured"
                 },
                 {
@@ -27207,7 +27387,7 @@
                 },
                 {
                     "id": "fractured.stat_784771706",
-                    "text": "Trigger Toxic Pustule when you Poison an enemy",
+                    "text": "Activas Pústula tóxica cuando envenenas a un enemigo",
                     "type": "fractured"
                 },
                 {
@@ -27307,7 +27487,7 @@
                 },
                 {
                     "id": "fractured.stat_860496443",
-                    "text": "Physical Spell Hits inflict Bleeding",
+                    "text": "Los impactos de hechizos físicos aplican sangrado",
                     "type": "fractured"
                 },
                 {
@@ -27397,7 +27577,7 @@
                 },
                 {
                     "id": "fractured.stat_969061981",
-                    "text": "Grants Skill: Impurity",
+                    "text": "Otorga la habilidad: Impureza",
                     "type": "fractured"
                 },
                 {
@@ -27972,6 +28152,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|10048",
+                    "text": "Asigna Mandoble",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|10169",
                     "text": "Asigna Sin restricciones",
                     "type": "crafted"
@@ -28317,6 +28502,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|14799",
+                    "text": "Asigna Necrólito",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|14865",
                     "text": "Asigna Ostentación",
                     "type": "crafted"
@@ -28467,8 +28657,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|16820",
+                    "text": "Asigna Corazón del valiente",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|16940",
                     "text": "Asigna Naturaleza arcana",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|16981",
+                    "text": "Asigna Por la justicia",
                     "type": "crafted"
                 },
                 {
@@ -28587,6 +28787,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|18357",
+                    "text": "Asigna Emoción del torturador",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|18397",
                     "text": "Asigna Saborear la sangre",
                     "type": "crafted"
@@ -28632,6 +28837,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|19183",
+                    "text": "Asigna Golpe certero",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|19195",
+                    "text": "Asigna Cáliz anclado",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|19236",
                     "text": "Asigna Bastión de proyectiles",
                     "type": "crafted"
@@ -28644,6 +28859,11 @@
                 {
                     "id": "crafted.stat_2954116742|19337",
                     "text": "Asigna Salva de precisión",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|19391",
+                    "text": "Asigna Llama arrolladora",
                     "type": "crafted"
                 },
                 {
@@ -28827,6 +29047,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|2226",
+                    "text": "Asigna Apóstol del decaimiento",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|22532",
                     "text": "Asigna Parálisis por miedo",
                     "type": "crafted"
@@ -28984,6 +29209,11 @@
                 {
                     "id": "crafted.stat_2954116742|24344",
                     "text": "Asigna Voluntad de Viridi",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|24387",
+                    "text": "Asigna Celeridad del dekhara",
                     "type": "crafted"
                 },
                 {
@@ -29147,6 +29377,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|26363",
+                    "text": "Asigna Viajero cansado",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|26447",
                     "text": "Asigna Reenfoque",
                     "type": "crafted"
@@ -29204,6 +29439,11 @@
                 {
                     "id": "crafted.stat_2954116742|27388",
                     "text": "Asigna Aspirante a genio",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|27417",
+                    "text": "Asigna Experto en explosivos",
                     "type": "crafted"
                 },
                 {
@@ -29889,6 +30129,11 @@
                 {
                     "id": "crafted.stat_2954116742|35966",
                     "text": "Asigna Tejido cardíaco",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|3608",
+                    "text": "Asigna Baile de batalla",
                     "type": "crafted"
                 },
                 {
@@ -30987,6 +31232,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|49770",
+                    "text": "Asigna Transistor de filos",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|4985",
                     "text": "Asigna Inclinar la balanza",
                     "type": "crafted"
@@ -31367,6 +31617,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|54425",
+                    "text": "Asigna Sustancia celestial",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|54603",
+                    "text": "Asigna Cataclismo",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|54640",
                     "text": "Asigna Constricción",
                     "type": "crafted"
@@ -31444,6 +31704,11 @@
                 {
                     "id": "crafted.stat_2954116742|55375",
                     "text": "Asigna Lamer las heridas",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|55449",
+                    "text": "Asigna Poder de detención",
                     "type": "crafted"
                 },
                 {
@@ -31857,6 +32122,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|60955",
+                    "text": "Asigna Rugido de Kaom",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|60992",
                     "text": "Asigna Guardián afectuoso",
                     "type": "crafted"
@@ -31874,6 +32144,11 @@
                 {
                     "id": "crafted.stat_2954116742|61112",
                     "text": "Asigna Rodar y golpear",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|61197",
+                    "text": "Asigna Rito sanguino",
                     "type": "crafted"
                 },
                 {
@@ -32087,6 +32362,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|64321",
+                    "text": "Asigna Pisoteado",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|64326",
+                    "text": "Asigna Peligro cercano",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|64415",
                     "text": "Asigna Desorientación fragmentadora",
                     "type": "crafted"
@@ -32264,6 +32549,11 @@
                 {
                     "id": "crafted.stat_2954116742|7668",
                     "text": "Asigna Miedo devastador",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|7706",
+                    "text": "Asigna Acólito de la cripta",
                     "type": "crafted"
                 },
                 {
@@ -33249,7 +33539,7 @@
                 },
                 {
                     "id": "enchant.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#% de probabilidad sobrepasante de perforar a un objetivo",
                     "type": "enchant"
                 },
                 {
@@ -34679,7 +34969,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|27417",
-                    "text": "Asigna El pacto de Prospero",
+                    "text": "Asigna Experto en explosivos",
                     "type": "enchant"
                 },
                 {
@@ -38834,6 +39124,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_1482170859",
+                    "text": "Daño aumentado un #% mientras tengas el maná bajo",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_1482283017",
                     "text": "Chamánico: Las habilidades de fisura tienen +# al límite",
                     "type": "augment"
@@ -41656,7 +41951,7 @@
                 },
                 {
                     "id": "desecrated.stat_1040141381",
-                    "text": "Recuperas un #% de vida cuando usas un grito de guerra",
+                    "text": "Recuperas un #% de tu vida máxima cuando usas un grito de guerra",
                     "type": "desecrated"
                 },
                 {
@@ -42126,7 +42421,7 @@
                 },
                 {
                     "id": "desecrated.stat_1471804875",
-                    "text": "#% more Spell Damage while wielding a Melee Weapon",
+                    "text": "#% más de daño de hechizos mientras empuñes un arma cuerpo a cuerpo",
                     "type": "desecrated"
                 },
                 {
@@ -42356,7 +42651,7 @@
                 },
                 {
                     "id": "desecrated.stat_1745542449",
-                    "text": "#% increased bonuses gained from Shapeshifting forms",
+                    "text": "Bonificaciones ganadas de las formas de transformación aumentadas un #%",
                     "type": "desecrated"
                 },
                 {
@@ -42446,7 +42741,7 @@
                 },
                 {
                     "id": "desecrated.stat_1800303440",
-                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% Surpassing chance to Pierce a target",
+                    "text": "Las habilidades pasivas notables dentro del radio también otorgan #% de probabilidad sobrepasante de perforar a un objetivo",
                     "type": "desecrated"
                 },
                 {
@@ -42961,7 +43256,7 @@
                 },
                 {
                     "id": "desecrated.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#% de probabilidad sobrepasante de perforar a un objetivo",
                     "type": "desecrated"
                 },
                 {
@@ -43141,7 +43436,7 @@
                 },
                 {
                     "id": "desecrated.stat_2473828449",
-                    "text": "#% more Spell Damage with Spells that cost Life",
+                    "text": "#% más de daño de hechizos con hechizos que cuestan vida",
                     "type": "desecrated"
                 },
                 {
@@ -44506,7 +44801,7 @@
                 },
                 {
                     "id": "desecrated.stat_3710790978",
-                    "text": "Invocated Spells deal #% more Damage",
+                    "text": "Los hechizos conjurados infligen un #% más de daño",
                     "type": "desecrated"
                 },
                 {
@@ -47077,6 +47372,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.kinetic_overload",
+                    "text": "Otorga la habilidad: Sobrecarga cinética de nivel # ",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.life_remnants",
                     "text": "Otorga la habilidad: Remanentes de vida de nivel # ",
                     "type": "skill"
@@ -47424,6 +47724,11 @@
                 {
                     "id": "skill.stone_ward",
                     "text": "Otorga la habilidad: Barrera de piedra de nivel # ",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.stormhunt",
+                    "text": "Otorga la habilidad: Cacería tormentosa de nivel # ",
                     "type": "skill"
                 },
                 {

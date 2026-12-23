@@ -639,6 +639,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1095321948",
+                    "text": "Verursacht bei Treffer Geschmolzenes Gold, wenn Ihr in den letzten 10 Sekunden ein Ziel schwer betäubt habt",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1099200124",
                     "text": "Erhaltet jede Sekunde eine Energie-Ladung, wenn Ihr kürzlich keine Energie-Ladungen verloren habt",
                     "type": "explicit"
@@ -2920,97 +2925,97 @@
                 },
                 {
                     "id": "explicit.stat_1867001943|1",
-                    "text": "Gewährt: Lesser Molten Affinity",
+                    "text": "Gewährt: Geringe Affinität – Geschmolzen",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|10",
-                    "text": "Gewährt: Lesser Elusion Affinity",
+                    "text": "Gewährt: Geringe Affinität – Entkommen",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|11",
-                    "text": "Gewährt: Lesser Aegis Affinity",
+                    "text": "Gewährt: Geringe Affinität – Obhut",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|12",
-                    "text": "Gewährt: Lesser Menace Affinity",
+                    "text": "Gewährt: Geringe Affinität – Bedrohung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|13",
-                    "text": "Gewährt: Lesser Agility Affinity",
+                    "text": "Gewährt: Geringe Affinität – Agilität",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|14",
-                    "text": "Gewährt: Lesser Influence Affinity",
+                    "text": "Gewährt: Geringe Affinität – Einfluss",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|15",
-                    "text": "Gewährt: Lesser Assault Affinity",
+                    "text": "Gewährt: Geringe Affinität – Angriff",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|16",
-                    "text": "Gewährt: Lesser Arcana Affinity",
+                    "text": "Gewährt: Geringe Affinität – Arkanes",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|17",
-                    "text": "Gewährt: Lesser Defiance Affinity",
+                    "text": "Gewährt: Geringe Affinität – Trotz",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|18",
-                    "text": "Gewährt: Lesser Wasting Affinity",
+                    "text": "Gewährt: Geringe Affinität – Verwüstung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|19",
-                    "text": "Gewährt: Lesser Bewitchment Affinity",
+                    "text": "Gewährt: Geringe Affinität – Verzauberung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|2",
-                    "text": "Gewährt: Lesser Glacial Affinity",
+                    "text": "Gewährt: Geringe Affinität – Glazial",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|3",
-                    "text": "Gewährt: Lesser Fulmination Affinity",
+                    "text": "Gewährt: Geringe Affinität – Wutausbruch",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|4",
-                    "text": "Gewährt: Lesser Entropy Affinity",
+                    "text": "Gewährt: Geringe Affinität – Entropie",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|5",
-                    "text": "Gewährt: Lesser Impact Affinity",
+                    "text": "Gewährt: Geringe Affinität – Einschlag",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|6",
-                    "text": "Gewährt: Lesser Leadership Affinity",
+                    "text": "Gewährt: Geringe Affinität – Führung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|7",
-                    "text": "Gewährt: Lesser Vitae Affinity",
+                    "text": "Gewährt: Geringe Affinität – Laufbahn",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|8",
-                    "text": "Gewährt: Lesser Anima Affinity",
+                    "text": "Gewährt: Geringe Affinität – Seele",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|9",
-                    "text": "Gewährt: Lesser Resilience Affinity",
+                    "text": "Gewährt: Geringe Affinität – Belastbarkeit",
                     "type": "explicit"
                 },
                 {
@@ -3271,6 +3276,11 @@
                 {
                     "id": "explicit.stat_1955786041",
                     "text": "Verursacht # bis # physischen Schaden, # bis # pro zerbrochenem Gesicht des Bosses",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1956823238",
+                    "text": "Eure Fertigkeiten behandeln elektrisierte Ziele so, als ob sie auch eingefroren wären\nKann Elektrisierungen von Zielen verbrauchen, als ob es Einfrierungen wären",
                     "type": "explicit"
                 },
                 {
@@ -3576,6 +3586,11 @@
                 {
                     "id": "explicit.stat_2092597503",
                     "text": "Eure Sandscheiben sind vampirisch",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2095463804",
+                    "text": "Nicht kanalisierte Zauber verursachen #% des Schadens als extra Feuerschaden für jede 100 Eures aktuellen Manas",
                     "type": "explicit"
                 },
                 {
@@ -3985,7 +4000,7 @@
                 },
                 {
                     "id": "explicit.stat_2239359438",
-                    "text": "Betäubt Ziele mit Erstschlägen schwer",
+                    "text": "Betäubt Ziele mit Eröffnungsschlägen schwer",
                     "type": "explicit"
                 },
                 {
@@ -4050,7 +4065,7 @@
                 },
                 {
                     "id": "explicit.stat_2262081212",
-                    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+                    "text": "Stellt alle 4 Sekunden 4 Leben wieder her für jede 0.5 Lebenswiederherstellung pro Sekunde durch Regeneration",
                     "type": "explicit"
                 },
                 {
@@ -4340,7 +4355,7 @@
                 },
                 {
                     "id": "explicit.stat_2352969338",
-                    "text": "Erstschläge rauben #% des physischen Angriffsschadens als Leben",
+                    "text": "Eröffnungsschläge rauben #% des physischen Angriffsschadens als Leben",
                     "type": "explicit"
                 },
                 {
@@ -5155,7 +5170,7 @@
                 },
                 {
                     "id": "explicit.stat_2540310085",
-                    "text": "Ambushing Hits inflict Poison",
+                    "text": "Hinterhältige Treffer wenden Gift an",
                     "type": "explicit"
                 },
                 {
@@ -5165,97 +5180,97 @@
                 },
                 {
                     "id": "explicit.stat_2541588780|1",
-                    "text": "Gewährt: Greater Molten Affinity",
+                    "text": "Gewährt: Größere Affinität – Geschmolzen",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|10",
-                    "text": "Gewährt: Greater Elusion Affinity",
+                    "text": "Gewährt: Größere Affinität – Entkommen",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|11",
-                    "text": "Gewährt: Greater Aegis Affinity",
+                    "text": "Gewährt: Größere Affinität – Obhut",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|12",
-                    "text": "Gewährt: Greater Menace Affinity",
+                    "text": "Gewährt: Größere Affinität – Bedrohung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|13",
-                    "text": "Gewährt: Greater Agility Affinity",
+                    "text": "Gewährt: Größere Affinität – Agilität",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|14",
-                    "text": "Gewährt: Greater Influence Affinity",
+                    "text": "Gewährt: Größere Affinität – Einfluss",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|15",
-                    "text": "Gewährt: Greater Assault Affinity",
+                    "text": "Gewährt: Größere Affinität – Angriff",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|16",
-                    "text": "Gewährt: Greater Arcana Affinity",
+                    "text": "Gewährt: Größere Affinität – Arkanes",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|17",
-                    "text": "Gewährt: Greater Defiance Affinity",
+                    "text": "Gewährt: Größere Affinität – Trotz",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|18",
-                    "text": "Gewährt: Greater Wasting Affinity",
+                    "text": "Gewährt: Größere Affinität – Verwüstung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|19",
-                    "text": "Gewährt: Greater Bewitchment Affinity",
+                    "text": "Gewährt: Größere Affinität – Verzauberung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|2",
-                    "text": "Gewährt: Greater Glacial Affinity",
+                    "text": "Gewährt: Größere Affinität – Glazial",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|3",
-                    "text": "Gewährt: Greater Fulmination Affinity",
+                    "text": "Gewährt: Größere Affinität – Wutausbruch",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|4",
-                    "text": "Gewährt: Greater Entropy Affinity",
+                    "text": "Gewährt: Größere Affinität – Entropie",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|5",
-                    "text": "Gewährt: Greater Impact Affinity",
+                    "text": "Gewährt: Größere Affinität – Einschlag",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|6",
-                    "text": "Gewährt: Greater Leadership Affinity",
+                    "text": "Gewährt: Größere Affinität – Führung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|7",
-                    "text": "Gewährt: Greater Vitae Affinity",
+                    "text": "Gewährt: Größere Affinität – Laufbahn",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|8",
-                    "text": "Gewährt: Greater Anima Affinity",
+                    "text": "Gewährt: Größere Affinität – Seele",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|9",
-                    "text": "Gewährt: Greater Resilience Affinity",
+                    "text": "Gewährt: Größere Affinität – Belastbarkeit",
                     "type": "explicit"
                 },
                 {
@@ -5524,6 +5539,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2635869389",
+                    "text": "Ihr seid unbeeinflusst von Entzünden",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2637470878",
                     "text": "#% verlängerte Dauer zerbrochener Rüstung",
                     "type": "explicit"
@@ -5754,6 +5774,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2692607668",
+                    "text": "#% erhöhte Wirkung von Strippenzieher",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2694482655",
                     "text": "#% zu Bonus für kritische Treffer",
                     "type": "explicit"
@@ -5811,6 +5836,11 @@
                 {
                     "id": "explicit.stat_2706625504",
                     "text": "Projektile haben #% erhöhte kritische Trefferchance gegen Gegner, die weiter entfernt sind als 6m",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2707870225",
+                    "text": "Angriffe verursachen #% des Schadens als extra physischen Schaden",
                     "type": "explicit"
                 },
                 {
@@ -6280,7 +6310,7 @@
                 },
                 {
                     "id": "explicit.stat_2852392113",
-                    "text": "Impales # time on Hit with Slam Skills",
+                    "text": "Spießt bei Treffer mit Hieb-Fertigkeiten # Mal auf",
                     "type": "explicit"
                 },
                 {
@@ -6664,6 +6694,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|10048",
+                    "text": "Weist zu: Großschwert",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|10169",
                     "text": "Weist zu: Ungehemmt",
                     "type": "explicit"
@@ -7009,6 +7044,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|14799",
+                    "text": "Weist zu: Nekrolyt",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|14865",
                     "text": "Weist zu: Selbstdarstellung",
                     "type": "explicit"
@@ -7159,8 +7199,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|16820",
+                    "text": "Weist zu: Mutiges Herz",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|16940",
                     "text": "Weist zu: Arkane Natur",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|16981",
+                    "text": "Weist zu: Für Gerechtigkeit",
                     "type": "explicit"
                 },
                 {
@@ -7279,6 +7329,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|18357",
+                    "text": "Weist zu: Erregung des Folterers",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|18397",
                     "text": "Weist zu: Blutgenuss",
                     "type": "explicit"
@@ -7324,6 +7379,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|19183",
+                    "text": "Weist zu: Treffsicher zuschlagen",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|19195",
+                    "text": "Weist zu: Geerdeter Kelch",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|19236",
                     "text": "Weist zu: Projektil-Bollwerk",
                     "type": "explicit"
@@ -7336,6 +7401,11 @@
                 {
                     "id": "explicit.stat_2954116742|19337",
                     "text": "Weist zu: Präzisionssalve",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|19391",
+                    "text": "Weist zu: Wütende Flamme",
                     "type": "explicit"
                 },
                 {
@@ -7519,6 +7589,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|2226",
+                    "text": "Weist zu: Apostel des Verfalls",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|22532",
                     "text": "Weist zu: Angstparalyse",
                     "type": "explicit"
@@ -7676,6 +7751,11 @@
                 {
                     "id": "explicit.stat_2954116742|24344",
                     "text": "Weist zu: Viridis Wille",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|24387",
+                    "text": "Weist zu: Schnelligkeit der Dekhara",
                     "type": "explicit"
                 },
                 {
@@ -7839,6 +7919,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|26363",
+                    "text": "Weist zu: Wiederherstellung von Lebensfläschchen",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|26447",
                     "text": "Weist zu: Neuausrichtung",
                     "type": "explicit"
@@ -7900,7 +7985,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|27417",
-                    "text": "Weist zu: Prosperos Pakt",
+                    "text": "Weist zu: Sprengstoffexperte",
                     "type": "explicit"
                 },
                 {
@@ -8586,6 +8671,11 @@
                 {
                     "id": "explicit.stat_2954116742|35966",
                     "text": "Weist zu: Herzgewebe",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|3608",
+                    "text": "Weist zu: Kampftanz",
                     "type": "explicit"
                 },
                 {
@@ -9689,6 +9779,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|49770",
+                    "text": "Weist zu: Klingen-Transistor",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|4985",
                     "text": "Weist zu: Umgedrehter Spieß",
                     "type": "explicit"
@@ -10069,6 +10164,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|54425",
+                    "text": "Weist zu: Himmlischer Trank",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|54603",
+                    "text": "Weist zu: Katastrophe",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|54640",
                     "text": "Weist zu: Beklemmend",
                     "type": "explicit"
@@ -10146,6 +10251,11 @@
                 {
                     "id": "explicit.stat_2954116742|55375",
                     "text": "Weist zu: Wunden lecken",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|55449",
+                    "text": "Weist zu: Aufhaltsame Kraft",
                     "type": "explicit"
                 },
                 {
@@ -10569,6 +10679,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|60955",
+                    "text": "Weist zu: Kaoms Brüllen",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|60992",
                     "text": "Weist zu: Pflegender Beschützer",
                     "type": "explicit"
@@ -10589,6 +10704,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|61197",
+                    "text": "Weist zu: Blutritus",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|61309",
                     "text": "Weist zu: Rotklingen-Disziplin",
                     "type": "explicit"
@@ -10600,7 +10720,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|61338",
-                    "text": "Weist zu: Atem des Blitzes",
+                    "text": "Weist zu: Blitzender Atem",
                     "type": "explicit"
                 },
                 {
@@ -10804,6 +10924,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|64321",
+                    "text": "Weist zu: Niedergestampft",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|64326",
+                    "text": "Weist zu: Gefahr in unmittelbarer Nähe",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|64415",
                     "text": "Weist zu: Zerschmetternde Benommenheit",
                     "type": "explicit"
@@ -10981,6 +11111,11 @@
                 {
                     "id": "explicit.stat_2954116742|7668",
                     "text": "Weist zu: Die Angst überwinden",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|7706",
+                    "text": "Weist zu: Grab-Akolyth",
                     "type": "explicit"
                 },
                 {
@@ -12814,6 +12949,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3444701933",
+                    "text": "Hulking Form",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3445551832",
                     "text": "Erhaltet Arkane Woge, wenn Ihr ein Manafläschchen benutzt",
                     "type": "explicit"
@@ -14230,297 +14370,297 @@
                 },
                 {
                     "id": "explicit.stat_3850797892|1",
-                    "text": "Gewährt: Moderate Molten Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Geschmolzen",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|10",
-                    "text": "Gewährt: Moderate Entropy Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Entropie",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|11",
-                    "text": "Gewährt: Moderate Viscera Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Innereien",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|12",
-                    "text": "Gewährt: Moderate Lancing Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Durchbohrend",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|13",
-                    "text": "Gewährt: Moderate Subdual Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Unterwerfend",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|14",
-                    "text": "Gewährt: Moderate Crushing Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Zermalmend",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|15",
-                    "text": "Gewährt: Moderate Osteomancy Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Osteomantie",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|16",
-                    "text": "Gewährt: Moderate Root Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Wurzeln",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|17",
-                    "text": "Gewährt: Moderate Leadership Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Führung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|18",
-                    "text": "Gewährt: Moderate Horde Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Horde",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|19",
-                    "text": "Gewährt: Moderate Bond Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Bund",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|2",
-                    "text": "Gewährt: Moderate Scorching Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Sengend",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|20",
-                    "text": "Gewährt: Moderate Adjuration Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Beschwörung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|21",
-                    "text": "Gewährt: Moderate Vitae Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Laufbahn",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|22",
-                    "text": "Gewährt: Moderate Thirst Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Durst",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|23",
-                    "text": "Gewährt: Moderate Hunger Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Hunger",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|24",
-                    "text": "Gewährt: Moderate Sanguimancy Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Blutmagie",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|25",
-                    "text": "Gewährt: Moderate Anima Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Seele",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|26",
-                    "text": "Gewährt: Moderate Welling Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Quellen",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|27",
-                    "text": "Gewährt: Moderate Satiety Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Sättigung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|28",
-                    "text": "Gewährt: Moderate Resilience Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Belastbarkeit",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|29",
-                    "text": "Gewährt: Moderate Elusion Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Entkommen",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|3",
-                    "text": "Gewährt: Moderate Infernal Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Höllisch",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|30",
-                    "text": "Gewährt: Moderate Aegis Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Obhut",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|31",
-                    "text": "Gewährt: Moderate Initiative Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Initiative",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|32",
-                    "text": "Gewährt: Moderate Marksman Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Meisterschütze",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|33",
-                    "text": "Gewährt: Moderate Reaper Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Schnitter",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|34",
-                    "text": "Gewährt: Moderate Skulking Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Schleichen",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|35",
-                    "text": "Gewährt: Moderate Agility Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Agilität",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|36",
-                    "text": "Gewährt: Moderate Tumble Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Taumeln",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|37",
-                    "text": "Gewährt: Moderate Alacrity Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Schnelligkeit",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|38",
-                    "text": "Gewährt: Moderate Influence Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Einfluss",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|39",
-                    "text": "Gewährt: Moderate Vigour Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Kraft",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|4",
-                    "text": "Gewährt: Moderate Glacial Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Glazial",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|40",
-                    "text": "Gewährt: Moderate Morale Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Moral",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|41",
-                    "text": "Gewährt: Moderate Enhancement Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Verstärkung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|42",
-                    "text": "Gewährt: Moderate Bastion Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Bastion",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|43",
-                    "text": "Gewährt: Moderate Berserk Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Tobsucht",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|44",
-                    "text": "Gewährt: Moderate Flow Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Fluss",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|45",
-                    "text": "Gewährt: Moderate Boast Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Prahlerei",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|46",
-                    "text": "Gewährt: Moderate Monument Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Monument",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|47",
-                    "text": "Gewährt: Moderate Siege Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Belagerung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|48",
-                    "text": "Gewährt: Moderate Slinger Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Schleuderer",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|49",
-                    "text": "Gewährt: Moderate Idolatry Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Götzen",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|5",
-                    "text": "Gewährt: Moderate Arctic Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Arktisch",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|50",
-                    "text": "Gewährt: Moderate Principle Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Grundsatz",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|51",
-                    "text": "Gewährt: Moderate Dispersion Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Zerstreuung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|52",
-                    "text": "Gewährt: Moderate Insulation Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Isolierung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|53",
-                    "text": "Gewährt: Moderate Conduction Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Leitung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|54",
-                    "text": "Gewährt: Moderate Order Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Befehl",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|55",
-                    "text": "Gewährt: Moderate Virulence Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Virulenz",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|56",
-                    "text": "Gewährt: Moderate Anemia Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Blutarmut",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|57",
-                    "text": "Gewährt: Moderate Bewitchment Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Verzauberung",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|58",
-                    "text": "Gewährt: Moderate Ruination Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Untergang",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|59",
-                    "text": "Gewährt: Moderate Liturgy Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Liturgie",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|6",
-                    "text": "Gewährt: Moderate Gelid Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Eiskalt",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|7",
-                    "text": "Gewährt: Moderate Fulmination Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Wutausbruch",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|8",
-                    "text": "Gewährt: Moderate Static Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Statik",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|9",
-                    "text": "Gewährt: Moderate Charged Affinity",
+                    "text": "Gewährt: Mittlere Affinität – Aufgeladen",
                     "type": "explicit"
                 },
                 {
@@ -15100,7 +15240,7 @@
                 },
                 {
                     "id": "explicit.stat_4029077262",
-                    "text": "Friert Ziele mit Erstschlägen ein",
+                    "text": "Friert Ziele mit Eröffnungsschlägen ein, nicht mehr als einmal pro Gegner",
                     "type": "explicit"
                 },
                 {
@@ -15461,6 +15601,11 @@
                 {
                     "id": "explicit.stat_4157613372",
                     "text": "Abgrund-Gruben haben #% Chance, alle Monster als mindestens magisch zu beschwören",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4158776678",
+                    "text": "#% des Schadens mit Werwolf- und Eisfragment-Fertigkeiten werden in Blitzschaden umgewandelt",
                     "type": "explicit"
                 },
                 {
@@ -18124,6 +18269,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_678416802",
+                    "text": "Verbündete in Eurer Präsenz regenerieren # Rausch pro Sekunde, wenn Ihr kürzlich Rausch erhalten habt",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_679019978",
                     "text": "#% des Schadens werden zuerst vom Mana statt vom Leben abgezogen, während Ihr nicht bei niedrigem Mana seid",
                     "type": "explicit"
@@ -18356,6 +18506,11 @@
                 {
                     "id": "explicit.stat_77150784",
                     "text": "Verschlimmert Bluten bei Zielen, die Ihr einfriert",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_772107001",
+                    "text": "Nicht kanalisierte Zauber kosten zusätzlich #% Eures maximalen Manas",
                     "type": "explicit"
                 },
                 {
@@ -21772,7 +21927,7 @@
                 },
                 {
                     "id": "fractured.stat_2352969338",
-                    "text": "Erstschläge rauben #% des physischen Angriffsschadens als Leben",
+                    "text": "Eröffnungsschläge rauben #% des physischen Angriffsschadens als Leben",
                     "type": "fractured"
                 },
                 {
@@ -22126,6 +22281,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2692607668",
+                    "text": "#% erhöhte Wirkung von Strippenzieher",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2694482655",
                     "text": "#% zu Bonus für kritische Treffer",
                     "type": "fractured"
@@ -22262,7 +22422,7 @@
                 },
                 {
                     "id": "fractured.stat_2852392113",
-                    "text": "Impales # time on Hit with Slam Skills",
+                    "text": "Spießt bei Treffer mit Hieb-Fertigkeiten # Mal auf",
                     "type": "fractured"
                 },
                 {
@@ -24226,6 +24386,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2954116742|43791",
+                    "text": "Weist zu: Ikone der Versammlung",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2954116742|43829",
                     "text": "Weist zu: Hochentwickelte Munition",
                     "type": "fractured"
@@ -24278,6 +24443,11 @@
                 {
                     "id": "fractured.stat_2954116742|44952",
                     "text": "Weist zu: Für die Ewigkeit gemacht",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2954116742|44974",
+                    "text": "Weist zu: Hagel",
                     "type": "fractured"
                 },
                 {
@@ -25177,7 +25347,7 @@
                 },
                 {
                     "id": "fractured.stat_2954116742|61338",
-                    "text": "Weist zu: Atem des Blitzes",
+                    "text": "Weist zu: Blitzender Atem",
                     "type": "fractured"
                 },
                 {
@@ -26881,6 +27051,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_429867172",
+                    "text": "# zu maximaler Anzahl beschworener Totems",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_440490623",
                     "text": "#% erhöhte Magnitude von schädigenden Beeinträchtigungen, die Ihr mit kritischen Treffern verursacht",
                     "type": "fractured"
@@ -26923,6 +27098,11 @@
                 {
                     "id": "fractured.stat_473917671",
                     "text": "Kleine Passive Fertigkeiten im Radius gewähren auch Ausgelöste Zauber verursachen #% erhöhten Zauberschaden",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_480796730",
+                    "text": "#% zu maximaler Blockchance",
                     "type": "fractured"
                 },
                 {
@@ -27108,6 +27288,11 @@
                 {
                     "id": "fractured.stat_669069897",
                     "text": "#% des physischen Schadens werden als Mana geraubt",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_678416802",
+                    "text": "Verbündete in Eurer Präsenz regenerieren # Rausch pro Sekunde, wenn Ihr kürzlich Rausch erhalten habt",
                     "type": "fractured"
                 },
                 {
@@ -27962,6 +28147,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|10048",
+                    "text": "Weist zu: Großschwert",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|10169",
                     "text": "Weist zu: Ungehemmt",
                     "type": "crafted"
@@ -28307,6 +28497,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|14799",
+                    "text": "Weist zu: Nekrolyt",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|14865",
                     "text": "Weist zu: Selbstdarstellung",
                     "type": "crafted"
@@ -28457,8 +28652,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|16820",
+                    "text": "Weist zu: Mutiges Herz",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|16940",
                     "text": "Weist zu: Arkane Natur",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|16981",
+                    "text": "Weist zu: Für Gerechtigkeit",
                     "type": "crafted"
                 },
                 {
@@ -28577,6 +28782,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|18357",
+                    "text": "Weist zu: Erregung des Folterers",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|18397",
                     "text": "Weist zu: Blutgenuss",
                     "type": "crafted"
@@ -28622,6 +28832,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|19183",
+                    "text": "Weist zu: Treffsicher zuschlagen",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|19195",
+                    "text": "Weist zu: Geerdeter Kelch",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|19236",
                     "text": "Weist zu: Projektil-Bollwerk",
                     "type": "crafted"
@@ -28634,6 +28854,11 @@
                 {
                     "id": "crafted.stat_2954116742|19337",
                     "text": "Weist zu: Präzisionssalve",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|19391",
+                    "text": "Weist zu: Wütende Flamme",
                     "type": "crafted"
                 },
                 {
@@ -28817,6 +29042,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|2226",
+                    "text": "Weist zu: Apostel des Verfalls",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|22532",
                     "text": "Weist zu: Angstparalyse",
                     "type": "crafted"
@@ -28974,6 +29204,11 @@
                 {
                     "id": "crafted.stat_2954116742|24344",
                     "text": "Weist zu: Viridis Wille",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|24387",
+                    "text": "Weist zu: Schnelligkeit der Dekhara",
                     "type": "crafted"
                 },
                 {
@@ -29137,6 +29372,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|26363",
+                    "text": "Weist zu: Wiederherstellung von Lebensfläschchen",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|26447",
                     "text": "Weist zu: Neuausrichtung",
                     "type": "crafted"
@@ -29194,6 +29434,11 @@
                 {
                     "id": "crafted.stat_2954116742|27388",
                     "text": "Weist zu: Angehendes Genie",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|27417",
+                    "text": "Weist zu: Sprengstoffexperte",
                     "type": "crafted"
                 },
                 {
@@ -29879,6 +30124,11 @@
                 {
                     "id": "crafted.stat_2954116742|35966",
                     "text": "Weist zu: Herzgewebe",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|3608",
+                    "text": "Weist zu: Kampftanz",
                     "type": "crafted"
                 },
                 {
@@ -30977,6 +31227,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|49770",
+                    "text": "Weist zu: Klingen-Transistor",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|4985",
                     "text": "Weist zu: Umgedrehter Spieß",
                     "type": "crafted"
@@ -31357,6 +31612,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|54425",
+                    "text": "Weist zu: Himmlischer Trank",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|54603",
+                    "text": "Weist zu: Katastrophe",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|54640",
                     "text": "Weist zu: Beklemmend",
                     "type": "crafted"
@@ -31434,6 +31699,11 @@
                 {
                     "id": "crafted.stat_2954116742|55375",
                     "text": "Weist zu: Wunden lecken",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|55449",
+                    "text": "Weist zu: Aufhaltsame Kraft",
                     "type": "crafted"
                 },
                 {
@@ -31847,6 +32117,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|60955",
+                    "text": "Weist zu: Kaoms Brüllen",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|60992",
                     "text": "Weist zu: Pflegender Beschützer",
                     "type": "crafted"
@@ -31867,6 +32142,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|61197",
+                    "text": "Weist zu: Blutritus",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|61309",
                     "text": "Weist zu: Rotklingen-Disziplin",
                     "type": "crafted"
@@ -31878,7 +32158,7 @@
                 },
                 {
                     "id": "crafted.stat_2954116742|61338",
-                    "text": "Weist zu: Atem des Blitzes",
+                    "text": "Weist zu: Blitzender Atem",
                     "type": "crafted"
                 },
                 {
@@ -32077,6 +32357,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|64321",
+                    "text": "Weist zu: Niedergestampft",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|64326",
+                    "text": "Weist zu: Gefahr in unmittelbarer Nähe",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|64415",
                     "text": "Weist zu: Zerschmetternde Benommenheit",
                     "type": "crafted"
@@ -32254,6 +32544,11 @@
                 {
                     "id": "crafted.stat_2954116742|7668",
                     "text": "Weist zu: Die Angst überwinden",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|7706",
+                    "text": "Weist zu: Grab-Akolyth",
                     "type": "crafted"
                 },
                 {
@@ -34669,7 +34964,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|27417",
-                    "text": "Weist zu: Prosperos Pakt",
+                    "text": "Weist zu: Sprengstoffexperte",
                     "type": "enchant"
                 },
                 {
@@ -37499,7 +37794,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|61338",
-                    "text": "Weist zu: Atem des Blitzes",
+                    "text": "Weist zu: Blitzender Atem",
                     "type": "enchant"
                 },
                 {
@@ -38821,6 +39116,11 @@
                 {
                     "id": "rune.stat_1480688478",
                     "text": "Eine Eurer dauerhaften Kreaturen wird wiederbelebt, wenn ein Opfer abläuft",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1482170859",
+                    "text": "#% erhöhter Schaden bei niedrigem Mana",
                     "type": "augment"
                 },
                 {
@@ -46818,7 +47118,7 @@
                 },
                 {
                     "id": "skill.dancing_mirages",
-                    "text": "Gewährt Fertigkeit: Stufe # Tanzende Trugbilder",
+                    "text": "Gewährt Fertigkeit: Stufe # Tanzende Phantome",
                     "type": "skill"
                 },
                 {
@@ -47064,6 +47364,11 @@
                 {
                     "id": "skill.jagged_edge",
                     "text": "Gewährt Fertigkeit: Stufe # Geriffelte Klinge",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.kinetic_overload",
+                    "text": "Gewährt Fertigkeit: Stufe # Kinetische Überladung",
                     "type": "skill"
                 },
                 {
@@ -47414,6 +47719,11 @@
                 {
                     "id": "skill.stone_ward",
                     "text": "Gewährt Fertigkeit: Stufe # Steinschutz",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.stormhunt",
+                    "text": "Gewährt Fertigkeit: Stufe # Sturmjagd",
                     "type": "skill"
                 },
                 {

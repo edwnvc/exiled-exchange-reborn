@@ -350,7 +350,7 @@
                 },
                 {
                     "id": "explicit.stat_101185621",
-                    "text": "Trigger Accelerated Growth when you Drench an enemy",
+                    "text": "Вызывает срабатывание Ускоренного роста, когда вы накладываете промокание на врага",
                     "type": "explicit"
                 },
                 {
@@ -639,6 +639,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1095321948",
+                    "text": "Накладывает расаплавленное золото при нанесении удара, если вы накладывали сильное оглушение на врага за последние 10 секунд",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1099200124",
                     "text": "Дарует заряд энергии каждую секунду, если недавно вы не теряли заряды энергии",
                     "type": "explicit"
@@ -725,7 +730,7 @@
                 },
                 {
                     "id": "explicit.stat_113503923",
-                    "text": "Melee Skills have #% increased Detonation Time",
+                    "text": "Умения ближнего боя имеют #% увеличение времени детонации",
                     "type": "explicit"
                 },
                 {
@@ -805,7 +810,7 @@
                 },
                 {
                     "id": "explicit.stat_1157523820",
-                    "text": "Умения мощных ударов с #% превосходящим шансом могут вызвать остаточную волну",
+                    "text": "Умения мощных ударов с #% превосходящим шансом могут вызвать дополнительную остаточную волну",
                     "type": "explicit"
                 },
                 {
@@ -1480,7 +1485,7 @@
                 },
                 {
                     "id": "explicit.stat_1374233449",
-                    "text": "Trigger Blood Nova when you use a Life Flask",
+                    "text": "Вызывает срабатывание Кольца крови, когда вы используете флакон здоровья",
                     "type": "explicit"
                 },
                 {
@@ -1530,7 +1535,7 @@
                 },
                 {
                     "id": "explicit.stat_1390227996",
-                    "text": "Удары усиленными умениями накладывают Клинков ветра: #",
+                    "text": "Удары ваших песчаных дисков накладывают Клинков ветра: #",
                     "type": "explicit"
                 },
                 {
@@ -1775,7 +1780,7 @@
                 },
                 {
                     "id": "explicit.stat_1471804875",
-                    "text": "#% more Spell Damage while wielding a Melee Weapon",
+                    "text": "На #% больше урона от чар с оружием ближнего боя в руках",
                     "type": "explicit"
                 },
                 {
@@ -1915,7 +1920,7 @@
                 },
                 {
                     "id": "explicit.stat_1516616862",
-                    "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+                    "text": "Ходячее бедствие остается активным в формах виверны и волколака",
                     "type": "explicit"
                 },
                 {
@@ -1940,7 +1945,7 @@
                 },
                 {
                     "id": "explicit.stat_1523029617",
-                    "text": "Grants Skill: Purity of Fire",
+                    "text": "Дарует умение: Спасение от огня",
                     "type": "explicit"
                 },
                 {
@@ -2045,7 +2050,7 @@
                 },
                 {
                     "id": "explicit.stat_1549421412",
-                    "text": "Trigger Flesh Chunks on kill",
+                    "text": "Вызывает срабатывание Кусков плоти при убийстве",
                     "type": "explicit"
                 },
                 {
@@ -2250,7 +2255,7 @@
                 },
                 {
                     "id": "explicit.stat_1610325947",
-                    "text": "Grants Skill: Spellslinger",
+                    "text": "Дарует умение: Чароплет",
                     "type": "explicit"
                 },
                 {
@@ -2555,7 +2560,7 @@
                 },
                 {
                     "id": "explicit.stat_1745542449",
-                    "text": "#% increased bonuses gained from Shapeshifting forms",
+                    "text": "#% увеличение бонусов, получаемых от форм, в которые вы превращаетесь",
                     "type": "explicit"
                 },
                 {
@@ -2725,7 +2730,7 @@
                 },
                 {
                     "id": "explicit.stat_1800303440",
-                    "text": "Значимые пассивные умения в радиусе также дают: #% Surpassing chance to Pierce a target",
+                    "text": "Значимые пассивные умения в радиусе также дают: #% к превосходящему шансу пронзить врага",
                     "type": "explicit"
                 },
                 {
@@ -3190,7 +3195,7 @@
                 },
                 {
                     "id": "explicit.stat_1927418181",
-                    "text": "Grants Skill: Sigil of Power",
+                    "text": "Дарует умение: Печать силы",
                     "type": "explicit"
                 },
                 {
@@ -3271,6 +3276,11 @@
                 {
                     "id": "explicit.stat_1955786041",
                     "text": "Наносит от # до # физического урона, от # до # за каждое разбитое лицо босса",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1956823238",
+                    "text": "Ваши умения считают наэлектризованных врагов как если бы они были еще и замороженными\nВы можете поглощать электризацию на целях, как если бы это была заморозка",
                     "type": "explicit"
                 },
                 {
@@ -3455,7 +3465,7 @@
                 },
                 {
                     "id": "explicit.stat_2045949233",
-                    "text": "#% у превосходящему шансу для используемых вами умений мощных ударов вызвать остаточную волну",
+                    "text": "#% к превосходящему шансу для используемых вами умений мощных ударов вызвать остаточную волну",
                     "type": "explicit"
                 },
                 {
@@ -3550,7 +3560,7 @@
                 },
                 {
                     "id": "explicit.stat_2083919829",
-                    "text": "Trigger Elemental Discharge when you Consume Ignite",
+                    "text": "Вызывает срабатывание Разряда стихий когда вы поглощаете поджог",
                     "type": "explicit"
                 },
                 {
@@ -3576,6 +3586,11 @@
                 {
                     "id": "explicit.stat_2092597503",
                     "text": "Ваши песчаные диски становятся вампирскими",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2095463804",
+                    "text": "Неподдерживаемые чары наносят #% от урона в виде дополнительного урона от огня за каждые 100 имеющейся у вас маны",
                     "type": "explicit"
                 },
                 {
@@ -3915,7 +3930,7 @@
                 },
                 {
                     "id": "explicit.stat_221714616",
-                    "text": "Enemies take #% increased Cold Damage for each time you have Consumed Freeze from them in the past 8 seconds",
+                    "text": "Враги получают увеличенный на #% урон от холода за каждую поглощенную на них заморозку за последние 8 секунд",
                     "type": "explicit"
                 },
                 {
@@ -4050,7 +4065,7 @@
                 },
                 {
                     "id": "explicit.stat_2262081212",
-                    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+                    "text": "Каждые 4 секунды восстанавливает 4 здоровья за каждые 0.5 восстановления здоровья в секунду от регенерации",
                     "type": "explicit"
                 },
                 {
@@ -4240,7 +4255,7 @@
                 },
                 {
                     "id": "explicit.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#% к превосходящему шансу пронзить врага",
                     "type": "explicit"
                 },
                 {
@@ -4930,7 +4945,7 @@
                 },
                 {
                     "id": "explicit.stat_2473828449",
-                    "text": "#% more Spell Damage with Spells that cost Life",
+                    "text": "На #% больше урона от чар для расходующих здоровье чар",
                     "type": "explicit"
                 },
                 {
@@ -5080,7 +5095,7 @@
                 },
                 {
                     "id": "explicit.stat_2523260499",
-                    "text": "#% chance to double Projectiles of Merging Skills",
+                    "text": "#% шанс удвоить количество снарядов умений слияния",
                     "type": "explicit"
                 },
                 {
@@ -5155,7 +5170,7 @@
                 },
                 {
                     "id": "explicit.stat_2540310085",
-                    "text": "Ambushing Hits inflict Poison",
+                    "text": "Удары из засады отравляют",
                     "type": "explicit"
                 },
                 {
@@ -5524,6 +5539,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2635869389",
+                    "text": "Вы невосприимчивы к поджогу",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2637470878",
                     "text": "#% увеличение длительности разрушения брони",
                     "type": "explicit"
@@ -5745,12 +5765,17 @@
                 },
                 {
                     "id": "explicit.stat_2689440364",
-                    "text": "Ваши приспешники получают Нечестивое могущество на # секунду при свойм возрождении",
+                    "text": "Ваши приспешники получают Нечестивое могущество на # секунду при своем возрождении",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2690740379",
                     "text": "Малые пассивные умения в радиусе также дают: #% увеличение длительности умений знамён",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2692607668",
+                    "text": "#% усиление эффекта Кукловода",
                     "type": "explicit"
                 },
                 {
@@ -5811,6 +5836,11 @@
                 {
                     "id": "explicit.stat_2706625504",
                     "text": "#% увеличение шанса критического удара снарядами по врагам на расстоянии более 6 м",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2707870225",
+                    "text": "Атаки наносят #% от урона в виде дополнительного физического урона",
                     "type": "explicit"
                 },
                 {
@@ -5970,7 +6000,7 @@
                 },
                 {
                     "id": "explicit.stat_2759282717",
-                    "text": "Grants Skill: Purity of Ice",
+                    "text": "Дарует умение: Спасение от холода",
                     "type": "explicit"
                 },
                 {
@@ -6280,7 +6310,7 @@
                 },
                 {
                     "id": "explicit.stat_2852392113",
-                    "text": "Impales # time on Hit with Slam Skills",
+                    "text": "Накладывает Прокол # раз при нанесении удара мощными умениями",
                     "type": "explicit"
                 },
                 {
@@ -6664,6 +6694,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|10048",
+                    "text": "Активирует Большой меч",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|10169",
                     "text": "Активирует Необузданный",
                     "type": "explicit"
@@ -7009,6 +7044,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|14799",
+                    "text": "Активирует Некролит",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|14865",
                     "text": "Активирует Grandstanding",
                     "type": "explicit"
@@ -7159,8 +7199,18 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|16820",
+                    "text": "Активирует Сердце храбрых",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|16940",
                     "text": "Активирует Колдовская природа",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|16981",
+                    "text": "Активирует За справедливость",
                     "type": "explicit"
                 },
                 {
@@ -7279,6 +7329,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|18357",
+                    "text": "Активирует Азарт истязателя",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|18397",
                     "text": "Активирует Наслаждение кровью",
                     "type": "explicit"
@@ -7324,6 +7379,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|19183",
+                    "text": "Активирует Бей наверняка",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|19195",
+                    "text": "Активирует Заземлённый кубок",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|19236",
                     "text": "Активирует Снарядный бастион",
                     "type": "explicit"
@@ -7336,6 +7401,11 @@
                 {
                     "id": "explicit.stat_2954116742|19337",
                     "text": "Активирует Точная очередь",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|19391",
+                    "text": "Активирует Пробивание сопротивления огню",
                     "type": "explicit"
                 },
                 {
@@ -7519,6 +7589,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|2226",
+                    "text": "Активирует Апостол тлена",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|22532",
                     "text": "Активирует Устрашающий паралич",
                     "type": "explicit"
@@ -7676,6 +7751,11 @@
                 {
                     "id": "explicit.stat_2954116742|24344",
                     "text": "Активирует Воля Вириди",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|24387",
+                    "text": "Активирует Быстрота дехара",
                     "type": "explicit"
                 },
                 {
@@ -7839,6 +7919,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|26363",
+                    "text": "Активирует Усталый путник",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|26447",
                     "text": "Активирует Перефокусировка",
                     "type": "explicit"
@@ -7900,7 +7985,7 @@
                 },
                 {
                     "id": "explicit.stat_2954116742|27417",
-                    "text": "Активирует Пакт Просперо",
+                    "text": "Активирует Эксперт по взрывчатке",
                     "type": "explicit"
                 },
                 {
@@ -8586,6 +8671,11 @@
                 {
                     "id": "explicit.stat_2954116742|35966",
                     "text": "Активирует Сердечные ткани",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|3608",
+                    "text": "Активирует Танец битвы",
                     "type": "explicit"
                 },
                 {
@@ -9689,6 +9779,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|49770",
+                    "text": "Активирует Blade Transistor",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|4985",
                     "text": "Активирует Поменять ход событий",
                     "type": "explicit"
@@ -10069,6 +10164,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|54425",
+                    "text": "Активирует Небесная смесь",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|54603",
+                    "text": "Активирует Катаклизм",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|54640",
                     "text": "Активирует Удушение",
                     "type": "explicit"
@@ -10146,6 +10251,11 @@
                 {
                     "id": "explicit.stat_2954116742|55375",
                     "text": "Активирует Зализывание ран",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|55449",
+                    "text": "Активирует Stopping Power",
                     "type": "explicit"
                 },
                 {
@@ -10569,6 +10679,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|60955",
+                    "text": "Активирует Рёв Каома",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|60992",
                     "text": "Активирует Заботливый опекун",
                     "type": "explicit"
@@ -10586,6 +10701,11 @@
                 {
                     "id": "explicit.stat_2954116742|61112",
                     "text": "Активирует Катись и бей",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|61197",
+                    "text": "Активирует Багровый ритуал",
                     "type": "explicit"
                 },
                 {
@@ -10804,6 +10924,16 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|64321",
+                    "text": "Активирует Stomped",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|64326",
+                    "text": "Активирует Danger Close",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|64415",
                     "text": "Активирует Разбивающее оцепенение",
                     "type": "explicit"
@@ -10981,6 +11111,11 @@
                 {
                     "id": "explicit.stat_2954116742|7668",
                     "text": "Активирует Сокрушающий страх",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|7706",
+                    "text": "Активирует Служитель крипты",
                     "type": "explicit"
                 },
                 {
@@ -11265,7 +11400,7 @@
                 },
                 {
                     "id": "explicit.stat_2976823491",
-                    "text": "Inflict Haunted for # second on Blinding an enemy",
+                    "text": "Накладывает Преследование на # секунду при ослеплении врага",
                     "type": "explicit"
                 },
                 {
@@ -11660,7 +11795,7 @@
                 },
                 {
                     "id": "explicit.stat_309313137",
-                    "text": "Grants Skill: Heart of Ice",
+                    "text": "Дарует умение: Ледяное сердце",
                     "type": "explicit"
                 },
                 {
@@ -11715,7 +11850,7 @@
                 },
                 {
                     "id": "explicit.stat_3114348029",
-                    "text": "Spend an Endurance Charge if able when you Slam to Trigger Crater",
+                    "text": "Тратит заряд выносливости, если это возможно, когда вы наносите мощный удар, и вызывает срабатывание Кратера",
                     "type": "explicit"
                 },
                 {
@@ -11955,7 +12090,7 @@
                 },
                 {
                     "id": "explicit.stat_3182919012",
-                    "text": "Repeatable Attacks have #% chance to Repeat an additional time",
+                    "text": "Повторяемые атаки с #% шансом могут повториться еще раз",
                     "type": "explicit"
                 },
                 {
@@ -12030,7 +12165,7 @@
                 },
                 {
                     "id": "explicit.stat_3201613524",
-                    "text": "Grants Skill: Withering Presence",
+                    "text": "Дарует умение: Истощающее присутствие",
                     "type": "explicit"
                 },
                 {
@@ -12050,7 +12185,7 @@
                 },
                 {
                     "id": "explicit.stat_3215540405",
-                    "text": "Grants Skill: Purity of Lightning",
+                    "text": "Дарует умение: Спасени от молнии",
                     "type": "explicit"
                 },
                 {
@@ -12814,6 +12949,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3444701933",
+                    "text": "Hulking Form",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3445551832",
                     "text": "Дарует Колдовской выброс, когда вы используете флакон маны",
                     "type": "explicit"
@@ -12895,7 +13035,7 @@
                 },
                 {
                     "id": "explicit.stat_3471964705",
-                    "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
+                    "text": "Лунное благословение остается активным в формах медведя и виверны",
                     "type": "explicit"
                 },
                 {
@@ -13195,7 +13335,7 @@
                 },
                 {
                     "id": "explicit.stat_3566888924",
-                    "text": "Trigger Impaling Blade when you Heavy Stun an enemy",
+                    "text": "Вызывает срабатывание Прокалывающего клинка когда вы накладываете сильное оглушение на врага",
                     "type": "explicit"
                 },
                 {
@@ -13300,7 +13440,7 @@
                 },
                 {
                     "id": "explicit.stat_3595175826",
-                    "text": "The final bolt of Crossbow Attacks inflicts Bleeding on Hit",
+                    "text": "Последний болт атак самострелом накладывает кровотечение при нанесении удара",
                     "type": "explicit"
                 },
                 {
@@ -13635,7 +13775,7 @@
                 },
                 {
                     "id": "explicit.stat_3710790978",
-                    "text": "Invocated Spells deal #% more Damage",
+                    "text": "Вызванные чары наносят на #% больше урона",
                     "type": "explicit"
                 },
                 {
@@ -13850,7 +13990,7 @@
                 },
                 {
                     "id": "explicit.stat_3793216008",
-                    "text": "Pinned you inflict on Rare or Unique targets can be Consumed # time before being removed",
+                    "text": "Накладываемое вами на редких или уникальных врагов пригвождение можно поглотить еще # раз до его удаления",
                     "type": "explicit"
                 },
                 {
@@ -14825,7 +14965,7 @@
                 },
                 {
                     "id": "explicit.stat_3945050822",
-                    "text": "Grants Skill: Decompose",
+                    "text": "Дарует умение: Разложение",
                     "type": "explicit"
                 },
                 {
@@ -14850,7 +14990,7 @@
                 },
                 {
                     "id": "explicit.stat_3950000557",
-                    "text": "#% превосходящего шанса для используемых вами умений мощных ударов для булав вызвать остаточную волну",
+                    "text": "Используемые вами умения мощных ударов булавами с #% превосходящим шансом могут вызвать дополнительную остаточную волну",
                     "type": "explicit"
                 },
                 {
@@ -15270,7 +15410,7 @@
                 },
                 {
                     "id": "explicit.stat_4101210464",
-                    "text": "Trigger Skittering Stone on Slam",
+                    "text": "Вызывает срабатывание Ходячего камня при нанесении мощного удара",
                     "type": "explicit"
                 },
                 {
@@ -15445,7 +15585,7 @@
                 },
                 {
                     "id": "explicit.stat_4154227677",
-                    "text": "Grants Skill: Unleash",
+                    "text": "Дарует умение: Высвобождение",
                     "type": "explicit"
                 },
                 {
@@ -15461,6 +15601,11 @@
                 {
                     "id": "explicit.stat_4157613372",
                     "text": "Провалы Бездны с #% шансом могут породить как минимум волшебных монстров",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_4158776678",
+                    "text": "#% урона умениями волколака и кусков льда становится уроном от молнии",
                     "type": "explicit"
                 },
                 {
@@ -15500,7 +15645,7 @@
                 },
                 {
                     "id": "explicit.stat_4172329735",
-                    "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
+                    "text": "Выхывает срабатывание Кусков льда, когда вы наносите удар по замороженному врагу",
                     "type": "explicit"
                 },
                 {
@@ -15825,7 +15970,7 @@
                 },
                 {
                     "id": "explicit.stat_4272554393",
-                    "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
+                    "text": "Накладывает Оскверненную кровь в размере #% от физического урона от удара",
                     "type": "explicit"
                 },
                 {
@@ -17935,7 +18080,7 @@
                 },
                 {
                     "id": "explicit.stat_608798325",
-                    "text": "Spend a Power Charge if able when you Hit an enemy to Trigger Moonbeams",
+                    "text": "Тратит заряд энергии, если это возможно, когда вы наносите удар по врагу, для срабатывания Лунных лучей",
                     "type": "explicit"
                 },
                 {
@@ -18126,6 +18271,11 @@
                 {
                     "id": "explicit.stat_67637087",
                     "text": "На #% меньше получаемого урона, если вы недавно не получали удар",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_678416802",
+                    "text": "Союзники в вашем присутствии регенерируют # свирепости в секунду, если недавно вы получали свирепость",
                     "type": "explicit"
                 },
                 {
@@ -18364,6 +18514,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_772107001",
+                    "text": "Неподдерживаемые чары расходуют дополнительно #% от вашего максимума маны",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_774059442",
                     "text": "# к максимуму рунического барьера",
                     "type": "explicit"
@@ -18405,7 +18560,7 @@
                 },
                 {
                     "id": "explicit.stat_784771706",
-                    "text": "Trigger Toxic Pustule when you Poison an enemy",
+                    "text": "Вызывает срабатывание Токсичной пустулы, когда вы отравляете врага",
                     "type": "explicit"
                 },
                 {
@@ -18660,7 +18815,7 @@
                 },
                 {
                     "id": "explicit.stat_860496443",
-                    "text": "Physical Spell Hits inflict Bleeding",
+                    "text": "Удары физическими чарами накладывают кровотечение",
                     "type": "explicit"
                 },
                 {
@@ -18975,7 +19130,7 @@
                 },
                 {
                     "id": "explicit.stat_969061981",
-                    "text": "Grants Skill: Impurity",
+                    "text": "Дарует умение: Спасение от хаоса",
                     "type": "explicit"
                 },
                 {
@@ -19601,7 +19756,7 @@
                 },
                 {
                     "id": "implicit.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#% к превосходящему шансу пронзить врага",
                     "type": "implicit"
                 },
                 {
@@ -19666,7 +19821,7 @@
                 },
                 {
                     "id": "implicit.stat_2523260499",
-                    "text": "#% chance to double Projectiles of Merging Skills",
+                    "text": "#% шанс удвоить количество снарядов умений слияния",
                     "type": "implicit"
                 },
                 {
@@ -19746,7 +19901,7 @@
                 },
                 {
                     "id": "implicit.stat_2794334449",
-                    "text": "#% превосходящего шанса для улучшенных мощных ударов вызвать остаточную врону",
+                    "text": "#% к превосходящему шансу для улучшенных мощных ударов вызвать остаточную волну",
                     "type": "implicit"
                 },
                 {
@@ -19876,7 +20031,7 @@
                 },
                 {
                     "id": "implicit.stat_3182919012",
-                    "text": "Repeatable Attacks have #% chance to Repeat an additional time",
+                    "text": "Повторяемые атаки с #% шансом могут повториться еще раз",
                     "type": "implicit"
                 },
                 {
@@ -20562,7 +20717,7 @@
                 },
                 {
                     "id": "fractured.stat_101185621",
-                    "text": "Trigger Accelerated Growth when you Drench an enemy",
+                    "text": "Вызывает срабатывание Ускоренного роста, когда вы накладываете промокание на врага",
                     "type": "fractured"
                 },
                 {
@@ -20892,7 +21047,7 @@
                 },
                 {
                     "id": "fractured.stat_1374233449",
-                    "text": "Trigger Blood Nova when you use a Life Flask",
+                    "text": "Вызывает срабатывание Кольца крови, когда вы используете флакон здоровья",
                     "type": "fractured"
                 },
                 {
@@ -21047,12 +21202,12 @@
                 },
                 {
                     "id": "fractured.stat_1516616862",
-                    "text": "Walking Calamity remains active in Werewolf and Wyvern Forms",
+                    "text": "Ходячее бедствие остается активным в формах виверны и волколака",
                     "type": "fractured"
                 },
                 {
                     "id": "fractured.stat_1523029617",
-                    "text": "Grants Skill: Purity of Fire",
+                    "text": "Дарует умение: Спасение от огня",
                     "type": "fractured"
                 },
                 {
@@ -21072,7 +21227,7 @@
                 },
                 {
                     "id": "fractured.stat_1549421412",
-                    "text": "Trigger Flesh Chunks on kill",
+                    "text": "Вызывает срабатывание Кусков плоти при убийстве",
                     "type": "fractured"
                 },
                 {
@@ -21152,7 +21307,7 @@
                 },
                 {
                     "id": "fractured.stat_1610325947",
-                    "text": "Grants Skill: Spellslinger",
+                    "text": "Дарует умение: Чароплет",
                     "type": "fractured"
                 },
                 {
@@ -21232,7 +21387,7 @@
                 },
                 {
                     "id": "fractured.stat_1745542449",
-                    "text": "#% increased bonuses gained from Shapeshifting forms",
+                    "text": "#% увеличение бонусов, получаемых от форм, в которые вы превращаетесь",
                     "type": "fractured"
                 },
                 {
@@ -21297,7 +21452,7 @@
                 },
                 {
                     "id": "fractured.stat_1800303440",
-                    "text": "Значимые пассивные умения в радиусе также дают: #% Surpassing chance to Pierce a target",
+                    "text": "Значимые пассивные умения в радиусе также дают: #% к превосходящему шансу пронзить врага",
                     "type": "fractured"
                 },
                 {
@@ -21427,7 +21582,7 @@
                 },
                 {
                     "id": "fractured.stat_1927418181",
-                    "text": "Grants Skill: Sigil of Power",
+                    "text": "Дарует умение: Печать силы",
                     "type": "fractured"
                 },
                 {
@@ -21532,7 +21687,7 @@
                 },
                 {
                     "id": "fractured.stat_2045949233",
-                    "text": "#% у превосходящему шансу для используемых вами умений мощных ударов вызвать остаточную волну",
+                    "text": "#% к превосходящему шансу для используемых вами умений мощных ударов вызвать остаточную волну",
                     "type": "fractured"
                 },
                 {
@@ -21562,7 +21717,7 @@
                 },
                 {
                     "id": "fractured.stat_2083919829",
-                    "text": "Trigger Elemental Discharge when you Consume Ignite",
+                    "text": "Вызывает срабатывание Разряда стихий когда вы поглощаете поджог",
                     "type": "fractured"
                 },
                 {
@@ -21752,7 +21907,7 @@
                 },
                 {
                     "id": "fractured.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#% к превосходящему шансу пронзить врага",
                     "type": "fractured"
                 },
                 {
@@ -21922,7 +22077,7 @@
                 },
                 {
                     "id": "fractured.stat_2523260499",
-                    "text": "#% chance to double Projectiles of Merging Skills",
+                    "text": "#% шанс удвоить количество снарядов умений слияния",
                     "type": "fractured"
                 },
                 {
@@ -22131,6 +22286,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2692607668",
+                    "text": "#% усиление эффекта Кукловода",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2694482655",
                     "text": "#% к бонусу критического урона",
                     "type": "fractured"
@@ -22202,7 +22362,7 @@
                 },
                 {
                     "id": "fractured.stat_2759282717",
-                    "text": "Grants Skill: Purity of Ice",
+                    "text": "Дарует умение: Спасение от холода",
                     "type": "fractured"
                 },
                 {
@@ -22267,7 +22427,7 @@
                 },
                 {
                     "id": "fractured.stat_2852392113",
-                    "text": "Impales # time on Hit with Slam Skills",
+                    "text": "Накладывает Прокол # раз при нанесении удара мощными умениями",
                     "type": "fractured"
                 },
                 {
@@ -24231,6 +24391,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2954116742|43791",
+                    "text": "Активирует Идол сплочения",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_2954116742|43829",
                     "text": "Активирует Продвинутые боеприпасы",
                     "type": "fractured"
@@ -24283,6 +24448,11 @@
                 {
                     "id": "fractured.stat_2954116742|44952",
                     "text": "Активирует Сделано на совесть",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_2954116742|44974",
+                    "text": "Активирует Град",
                     "type": "fractured"
                 },
                 {
@@ -25657,7 +25827,7 @@
                 },
                 {
                     "id": "fractured.stat_2976823491",
-                    "text": "Inflict Haunted for # second on Blinding an enemy",
+                    "text": "Накладывает Преследование на # секунду при ослеплении врага",
                     "type": "fractured"
                 },
                 {
@@ -25732,7 +25902,7 @@
                 },
                 {
                     "id": "fractured.stat_309313137",
-                    "text": "Grants Skill: Heart of Ice",
+                    "text": "Дарует умение: Ледяное сердце",
                     "type": "fractured"
                 },
                 {
@@ -25757,7 +25927,7 @@
                 },
                 {
                     "id": "fractured.stat_3114348029",
-                    "text": "Spend an Endurance Charge if able when you Slam to Trigger Crater",
+                    "text": "Тратит заряд выносливости, если это возможно, когда вы наносите мощный удар, и вызывает срабатывание Кратера",
                     "type": "fractured"
                 },
                 {
@@ -25847,7 +26017,7 @@
                 },
                 {
                     "id": "fractured.stat_3182919012",
-                    "text": "Repeatable Attacks have #% chance to Repeat an additional time",
+                    "text": "Повторяемые атаки с #% шансом могут повториться еще раз",
                     "type": "fractured"
                 },
                 {
@@ -25872,7 +26042,7 @@
                 },
                 {
                     "id": "fractured.stat_3201613524",
-                    "text": "Grants Skill: Withering Presence",
+                    "text": "Дарует умение: Истощающее присутствие",
                     "type": "fractured"
                 },
                 {
@@ -25882,7 +26052,7 @@
                 },
                 {
                     "id": "fractured.stat_3215540405",
-                    "text": "Grants Skill: Purity of Lightning",
+                    "text": "Дарует умение: Спасени от молнии",
                     "type": "fractured"
                 },
                 {
@@ -26152,7 +26322,7 @@
                 },
                 {
                     "id": "fractured.stat_3471964705",
-                    "text": "Lunar Blessing remains active in Bear and Wyvern Forms",
+                    "text": "Лунное благословение остается активным в формах медведя и виверны",
                     "type": "fractured"
                 },
                 {
@@ -26237,7 +26407,7 @@
                 },
                 {
                     "id": "fractured.stat_3566888924",
-                    "text": "Trigger Impaling Blade when you Heavy Stun an enemy",
+                    "text": "Вызывает срабатывание Прокалывающего клинка когда вы накладываете сильное оглушение на врага",
                     "type": "fractured"
                 },
                 {
@@ -26272,7 +26442,7 @@
                 },
                 {
                     "id": "fractured.stat_3595175826",
-                    "text": "The final bolt of Crossbow Attacks inflicts Bleeding on Hit",
+                    "text": "Последний болт атак самострелом накладывает кровотечение при нанесении удара",
                     "type": "fractured"
                 },
                 {
@@ -26437,7 +26607,7 @@
                 },
                 {
                     "id": "fractured.stat_3793216008",
-                    "text": "Pinned you inflict on Rare or Unique targets can be Consumed # time before being removed",
+                    "text": "Накладываемое вами на редких или уникальных врагов пригвождение можно поглотить еще # раз до его удаления",
                     "type": "fractured"
                 },
                 {
@@ -26577,7 +26747,7 @@
                 },
                 {
                     "id": "fractured.stat_3945050822",
-                    "text": "Grants Skill: Decompose",
+                    "text": "Дарует умение: Разложение",
                     "type": "fractured"
                 },
                 {
@@ -26712,7 +26882,7 @@
                 },
                 {
                     "id": "fractured.stat_4101210464",
-                    "text": "Trigger Skittering Stone on Slam",
+                    "text": "Вызывает срабатывание Ходячего камня при нанесении мощного удара",
                     "type": "fractured"
                 },
                 {
@@ -26767,7 +26937,7 @@
                 },
                 {
                     "id": "fractured.stat_4154227677",
-                    "text": "Grants Skill: Unleash",
+                    "text": "Дарует умение: Высвобождение",
                     "type": "fractured"
                 },
                 {
@@ -26782,7 +26952,7 @@
                 },
                 {
                     "id": "fractured.stat_4172329735",
-                    "text": "Trigger Ice Fragments when you Hit a Frozen enemy",
+                    "text": "Выхывает срабатывание Кусков льда, когда вы наносите удар по замороженному врагу",
                     "type": "fractured"
                 },
                 {
@@ -26867,7 +27037,7 @@
                 },
                 {
                     "id": "fractured.stat_4272554393",
-                    "text": "Inflicts Corrupted Blood equal to #% of Physical Hit Damage",
+                    "text": "Накладывает Оскверненную кровь в размере #% от физического урона от удара",
                     "type": "fractured"
                 },
                 {
@@ -26883,6 +27053,11 @@
                 {
                     "id": "fractured.stat_429143663",
                     "text": "#% увеличение области действия умений знамён",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_429867172",
+                    "text": "# к максимальному количеству установленных тотемов",
                     "type": "fractured"
                 },
                 {
@@ -26928,6 +27103,11 @@
                 {
                     "id": "fractured.stat_473917671",
                     "text": "Малые пассивные умения в радиусе также дают: Срабатывающие чары наносят увеличенный на #% урон от чар",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_480796730",
+                    "text": "#% к максимуму шанса блока",
                     "type": "fractured"
                 },
                 {
@@ -27072,7 +27252,7 @@
                 },
                 {
                     "id": "fractured.stat_608798325",
-                    "text": "Spend a Power Charge if able when you Hit an enemy to Trigger Moonbeams",
+                    "text": "Тратит заряд энергии, если это возможно, когда вы наносите удар по врагу, для срабатывания Лунных лучей",
                     "type": "fractured"
                 },
                 {
@@ -27113,6 +27293,11 @@
                 {
                     "id": "fractured.stat_669069897",
                     "text": "#% физического урона от атак похищается в виде маны",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_678416802",
+                    "text": "Союзники в вашем присутствии регенерируют # свирепости в секунду, если недавно вы получали свирепость",
                     "type": "fractured"
                 },
                 {
@@ -27202,7 +27387,7 @@
                 },
                 {
                     "id": "fractured.stat_784771706",
-                    "text": "Trigger Toxic Pustule when you Poison an enemy",
+                    "text": "Вызывает срабатывание Токсичной пустулы, когда вы отравляете врага",
                     "type": "fractured"
                 },
                 {
@@ -27302,7 +27487,7 @@
                 },
                 {
                     "id": "fractured.stat_860496443",
-                    "text": "Physical Spell Hits inflict Bleeding",
+                    "text": "Удары физическими чарами накладывают кровотечение",
                     "type": "fractured"
                 },
                 {
@@ -27392,7 +27577,7 @@
                 },
                 {
                     "id": "fractured.stat_969061981",
-                    "text": "Grants Skill: Impurity",
+                    "text": "Дарует умение: Спасение от хаоса",
                     "type": "fractured"
                 },
                 {
@@ -27967,6 +28152,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|10048",
+                    "text": "Активирует Большой меч",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|10169",
                     "text": "Активирует Необузданный",
                     "type": "crafted"
@@ -28312,6 +28502,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|14799",
+                    "text": "Активирует Некролит",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|14865",
                     "text": "Активирует Grandstanding",
                     "type": "crafted"
@@ -28462,8 +28657,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|16820",
+                    "text": "Активирует Сердце храбрых",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|16940",
                     "text": "Активирует Колдовская природа",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|16981",
+                    "text": "Активирует За справедливость",
                     "type": "crafted"
                 },
                 {
@@ -28582,6 +28787,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|18357",
+                    "text": "Активирует Азарт истязателя",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|18397",
                     "text": "Активирует Наслаждение кровью",
                     "type": "crafted"
@@ -28627,6 +28837,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|19183",
+                    "text": "Активирует Бей наверняка",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|19195",
+                    "text": "Активирует Заземлённый кубок",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|19236",
                     "text": "Активирует Снарядный бастион",
                     "type": "crafted"
@@ -28639,6 +28859,11 @@
                 {
                     "id": "crafted.stat_2954116742|19337",
                     "text": "Активирует Точная очередь",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|19391",
+                    "text": "Активирует Пробивание сопротивления огню",
                     "type": "crafted"
                 },
                 {
@@ -28822,6 +29047,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|2226",
+                    "text": "Активирует Апостол тлена",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|22532",
                     "text": "Активирует Устрашающий паралич",
                     "type": "crafted"
@@ -28979,6 +29209,11 @@
                 {
                     "id": "crafted.stat_2954116742|24344",
                     "text": "Активирует Воля Вириди",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|24387",
+                    "text": "Активирует Быстрота дехара",
                     "type": "crafted"
                 },
                 {
@@ -29142,6 +29377,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|26363",
+                    "text": "Активирует Усталый путник",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|26447",
                     "text": "Активирует Перефокусировка",
                     "type": "crafted"
@@ -29199,6 +29439,11 @@
                 {
                     "id": "crafted.stat_2954116742|27388",
                     "text": "Активирует Амбициозный гений",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|27417",
+                    "text": "Активирует Эксперт по взрывчатке",
                     "type": "crafted"
                 },
                 {
@@ -29884,6 +30129,11 @@
                 {
                     "id": "crafted.stat_2954116742|35966",
                     "text": "Активирует Сердечные ткани",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|3608",
+                    "text": "Активирует Танец битвы",
                     "type": "crafted"
                 },
                 {
@@ -30982,6 +31232,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|49770",
+                    "text": "Активирует Blade Transistor",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|4985",
                     "text": "Активирует Поменять ход событий",
                     "type": "crafted"
@@ -31362,6 +31617,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|54425",
+                    "text": "Активирует Небесная смесь",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|54603",
+                    "text": "Активирует Катаклизм",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|54640",
                     "text": "Активирует Удушение",
                     "type": "crafted"
@@ -31439,6 +31704,11 @@
                 {
                     "id": "crafted.stat_2954116742|55375",
                     "text": "Активирует Зализывание ран",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|55449",
+                    "text": "Активирует Stopping Power",
                     "type": "crafted"
                 },
                 {
@@ -31852,6 +32122,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|60955",
+                    "text": "Активирует Рёв Каома",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|60992",
                     "text": "Активирует Заботливый опекун",
                     "type": "crafted"
@@ -31869,6 +32144,11 @@
                 {
                     "id": "crafted.stat_2954116742|61112",
                     "text": "Активирует Катись и бей",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|61197",
+                    "text": "Активирует Багровый ритуал",
                     "type": "crafted"
                 },
                 {
@@ -32082,6 +32362,16 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|64321",
+                    "text": "Активирует Stomped",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|64326",
+                    "text": "Активирует Danger Close",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|64415",
                     "text": "Активирует Разбивающее оцепенение",
                     "type": "crafted"
@@ -32259,6 +32549,11 @@
                 {
                     "id": "crafted.stat_2954116742|7668",
                     "text": "Активирует Сокрушающий страх",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|7706",
+                    "text": "Активирует Служитель крипты",
                     "type": "crafted"
                 },
                 {
@@ -33244,7 +33539,7 @@
                 },
                 {
                     "id": "enchant.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#% к превосходящему шансу пронзить врага",
                     "type": "enchant"
                 },
                 {
@@ -34674,7 +34969,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|27417",
-                    "text": "Активирует Пакт Просперо",
+                    "text": "Активирует Эксперт по взрывчатке",
                     "type": "enchant"
                 },
                 {
@@ -38810,7 +39105,7 @@
                 },
                 {
                     "id": "rune.stat_1457312571",
-                    "text": "Связаны: #% у превосходящему шансу для используемых вами умений мощных ударов вызвать остаточную волну",
+                    "text": "Связаны: #% к превосходящему шансу для используемых вами умений мощных ударов вызвать остаточную волну",
                     "type": "augment"
                 },
                 {
@@ -38826,6 +39121,11 @@
                 {
                     "id": "rune.stat_1480688478",
                     "text": "Один из ваших постоянных приспешников возрождается по истечению подношения",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1482170859",
+                    "text": "#% увеличение урона при низком уровне маны",
                     "type": "augment"
                 },
                 {
@@ -39320,7 +39620,7 @@
                 },
                 {
                     "id": "rune.stat_2045949233",
-                    "text": "#% у превосходящему шансу для используемых вами умений мощных ударов вызвать остаточную волну",
+                    "text": "#% к превосходящему шансу для используемых вами умений мощных ударов вызвать остаточную волну",
                     "type": "augment"
                 },
                 {
@@ -40020,7 +40320,7 @@
                 },
                 {
                     "id": "rune.stat_2907156609",
-                    "text": "Наложенные вами яды наносят урон на #% быстрее",
+                    "text": "Наложенный вами яд наносит урон на #% быстрее",
                     "type": "augment"
                 },
                 {
@@ -42121,7 +42421,7 @@
                 },
                 {
                     "id": "desecrated.stat_1471804875",
-                    "text": "#% more Spell Damage while wielding a Melee Weapon",
+                    "text": "На #% больше урона от чар с оружием ближнего боя в руках",
                     "type": "desecrated"
                 },
                 {
@@ -42351,7 +42651,7 @@
                 },
                 {
                     "id": "desecrated.stat_1745542449",
-                    "text": "#% increased bonuses gained from Shapeshifting forms",
+                    "text": "#% увеличение бонусов, получаемых от форм, в которые вы превращаетесь",
                     "type": "desecrated"
                 },
                 {
@@ -42441,7 +42741,7 @@
                 },
                 {
                     "id": "desecrated.stat_1800303440",
-                    "text": "Значимые пассивные умения в радиусе также дают: #% Surpassing chance to Pierce a target",
+                    "text": "Значимые пассивные умения в радиусе также дают: #% к превосходящему шансу пронзить врага",
                     "type": "desecrated"
                 },
                 {
@@ -42696,7 +42996,7 @@
                 },
                 {
                     "id": "desecrated.stat_2045949233",
-                    "text": "#% у превосходящему шансу для используемых вами умений мощных ударов вызвать остаточную волну",
+                    "text": "#% к превосходящему шансу для используемых вами умений мощных ударов вызвать остаточную волну",
                     "type": "desecrated"
                 },
                 {
@@ -42956,7 +43256,7 @@
                 },
                 {
                     "id": "desecrated.stat_2321178454",
-                    "text": "#% Surpassing chance to Pierce a target",
+                    "text": "#% к превосходящему шансу пронзить врага",
                     "type": "desecrated"
                 },
                 {
@@ -43136,7 +43436,7 @@
                 },
                 {
                     "id": "desecrated.stat_2473828449",
-                    "text": "#% more Spell Damage with Spells that cost Life",
+                    "text": "На #% больше урона от чар для расходующих здоровье чар",
                     "type": "desecrated"
                 },
                 {
@@ -44501,7 +44801,7 @@
                 },
                 {
                     "id": "desecrated.stat_3710790978",
-                    "text": "Invocated Spells deal #% more Damage",
+                    "text": "Вызванные чары наносят на #% больше урона",
                     "type": "desecrated"
                 },
                 {
@@ -44741,7 +45041,7 @@
                 },
                 {
                     "id": "desecrated.stat_3950000557",
-                    "text": "#% превосходящего шанса для используемых вами умений мощных ударов для булав вызвать остаточную волну",
+                    "text": "Используемые вами умения мощных ударов булавами с #% превосходящим шансом могут вызвать дополнительную остаточную волну",
                     "type": "desecrated"
                 },
                 {
@@ -46643,7 +46943,7 @@
                 },
                 {
                     "id": "skill.blazing_glare",
-                    "text": "Дарует умение: Blazing Glare # уровня",
+                    "text": "Дарует умение: Слепящий свет # уровня",
                     "type": "skill"
                 },
                 {
@@ -46868,7 +47168,7 @@
                 },
                 {
                     "id": "skill.engulfed_in_darkness",
-                    "text": "Дарует умение: Объятия тьмы # уровня",
+                    "text": "Дарует умение: Хватка тьмы # уровня",
                     "type": "skill"
                 },
                 {
@@ -46973,7 +47273,7 @@
                 },
                 {
                     "id": "skill.graven_stakes_ammo",
-                    "text": "Дарует умение: Load Graven Stakes # уровня",
+                    "text": "Дарует умение: Пробивающие колья # уровня",
                     "type": "skill"
                 },
                 {
@@ -47069,6 +47369,11 @@
                 {
                     "id": "skill.jagged_edge",
                     "text": "Дарует умение: Зазубренная кромка # уровня",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.kinetic_overload",
+                    "text": "Дарует умение: Кинетическая перегрузка # уровня",
                     "type": "skill"
                 },
                 {
@@ -47173,7 +47478,7 @@
                 },
                 {
                     "id": "skill.perfect_draw",
-                    "text": "Дарует умение: Идеальный натяг # уровня",
+                    "text": "Дарует умение: Идеальный взмах # уровня",
                     "type": "skill"
                 },
                 {
@@ -47408,7 +47713,7 @@
                 },
                 {
                     "id": "skill.spirits_of_solerai",
-                    "text": "Дарует умение: Spirits of Solerai # уровня",
+                    "text": "Дарует умение: Духи Солераи # уровня",
                     "type": "skill"
                 },
                 {
@@ -47419,6 +47724,11 @@
                 {
                     "id": "skill.stone_ward",
                     "text": "Дарует умение: Каменный барьер # уровня",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.stormhunt",
+                    "text": "Дарует умение: Охота в бурю # уровня",
                     "type": "skill"
                 },
                 {
@@ -47483,7 +47793,7 @@
                 },
                 {
                     "id": "skill.transience",
-                    "text": "Дарует умение: Transience # уровня",
+                    "text": "Дарует умение: Быстротечность # уровня",
                     "type": "skill"
                 },
                 {
@@ -47503,12 +47813,12 @@
                 },
                 {
                     "id": "skill.triggered_crater_from_endurance_charge",
-                    "text": "Дарует умение: Crater # уровня",
+                    "text": "Дарует умение: Кратер # уровня",
                     "type": "skill"
                 },
                 {
                     "id": "skill.triggered_elemental_discharge_on_consume_ignite",
-                    "text": "Дарует умение: Elemental Discharge # уровня",
+                    "text": "Дарует умение: Стихийный разряд # уровня",
                     "type": "skill"
                 },
                 {
@@ -47518,7 +47828,7 @@
                 },
                 {
                     "id": "skill.triggered_explosive_growth_spell_on_drench",
-                    "text": "Дарует умение: Accelerated Growth # уровня",
+                    "text": "Дарует умение: Ускоренный рост # уровня",
                     "type": "skill"
                 },
                 {
@@ -47528,7 +47838,7 @@
                 },
                 {
                     "id": "skill.triggered_hatching_elementals_on_slam",
-                    "text": "Дарует умение: Skittering Stone # уровня",
+                    "text": "Дарует умение: Ходячий камень # уровня",
                     "type": "skill"
                 },
                 {
@@ -47563,7 +47873,7 @@
                 },
                 {
                     "id": "skill.triggered_toxic_pustule_on_poison",
-                    "text": "Дарует умение: Poison Pustule # уровня",
+                    "text": "Дарует умение: Ядовитая пустула # уровня",
                     "type": "skill"
                 },
                 {

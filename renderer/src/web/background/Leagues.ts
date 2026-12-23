@@ -55,6 +55,8 @@ export const useLeagues = createGlobalState(() => {
       if (!response.ok)
         throw new Error(JSON.stringify(Object.fromEntries(response.headers)));
       const leagues: { result: TradeLeague[] } = await response.json();
+      // trade maintenance; carrying on would erase the league the user picked
+      if (!leagues.result.length) throw new Error("No leagues on trade site");
       tradeLeagues.value = leagues.result.map((league) => {
         return { id: league.id, isPopular: true, text: league.text };
       });

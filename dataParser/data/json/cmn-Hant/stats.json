@@ -629,6 +629,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1095321948",
+                    "text": "若你在過去10秒內對一名目標造成沉重暈眩，擊中時施加熔金",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1099200124",
                     "text": "若你近期沒有失去暴擊球，每秒獲得1個暴擊球",
                     "type": "explicit"
@@ -645,7 +650,7 @@
                 },
                 {
                     "id": "explicit.stat_1103616075",
-                    "text": "破壞的護甲值等同於造成的#%物理傷害",
+                    "text": "破壞等同於#%造成物理傷害的護甲值",
                     "type": "explicit"
                 },
                 {
@@ -1894,6 +1899,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_1516616862",
+                    "text": "行走災厄會於狼人和飛龍型態期間保持啟用",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_1517628125",
                     "text": "來自法術的投射物額外+#連鎖",
                     "type": "explicit"
@@ -1985,7 +1995,7 @@
                 },
                 {
                     "id": "explicit.stat_1541516339",
-                    "text": "增加#%每有一顆狂怒球，移動速度",
+                    "text": "每有一顆狂怒球，增加#%移動速度",
                     "type": "explicit"
                 },
                 {
@@ -2190,12 +2200,7 @@
                 },
                 {
                     "id": "explicit.stat_159726667",
-                    "text": "區域中被獻祭至祭祀神壇的怪物，增加#%貢禮",
-                    "type": "explicit"
-                },
-                {
-                    "id": "explicit.stat_159726667",
-                    "text": "增加#%在地圖內的祭祀神壇所獻祭的怪物提供的貢禮數量",
+                    "text": "增加#%區域中被獻祭至祭祀神壇的怪物所賦予的貢禮",
                     "type": "explicit"
                 },
                 {
@@ -2366,6 +2371,11 @@
                 {
                     "id": "explicit.stat_1687516250",
                     "text": "不死召喚物無法被擊殺",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1687542781",
+                    "text": "範圍內核心天賦也會賦予 #%閃電抗性",
                     "type": "explicit"
                 },
                 {
@@ -2890,97 +2900,97 @@
                 },
                 {
                     "id": "explicit.stat_1867001943|1",
-                    "text": "賦予Lesser Molten Affinity",
+                    "text": "賦予低階熔火親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|10",
-                    "text": "賦予Lesser Elusion Affinity",
+                    "text": "賦予低階閃避親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|11",
-                    "text": "賦予Lesser Aegis Affinity",
+                    "text": "賦予低階神盾親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|12",
-                    "text": "賦予Lesser Menace Affinity",
+                    "text": "賦予低階威脅親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|13",
-                    "text": "賦予Lesser Agility Affinity",
+                    "text": "賦予低階敏捷親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|14",
-                    "text": "賦予Lesser Influence Affinity",
+                    "text": "賦予低階影響親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|15",
-                    "text": "賦予Lesser Assault Affinity",
+                    "text": "賦予低階突襲親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|16",
-                    "text": "賦予Lesser Arcana Affinity",
+                    "text": "賦予低階奧術親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|17",
-                    "text": "賦予Lesser Defiance Affinity",
+                    "text": "賦予低階不屈親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|18",
-                    "text": "賦予Lesser Wasting Affinity",
+                    "text": "賦予低階凋零親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|19",
-                    "text": "賦予Lesser Bewitchment Affinity",
+                    "text": "賦予低階巫幻親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|2",
-                    "text": "賦予Lesser Glacial Affinity",
+                    "text": "賦予低階冰川親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|3",
-                    "text": "賦予Lesser Fulmination Affinity",
+                    "text": "賦予低階雷鳴親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|4",
-                    "text": "賦予Lesser Entropy Affinity",
+                    "text": "賦予低階熵滅親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|5",
-                    "text": "賦予Lesser Impact Affinity",
+                    "text": "賦予低階衝擊親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|6",
-                    "text": "賦予Lesser Leadership Affinity",
+                    "text": "賦予低階領導親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|7",
-                    "text": "賦予Lesser Vitae Affinity",
+                    "text": "賦予低階生命親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|8",
-                    "text": "賦予Lesser Anima Affinity",
+                    "text": "賦予低階靈魂親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_1867001943|9",
-                    "text": "賦予Lesser Resilience Affinity",
+                    "text": "賦予低階韌性親和",
                     "type": "explicit"
                 },
                 {
@@ -3035,7 +3045,7 @@
                 },
                 {
                     "id": "explicit.stat_1879340377",
-                    "text": "怪物破壞的護甲值等同於造成的#%物理傷害",
+                    "text": "怪物破壞等同於#%造成物理傷害的護甲值",
                     "type": "explicit"
                 },
                 {
@@ -3190,7 +3200,7 @@
                 },
                 {
                     "id": "explicit.stat_1943936136",
-                    "text": "增加#%每個連接的綠色輔助寶石使技能技能速度",
+                    "text": "每個連接的綠色輔助寶石都會增加#%技能速度",
                     "type": "explicit"
                 },
                 {
@@ -3241,6 +3251,11 @@
                 {
                     "id": "explicit.stat_1955786041",
                     "text": "擁有#至#物理傷害，頭目每被打爛一張臉即#至#",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_1956823238",
+                    "text": "你的技能會使你的技能會將感電目標視同時處於冰凍狀態\n可將目標身上的感電視為冰凍消耗",
                     "type": "explicit"
                 },
                 {
@@ -3561,6 +3576,11 @@
                 {
                     "id": "explicit.stat_2101383955",
                     "text": "傷害穿透#%元素抗性",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2103621252",
+                    "text": "當你擊中傳奇敵人吞噬1個靈魂，每秒不超過1次",
                     "type": "explicit"
                 },
                 {
@@ -4010,7 +4030,7 @@
                 },
                 {
                     "id": "explicit.stat_2262081212",
-                    "text": "Every 4 seconds, Recover 4 Life for every 0.5 Life Recovery per second from Regeneration",
+                    "text": "每4秒，每秒每從生命回復恢復0.5生命，即恢復4生命",
                     "type": "explicit"
                 },
                 {
@@ -4471,6 +4491,11 @@
                 {
                     "id": "explicit.stat_2408983956",
                     "text": "被感電時增加#%暴擊傷害加成",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_240994661",
+                    "text": "承受擊中傷害的#%會先由離你最近的幽影生命扣除",
                     "type": "explicit"
                 },
                 {
@@ -5005,7 +5030,7 @@
                 },
                 {
                     "id": "explicit.stat_2513318031",
-                    "text": "增加#%每個鑲嵌的插槽使能力值",
+                    "text": "每個鑲嵌的插槽都會增加#%能力值",
                     "type": "explicit"
                 },
                 {
@@ -5110,7 +5135,7 @@
                 },
                 {
                     "id": "explicit.stat_2540310085",
-                    "text": "Ambushing Hits inflict Poison",
+                    "text": "伏擊擊中會施加中毒",
                     "type": "explicit"
                 },
                 {
@@ -5120,97 +5145,97 @@
                 },
                 {
                     "id": "explicit.stat_2541588780|1",
-                    "text": "賦予Greater Molten Affinity",
+                    "text": "賦予高階熔火親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|10",
-                    "text": "賦予Greater Elusion Affinity",
+                    "text": "賦予高階閃避親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|11",
-                    "text": "賦予Greater Aegis Affinity",
+                    "text": "賦予高階神盾親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|12",
-                    "text": "賦予Greater Menace Affinity",
+                    "text": "賦予高階威脅親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|13",
-                    "text": "賦予Greater Agility Affinity",
+                    "text": "賦予高階敏捷親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|14",
-                    "text": "賦予Greater Influence Affinity",
+                    "text": "賦予高階影響親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|15",
-                    "text": "賦予Greater Assault Affinity",
+                    "text": "賦予高階突襲親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|16",
-                    "text": "賦予Greater Arcana Affinity",
+                    "text": "賦予高階奧術親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|17",
-                    "text": "賦予Greater Defiance Affinity",
+                    "text": "賦予高階不屈親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|18",
-                    "text": "賦予Greater Wasting Affinity",
+                    "text": "賦予高階凋零親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|19",
-                    "text": "賦予Greater Bewitchment Affinity",
+                    "text": "賦予高階巫幻親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|2",
-                    "text": "賦予Greater Glacial Affinity",
+                    "text": "賦予高階冰川親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|3",
-                    "text": "賦予Greater Fulmination Affinity",
+                    "text": "賦予高階雷鳴親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|4",
-                    "text": "賦予Greater Entropy Affinity",
+                    "text": "賦予高階熵滅親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|5",
-                    "text": "賦予Greater Impact Affinity",
+                    "text": "賦予高階衝擊親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|6",
-                    "text": "賦予Greater Leadership Affinity",
+                    "text": "賦予高階領導親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|7",
-                    "text": "賦予Greater Vitae Affinity",
+                    "text": "賦予高階生命親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|8",
-                    "text": "賦予Greater Anima Affinity",
+                    "text": "賦予高階靈魂親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_2541588780|9",
-                    "text": "賦予Greater Resilience Affinity",
+                    "text": "賦予高階韌性親和",
                     "type": "explicit"
                 },
                 {
@@ -5476,6 +5501,11 @@
                 {
                     "id": "explicit.stat_2635559734",
                     "text": "武器攻擊的基礎暴擊率為#%",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2635869389",
+                    "text": "你不受點燃影響",
                     "type": "explicit"
                 },
                 {
@@ -5766,6 +5796,11 @@
                 {
                     "id": "explicit.stat_2706625504",
                     "text": "增加#%投射物對距離超過6公尺的敵人暴擊機率",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2707870225",
+                    "text": "攻擊獲得等同於#%傷害的額外物理傷害",
                     "type": "explicit"
                 },
                 {
@@ -6335,7 +6370,7 @@
                 },
                 {
                     "id": "explicit.stat_2887760183",
-                    "text": "怪物獲得等同於最大生命#%的額外最大能量護盾",
+                    "text": "怪物獲得等同於#%最大生命的額外最大能量護盾",
                     "type": "explicit"
                 },
                 {
@@ -6681,6 +6716,11 @@
                 {
                     "id": "explicit.stat_2954116742|12611",
                     "text": "配置駕馭元素",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|12661",
+                    "text": "配置禁慾主義",
                     "type": "explicit"
                 },
                 {
@@ -7099,6 +7139,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_2954116742|31356",
+                    "text": "配置雪崩",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_2954116742|31773",
                     "text": "配置復行統治者",
                     "type": "explicit"
@@ -7106,6 +7151,11 @@
                 {
                     "id": "explicit.stat_2954116742|31925",
                     "text": "配置守護神器",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|31955",
+                    "text": "配置福爾的守護",
                     "type": "explicit"
                 },
                 {
@@ -7551,6 +7601,11 @@
                 {
                     "id": "explicit.stat_2954116742|50253",
                     "text": "配置餘震",
+                    "type": "explicit"
+                },
+                {
+                    "id": "explicit.stat_2954116742|50362",
+                    "text": "配置春之井",
                     "type": "explicit"
                 },
                 {
@@ -8735,7 +8790,7 @@
                 },
                 {
                     "id": "explicit.stat_313223231",
-                    "text": "增加#%每個鑲嵌的插槽使找到的物品稀有度",
+                    "text": "每個鑲嵌的插槽都會增加#%找到的物品稀有度",
                     "type": "explicit"
                 },
                 {
@@ -9739,6 +9794,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3444701933",
+                    "text": "Hulking Form",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3445551832",
                     "text": "當你使用一個魔力藥劑時獲得秘能波動",
                     "type": "explicit"
@@ -10684,6 +10744,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3762412853",
+                    "text": "此武器的攻擊穿透#%的混沌抗性",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3762913035",
                     "text": "地圖內的不穩定裂痕會在穩定後生成一名額外稀有怪物]",
                     "type": "explicit"
@@ -11145,297 +11210,297 @@
                 },
                 {
                     "id": "explicit.stat_3850797892|1",
-                    "text": "賦予Moderate Molten Affinity",
+                    "text": "賦予中階熔火親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|10",
-                    "text": "賦予Moderate Entropy Affinity",
+                    "text": "賦予中階熵滅親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|11",
-                    "text": "賦予Moderate Viscera Affinity",
+                    "text": "賦予中階內臟親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|12",
-                    "text": "賦予Moderate Lancing Affinity",
+                    "text": "賦予中階貫穿親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|13",
-                    "text": "賦予Moderate Subdual Affinity",
+                    "text": "賦予中階制服親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|14",
-                    "text": "賦予Moderate Crushing Affinity",
+                    "text": "賦予中階粉碎親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|15",
-                    "text": "賦予Moderate Osteomancy Affinity",
+                    "text": "賦予中階骨術親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|16",
-                    "text": "賦予Moderate Root Affinity",
+                    "text": "賦予中階根源親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|17",
-                    "text": "賦予Moderate Leadership Affinity",
+                    "text": "賦予中階領導親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|18",
-                    "text": "賦予Moderate Horde Affinity",
+                    "text": "賦予中階群體親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|19",
-                    "text": "賦予Moderate Bond Affinity",
+                    "text": "賦予中階羈絆親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|2",
-                    "text": "賦予Moderate Scorching Affinity",
+                    "text": "賦予中階灼熱親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|20",
-                    "text": "賦予Moderate Adjuration Affinity",
+                    "text": "賦予中階懇求親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|21",
-                    "text": "賦予Moderate Vitae Affinity",
+                    "text": "賦予中階生命親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|22",
-                    "text": "賦予Moderate Thirst Affinity",
+                    "text": "賦予中階渴望親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|23",
-                    "text": "賦予Moderate Hunger Affinity",
+                    "text": "賦予中階飢餓親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|24",
-                    "text": "賦予Moderate Sanguimancy Affinity",
+                    "text": "賦予中階血術親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|25",
-                    "text": "賦予Moderate Anima Affinity",
+                    "text": "賦予中階靈魂親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|26",
-                    "text": "賦予Moderate Welling Affinity",
+                    "text": "賦予中階湧動親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|27",
-                    "text": "賦予Moderate Satiety Affinity",
+                    "text": "賦予中階飽足親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|28",
-                    "text": "賦予Moderate Resilience Affinity",
+                    "text": "賦予中階韌性親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|29",
-                    "text": "賦予Moderate Elusion Affinity",
+                    "text": "賦予中階閃避親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|3",
-                    "text": "賦予Moderate Infernal Affinity",
+                    "text": "賦予中階煉獄親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|30",
-                    "text": "賦予Moderate Aegis Affinity",
+                    "text": "賦予中階神盾親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|31",
-                    "text": "賦予Moderate Initiative Affinity",
+                    "text": "賦予中階先手親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|32",
-                    "text": "賦予Moderate Marksman Affinity",
+                    "text": "賦予中階射手親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|33",
-                    "text": "賦予Moderate Reaper Affinity",
+                    "text": "賦予中階收割親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|34",
-                    "text": "賦予Moderate Skulking Affinity",
+                    "text": "賦予中階潛行親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|35",
-                    "text": "賦予Moderate Agility Affinity",
+                    "text": "賦予中階敏捷親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|36",
-                    "text": "賦予Moderate Tumble Affinity",
+                    "text": "賦予中階翻滾親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|37",
-                    "text": "賦予Moderate Alacrity Affinity",
+                    "text": "賦予中階迅捷親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|38",
-                    "text": "賦予Moderate Influence Affinity",
+                    "text": "賦予中階影響親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|39",
-                    "text": "賦予Moderate Vigour Affinity",
+                    "text": "賦予中階活力親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|4",
-                    "text": "賦予Moderate Glacial Affinity",
+                    "text": "賦予中階冰川親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|40",
-                    "text": "賦予Moderate Morale Affinity",
+                    "text": "賦予中階士氣親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|41",
-                    "text": "賦予Moderate Enhancement Affinity",
+                    "text": "賦予中階強化親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|42",
-                    "text": "賦予Moderate Bastion Affinity",
+                    "text": "賦予中階堡壘親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|43",
-                    "text": "賦予Moderate Berserk Affinity",
+                    "text": "賦予中階狂暴親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|44",
-                    "text": "賦予Moderate Flow Affinity",
+                    "text": "賦予中階流動親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|45",
-                    "text": "賦予Moderate Boast Affinity",
+                    "text": "賦予中階誇耀親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|46",
-                    "text": "賦予Moderate Monument Affinity",
+                    "text": "賦予中階豐碑親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|47",
-                    "text": "賦予Moderate Siege Affinity",
+                    "text": "賦予中階攻城親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|48",
-                    "text": "賦予Moderate Slinger Affinity",
+                    "text": "賦予中階投擲親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|49",
-                    "text": "賦予Moderate Idolatry Affinity",
+                    "text": "賦予中階偶像親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|5",
-                    "text": "賦予Moderate Arctic Affinity",
+                    "text": "賦予中階極地親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|50",
-                    "text": "賦予Moderate Principle Affinity",
+                    "text": "賦予中階原則親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|51",
-                    "text": "賦予Moderate Dispersion Affinity",
+                    "text": "賦予中階消散親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|52",
-                    "text": "賦予Moderate Insulation Affinity",
+                    "text": "賦予中階絕緣親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|53",
-                    "text": "賦予Moderate Conduction Affinity",
+                    "text": "賦予中階傳導親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|54",
-                    "text": "賦予Moderate Order Affinity",
+                    "text": "賦予中階秩序親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|55",
-                    "text": "賦予Moderate Virulence Affinity",
+                    "text": "賦予中階劇毒親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|56",
-                    "text": "賦予Moderate Anemia Affinity",
+                    "text": "賦予中階貧血親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|57",
-                    "text": "賦予Moderate Bewitchment Affinity",
+                    "text": "賦予中階巫幻親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|58",
-                    "text": "賦予Moderate Ruination Affinity",
+                    "text": "賦予中階毀滅親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|59",
-                    "text": "賦予Moderate Liturgy Affinity",
+                    "text": "賦予中階禮儀親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|6",
-                    "text": "賦予Moderate Gelid Affinity",
+                    "text": "賦予中階冰冷親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|7",
-                    "text": "賦予Moderate Fulmination Affinity",
+                    "text": "賦予中階雷鳴親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|8",
-                    "text": "賦予Moderate Static Affinity",
+                    "text": "賦予中階靜電親和",
                     "type": "explicit"
                 },
                 {
                     "id": "explicit.stat_3850797892|9",
-                    "text": "賦予Moderate Charged Affinity",
+                    "text": "賦予中階充能親和",
                     "type": "explicit"
                 },
                 {
@@ -11744,8 +11809,13 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_3946450303",
+                    "text": "範圍內核心天賦也會賦予 #%冰冷抗性",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_3947148752",
-                    "text": "增加#%每個連接的紅色輔助寶石使技能傷害",
+                    "text": "每個連接的紅色輔助寶石都會增加#%技能傷害",
                     "type": "explicit"
                 },
                 {
@@ -12369,6 +12439,11 @@
                     "type": "explicit"
                 },
                 {
+                    "id": "explicit.stat_4158776678",
+                    "text": "狼人和冰霜碎片技能所造成傷害的#%會轉換為閃電傷害",
+                    "type": "explicit"
+                },
+                {
                     "id": "explicit.stat_4159248054",
                     "text": "增加#%戰吼冷卻時間恢復率",
                     "type": "explicit"
@@ -12395,7 +12470,7 @@
                 },
                 {
                     "id": "explicit.stat_4164870816",
-                    "text": "增加#%每顆暴擊球使暴擊傷害加成",
+                    "text": "每顆暴擊球都會增加#%暴擊傷害加成",
                     "type": "explicit"
                 },
                 {
@@ -12775,7 +12850,7 @@
                 },
                 {
                     "id": "explicit.stat_4283407333",
-                    "text": "全部技能寶石等級#",
+                    "text": "全部技能等級#",
                     "type": "explicit"
                 },
                 {
@@ -14840,7 +14915,7 @@
                 },
                 {
                     "id": "explicit.stat_610095670",
-                    "text": "增加#%每個連接的藍色輔助寶石使技能暴擊率",
+                    "text": "每個連接的藍色輔助寶石都會增加#%技能暴擊率",
                     "type": "explicit"
                 },
                 {
@@ -17056,7 +17131,7 @@
                 },
                 {
                     "id": "implicit.stat_4196525409",
-                    "text": "號召#%武器傷害",
+                    "text": "集結#%武器傷害",
                     "type": "implicit"
                 },
                 {
@@ -17308,6 +17383,11 @@
                 {
                     "id": "fractured.forgemarked|13",
                     "text": "瑞瑟瓦的鮮血標記",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.forgemarked|14",
+                    "text": "瑟薇拉的鮮血標記 (飾品)",
                     "type": "fractured"
                 },
                 {
@@ -17733,6 +17813,11 @@
                 {
                     "id": "fractured.stat_1509134228",
                     "text": "增加#%物理傷害",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_1516616862",
+                    "text": "行走災厄會於狼人和飛龍型態期間保持啟用",
                     "type": "fractured"
                 },
                 {
@@ -18281,6 +18366,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_2301718443",
+                    "text": "增加#%對完全破甲敵人造成的傷害",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_231689132",
                     "text": "增加#%變動元素傷害詞綴的大小",
                     "type": "fractured"
@@ -18518,6 +18608,11 @@
                 {
                     "id": "fractured.stat_264262054|1",
                     "text": "紫晶之遺",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_264262054|10",
+                    "text": "藍玉之遺",
                     "type": "fractured"
                 },
                 {
@@ -19271,6 +19366,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_3459470913",
+                    "text": "危險有#%滿溢機率再次武裝",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_3465022881",
                     "text": "#%閃電和混沌抗性",
                     "type": "fractured"
@@ -19841,6 +19941,11 @@
                     "type": "fractured"
                 },
                 {
+                    "id": "fractured.stat_4260011184",
+                    "text": "範圍內核心天賦也會賦予 增加#%沙盤的移動距離",
+                    "type": "fractured"
+                },
+                {
                     "id": "fractured.stat_4264461288",
                     "text": "當你戰吼時技能會生成#榮耀",
                     "type": "fractured"
@@ -20073,6 +20178,11 @@
                 {
                     "id": "fractured.stat_715957346",
                     "text": "範圍內核心天賦也會賦予 增加#%十字弓攻擊速度",
+                    "type": "fractured"
+                },
+                {
+                    "id": "fractured.stat_718638445",
+                    "text": "允許#條後綴",
                     "type": "fractured"
                 },
                 {
@@ -20487,6 +20597,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_1687542781",
+                    "text": "範圍內核心天賦也會賦予 #%閃電抗性",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_1691403182",
                     "text": "增加#%召喚物的冷卻時間恢復率",
                     "type": "crafted"
@@ -20812,8 +20927,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|12661",
+                    "text": "配置禁慾主義",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|12822",
                     "text": "配置可適應攻擊",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|16618",
+                    "text": "配置萬事通",
                     "type": "crafted"
                 },
                 {
@@ -20872,6 +20997,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|27491",
+                    "text": "配置重裝緩衝",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|28975",
                     "text": "配置純粹電能",
                     "type": "crafted"
@@ -20892,8 +21022,18 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_2954116742|31356",
+                    "text": "配置雪崩",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_2954116742|31773",
                     "text": "配置復行統治者",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|31955",
+                    "text": "配置福爾的守護",
                     "type": "crafted"
                 },
                 {
@@ -20929,6 +21069,11 @@
                 {
                     "id": "crafted.stat_2954116742|38459",
                     "text": "配置混亂攻擊",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|39083",
+                    "text": "配置鮮血狂襲",
                     "type": "crafted"
                 },
                 {
@@ -20979,6 +21124,11 @@
                 {
                     "id": "crafted.stat_2954116742|48103",
                     "text": "配置力量震波",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_2954116742|50362",
+                    "text": "配置春之井",
                     "type": "crafted"
                 },
                 {
@@ -21154,6 +21304,11 @@
                 {
                     "id": "crafted.stat_3035140377",
                     "text": "#全部攻擊技能等級",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_3113764475",
+                    "text": "範圍內核心天賦也會賦予 增加#%技能效果持續時間",
                     "type": "crafted"
                 },
                 {
@@ -21372,6 +21527,11 @@
                     "type": "crafted"
                 },
                 {
+                    "id": "crafted.stat_3946450303",
+                    "text": "範圍內核心天賦也會賦予 #%冰冷抗性",
+                    "type": "crafted"
+                },
+                {
                     "id": "crafted.stat_3962278098",
                     "text": "增加#%火焰傷害",
                     "type": "crafted"
@@ -21554,6 +21714,11 @@
                 {
                     "id": "crafted.stat_789117908",
                     "text": "增加#%魔力回復率",
+                    "type": "crafted"
+                },
+                {
+                    "id": "crafted.stat_797289402",
+                    "text": "若你在過去8秒內拾起過一個閃電灌注，增加#%閃電傷害",
                     "type": "crafted"
                 },
                 {
@@ -23264,7 +23429,7 @@
                 },
                 {
                     "id": "enchant.stat_2954116742|27417",
-                    "text": "配置普洛斯彼羅的協議",
+                    "text": "配置爆破專家",
                     "type": "enchant"
                 },
                 {
@@ -25663,6 +25828,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|55982",
+                    "text": "配置組織切除",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|56016",
                     "text": "配置子彈貫穿",
                     "type": "enchant"
@@ -26338,6 +26508,11 @@
                     "type": "enchant"
                 },
                 {
+                    "id": "enchant.stat_2954116742|6475",
+                    "text": "配置鮮血之瓶",
+                    "type": "enchant"
+                },
+                {
                     "id": "enchant.stat_2954116742|64770",
                     "text": "配置風暴先知．摩根娜",
                     "type": "enchant"
@@ -26939,7 +27114,7 @@
                 },
                 {
                     "id": "enchant.stat_4283407333",
-                    "text": "全部技能寶石等級#",
+                    "text": "全部技能等級#",
                     "type": "enchant"
                 },
                 {
@@ -27116,6 +27291,11 @@
                 {
                     "id": "rune.stat_1073847159",
                     "text": "你裝備中每鑲嵌一個魔偶即#精魂",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1078570138",
+                    "text": "#全部危險技能寶石等級",
                     "type": "augment"
                 },
                 {
@@ -27324,6 +27504,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_1457312571",
+                    "text": "命定: 由你自身使用的重擊技能有#%滿溢機率造成餘震",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_1479161975",
                     "text": "命定: 生命值所受的#%傷害由魔力扣除",
                     "type": "augment"
@@ -27471,6 +27656,11 @@
                 {
                     "id": "rune.stat_1678831767",
                     "text": "你格擋時恢復#生命",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_1683578560",
+                    "text": "烈士意志",
                     "type": "augment"
                 },
                 {
@@ -27849,6 +28039,11 @@
                     "type": "augment"
                 },
                 {
+                    "id": "rune.stat_227374493",
+                    "text": "增加#%在準備姿態下移動的移動速度懲罰",
+                    "type": "augment"
+                },
+                {
                     "id": "rune.stat_227512798",
                     "text": "命定: 增加#%混沌傷害",
                     "type": "augment"
@@ -28091,6 +28286,11 @@
                 {
                     "id": "rune.stat_2616640048",
                     "text": "擊中敵人時，在20秒內獲得等同於敵人強度的最大附加冰冷傷害，最高總計#",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_2621116283",
+                    "text": "每擁有2%格擋率，獲得等同於#%傷害的火焰傷害",
                     "type": "augment"
                 },
                 {
@@ -28701,6 +28901,11 @@
                 {
                     "id": "rune.stat_3489782002",
                     "text": "#最大能量護盾",
+                    "type": "augment"
+                },
+                {
+                    "id": "rune.stat_3493515042",
+                    "text": "命定: 從準備姿態下使用的劍技能有#%機率會被迴響",
                     "type": "augment"
                 },
                 {
@@ -29647,6 +29852,11 @@
                     "id": "rune.stat_98977150",
                     "text": "苦痛靈曲",
                     "type": "augment"
+                },
+                {
+                    "id": "rune.stat_998711981",
+                    "text": "符文湧動",
+                    "type": "augment"
                 }
             ],
             "id": "rune",
@@ -29781,7 +29991,7 @@
                 },
                 {
                     "id": "desecrated.stat_1103616075",
-                    "text": "破壞的護甲值等同於造成的#%物理傷害",
+                    "text": "破壞等同於#%造成物理傷害的護甲值",
                     "type": "desecrated"
                 },
                 {
@@ -30606,7 +30816,7 @@
                 },
                 {
                     "id": "desecrated.stat_1879340377",
-                    "text": "怪物破壞的護甲值等同於造成的#%物理傷害",
+                    "text": "怪物破壞等同於#%造成物理傷害的護甲值",
                     "type": "desecrated"
                 },
                 {
@@ -31646,7 +31856,7 @@
                 },
                 {
                     "id": "desecrated.stat_2887760183",
-                    "text": "怪物獲得等同於最大生命#%的額外最大能量護盾",
+                    "text": "怪物獲得等同於#%最大生命的額外最大能量護盾",
                     "type": "desecrated"
                 },
                 {
@@ -32240,6 +32450,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3429148113",
+                    "text": "範圍內核心天賦也會賦予 增加#%來自裝備盾牌的護甲、閃避與能量護盾",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_3459470913",
                     "text": "危險有#%滿溢機率再次武裝",
                     "type": "desecrated"
@@ -32390,6 +32605,11 @@
                     "type": "desecrated"
                 },
                 {
+                    "id": "desecrated.stat_3586984690",
+                    "text": "增加#%匕首傷害",
+                    "type": "desecrated"
+                },
+                {
                     "id": "desecrated.stat_3590792340",
                     "text": "增加#%魔力藥劑充能獲取",
                     "type": "desecrated"
@@ -32447,6 +32667,11 @@
                 {
                     "id": "desecrated.stat_3655769732",
                     "text": "#%至全部技能的品質",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3659499601",
+                    "text": "增加#%施加的腐蝕",
                     "type": "desecrated"
                 },
                 {
@@ -32532,6 +32757,11 @@
                 {
                     "id": "desecrated.stat_3759735052",
                     "text": "弓增加#%攻擊速度",
+                    "type": "desecrated"
+                },
+                {
+                    "id": "desecrated.stat_3762412853",
+                    "text": "此武器的攻擊穿透#%的混沌抗性",
                     "type": "desecrated"
                 },
                 {
@@ -33051,7 +33281,7 @@
                 },
                 {
                     "id": "desecrated.stat_4283407333",
-                    "text": "全部技能寶石等級#",
+                    "text": "全部技能等級#",
                     "type": "desecrated"
                 },
                 {
@@ -35032,6 +35262,11 @@
                     "type": "skill"
                 },
                 {
+                    "id": "skill.kinetic_overload",
+                    "text": "賦予技能: 等級 # 動能過載",
+                    "type": "skill"
+                },
+                {
                     "id": "skill.life_remnants",
                     "text": "賦予技能: 等級 # 生命痕跡",
                     "type": "skill"
@@ -35379,6 +35614,11 @@
                 {
                     "id": "skill.stone_ward",
                     "text": "賦予技能: 等級 # 堅石守護",
+                    "type": "skill"
+                },
+                {
+                    "id": "skill.stormhunt",
+                    "text": "賦予技能: 等級 # 風暴狩獵",
                     "type": "skill"
                 },
                 {

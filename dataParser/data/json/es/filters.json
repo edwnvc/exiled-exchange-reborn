@@ -172,11 +172,11 @@
                             },
                             {
                                 "id": "armour.shield",
-                                "text": "Any Shield"
+                                "text": "Cualquier escudo"
                             },
                             {
                                 "id": "armour.towershield",
-                                "text": "Tower Shield"
+                                "text": "Escudo torre"
                             },
                             {
                                 "id": "armour.targe",
@@ -184,7 +184,7 @@
                             },
                             {
                                 "id": "armour.crestshield",
-                                "text": "Crest Shield"
+                                "text": "Escudo heráldico"
                             },
                             {
                                 "id": "armour.focus",

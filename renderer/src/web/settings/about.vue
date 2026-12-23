@@ -77,6 +77,13 @@ export default defineComponent({
             action: openDownloadPage,
             actionText: t("updates.downloads_page"),
           };
+        case "update-found":
+          return {
+            str1: t("updates.available", [rawInfo.version]),
+            str2: t("updates.last_checked", [fmtTime(rawInfo.checkedAt)]),
+            action: quitAndInstall,
+            actionText: t("updates.install_now"),
+          };
         case "update-downloaded":
           return {
             str1: t("updates.available", [rawInfo.version]),

@@ -54,6 +54,12 @@ export type UpdateInfo =
       state: "initial" | "checking-for-update";
     }
   | {
+      // waiting for the user to install it
+      state: "update-found";
+      version: string;
+      checkedAt: number;
+    }
+  | {
       state: "update-available";
       version: string;
       noDownloadReason: "not-supported" | "disabled-by-flag" | null;

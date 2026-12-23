@@ -1206,7 +1206,7 @@
                     "type": "Jaqueta do Justiceiro Runiforjada"
                 },
                 {
-                    "type": "Jaqueta do Tormento Runimor"
+                    "type": "Jaqueta do Justiceiro Runimor"
                 },
                 {
                     "type": "Veste Umbral"
@@ -1870,6 +1870,9 @@
                 },
                 {
                     "type": "Armadura de Placas Maji"
+                },
+                {
+                    "type": "Armadura de Placas Maji Runimor"
                 },
                 {
                     "type": "Vestimentas do Peregrino"
@@ -4548,6 +4551,9 @@
                     "type": "Escudo-brasão Deificado Runiforjado"
                 },
                 {
+                    "type": "Escudo-brasão Deificado Runimor"
+                },
+                {
                     "type": "Escudo-brasão Pintado"
                 },
                 {
@@ -4733,6 +4739,14 @@
                 {
                     "type": "Escudo-brasão Deificado",
                     "text": "Égide Aurora Escudo-brasão Deificado",
+                    "name": "Égide Aurora",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Escudo-brasão Deificado Runimor",
+                    "text": "Égide Aurora Escudo-brasão Deificado Runimor",
                     "name": "Égide Aurora",
                     "flags": {
                         "unique": true
@@ -5271,6 +5285,14 @@
                 {
                     "type": "Luvas de Titã",
                     "text": "Mamute Enjaulado Luvas de Titã",
+                    "name": "Mamute Enjaulado",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Luvas de Titã Runimor",
+                    "text": "Mamute Enjaulado Luvas de Titã Runimor",
                     "name": "Mamute Enjaulado",
                     "flags": {
                         "unique": true
@@ -7082,8 +7104,8 @@
                     }
                 },
                 {
-                    "type": "Armadura do Explorador Runimor",
-                    "text": "Pragmatismo Armadura do Explorador Runimor",
+                    "type": "Armadura de Placas Maji Runimor",
+                    "text": "Pragmatismo Armadura de Placas Maji Runimor",
                     "name": "Pragmatismo",
                     "flags": {
                         "unique": true
@@ -7092,6 +7114,15 @@
                 {
                     "type": "Armadura do Explorador",
                     "text": "Pragmatismo Armadura do Explorador (Legado)",
+                    "name": "Pragmatismo",
+                    "disc": "legacy",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Armadura do Explorador Runimor",
+                    "text": "Pragmatismo Armadura do Explorador Runimor (Legado)",
                     "name": "Pragmatismo",
                     "disc": "legacy",
                     "flags": {
@@ -8549,8 +8580,8 @@
                     }
                 },
                 {
-                    "type": "Jaqueta do Tormento Runimor",
-                    "text": "Serape de Zerphi Jaqueta do Tormento Runimor",
+                    "type": "Jaqueta do Justiceiro Runimor",
+                    "text": "Serape de Zerphi Jaqueta do Justiceiro Runimor",
                     "name": "Serape de Zerphi",
                     "flags": {
                         "unique": true
@@ -8626,7 +8657,7 @@
                     "type": "Couro Escarlate"
                 },
                 {
-                    "type": "Couro Carmesim"
+                    "type": "Segmento Sanguar"
                 },
                 {
                     "type": "Frasco de Sangue de Eldra"
@@ -8644,7 +8675,7 @@
                     "type": "Ouro Cinábrio"
                 },
                 {
-                    "type": "Prata Carmesim"
+                    "type": "Óleo Sanguar"
                 },
                 {
                     "type": "Frasco de Sangue de Komaki"
@@ -8665,7 +8696,7 @@
                     "type": "Ferro Carmesim"
                 },
                 {
-                    "type": "Cobre Carmesim"
+                    "type": "Resina Sanguar"
                 },
                 {
                     "type": "Orbe do Artífice"
@@ -12756,6 +12787,9 @@
                     "type": "Tempestade de Areia"
                 },
                 {
+                    "type": "Fragmentos Espalhados"
+                },
+                {
                     "type": "Tiro Múltiplo I"
                 },
                 {
@@ -13770,6 +13804,9 @@
                     "type": "Incansável"
                 },
                 {
+                    "type": "Resíduo Tóxico"
+                },
+                {
                     "type": "Tremores"
                 },
                 {
@@ -14392,6 +14429,15 @@
                     "type": "Adaga Alada"
                 },
                 {
+                    "type": "Punhal de Vidro Runiforjado"
+                },
+                {
+                    "type": "Faca da Bruxa Velha Runiforjada"
+                },
+                {
+                    "type": "Adaga Dessangradora Runiforjada"
+                },
+                {
                     "type": "Mangual Estilhaçado"
                 },
                 {
@@ -14722,7 +14768,7 @@
                     "type": "Espada Larga"
                 },
                 {
-                    "type": "Lâmina do Santuário"
+                    "type": "Espada do Santuário"
                 },
                 {
                     "type": "Espada Mortuária"
@@ -14756,6 +14802,12 @@
                 },
                 {
                     "type": "Messer"
+                },
+                {
+                    "type": "Espada Curta Runiforjada"
+                },
+                {
+                    "type": "Espada do Santuário Runiforjada"
                 },
                 {
                     "type": "Cetro Barulhento"
@@ -15019,10 +15071,16 @@
                     "type": "Besta Improvisada Runiforjada"
                 },
                 {
+                    "type": "Besta Perfurante Runiforjada"
+                },
+                {
                     "type": "Besta Tensionada Runiforjada"
                 },
                 {
                     "type": "Besta Tensionada Runimor"
+                },
+                {
+                    "type": "Besta Firme Runiforjada"
                 },
                 {
                     "type": "Besta Díade Runiforjada"
@@ -15307,7 +15365,7 @@
                     "type": "Armadilha de Argila"
                 },
                 {
-                    "type": "Armadilha de Grampos"
+                    "type": "Armadilha de Trava"
                 },
                 {
                     "type": "Armadilha de Boca"
@@ -15651,6 +15709,14 @@
                     }
                 },
                 {
+                    "type": "Besta Perfurante Runiforjada",
+                    "text": "Arbalesta Ancestral Besta Perfurante Runiforjada",
+                    "name": "Arbalesta Ancestral",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Varinha Calcinante",
                     "text": "Despertar das Cinzas Varinha Calcinante",
                     "name": "Despertar das Cinzas",
@@ -15693,6 +15759,14 @@
                 {
                     "type": "Espada Curta",
                     "text": "Língua Azul Espada Curta",
+                    "name": "Língua Azul",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Espada Curta Runiforjada",
+                    "text": "Língua Azul Espada Curta Runiforjada",
                     "name": "Língua Azul",
                     "flags": {
                         "unique": true
@@ -15931,6 +16005,14 @@
                     }
                 },
                 {
+                    "type": "Lâmina Arqueada Runiforjada",
+                    "text": "Gume de Confluência Lâmina Arqueada Runiforjada",
+                    "name": "Gume de Confluência",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Espada-falce",
                     "text": "Elísio Espada-falce",
                     "name": "Elísio",
@@ -15995,6 +16077,30 @@
                     }
                 },
                 {
+                    "type": "Besta Firme",
+                    "text": "Quebra-portões Besta Firme",
+                    "name": "Quebra-portões",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Besta Firme Runiforjada",
+                    "text": "Quebra-portões Besta Firme Runiforjada",
+                    "name": "Quebra-portões",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Martelo Construto",
+                    "text": "Aurimante Martelo Construto",
+                    "name": "Aurimante",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Varinha Galvânica",
                     "text": "Aperto da Morte-viva Varinha Galvânica",
                     "name": "Aperto da Morte-viva",
@@ -16003,8 +16109,16 @@
                     }
                 },
                 {
-                    "type": "Lâmina do Santuário",
-                    "text": "Presa Verde Lâmina do Santuário",
+                    "type": "Espada do Santuário",
+                    "text": "Presa Verde Espada do Santuário",
+                    "name": "Presa Verde",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Espada do Santuário Runiforjada",
+                    "text": "Presa Verde Espada do Santuário Runiforjada",
                     "name": "Presa Verde",
                     "flags": {
                         "unique": true
@@ -16140,6 +16254,14 @@
                     }
                 },
                 {
+                    "type": "Machadinha Cega",
+                    "text": "INCOMPLETO Machadinha Cega",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Espada Curta Carbonizada",
                     "text": "INCOMPLETO Espada Curta Carbonizada",
                     "name": "INCOMPLETO",
@@ -16156,14 +16278,6 @@
                     }
                 },
                 {
-                    "type": "Machadinha Cega",
-                    "text": "INCOMPLETO Machadinha Cega",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
                     "type": "Alabarda Leve",
                     "text": "INCOMPLETO Alabarda Leve",
                     "name": "INCOMPLETO",
@@ -16174,14 +16288,6 @@
                 {
                     "type": "Espada Longa Ondulada",
                     "text": "INCOMPLETO Espada Longa Ondulada",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Mangual com Corrente",
-                    "text": "INCOMPLETO Mangual com Corrente",
                     "name": "INCOMPLETO",
                     "flags": {
                         "unique": true
@@ -16228,6 +16334,14 @@
                     }
                 },
                 {
+                    "type": "Mangual Sagrado",
+                    "text": "INCOMPLETO Mangual Sagrado",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Espada Larga",
                     "text": "INCOMPLETO Espada Larga",
                     "name": "INCOMPLETO",
@@ -16236,8 +16350,24 @@
                     }
                 },
                 {
+                    "type": "Machado Grande Rompedor",
+                    "text": "INCOMPLETO Machado Grande Rompedor",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Espada Bastarda",
                     "text": "INCOMPLETO Espada Bastarda",
+                    "name": "INCOMPLETO",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Mangual com Corrente",
+                    "text": "INCOMPLETO Mangual com Corrente",
                     "name": "INCOMPLETO",
                     "flags": {
                         "unique": true
@@ -16262,22 +16392,6 @@
                 {
                     "type": "Adaga da Lua",
                     "text": "INCOMPLETO Adaga da Lua",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Mangual Sagrado",
-                    "text": "INCOMPLETO Mangual Sagrado",
-                    "name": "INCOMPLETO",
-                    "flags": {
-                        "unique": true
-                    }
-                },
-                {
-                    "type": "Machado Grande Rompedor",
-                    "text": "INCOMPLETO Machado Grande Rompedor",
                     "name": "INCOMPLETO",
                     "flags": {
                         "unique": true
@@ -16332,8 +16446,8 @@
                     }
                 },
                 {
-                    "type": "Lâmina do Santuário",
-                    "text": "INCOMPLETO Lâmina do Santuário",
+                    "type": "Espada do Santuário",
+                    "text": "INCOMPLETO Espada do Santuário",
                     "name": "INCOMPLETO",
                     "flags": {
                         "unique": true
@@ -16638,6 +16752,14 @@
                     }
                 },
                 {
+                    "type": "Espada Curta Runiforjada",
+                    "text": "Ponta Vermelha Espada Curta Runiforjada",
+                    "name": "Ponta Vermelha",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Canhão Trarthano",
                     "text": "Redenção Canhão Trarthano",
                     "name": "Redenção",
@@ -16654,16 +16776,16 @@
                     }
                 },
                 {
-                    "type": "Forcado Rúnico",
-                    "text": "Vocação do Caça-runas Forcado Rúnico",
+                    "type": "Forcado Rúnico Runimor",
+                    "text": "Vocação do Caça-runas Forcado Rúnico Runimor",
                     "name": "Vocação do Caça-runas",
                     "flags": {
                         "unique": true
                     }
                 },
                 {
-                    "type": "Forcado Rúnico Runimor",
-                    "text": "Vocação do Caça-runas Forcado Rúnico Runimor",
+                    "type": "Forcado Rúnico",
+                    "text": "Vocação do Caça-runas Forcado Rúnico",
                     "name": "Vocação do Caça-runas",
                     "flags": {
                         "unique": true
@@ -16785,6 +16907,14 @@
                 {
                     "type": "Faca da Bruxa Velha",
                     "text": "Colher de Seske Faca da Bruxa Velha",
+                    "name": "Colher de Seske",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Faca da Bruxa Velha Runiforjada",
+                    "text": "Colher de Seske Faca da Bruxa Velha Runiforjada",
                     "name": "Colher de Seske",
                     "flags": {
                         "unique": true
@@ -17255,6 +17385,14 @@
                     }
                 },
                 {
+                    "type": "Adaga Dessangradora Runiforjada",
+                    "text": "Juramento da Víbora Adaga Dessangradora Runiforjada",
+                    "name": "Juramento da Víbora",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Arco Fanático",
                     "text": "Fenda Voltáxica Arco Fanático",
                     "name": "Fenda Voltáxica",
@@ -17295,9 +17433,25 @@
                     }
                 },
                 {
+                    "type": "Punhal de Vidro Runiforjado",
+                    "text": "Mordida do Inverno Punhal de Vidro Runiforjado",
+                    "name": "Mordida do Inverno",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
                     "type": "Martelo de Forja",
                     "text": "Estaca de Wylund Martelo de Forja",
                     "name": "Estaca de Wylund",
+                    "flags": {
+                        "unique": true
+                    }
+                },
+                {
+                    "type": "Talismã Condenado",
+                    "text": "Ira de Zalatl Talismã Condenado",
+                    "name": "Ira de Zalatl",
                     "flags": {
                         "unique": true
                     }
