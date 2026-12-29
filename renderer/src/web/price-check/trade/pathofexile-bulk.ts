@@ -8,6 +8,7 @@ import {
   adjustRateLimits,
   tradeTag,
   preventQueueCreation,
+  exchangeRefused,
 } from "./common";
 import { RateLimiter } from "./RateLimiter";
 import { ItemFilters } from "../filters/interfaces";
@@ -90,6 +91,7 @@ async function requestTradeResultList(
 
     const _data = (await response.json()) as TradeResponse<SearchResult>;
     if (_data.error) {
+      if (response.status === 401) exchangeRefused.value = true;
       throw new Error(_data.error.message);
     } else {
       data = _data;

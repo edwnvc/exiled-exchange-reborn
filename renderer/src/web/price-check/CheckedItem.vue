@@ -13,6 +13,13 @@
       @preset="selectPreset"
       @submit="doSearch = true"
     />
+    <div
+      v-if="doSearch && currencyWarning"
+      class="my-2 flex items-baseline gap-x-2 rounded border border-orange-500 p-2 leading-tight text-orange-500"
+    >
+      <i class="fas fa-exclamation-triangle"></i>
+      <span>{{ t(currencyWarning) }}</span>
+    </div>
     <trade-listing
       v-if="tradeAPI === 'trade' && doSearch"
       ref="tradeService"
@@ -75,7 +82,14 @@ import { ItemRarity, ItemCategory, ParsedItem } from "@/parser";
 import TradeListing from "./trade/TradeListing.vue";
 import TradeBulk from "./trade/TradeBulk.vue";
 import TradeLinks from "./trade/TradeLinks.vue";
-import { apiToSatisfySearch, getTradeEndpoint } from "./trade/common";
+import {
+  apiToSatisfySearch,
+  exchangeRefused,
+  getTradeEndpoint,
+  preferredApi,
+} from "./trade/common";
+import { usePoeninja } from "@/web/background/Prices";
+import { getDetailsId } from "./trends/getDetailsId";
 import PriceTrend from "./trends/PriceTrend.vue";
 import FiltersBlock from "./filters/FiltersBlock.vue";
 import { createPresets } from "./filters/create-presets";
@@ -140,6 +154,25 @@ export default defineComponent({
     const doSearch = ref(false);
     const tradeAPI = ref<"trade" | "bulk">("bulk");
 
+    function isCurrency() {
+      return (
+        preferredApi(props.item, itemStats.value, itemFilters.value) === "bulk"
+      );
+    }
+
+    // without an average to compare to, fake 1 exalted listings look like the real price
+    const { findPriceByQuery, xchgRate, initialLoading } = usePoeninja();
+    const currencyWarning = computed(() => {
+      if (!isCurrency() || initialLoading()) return null;
+      const id = getDetailsId(props.item);
+      // the price list is not reactive, the rate changes when it is loaded
+      if (!xchgRate.value || !id || !findPriceByQuery(id)) {
+        return "trade_result.no_average_price";
+      }
+      // the item search puts bait prices first
+      return tradeAPI.value === "trade" ? "trade_result.currency_bait" : null;
+    });
+
     // TradeListing.vue OR TradeBulk.vue
     const tradeService = ref<{ execSearch(): void } | null>(null);
     // FiltersBlock.vue
@@ -201,7 +234,7 @@ export default defineComponent({
           itemFilters.value,
         );
 
-        if (tradeAPI.value === "bulk") {
+        if (isCurrency()) {
           itemFilters.value.trade.listingType = "online";
         }
         performance.mark("checked-item-switch-item-end");
@@ -210,7 +243,7 @@ export default defineComponent({
     );
 
     watch(
-      () => [props.item, doSearch.value],
+      () => [props.item, doSearch.value, exchangeRefused.value],
       () => {
         if (doSearch.value === false) return;
 
@@ -337,6 +370,7 @@ export default defineComponent({
       itemStats,
       doSearch,
       tradeAPI,
+      currencyWarning,
       tradeService,
       filtersComponent,
       showTip,

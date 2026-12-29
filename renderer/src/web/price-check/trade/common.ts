@@ -1,4 +1,4 @@
-import { shallowReactive } from "vue";
+import { shallowReactive, shallowRef } from "vue";
 import type { ItemFilters, StatFilter } from "../filters/interfaces";
 import { AppConfig } from "@/web/Config";
 import type { PriceCheckWidget } from "@/web/overlay/interfaces";
@@ -23,7 +23,22 @@ export type TradeResponse<T> =
       };
     };
 
+/**
+ * GGG answers the currency exchange with 401 to anyone not logged in. Once that
+ * happens, currencies use the item search until the app restarts.
+ */
+export const exchangeRefused = shallowRef(false);
+
 export function apiToSatisfySearch(
+  item: ParsedItem,
+  stats: StatFilter[],
+  filters: ItemFilters,
+): "trade" | "bulk" {
+  return exchangeRefused.value ? "trade" : preferredApi(item, stats, filters);
+}
+
+/** "bulk" for what is traded as currency, even while the exchange is refused */
+export function preferredApi(
   item: ParsedItem,
   stats: StatFilter[],
   filters: ItemFilters,

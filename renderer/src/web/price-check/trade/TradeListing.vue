@@ -141,7 +141,7 @@ import { useI18nNs } from "@/web/i18n";
 import UiPopover from "@/web/ui/Popover.vue";
 import UiErrorBox from "@/web/ui/UiErrorBox.vue";
 import { createTradeRequest } from "./pathofexile-trade";
-import { getTradeEndpoint } from "./common";
+import { getTradeEndpoint, preferredApi } from "./common";
 import { AppConfig } from "@/web/Config";
 import { PriceCheckWidget } from "@/web/overlay/interfaces";
 import { ItemFilters, StatFilter } from "../filters/interfaces";
@@ -198,8 +198,11 @@ export default defineComponent({
 
     const { error, searchResult, groupedResults, search } = useTradeApi();
 
-    // listings beat the poe.ninja average (copied earlier by PriceTrend)
+    // listings beat the poe.ninja average (copied earlier by PriceTrend),
+    // except for currencies, whose cheapest listings are mostly bait
     watch(groupedResults, (results) => {
+      if (preferredApi(props.item, props.stats, props.filters) === "bulk")
+        return;
       const price = commonListingPrice(results);
       if (price != null) copyPrice(price);
     });
