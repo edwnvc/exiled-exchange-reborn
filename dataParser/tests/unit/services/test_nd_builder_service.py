@@ -536,6 +536,29 @@ def test_clean_up_ndjson_drops_hash_and_sorts():
     assert out["better"].dtype == int
 
 
+def test_clean_up_ndjson_drops_roll_sign_except_on_pseudo():
+    service = NdBuilderService("ru", "new")
+    row = {
+        "dp": "",
+        "better": 1,
+        "trade": {},
+        "fromAreaMods": None,
+        "id": "1",
+        "hash": 1,
+    }
+    df = pd.DataFrame(
+        [
+            {**row, "ref": "a", "matchers": [{"string": "Skills have +# to Limit"}]},
+            {**row, "ref": "b", "matchers": [{"string": "+# total maximum Life "}]},
+        ]
+    )
+    out = service.clean_up_ndjson(df)
+    assert list(out["matchers"]) == [
+        [{"string": "Skills have # to Limit"}],
+        [{"string": "+# total maximum Life "}],
+    ]
+
+
 def test_get_output_ready_trade_stats_calls_methods_in_order():
     service = NdBuilderService("ru", "new")
     service.valueless_trade_stats_df = MagicMock(return_value="valueless")

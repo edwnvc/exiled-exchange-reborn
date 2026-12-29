@@ -9,6 +9,40 @@ import { setupTests } from "@specs/vitest.setup";
 import { init } from "@/assets/data";
 import { initUiModFilters } from "@/web/price-check/filters/create-stat-filters";
 
+describe("Modifiers with a signed roll in the middle of the text", () => {
+  beforeEach(async () => {
+    setupTests();
+    await init("en");
+  });
+
+  it("parses them on an Expedition Tablet", () => {
+    const item = parseClipboard(`Item Class: Tablet
+Rarity: Rare
+Planar Challenge
+Expedition Tablet
+--------
+Item Level: 80
+--------
+{ Implicit Modifier }
+Adds a Kalguuran Expedition to a Map
+10 uses remaining
+--------
+{ Suffix Modifier "of Remnants" (Tier: 1) }
+Expeditions have +30(30-40)% Surpassing chance to contain an additional Verisium Remnant
+{ Suffix Modifier "of Twins" (Tier: 1) }
+Expeditions have +35(30-40)% Surpassing chance to Duplicate Runic Monsters in Map
+--------
+Can be used in a personal Map Device to add modifiers to a Map.
+`)._unsafeUnwrap();
+
+    expect(item.unknownModifiers).toEqual([]);
+    const rolls = item.statsByType
+      .filter((s) => s.stat.ref.startsWith("Expeditions have"))
+      .map((s) => s.sources[0].contributes!.value);
+    expect(rolls).toEqual([30, 35]);
+  });
+});
+
 describe("Uniques whose base changed in a patch", () => {
   beforeEach(async () => {
     setupTests();
@@ -185,7 +219,10 @@ Place into an allocated Jewel Socket on the Passive Skill Tree. Right click to r
 
     expect(item.unknownModifiers).toEqual([]);
     expect(
-      item.statsByType.map((s) => [s.stat.ref, s.sources[0].contributes?.value]),
+      item.statsByType.map((s) => [
+        s.stat.ref,
+        s.sources[0].contributes?.value,
+      ]),
     ).toEqual([
       ["Grants Lesser # Affinity", 4],
       ["Grants Moderate # Affinity", 30],

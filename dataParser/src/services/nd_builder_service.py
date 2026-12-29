@@ -142,8 +142,16 @@ class NdBuilderService:
             # Return a tuple: group number and string length
             return (group, len(matcher["string"]))
 
+        def drop_roll_sign(matcher):
+            # The app reads "+30(30-40)%" as "#%", so "+#" would never match.
+            # Pseudo texts (trailing space) are only displayed and keep theirs.
+            text = matcher["string"]
+            if text.endswith(" "):
+                return matcher
+            return {**matcher, "string": text.replace("+#", "#")}
+
         ndjson["matchers"] = ndjson["matchers"].apply(
-            lambda x: sorted(x, key=custom_sort_key)
+            lambda x: sorted(map(drop_roll_sign, x), key=custom_sort_key)
         )
         self.stats = ndjson.sort_values(by="ref").drop(columns=["hash"])
         return self.stats
