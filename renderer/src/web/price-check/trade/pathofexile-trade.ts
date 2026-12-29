@@ -17,6 +17,7 @@ import {
   adjustRateLimits,
   RATE_LIMIT_RULES,
   preventQueueCreation,
+  PriceRange,
 } from "./common";
 import { STAT_BY_REF, CLIENT_STRINGS as _$ } from "@/assets/data";
 import { RateLimiter } from "./RateLimiter";
@@ -572,6 +573,7 @@ export function createTradeRequest(
   filters: ItemFilters,
   stats: StatFilter[],
   item: ParsedItem,
+  priceRange?: PriceRange | null,
 ) {
   if (filters.trade.listingType === "onlineleague") {
     console.error(
@@ -600,6 +602,11 @@ export function createTradeRequest(
       "trade_filters.filters.price.option",
       filters.trade.currency,
     );
+  }
+
+  if (priceRange) {
+    propSet(query.filters, "trade_filters.filters.price.min", priceRange.min);
+    propSet(query.filters, "trade_filters.filters.price.max", priceRange.max);
   }
 
   if (filters.trade.collapseListings === "api") {

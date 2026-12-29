@@ -2,6 +2,7 @@ import { ParsedItem } from "@/parser";
 import { AppConfig } from "@/web/Config";
 import { shallowRef, computed, shallowReactive } from "vue";
 import { ItemFilters, StatFilter } from "../filters/interfaces";
+import { PriceRange } from "./common";
 import {
   SearchResult,
   PricingResult,
@@ -52,6 +53,7 @@ export function useTradeApi() {
     filters: ItemFilters,
     stats: StatFilter[],
     item: ParsedItem,
+    priceRange?: PriceRange | null,
   ) {
     try {
       searchId += 1;
@@ -61,7 +63,7 @@ export function useTradeApi() {
       fetchResults.value = _fetchResults;
 
       const _searchId = searchId;
-      const request = createTradeRequest(filters, stats, item);
+      const request = createTradeRequest(filters, stats, item, priceRange);
       const _searchResult = await requestTradeResultList(
         request,
         filters.trade.league,

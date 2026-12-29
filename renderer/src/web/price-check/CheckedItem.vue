@@ -14,11 +14,17 @@
       @submit="doSearch = true"
     />
     <div
-      v-if="doSearch && currencyWarning"
+      v-if="doSearch && noAveragePrice"
       class="my-2 flex items-baseline gap-x-2 rounded border border-orange-500 p-2 leading-tight text-orange-500"
     >
       <i class="fas fa-exclamation-triangle"></i>
-      <span>{{ t(currencyWarning) }}</span>
+      <span>{{ t("trade_result.no_average_price") }}</span>
+    </div>
+    <div
+      v-if="doSearch && tradeAPI === 'trade' && priceRange"
+      class="my-2 px-2 leading-tight text-gray-500"
+    >
+      {{ t("trade_result.near_average_only") }}
     </div>
     <trade-listing
       v-if="tradeAPI === 'trade' && doSearch"
@@ -26,6 +32,7 @@
       :filters="itemFilters"
       :stats="itemStats"
       :item="item"
+      :price-range="priceRange"
     />
     <trade-bulk
       v-if="tradeAPI === 'bulk' && doSearch"
@@ -87,6 +94,7 @@ import {
   exchangeRefused,
   getTradeEndpoint,
   preferredApi,
+  rangeAroundAverage,
 } from "./trade/common";
 import { usePoeninja } from "@/web/background/Prices";
 import { getDetailsId } from "./trends/getDetailsId";
@@ -162,15 +170,33 @@ export default defineComponent({
 
     // without an average to compare to, fake 1 exalted listings look like the real price
     const { findPriceByQuery, xchgRate, initialLoading } = usePoeninja();
-    const currencyWarning = computed(() => {
-      if (!isCurrency() || initialLoading()) return null;
-      const id = getDetailsId(props.item);
+    const averagePrice = computed(() => {
       // the price list is not reactive, the rate changes when it is loaded
-      if (!xchgRate.value || !id || !findPriceByQuery(id)) {
-        return "trade_result.no_average_price";
-      }
-      // the item search puts bait prices first
-      return tradeAPI.value === "trade" ? "trade_result.currency_bait" : null;
+      if (!xchgRate.value || !isCurrency()) return undefined;
+      const id = getDetailsId(props.item);
+      return (id && findPriceByQuery(id))?.primaryValue;
+    });
+    const noAveragePrice = computed(
+      () => isCurrency() && !averagePrice.value && !initialLoading(),
+    );
+    // the item search needs the average price first, see `priceRange`
+    const waitingForPrices = computed(
+      () => tradeAPI.value === "trade" && isCurrency() && initialLoading(),
+    );
+    // the item search has bait listings that the currency exchange doesn't
+    const priceRange = computed(() => {
+      if (!averagePrice.value) return null;
+      const { currency } = itemFilters.value.trade;
+      const unit = findPriceByQuery({
+        ns: "ITEM",
+        name:
+          currency === "chaos"
+            ? "Chaos Orb"
+            : currency === "divine"
+              ? "Divine Orb"
+              : "Exalted Orb",
+      })?.primaryValue;
+      return unit ? rangeAroundAverage(averagePrice.value, unit) : null;
     });
 
     // TradeListing.vue OR TradeBulk.vue
@@ -243,7 +269,15 @@ export default defineComponent({
     );
 
     watch(
-      () => [props.item, doSearch.value, exchangeRefused.value],
+      // one getter each: a single array, or a shallowRef passed directly, would
+      // search again even when no value changed
+      [
+        () => props.item,
+        () => doSearch.value,
+        () => exchangeRefused.value,
+        () => waitingForPrices.value,
+        () => averagePrice.value,
+      ],
       () => {
         if (doSearch.value === false) return;
 
@@ -252,6 +286,7 @@ export default defineComponent({
           itemStats.value,
           itemFilters.value,
         );
+        if (waitingForPrices.value) return;
 
         // NOTE: child `trade-xxx` component renders/receives props on nextTick
         nextTick(() => {
@@ -370,7 +405,8 @@ export default defineComponent({
       itemStats,
       doSearch,
       tradeAPI,
-      currencyWarning,
+      noAveragePrice,
+      priceRange,
       tradeService,
       filtersComponent,
       showTip,

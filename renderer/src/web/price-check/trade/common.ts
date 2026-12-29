@@ -37,6 +37,24 @@ export function apiToSatisfySearch(
   return exchangeRefused.value ? "trade" : preferredApi(item, stats, filters);
 }
 
+export interface PriceRange {
+  min: number;
+  max: number;
+}
+
+/**
+ * Half to double the average price, in `unit` (the value of the currency the
+ * trade site filters by). Leaves out bait and joke prices.
+ * The top is never under 1 `unit`: cheaper items can't be listed for less.
+ */
+export function rangeAroundAverage(average: number, unit: number): PriceRange {
+  const amount = average / unit;
+  return {
+    min: Number((amount / 2).toPrecision(3)),
+    max: Number(Math.max(amount * 2, 1).toPrecision(3)),
+  };
+}
+
 /** "bulk" for what is traded as currency, even while the exchange is refused */
 export function preferredApi(
   item: ParsedItem,

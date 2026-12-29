@@ -141,7 +141,8 @@ import { useI18nNs } from "@/web/i18n";
 import UiPopover from "@/web/ui/Popover.vue";
 import UiErrorBox from "@/web/ui/UiErrorBox.vue";
 import { createTradeRequest } from "./pathofexile-trade";
-import { getTradeEndpoint, preferredApi } from "./common";
+import { createTradeRequest as createBulkRequest } from "./pathofexile-bulk";
+import { getTradeEndpoint, preferredApi, PriceRange } from "./common";
 import { AppConfig } from "@/web/Config";
 import { PriceCheckWidget } from "@/web/overlay/interfaces";
 import { ItemFilters, StatFilter } from "../filters/interfaces";
@@ -185,6 +186,10 @@ export default defineComponent({
       type: Object as PropType<ParsedItem>,
       required: true,
     },
+    priceRange: {
+      type: Object as PropType<PriceRange | null>,
+      default: null,
+    },
   },
   setup(props) {
     const widget = computed(() => AppConfig<PriceCheckWidget>("price-check")!);
@@ -198,11 +203,14 @@ export default defineComponent({
 
     const { error, searchResult, groupedResults, search } = useTradeApi();
 
+    function isCurrency() {
+      return preferredApi(props.item, props.stats, props.filters) === "bulk";
+    }
+
     // listings beat the poe.ninja average (copied earlier by PriceTrend),
     // except for currencies, whose cheapest listings are mostly bait
     watch(groupedResults, (results) => {
-      if (preferredApi(props.item, props.stats, props.filters) === "bulk")
-        return;
+      if (isCurrency()) return;
       const price = commonListingPrice(results);
       if (price != null) copyPrice(price);
     });
@@ -212,6 +220,16 @@ export default defineComponent({
     const { t } = useI18nNs("trade_result");
 
     function makeTradeLink() {
+      if (isCurrency()) {
+        // the user is logged in there, so the exchange works in their browser
+        const { query } = createBulkRequest(
+          // a copy: it changes listing types the exchange doesn't have
+          { ...props.filters, trade: { ...props.filters.trade } },
+          props.item,
+          ["divine", "exalted", "chaos"],
+        );
+        return `https://${getTradeEndpoint()}/trade2/exchange/poe2/${props.filters.trade.league}?q=${JSON.stringify({ exchange: query })}`;
+      }
       return searchResult.value
         ? `https://${getTradeEndpoint()}/trade2/search/poe2/${props.filters.trade.league}/${searchResult.value.id}`
         : `https://${getTradeEndpoint()}/trade2/search/poe2/${props.filters.trade.league}?q=${JSON.stringify(createTradeRequest(props.filters, props.stats, props.item))}`;
@@ -258,7 +276,7 @@ export default defineComponent({
         }
       }),
       execSearch: () => {
-        search(props.filters, props.stats, props.item);
+        search(props.filters, props.stats, props.item, props.priceRange);
       },
       execFilterExaltDivine: () => {
         props.filters.trade.currency = "exalted_divine";
