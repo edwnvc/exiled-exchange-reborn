@@ -14,20 +14,27 @@
       @submit="doSearch = true"
     />
     <div
-      v-if="doSearch && noAveragePrice"
+      v-if="doSearch && noAveragePrice && !exchangeHistory"
       class="my-2 flex items-baseline gap-x-2 rounded border border-orange-500 p-2 leading-tight text-orange-500"
     >
       <i class="fas fa-exclamation-triangle"></i>
       <span>{{ t("trade_result.no_average_price") }}</span>
     </div>
     <div
-      v-if="doSearch && tradeAPI === 'trade' && priceRange"
+      v-if="doSearch && tradeAPI === 'trade' && priceRange && !exchangeHistory"
       class="my-2 px-2 leading-tight text-gray-500"
     >
       {{ t("trade_result.near_average_only") }}
     </div>
+    <exchange-history
+      v-if="doSearch && exchangeHistory"
+      class="mb-4"
+      :history="exchangeHistory"
+      :filters="itemFilters"
+      :item="item"
+    />
     <trade-listing
-      v-if="tradeAPI === 'trade' && doSearch"
+      v-else-if="tradeAPI === 'trade' && doSearch"
       ref="tradeService"
       :filters="itemFilters"
       :stats="itemStats"
@@ -80,6 +87,7 @@ import {
   PropType,
   watch,
   ref,
+  shallowRef,
   nextTick,
   computed,
   ComponentPublicInstance,
@@ -89,6 +97,11 @@ import { ItemRarity, ItemCategory, ParsedItem } from "@/parser";
 import TradeListing from "./trade/TradeListing.vue";
 import TradeBulk from "./trade/TradeBulk.vue";
 import TradeLinks from "./trade/TradeLinks.vue";
+import ExchangeHistory from "./trade/ExchangeHistory.vue";
+import {
+  findExchangeHistory,
+  type ExchangeHistory as ExchangeHistoryData,
+} from "./trade/exchange-history";
 import {
   apiToSatisfySearch,
   exchangeRefused,
@@ -126,6 +139,7 @@ export default defineComponent({
     TradeListing,
     TradeBulk,
     TradeLinks,
+    ExchangeHistory,
     PriceTrend,
     FiltersBlock,
     FilterName,
@@ -198,6 +212,10 @@ export default defineComponent({
       })?.primaryValue;
       return unit ? rangeAroundAverage(averagePrice.value, unit) : null;
     });
+
+    // shown instead of the listings when the trade site refuses its exchange
+    const exchangeHistory = shallowRef<ExchangeHistoryData | null>(null);
+    let lastSearch = 0;
 
     // TradeListing.vue OR TradeBulk.vue
     const tradeService = ref<{ execSearch(): void } | null>(null);
@@ -278,7 +296,10 @@ export default defineComponent({
         () => waitingForPrices.value,
         () => averagePrice.value,
       ],
-      () => {
+      async () => {
+        lastSearch += 1;
+        const thisSearch = lastSearch;
+        exchangeHistory.value = null;
         if (doSearch.value === false) return;
 
         tradeAPI.value = apiToSatisfySearch(
@@ -286,6 +307,18 @@ export default defineComponent({
           itemStats.value,
           itemFilters.value,
         );
+        if (tradeAPI.value === "trade" && isCurrency()) {
+          const history = await findExchangeHistory(
+            itemFilters.value.trade.league,
+            props.item.info.baseIds,
+          ).catch((e) => {
+            console.warn(e);
+            return null;
+          });
+          if (thisSearch !== lastSearch) return;
+          exchangeHistory.value = history;
+          if (history) return;
+        }
         if (waitingForPrices.value) return;
 
         // NOTE: child `trade-xxx` component renders/receives props on nextTick
@@ -407,6 +440,7 @@ export default defineComponent({
       tradeAPI,
       noAveragePrice,
       priceRange,
+      exchangeHistory,
       tradeService,
       filtersComponent,
       showTip,

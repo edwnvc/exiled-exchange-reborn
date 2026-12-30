@@ -372,6 +372,15 @@ class NdBuilderService:
             ),
         )
 
+        # GGG's currency exchange history names items by these ids; quest copies
+        # share the name, so keep them all
+        base_ids = self.ref_game_store.get(BASE_ITEM_TYPES).groupby("Name")["Id"]
+        static_items_added["baseIds"] = (
+            static_items_added["refName"]
+            .map(base_ids.agg(list))
+            .where(static_items_added["tradeTag"].notna())
+        )
+
         logger.info("Sorting and returning items")
         self.items = static_items_added.sort_values(by=["namespace", "refName"])[
             [
@@ -382,6 +391,7 @@ class NdBuilderService:
                 "icon",
                 "tags",
                 "tradeTag",
+                "baseIds",
                 "craftable",
                 "w",
                 "h",

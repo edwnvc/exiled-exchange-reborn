@@ -63,6 +63,7 @@ export interface BaseType {
   w?: number;
   h?: number;
   tradeTag?: string;
+  baseIds?: string[];
   tradeDisc?: string;
   disc?: {
     propAR?: true;

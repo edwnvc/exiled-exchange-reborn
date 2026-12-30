@@ -26,6 +26,7 @@ const PROXY_HOSTS: &[&str] = &[
     "es.pathofexile.com",
     "br.pathofexile.com",
     "fr.pathofexile.com",
+    "web.poecdn.com",
     "poe.ninja",
     "www.poeprices.info",
     "api.exiledexchange2.dev",

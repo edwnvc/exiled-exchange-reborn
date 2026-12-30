@@ -141,7 +141,7 @@ import { useI18nNs } from "@/web/i18n";
 import UiPopover from "@/web/ui/Popover.vue";
 import UiErrorBox from "@/web/ui/UiErrorBox.vue";
 import { createTradeRequest } from "./pathofexile-trade";
-import { createTradeRequest as createBulkRequest } from "./pathofexile-bulk";
+import { makeExchangeLink } from "./pathofexile-bulk";
 import { getTradeEndpoint, preferredApi, PriceRange } from "./common";
 import { AppConfig } from "@/web/Config";
 import { PriceCheckWidget } from "@/web/overlay/interfaces";
@@ -220,16 +220,7 @@ export default defineComponent({
     const { t } = useI18nNs("trade_result");
 
     function makeTradeLink() {
-      if (isCurrency()) {
-        // the user is logged in there, so the exchange works in their browser
-        const { query } = createBulkRequest(
-          // a copy: it changes listing types the exchange doesn't have
-          { ...props.filters, trade: { ...props.filters.trade } },
-          props.item,
-          ["divine", "exalted", "chaos"],
-        );
-        return `https://${getTradeEndpoint()}/trade2/exchange/poe2/${props.filters.trade.league}?q=${JSON.stringify({ exchange: query })}`;
-      }
+      if (isCurrency()) return makeExchangeLink(props.filters, props.item);
       return searchResult.value
         ? `https://${getTradeEndpoint()}/trade2/search/poe2/${props.filters.trade.league}/${searchResult.value.id}`
         : `https://${getTradeEndpoint()}/trade2/search/poe2/${props.filters.trade.league}?q=${JSON.stringify(createTradeRequest(props.filters, props.stats, props.item))}`;

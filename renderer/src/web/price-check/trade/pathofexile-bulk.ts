@@ -170,6 +170,17 @@ export function createTradeRequest(
   };
 }
 
+/** the user is logged in there, so the exchange works in their browser */
+export function makeExchangeLink(filters: ItemFilters, item: ParsedItem) {
+  const { query } = createTradeRequest(
+    // a copy: it changes listing types the exchange doesn't have
+    { ...filters, trade: { ...filters.trade } },
+    item,
+    ["divine", "exalted", "chaos"],
+  );
+  return `https://${getTradeEndpoint()}/trade2/exchange/poe2/${filters.trade.league}?q=${JSON.stringify({ exchange: query })}`;
+}
+
 const SHOW_RESULTS = 8;
 const API_FETCH_LIMIT = 100;
 
