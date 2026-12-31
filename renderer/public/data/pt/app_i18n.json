@@ -198,7 +198,7 @@
     "results_warn_tooltip": "Ative Exalted Only no Online Filter. Você pode desligar este alerta nas configurações.",
     "results_warn_title": "Preço provavelmente alto demais",
     "results_warn_message": "O site de trade está ocultando resultados entre {0} e {1} ex",
-    "fix_complex_query": "Desative \"Usar pseudo mods\" nas configurações ou faça login pelo navegador integrado",
+    "fix_complex_query": "Desmarque alguns mods e busque de novo: sem login, o site de trade limita o tamanho da busca",
     "exchange_history": "Trocas feitas na Ange, {0}",
     "exchange_traded": "Trocados",
     "near_average_only": "Só anúncios perto do preço médio.",

@@ -1,4 +1,5 @@
 import { ItemCategory, ParsedItem, ItemRarity } from "@/parser";
+import { ACCESSORY, ARMOUR, WEAPON } from "@/parser/meta";
 import {
   ItemFilters,
   StatFilter,
@@ -1260,7 +1261,102 @@ export function createTradeRequest(
     );
   }
 
+  fitComplexity(query, item);
+
   return body;
+}
+
+// without a login the trade site refuses searches that cost more than this
+const MAX_COMPLEXITY = 100;
+
+/** Same number as `complexity` in the trade site's reply (measured 2026-12-31) */
+export function queryComplexity(query: TradeRequest["query"]) {
+  const { name, stats, filters } = query;
+  const groups = Object.values(filters).map(
+    (group) => 5 + 5 * Object.keys(group.filters).length,
+  );
+  const statGroups = stats
+    .filter((group) => !group.disabled)
+    .map(
+      (group) =>
+        (group.type === "and" ? 5 : 10) +
+        5 * group.filters.filter((stat) => !stat.disabled).length,
+    );
+  return [...groups, ...statGroups].reduce(
+    (sum, cost) => sum + cost,
+    name ? 30 : 20,
+  );
+}
+
+// same text, two trade stats: [on the weapon or armour itself, everywhere else]
+const WEAPON_STATS = [
+  ["691932474", "803737631"], // # to Accuracy Rating
+  ["210067635", "681332047"], // #% increased Attack Speed
+  ["2375316951", "587431675"], // #% increased Critical Hit Chance
+];
+const ARMOUR_STATS = [
+  ["3484657501", "809229260"], // # to Armour
+  ["53045048", "2144192055"], // # to Evasion Rating
+  ["4052037485", "3489782002"], // # to maximum Energy Shield
+  ["774059442", "3336230913"], // # to maximum Runic Ward
+  ["1062208444", "2866361420"], // #% increased Armour
+  ["124859000", "2106365538"], // #% increased Evasion Rating
+  ["2481353198", "4147897060"], // #% increased Block chance
+];
+
+const UNUSED_SPIRIT = "2704225257"; // # to Spirit
+const MAP_RARITY = "2306002879"; // #% increased Rarity of Items found
+
+/** Searches one trade stat instead of two, when the item can only have one */
+function dropImpossibleStats(query: TradeRequest["query"], item: ParsedItem) {
+  if (!item.category) return;
+  const isWeapon = WEAPON.has(item.category);
+  const isArmour = ARMOUR.has(item.category);
+  const impossible = new Set([
+    ...WEAPON_STATS.map(([local, global]) => (isWeapon ? global : local)),
+    ...ARMOUR_STATS.map(([local, global]) => (isArmour ? global : local)),
+    UNUSED_SPIRIT,
+  ]);
+  if (isArmour || ACCESSORY.has(item.category)) impossible.add(MAP_RARITY);
+  query.stats = query.stats.filter((group) => {
+    if (group.type !== "count" || group.disabled) return true;
+    const possible = group.filters.filter(
+      ({ id }) =>
+        // crafted weapons do have the "everywhere else" accuracy
+        id.startsWith("crafted.") || !impossible.has(id.split("stat_")[1]),
+    );
+    if (possible.length !== 1 || group.filters.length === 1) return true;
+    query.stats[0].filters.push(possible[0]);
+    return false;
+  });
+}
+
+/** Gives up what matters least until the search is accepted, never the stats */
+function fitComplexity(query: TradeRequest["query"], item: ParsedItem) {
+  const { trade_filters: trade, misc_filters: misc } = query.filters;
+  const dropStats = () => dropImpossibleStats(query, item);
+  const steps: Array<() => unknown> = [
+    // the app groups listings of the same account too
+    () => delete trade?.filters.collapse,
+    // shortcut: mirrored and sanctified items may be listed, filter them after fetching if that bothers
+    () => delete misc?.filters.sanctified,
+    () => delete misc?.filters.mirrored,
+  ];
+  // uniques can break the rule of which stat goes where
+  if (item.rarity === ItemRarity.Unique) steps.push(dropStats);
+  else steps.unshift(dropStats);
+  // few uniques match a search with this many stats
+  steps.push(() => delete query.filters.type_filters?.filters.rarity);
+
+  for (const step of steps) {
+    if (queryComplexity(query) <= MAX_COMPLEXITY) return;
+    step();
+    query.filters = Object.fromEntries(
+      Object.entries(query.filters).filter(
+        ([, group]) => Object.keys(group.filters).length,
+      ),
+    );
+  }
 }
 
 const cache = new Cache();

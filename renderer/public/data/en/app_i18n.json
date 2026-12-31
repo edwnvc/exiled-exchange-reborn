@@ -342,7 +342,7 @@
     "results_warn_tooltip": "Enable Exalted Only in Online Filter. You can disable this alert in settings.",
     "results_warn_title": "Price likely too high",
     "results_warn_message": "Trade site hiding results between {0} and {1} ex",
-    "fix_complex_query": "Disable \"Use pseudo mods\" in settings or log in with builtin browser",
+    "fix_complex_query": "Uncheck a few mods and search again: without a login the trade site limits the size of a search",
     "exchange_history": "Trades in the game's Currency Exchange, {0}",
     "exchange_traded": "Traded",
     "near_average_only": "Only listings close to the average price.",
